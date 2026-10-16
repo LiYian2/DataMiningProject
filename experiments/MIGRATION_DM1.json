@@ -1,0 +1,49 @@
+{
+  "host_alias": "dm1",
+  "account": "aiaa3111_l02_011",
+  "project": "/hpc2hdd/home/aiaa3111_l02_011/dm",
+  "python": "3.13.16",
+  "versions": {
+    "torch": "2.13.0+cu126",
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "cuda_build": "12.6",
+  "catch_commit": "3647c69be5eb56649b072596cf89098e689e20c3",
+  "verified_catch_source_files": 2214,
+  "checks": [
+    "dependency consistency",
+    "scientific imports",
+    "CATCHModel import",
+    "finite tiny CPU FFT",
+    "source snapshot with no git in PATH"
+  ],
+  "training_jobs_submitted": 0,
+  "completed_at": "2026-10-13T21:48:17.160447+08:00",
+  "installed_packages": 115,
+  "environment_matches_source": true,
+  "uv_sync_options": [
+    "--offline",
+    "--frozen",
+    "--extra",
+    "baselines"
+  ],
+  "slurm_test_only": "PASSED; no training job submitted",
+  "file_inventory": {
+    "entries": 2861,
+    "missing": 0,
+    "changed": 0,
+    "sha256_checked_files": 2787,
+    "large_files": "sizes checked; SWAT.csv also SHA256 checked"
+  },
+  "source_retained": true,
+  "dataset_layout": {
+    "root_dataset": "physical directory",
+    "catch_dataset": "physical directory",
+    "updated_at": "2026-10-13T21:56:53.338069+08:00",
+    "swat_sha256": "a8bad2c5f770dbd04e7ad44f58f565caf1c4fe1a68ab62d2d8625adb4d4cdceb"
+  },
+  "current_diagnostic_provenance_file": ".cache/provenance/norevin-diagnostic-dm1-datasetdir.json"
+}

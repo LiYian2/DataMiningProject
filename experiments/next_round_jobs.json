@@ -1,0 +1,298 @@
+{
+  "submitted_date": "2026-10-13",
+  "swat_a40_replay": {
+    "job_id": "12998069",
+    "status": "FAILED_STRICT_REPLAY_CHECK",
+    "artifact": "results/swat/mechanism/replay.json",
+    "ssh_alias": "dm"
+  },
+  "swat_a800_replay": {
+    "job_id": "12998080",
+    "artifact": "results/swat/mechanism-a800",
+    "status": "COMPLETED",
+    "ssh_alias": "dm"
+  },
+  "normal_translation_probe": {
+    "job_id": "12998204",
+    "status": "COMPLETED",
+    "artifact": "results/swat/translation-probe",
+    "ssh_alias": "dm"
+  },
+  "swat_controls": {
+    "job_id": "12998205",
+    "array": {
+      "0": "no-revin",
+      "1": "window-1024",
+      "2": "window-4096"
+    },
+    "max_parallel": 1,
+    "task_status": {
+      "0": "CANCELLED_NONFINITE_TRAINING_LOSS_INVALID_RESULT",
+      "1": "COMPLETED",
+      "2": "CANCELLED_NONFINITE_TRAINING_LOSS_INVALID_RESULT"
+    },
+    "ssh_alias": "dm"
+  },
+  "swat_controls_summary": {
+    "job_id": "12998225",
+    "dependency": "afterany:12998205",
+    "artifact": "results/swat/controls",
+    "status": "COMPLETED_WITH_FAILED_RUNS_REPORTED",
+    "ssh_alias": "dm"
+  },
+  "hai_data_audit": {
+    "job_id": "12998208",
+    "status": "COMPLETED",
+    "artifact": "results/hai/data-audit",
+    "ssh_alias": "dm"
+  },
+  "hai_pilot": {
+    "job_id": "12998226",
+    "dependency": "afterok:12998208",
+    "artifact": "results/hai/pilot-2021",
+    "status": "CANCELLED_WHILE_PENDING_REPLACED",
+    "ssh_alias": "dm"
+  },
+  "hai_pilot_a800": {
+    "job_id": "13003199",
+    "replaces": "12998226",
+    "artifact": "results/hai/pilot-2021",
+    "status": "COMPLETED",
+    "elapsed": "00:21:56",
+    "ssh_alias": "dm"
+  },
+  "swat_partial_summary": {
+    "job_id": "13003179",
+    "status": "COMPLETED",
+    "complete_experiment_set": false,
+    "ssh_alias": "dm"
+  },
+  "mask_numerics": {
+    "job_id": "13003198",
+    "status": "COMPLETED",
+    "artifact": "results/swat/mask-numerics",
+    "ssh_alias": "dm"
+  },
+  "first_nonfinite_capture_check": {
+    "job_id": "13003237",
+    "status": "COMPLETED",
+    "ssh_alias": "dm"
+  },
+  "first_nonfinite_diagnosis": {
+    "job_id": "13003230",
+    "dependency": "afterok:13003237",
+    "artifact": "results/swat/full/catch-score-norevin-diagnostic-2021",
+    "status": "FAILED_BEFORE_TRAINING_MISSING_GIT",
+    "elapsed": "00:00:15",
+    "ssh_alias": "dm"
+  },
+  "hai_cpu_baselines": {
+    "job_id": "13003656",
+    "artifact": "results/hai/pilot-baselines-2021",
+    "status": "COMPLETED",
+    "ssh_alias": "dm"
+  },
+  "window_state_audit": {
+    "job_id": "13003668",
+    "artifact": "results/swat/window-state-audit",
+    "status": "COMPLETED",
+    "ssh_alias": "dm"
+  },
+  "continuation_automation": {
+    "id": "catch",
+    "schedule": "hourly",
+    "status": "PAUSED",
+    "observation": "Local automation.toml already PAUSED on 2026-10-15; this user-triggered run continues manually."
+  },
+  "checkpoint_mask_scan": {
+    "job_id": "13004156",
+    "artifact": "results/swat/checkpoint-mask-scan",
+    "source": "epoch-1 checkpoint from window-4096 run",
+    "status": "COMPLETED",
+    "elapsed": "00:00:27",
+    "saturated_probabilities": 0,
+    "ssh_alias": "dm"
+  },
+  "last_checked_utc": "2026-10-15T03:36:41.570628+00:00",
+  "first_nonfinite_diagnosis_v2": {
+    "job_id": "13005713",
+    "status": "FAILED_EXPECTED_FIRST_NONFINITE_CAPTURED",
+    "artifact": "results/swat/full/catch-score-norevin-diagnostic-v2-2021",
+    "provenance_file": ".cache/provenance/norevin-diagnostic-dm1-datasetdir.json",
+    "fix": "Capture Git metadata on login node and verify source hashes on compute node. Passed with PATH empty.",
+    "previous_submission_block": {
+      "ssh_alias": "dm",
+      "error": "AssocGrpSubmitJobsLimit",
+      "user_GrpSubmitJobs": 0
+    },
+    "ssh_alias": "dm1",
+    "submitted_utc": "2026-10-13T14:01:00.067279+00:00",
+    "node": "gpu1-29",
+    "last_logged_epoch": 1,
+    "last_logged_iteration": 10700,
+    "elapsed": "01:05:47",
+    "stage": "mask_output",
+    "training_forwards": 12830,
+    "epoch": 2,
+    "iteration": 518
+  },
+  "last_heartbeat_observation": {
+    "ssh_alias": "dm1",
+    "action": "All required experiments and report verification completed. Final report/plots local; automation was already paused and remains paused."
+  },
+  "active_remote": {
+    "ssh_alias": "dm1",
+    "user": "aiaa3111_l02_011",
+    "root": "/hpc2hdd/home/aiaa3111_l02_011/dm",
+    "reason": "User requested switch; dm account out of funds; existing environment/code/results synchronized."
+  },
+  "captured_mask_replay_component": {
+    "job_id": "13026921",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "elapsed": "00:00:43",
+    "artifact": "results/swat/captured-mask-replay-component"
+  },
+  "captured_mask_replay_full": {
+    "job_id": "13026922",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "elapsed": "00:00:48",
+    "artifact": "results/swat/captured-mask-replay-full"
+  },
+  "stable_mask_controls": {
+    "job_id": "13026956",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "array": {
+      "0": "revin",
+      "1": "norevin"
+    },
+    "max_parallel": 1,
+    "seed": 2021,
+    "epochs": 3,
+    "time_limit_per_task": "05:00:00",
+    "task_status": {
+      "0": "COMPLETED",
+      "1": "COMPLETED"
+    },
+    "artifacts": {
+      "0": "results/swat/full/catch-score-stable-mask-2021",
+      "1": "results/swat/full/catch-score-stable-mask-norevin-2021"
+    },
+    "elapsed": {
+      "0": "03:07:37",
+      "1": "03:07:10"
+    }
+  },
+  "swat_frozen_fusion": {
+    "job_id": "13038101",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "elapsed": "00:00:24",
+    "artifact": "results/swat/fusion-seed2021",
+    "decision": "Retain negative results. No three-seed fusion expansion: both fusions lower AP than standalone PCA/IF and high normal FPR."
+  },
+  "hai_normal_coverage": {
+    "job_id": "13038110",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "elapsed": "00:00:13",
+    "artifact": "results/hai/normal-coverage-train1"
+  },
+  "hai_expanded": {
+    "job_id": "13038180",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/hai/expanded-2021",
+    "protocol": "experiments/hai/expanded_protocol.json",
+    "normal_points": 266240,
+    "fit_points": 170393,
+    "validation_points": 42599,
+    "reference_points": 26624,
+    "threshold_points": 26624,
+    "seed": 2021,
+    "heldout_test2_used": false,
+    "elapsed": "02:08:51"
+  },
+  "hai_expanded_diagnosis": {
+    "job_id": "13072420",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "elapsed": "00:00:34",
+    "artifact": "results/hai/expanded-diagnosis",
+    "heldout_test2_used": false
+  },
+  "hai_channel_tail": {
+    "job_id": "13072498",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/hai/channel-tail-2021",
+    "protocol": "experiments/hai/RESIDUAL_PROTOCOL.md",
+    "seed": 2021,
+    "training": false,
+    "time_limit": "00:15:00",
+    "heldout_test2_used": false,
+    "elapsed": "00:00:36",
+    "strict_replay_max_difference": 0,
+    "decision": "Negative result for both models; stop scoring branch without grid search."
+  },
+  "hai_test2_confirmation": {
+    "job_id": "13072890",
+    "ssh_alias": "dm1",
+    "status": "FAILED_BEFORE_SCORING_TIMESTAMP_PRECISION",
+    "artifact": "results/hai/test2-confirmation-2021",
+    "protocol": "experiments/hai/TEST2_FREEZE.md",
+    "models": [
+      "pca",
+      "iforest",
+      "catch-score"
+    ],
+    "thresholds": "copied verbatim from expanded-2021",
+    "download_note": "raw DNS unavailable on local/dm1; local official GitHub contents API + media download in progress.",
+    "submitted_utc": "2026-10-15T03:27:19.988619+00:00",
+    "data_download": "Official pinned revision; both LFS size/SHA256 checks passed before submission.",
+    "elapsed": "00:00:42",
+    "models_scored": 0
+  },
+  "hai_test2_alignment_audit": {
+    "job_id": "13073017",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/hai/test2-alignment-audit",
+    "purpose": "Verify original row-order alignment at the timestamps provided precision; no label values or scores read.",
+    "elapsed": "00:00:02",
+    "feature_rows": 230400,
+    "label_rows": 230400,
+    "minute_mismatched_rows": 0
+  },
+  "hai_test2_confirmation_v2": {
+    "job_id": "13073043",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/hai/test2-confirmation-v2-2021",
+    "source": "results/hai/expanded-2021",
+    "seed": 2021,
+    "training": false,
+    "recalibration": false,
+    "protocol": "experiments/hai/TEST2_FREEZE.md",
+    "addendum": "experiments/hai/TEST2_ALIGNMENT_ADDENDUM.md",
+    "change": "Timestamp schema validator only: original row order and all-row minute-precision equality. Models/scalers/checkpoints/thresholds unchanged. Failure13072890 retained.",
+    "elapsed": "00:00:45",
+    "evaluated_points": 229376,
+    "positive_points": 8403,
+    "label_runs": 38,
+    "heldout_test2_used": true
+  },
+  "hai_final_report": {
+    "job_id": "13073092",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/hai/final-report-2021",
+    "purpose": "Saved-score metrics verification and descriptive plots. No training, recalibration or method changes.",
+    "elapsed": "00:00:14"
+  },
+  "round_status": "COMPLETE_BOUNDED_EXPERIMENT_PACKAGE",
+  "remaining_necessary_jobs": [],
+  "decision": "Stop negative fusion/channel-tail branches. HAI test2 confirms only PCA AP advantage, not full operational superiority. No test2-guided changes or further seeds. Proceed to scientific reporting; no new winning method claim."
+}

@@ -17,6 +17,8 @@ import sys
 import time
 import traceback
 
+from provenance import read_provenance
+
 import numpy as np
 import pandas as pd
 from sklearn.decomposition import PCA
@@ -156,16 +158,17 @@ def run(args):
         calibration = train.iloc[fit_end:]
         common_n = 6144 if args.pilot else PROTOCOL["test_evaluation_length"]
         cal_n = 2048 if args.pilot else PROTOCOL["calibration_end"] - fit_end
+        provenance = read_provenance()
         metadata = {
             "model": args.model, "seed": args.seed, "pilot": args.pilot,
             "dataset_sha256": manifest["sha256"], "protocol": PROTOCOL,
             "python": sys.version, "job_id": os.environ.get("SLURM_JOB_ID"),
             "versions": {name: importlib.metadata.version(name) for name in
                          ["torch", "numpy", "pandas", "scikit-learn", "scipy"]},
-            "upstream_commit": subprocess.check_output(["git", "-C", str(ROOT / "CATCH"), "rev-parse", "HEAD"], text=True).strip(),
+            "upstream_commit": provenance["commit"],
         }
-        (out / "upstream.patch").write_text(subprocess.check_output(
-            ["git", "-C", str(ROOT / "CATCH"), "diff"], text=True))
+        (out / "upstream.patch").write_text(provenance["patch"])
+        write_json(out / "upstream_source_sha256.json", provenance["source_sha256"])
         (out / "run.py").write_text(Path(__file__).read_text())
         write_json(out / "data_manifest.json", manifest)
         is_catch = args.model.startswith("catch")

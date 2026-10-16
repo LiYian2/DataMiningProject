@@ -1,6 +1,7 @@
 # CATCH 复现工作区
 
 本目录管理 Python 3.13 环境、依赖锁文件、兼容补丁、数据集和 HPC 作业脚本。
+当前科研进展、已完成实验和边界见 [CONTINUATION.md](experiments/CONTINUATION.md)。
 官方实现保存在 `CATCH/` Git 子模块中：
 `https://github.com/decisionintelligence/CATCH.git`，上游提交
 `3647c69be5eb56649b072596cf89098e689e20c3`。
@@ -23,7 +24,8 @@ source .venv/bin/activate
 ```
 
 PyTorch wheel 自带 CUDA 用户态依赖，无需加载系统 CUDA module。
-登录节点没有 GPU，训练、推理和重型数据处理应使用 Slurm 计算节点。
+登录节点不运行训练、推理和重型数据处理。普通实验使用 Slurm 计算节点；
+用户另行分配的 dm1 A40 容器可以按当前授权使用，调度方式见 continuation。
 
 ## 数据
 
@@ -40,14 +42,28 @@ PyTorch wheel 自带 CUDA 用户态依赖，无需加载系统 CUDA module。
 第一个 GPU，避免上游入口覆盖调度器的设备编号。
 `scripts/prepare_catch.py` 可重复运行，应用补丁、检查/解压数据并建立软链接。
 
-官方子模块保留原始历史，兼容修改保留在其工作树中；根仓库记录补丁。
-重新克隆总仓库后，先 `git submodule update --init`，再运行 prepare 脚本。
-当前只初始化并暂存总仓库；未设置作者身份或创建提交。查看修改：
+官方历史完整保留。已有兼容修改已提交到 CATCH 的 `dm-runtime` 分支，
+提交为 `26ca0ae58905d133d53476fdd3f53172e8cdabf2`；根仓库记录该指针、
+可读补丁和 `patches/catch-runtime.bundle`。该本地提交尚不在公共上游中。
+
+新克隆总仓库后，先导入随仓库保存的 runtime 提交，再初始化对应子模块：
+
+```bash
+git submodule init
+git clone https://github.com/decisionintelligence/CATCH.git CATCH
+git -C CATCH fetch ../patches/catch-runtime.bundle refs/heads/dm-runtime
+git submodule update --init --no-fetch
+```
+
+之后可运行 prepare 脚本；已应用的补丁会被识别。总仓库现已建立真实提交历史。
+2026-10-17 检查确认旧 dm 和 dm1 的总仓库此前都只暂存过文件，没有 commit；
+CATCH 官方历史则一直存在。诊断、备份与后续提交规范见
+[GIT_WORKFLOW.md](experiments/GIT_WORKFLOW.md)。查看状态与历史：
 
 ```bash
 git status
-git -C CATCH diff
-git diff --cached
+git log --oneline -5
+git -C CATCH log --oneline -3
 ```
 
 ## GPU 冒烟验证
@@ -95,7 +111,3 @@ MSL 全数据读取尺寸为 132046 × 56（包含标签）；取 1280 行训练
 
 官方参考：[PyTorch 安装矩阵](https://pytorch.org/get-started/previous-versions/)、
 [uv 与 PyTorch](https://docs.astral.sh/uv/guides/integration/pytorch/)。
-
-## SWaT reproduction
-
-See [the SWaT protocol and commands](experiments/swat/README.md) for separate official CATCH score/label runs and the frozen-validation comparison with PCA reconstruction and Isolation Forest. Job IDs are in `experiments/swat/jobs.json`; outputs are in `results/swat/`.

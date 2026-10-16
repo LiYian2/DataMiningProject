@@ -1,0 +1,424 @@
+{
+  "phase": "proposal_extensions",
+  "started_utc": "2026-10-15T05:44:39.515674+00:00",
+  "normal_audit": {
+    "job_id": "13077858",
+    "ssh_alias": "dm1",
+    "status": "FAILED_BOUNDARY_ASSERTION_BEFORE_MODELING",
+    "artifact": "results/context/normal-audit",
+    "elapsed": "00:00:16"
+  },
+  "real_test_policy": "Any NEW method on already-observed test1/test2 is exploratory; no labels used for fitting/selection.",
+  "automation": "Existing catch heartbeat remains paused; no new automation created.",
+  "normal_audit_v2": {
+    "job_id": "13077965",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/context/normal-audit-v2",
+    "change": "Allow documented boundary-only timestamp intersection; require exact preservation of original fit/calibration prefix.",
+    "elapsed": "00:00:20"
+  },
+  "conditional_pilot": {
+    "job_id": "13078102",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "elapsed": "00:00:42",
+    "artifact": "results/context/conditional-pilot-2021",
+    "scope": "Frozen normal-only Ridge/PCA/IF and target/context perturbation pilot; no CATCH training or attack files."
+  },
+  "conditional_pilot_diagnosis": {
+    "job_id": "13078322",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "elapsed": "00:00:27",
+    "artifact": "results/context/conditional-pilot-diagnosis-2021",
+    "scope": "Exact score replay, scaler warning diagnosis, exact constant count correction, subtract pre-existing alarms."
+  },
+  "catch_conditional_mean": {
+    "job_id": "13078459",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/context/catch-dc-2021",
+    "protocol": "experiments/context/DC_PROTOCOL.md",
+    "scope": "Single saved-checkpoint GPU pilot, 30min cap, no training or attack data.",
+    "partitions": "i64m1tga800u,i64m1tga40u",
+    "scheduler_change": "Expanded same pending job to ordinary A40/A800 eligibility; no duplicate job or priority escalation.",
+    "elapsed": "00:00:49",
+    "actual_gpu": "NVIDIA A800-SXM4-80GB"
+  },
+  "valve_audit": {
+    "job_id": "13078562",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "elapsed": "00:00:06",
+    "artifact": "results/context/valve-tracking-audit",
+    "scope": "All6 documented command-feedback pairs; normal ranges and identity/affine tracking errors; no refit of candidate models."
+  },
+  "local_prior": {
+    "job_id": "13078878",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/context/local-prior-2021",
+    "scope": "Six fixed valve links vs cyclic shuffle and fit-correlation generic sparsity; all normal development data.",
+    "elapsed": "00:00:37"
+  },
+  "normal_train3_confirmation": {
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/context/train3-confirmation-2021",
+    "protocol": "experiments/context/TRAIN3_FREEZE.md",
+    "scope": "Frozen10 CPU candidates, no refit/recalibration, one new normal record plus fixed perturbations; train4 reserved.",
+    "job_id": "13079054",
+    "elapsed": "00:00:19"
+  },
+  "phase_status": "SELF_CROSS_ROUND_COMPLETE",
+  "train3_diagnosis": {
+    "job_id": "13079294",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "elapsed": "00:00:08",
+    "artifact": "results/context/train3-diagnosis-2021",
+    "scope": "Exact score/rank replay; background residual dominance, no refit/recalibration."
+  },
+  "tracking_feature_if": {
+    "job_id": "13092732",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/context/tracking-if-2021",
+    "protocol": "experiments/context/TRACKING_IF_PROTOCOL.md",
+    "scope": "Five fixed feature representations; train1 fit/calibration, normal train2/train3 development; no attack/train4 data.",
+    "elapsed": "00:01:26"
+  },
+  "tracking_coverage_lag": {
+    "job_id": "13092733",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/context/tracking-coverage-lag",
+    "protocol": "experiments/context/TRACKING_IF_PROTOCOL.md",
+    "scope": "All six D/Z pairs; units/coverage and six causal lags, selected on fit only.",
+    "elapsed": "00:00:12"
+  },
+  "trained_mask_preflight": {
+    "job_id": "13093040",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "elapsed": "00:00:41",
+    "artifact": "results/context/trained-mask-preflight-2021",
+    "checks": "All4 masks finite forward/backward, target-only loss, equal RNG consumption and parameter counts.",
+    "submission_correction": "Combined ordinary A800/A40 partition submission rejected Invalid qos specification before job creation; verified allowed QOS and resubmitted to ordinary A800 only."
+  },
+  "trained_mask_screen": {
+    "job_id": "13093114",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/context/trained-mask-screen-2021",
+    "protocol": "experiments/context/TRAINED_MASK_PROTOCOL.md",
+    "scope": "Four21-input/15-target masks, same386711872 parameters, 249 training updates each; normal-only screening.",
+    "time_limit": "01:30:00",
+    "partition": "i64m1tga800u",
+    "elapsed": "00:04:03",
+    "decision": "All four masks show near-identical normal FPR and partial-shift coverage; inspect finite-sentinel attention semantics before any CI interpretation."
+  },
+  "attack_eligibility": {
+    "job_id": "13093300",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/context/attack-eligibility",
+    "scope": "Metadata-only match of52 manual events to saved label runs; no new method scores.",
+    "elapsed": "00:00:06"
+  },
+  "trained_mask_diagnosis": {
+    "job_id": "13093462",
+    "ssh_alias": "dm1",
+    "status": "FAILED_STRICT_WHOLE_MODEL_BITWISE_ASSERTION",
+    "artifact": "results/context/trained-mask-diagnosis-2021",
+    "scope": "Exact checkpoint replay, actual blocked-edge attention mass, context replacement and strict inference control; no training.",
+    "elapsed": "00:00:25",
+    "note": "Attention-module fixture and earlier score replays passed; whole-model strict equality failed before difference magnitude was written. Original preserved."
+  },
+  "trained_mask_diagnosis_v2": {
+    "job_id": "13093604",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/context/trained-mask-diagnosis-v2-2021",
+    "scope": "Only added difference instrumentation and one float64 case; no refit or tolerance selected.",
+    "elapsed": "00:00:31",
+    "finding": "Actual nominal identity mask blocked-edge attention mean24.376%; strict mass0. Float32 whole-model difference<=1.43e-6; one float64 probe2.89e-15; clean score replay exact."
+  },
+  "strict_mask_screen": {
+    "job_id": "13093745",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "elapsed": "00:03:37",
+    "artifact": "results/context/strict-mask-screen-2021",
+    "scope": "Matched strict-frequency/shared/identity training, identical249updates each; dependent comparator reused unchanged."
+  },
+  "real_attack_screen": {
+    "job_id": "13093900",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "dependency": "afterok:13093745",
+    "artifact": "results/context/real-attack-screen-2021",
+    "protocol": "experiments/context/REAL_ATTACK_SCREEN_PROTOCOL.md",
+    "scope": "All13 frozen candidates, exploratory test1/test2, unchanged thresholds, only13 direct-target-eligible events; train4 untouched.",
+    "elapsed": "00:01:01"
+  },
+  "localization_diagnosis": {
+    "job_id": "13094127",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "elapsed": "00:00:20",
+    "artifact": "results/context/localization-diagnosis-2021",
+    "scope": "All8 residual-model scores/ranks replayed; all13 direct-eligible events and matched4 synthetic targets audited."
+  },
+  "scoring_ablation": {
+    "job_id": "13094295",
+    "ssh_alias": "dm1",
+    "status": "FAILED_NORMAL_REPLAY_REDUCTION_LAYOUT",
+    "elapsed": "00:00:28",
+    "artifact": "results/context/scoring-ablation-2021",
+    "finding": "Float64 reduction changes after noncontiguous3D residuals saved in C layout; max8.88e-16. Original window layout exactly restores observed failing slice."
+  },
+  "scoring_ablation_v2": {
+    "job_id": "13094592",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/context/scoring-ablation-v2-2021",
+    "scope": "All8 residual-models x3 fixed scoring forms; restore original normal reduction layout, exact assertions unchanged.",
+    "elapsed": "00:00:25"
+  },
+  "last_checked_utc": "2026-10-16T06:58:56.690200+00:00",
+  "remaining_necessary_jobs": [],
+  "completion_scope": "This bounded continuation only; proposal remains incomplete.",
+  "relations_normal_data": {
+    "job_id": "13111989",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/relations/normal-data-2021",
+    "scope": "Expanded normal train1/2 splits,21 End graph provenance and redundancy; train3 development only; no train4/attacks.",
+    "elapsed": "00:00:36",
+    "finding": "18/21 End signals have current-input Ridge R2>0.99 in all five validation/calibration/normal3 segments."
+  },
+  "relations_catch_preflight": {
+    "job_id": "13112258",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "elapsed": "00:00:30",
+    "artifact": "results/relations/catch-context-preflight-2021",
+    "finding": "All4 inputs finite forward/backward,0 blocked attention,matching RNG and386726720 parameters."
+  },
+  "relations_catch": {
+    "job_id": "13112293",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/relations/catch-context-2021",
+    "scope": "Four50-input CATCH contexts; same1152updates/model,12epochs; two-record normal coverage; no attacks/train4.",
+    "elapsed": "00:21:43"
+  },
+  "relations_baselines": {
+    "job_id": "13112414",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/relations/baselines-2021",
+    "scope": "Matched15target PCA95/IF100, normal-only2record fit and pooledcalibration.",
+    "elapsed": "00:00:13"
+  },
+  "relations_gdn": {
+    "job_id": "13112634",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/relations/gdn-2021",
+    "scope": "Modern50inputGDN5step forecast pluspersistence; independentattention/gradientcheck; normal-only frozenstatistics.",
+    "elapsed": "00:01:20"
+  },
+  "relations_attack_data": {
+    "job_id": "13112741",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "dependency": "afterok:13112293:13112634:13112414",
+    "artifact": "results/relations/attack-data-2021",
+    "scope": "Official pinnedEndtest1/2 exacttimestamp pairing afterallmodelsfreeze; no labels.",
+    "elapsed": "00:02:14"
+  },
+  "relations_gdn_diagnosis": {
+    "job_id": "13112921",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/relations/gdn-diagnosis-2021",
+    "scope": "Normal-only exactreplay,BNfit-statistics and10epochmatched self-onlygraph; no newattackcandidate.",
+    "elapsed": "00:03:20",
+    "finding": "Exactnormalreplay0; BNrecalibrationnegligible; equal15360updates self-onlyvalidationMSE.002218vs.38294 original."
+  },
+  "relations_attack_evaluation": {
+    "job_id": "13112992",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "dependency": "afterok:13112741",
+    "artifact": "results/relations/attack-evaluation-2021",
+    "scope": "All20fixed candidates; pairedtest1/2 exploratory; exactnormalreplay; no training/thresholdchange.",
+    "elapsed": "00:00:56",
+    "finding": "All20predictions beforelabels;25exactnormalreplays; no stableEnd advantage overcopy/noise; all52events/13partialdirecttargets retained."
+  },
+  "relations_target_only": {
+    "job_id": "13113394",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/relations/target-only-context-2021",
+    "scope": "Normal-only15targets35zeros control; same50tokens1152updates; no newattackcandidate.",
+    "elapsed": "00:05:41"
+  },
+  "relations_gdn_seeds": {
+    "job_id": "13113974",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/relations/gdn-seeds-2021-3021-4021",
+    "scope": "Twoadditional pairedseeds3021/4021 learned/self-only;4smallfits; normal-only;15360updates each; noattack/train4.",
+    "elapsed": "00:11:26",
+    "finding": "Threepairedseeds: learned/self-onlyvalidationMSEratio152.5\u2013172.7; lowerMSE butworse syntheticcoverage forself-only."
+  },
+  "dynamics_normal_pilot": {
+    "job_id": "13120495",
+    "ssh_alias": "dm1",
+    "status": "FAILED_EXACT_SELF_REPLAY_BEFORE_TRAINING",
+    "artifact": "results/dynamics/self-cross-2021",
+    "protocol": "experiments/dynamics/PROTOCOL.md",
+    "scope": "Four paired9546-parameter contextual branches, frozen self predictor;10epochs each; dense/sparse/physical/shuffled; normal only; no attack/train4",
+    "time_limit": "00:45:00",
+    "elapsed": "00:00:33",
+    "trained_models": 0
+  },
+  "dynamics_self_replay_diagnosis": {
+    "job_id": "13120547",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/dynamics/replay-diagnosis-2021",
+    "scope": "Four one-variable frozen/preflight combinations, historical hashes, no training",
+    "elapsed": "00:00:15",
+    "finding": "requires_grad=False alone changes output up to1.90735e-6; historical flags give exact0 on5periods; no training"
+  },
+  "dynamics_normal_pilot_v2": {
+    "job_id": "13120585",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/dynamics/self-cross-v2-2021",
+    "replaces_failed": "13120495",
+    "scope": "Same scientific protocol; self inference retains historical gradient flags, no optimizer, unchanged state check",
+    "time_limit": "00:45:00",
+    "elapsed": "00:02:55",
+    "finding": "All4 fits completed15360updates each;5 historical+16 new normal head replays exact; selfstate unchanged"
+  },
+  "dynamics_pilot_audit": {
+    "job_id": "13120792",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/dynamics/pilot-audit-2021",
+    "scope": "Posthoc normal channel influence, raw D/Z relations, analytic dual threshold decomposition; no detector changes",
+    "elapsed": "00:00:25",
+    "finding": "PCV02Z85.8%physicalcross train3energy; rawprediction12.0403vs11.6859position; dual effective thresholds differ"
+  },
+  "dynamics_context_seeds": {
+    "job_id": "13121262",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/dynamics/context-seeds",
+    "scope": "3021/4021 new-branch seeds only, sparse/physical/shuffled6fits; fixed self2021; normal-only",
+    "protocol": "experiments/dynamics/SEED_PROTOCOL.md",
+    "time_limit": "00:20:00",
+    "elapsed": "00:12:59",
+    "finding": "Fixedself2021; shuffleddual128coverage77.65/62.41/18.69%; physicalcrossFPR69.64/12.41/11.00%; no stable method gain"
+  },
+  "dynamics_frozen_baselines": {
+    "job_id": "13121316",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/dynamics/baseline-controls-2021",
+    "scope": "Frozen existingPCA/IF all720duration+288semantic cases, historicalreplay, identical5pointnormalwarmup; nofit/thresholdchange",
+    "protocol": "experiments/dynamics/BASELINE_ADDENDUM.md",
+    "finding": "10normalcomponent+240case/model historicalreplays exact; PCA128coverage81.71%,normalFPR.2161%;IFlowcoverage",
+    "elapsed": "00:00:30"
+  },
+  "dynamics_simple_dual": {
+    "job_id": "13121353",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/dynamics/simple-dual-2021",
+    "scope": "No-training self+PCA equal-rule dual score, exactreplay and unchanged interventions; noattack/train4",
+    "protocol": "experiments/dynamics/SIMPLE_DUAL_PROTOCOL.md",
+    "time_limit": "00:05:00",
+    "elapsed": "00:00:24",
+    "finding": "No-training self+PCA: normalFPR.5107%,128newcoverage75.58%,jointHit1 95%; explicit tradeoff vs PCA.2161%/81.71%/66.67%"
+  },
+  "dynamics_round_decision": "Stop expanding this prior family; preserve negative controls and all seeds; noattack/train4; simplebaselines still required. Wholeproposal remains incomplete.",
+  "observability_hai_cpu": {
+    "job_id": "13132571",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/observability/hai-cpu-v1",
+    "protocol": "experiments/observability/PROTOCOL.md",
+    "scope": "Normal-only, five-input equal-capacity AR horizons, LOO, PCA Q/T2, IF, fixed ensembles and morphology/direction probes. No attack/train4.",
+    "elapsed": "00:00:31"
+  },
+  "observability_swat_cpu": {
+    "job_id": "13132572",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/observability/swat-cpu-v1",
+    "protocol": "experiments/observability/PROTOCOL.md",
+    "scope": "Normal-only, five-input equal-capacity AR horizons, LOO, PCA Q/T2, IF, fixed ensembles and morphology/direction probes. No attack/train4.",
+    "elapsed": "00:00:54"
+  },
+  "observability_neural": {
+    "job_id": "13132672",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/observability/hai-neural-v1",
+    "scope": "Exact5normalperiod checkpoint replay, then680cases per CATCH/self model; no training.",
+    "elapsed": "00:00:52"
+  },
+  "observability_scale": {
+    "job_id": "13132779",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "elapsed": "00:00:08",
+    "artifact": "results/observability/scale-audit-v1",
+    "protocol": "experiments/observability/SCALE_ADDENDUM.md",
+    "scope": "Four frozen residual second-moment scaling/aggregation variants per dataset; Q/LOO parent replay; no models refit."
+  },
+  "observability_full_context_information": {
+    "job_id": "13133080",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/observability/full-context-information-v1",
+    "protocol": "experiments/observability/INFORMATION_PROTOCOL.md",
+    "scope": "Full225End vs selected29/full86/current+lags normal information audit; not a detector or independence proof.",
+    "elapsed": "00:00:44"
+  },
+  "observability_attack_check": {
+    "job_id": "13133086",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "artifact": "results/observability/attack-check-v1",
+    "protocol": "experiments/observability/EXPLORATORY_ATTACK_FREEZE.md",
+    "scope": "One frozen check on previously observed HAI/SWaT attacks, PCA Q/RMS/max controls, IF, saved HAI CATCH. Predictions before label load; no train4 or retuning.",
+    "elapsed": "00:00:23"
+  },
+  "observability_post_audit": {
+    "job_id": "13133109",
+    "ssh_alias": "dm1",
+    "status": "COMPLETED",
+    "elapsed": "00:00:24",
+    "artifact": "results/observability/post-audit-v1",
+    "protocol": "experiments/observability/POST_AUDIT.md",
+    "scope": "All51SWaT saved residual strata and all19normal context candidates; no detector changes."
+  },
+  "observability_round": {
+    "status": "COMPLETE_BOUNDED_EXPLORATION",
+    "job_count": 7,
+    "allocated_seconds": 236,
+    "cpu_seconds": 184,
+    "gpu_seconds": 52,
+    "remaining_necessary_jobs": [],
+    "local_evidence": "/home/leo/Documents/Codex/2026-10-11/wo/outputs/observability-extension",
+    "decision": "Stop RMS score as a cross-dataset improvement after real SWaT transfer failure. Preserve HAI tradeoffs. Broaden context provenance and CATCH information-path work; no attack-guided rescue. Train4 untouched."
+  }
+}
