@@ -74,10 +74,15 @@
       "command": "sbatch --dependency=afterok:13144554 experiments/completion/clean.sbatch 47fddc1",
       "depends_on": 13144554,
       "output": "results/reproduce/hai-normal-2021-v1",
-      "state": "RUNNING",
+      "state": "COMPLETED",
       "scope": "Isolated committed source + six raw CSV links + disclosed shared locked environment; compare anchors only after fresh run.",
       "node": "gpu3-6",
-      "raw_preparation": "COMPLETED with exact cache/scaler checks"
+      "raw_preparation": "COMPLETED with exact cache/scaler checks",
+      "exit_code": "0:0",
+      "elapsed_seconds": 389,
+      "all_exact": true,
+      "exact_checks": 314,
+      "receipt": "experiments/completion/receipts/13144565.json"
     },
     {
       "scheduler": "slurm",
@@ -91,9 +96,14 @@
         "results/completion/mask-attacks-v1",
         "results/completion/mask-summary-v1"
       ],
-      "state": "PENDING (Dependency)",
+      "state": "COMPLETED",
       "training_updates": 0,
-      "threshold_updates": 0
+      "threshold_updates": 0,
+      "exit_code": "0:0",
+      "elapsed_seconds": 54,
+      "receipt": "experiments/completion/receipts/13144728.json",
+      "prediction_files": 24,
+      "normal_replay_checks": 12
     },
     {
       "scheduler": "slurm",
@@ -107,9 +117,11 @@
         "results/completion/loop-v1",
         "results/completion/loop-summary-v1"
       ],
-      "state": "PENDING (Dependency)",
+      "state": "RUNNING",
       "new_fit_budget": "4 mandatory + at most2 generic matching",
-      "lambda_primary": 0.00030057065500668816
+      "lambda_primary": 0.00030057065500668816,
+      "node": "gpu3-6",
+      "started": "2026-10-17T14:03:28+08:00"
     }
   ],
   "pending_not_submitted": [],

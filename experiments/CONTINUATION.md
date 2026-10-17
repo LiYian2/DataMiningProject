@@ -11,12 +11,21 @@ are exact, blocked attention mass0, finite nonzero gradients. Pooled gradient
 ratio0.1 gives main lambda0.00030057065500668816, weak one tenth. The77-source
 family freeze was committed atd07f1a3 before scheduling. No full-prior outcome yet.
 
-Next queued jobs, in order: clean raw CATCH/PCA/IF rerun13144565 (source47fddc1,
-RUNNING on gpu3-6; raw arrays/scaler authenticated); mask attack scoring
-and summary13144728 afterok13144565; bounded soft-loop family13144730 afterok
-13144728,4mandatory fits + at most2extra generic density fits. Inspect actual
-Slurm statuses before any new action. No duplicate fits or old-output overwrite.
-Latest ledger/packaging source commitf56f56a; package is NOT submitted yet.
+Clean raw CATCH/PCA/IF rerun13144565 completed in389s, exit0:0. From the six
+raw normal CSVs, all314 unique comparisons are exact, including selected CATCH
+tensor state,12-epoch training history,45 residual/score arrays and7 thresholds.
+Full training1152updates; selected epoch11/1056updates. Independent review PASS:
+completion/reviews/clean-run-results-audit.md. Scope is fixed-T15/full15-loss R50
+normal scoring in the disclosed existing environment, not all tables or new OS.
+
+Mask attack scoring/summary13144728 completed in54s, exit0:0, source d339f11;
+all3new cells ×3score forms,24prediction files saved before labels,12exact normal
+replay checks. Six main cells and two copy controls are in mask-summary-v1;
+independent results review is active. Bounded soft-loop family13144730 started
+14:03:28CST on gpu3-6, source d07f1a3,4mandatory fits + at most2extra generic
+density fits. Inspect actual Slurm before actions; no duplicate fits/overwrite.
+Packaging and locked-environment summary replay sources are prepared, not yet
+submitted. Actual final family results and reviews are still required.
 
 The original8CPU/A40 containerb1ceecf898a3 disconnected after preflight39.
 A stale login-node reverse loop briefly mapped ssh docker to mgmt-6; three
