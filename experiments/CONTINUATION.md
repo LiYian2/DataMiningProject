@@ -1,3 +1,30 @@
+# CATCH continuation — whole-project completion audit active
+
+Updated2026-10-17. New explicit persistent user goal: continue necessary research
+until the parent AND independent subagents approve that no further allocated A40
+exploration is needed, with novelty, sufficient work, coherent complete evidence
+and practical meaning. Previous pilot STOP decisions remain intact; they do not
+prove whole-project completion. The container remains live and authorized.
+
+Independent audit: `completion/reviews/completion-scope-audit.md`. Required next
+work: (1)35-item semantic status ledger; (2)three missing full fits completing the
+3mask×2input minimum, exact compatible anchors reused; (3)bounded CATCH soft-loop
+prior with documented groups/exemptions, shuffled and density-matched sparsity
+controls and one second strength; (4)clean raw→prepare→fullCATCH/PCA/IF→score rerun;
+(5)unified claim/contracts/novelty evidence and final independent completion audit.
+Methods and gates must be frozen before results; preserve all historical evidence.
+Train4 stays unread, failed state11/path/DC candidates are not revived. All heavy
+work runs in dm1→docker via tsp, one2-slotGPU job plus at most1-slotCPU work,
+4threads each, total8CPU. Check queue and `completion/jobs.json` before action.
+
+This is meaningful new work, not a resumed heartbeat; old automation stays paused.
+The active thread goal must not be marked complete merely because queues are empty
+or a negative pilot has stopped. Final course report/poster/Q&A and member review
+are separate deliverables; formal guide requires6–10pages of main text excluding
+references/disclosures/appendices. No automatic claim of algorithmic firstness.
+
+The following sections preserve the completed earlier rounds:
+
 # CATCH continuation — completed state × identity pilot
 
 Updated: 2026-10-17. The user approved a bounded normal-only A40 round.
