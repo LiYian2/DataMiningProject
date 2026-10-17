@@ -1,6 +1,6 @@
 # CATCH continuation — whole-project completion audit active
 
-Updated2026-10-17,13:50CST. All three missing mask fits completed in ordinary
+Updated2026-10-17. All three missing mask fits completed in ordinary
 A40 Slurm job13144453: shared-zero, independent-zero, independent-real each
 12epochs/1152updates. Transfer preflight exactly replayed all old anchors;
 trained independent-forward replacements are exact on the fixed checked window.
@@ -12,7 +12,7 @@ ratio0.1 gives main lambda0.00030057065500668816, weak one tenth. The77-source
 family freeze was committed atd07f1a3 before scheduling. No full-prior outcome yet.
 
 Next queued jobs, in order: clean raw CATCH/PCA/IF rerun13144565 (source47fddc1,
-last observed PENDING/Priority, no scheduler start estimate); mask attack scoring
+RUNNING on gpu3-6; raw arrays/scaler authenticated); mask attack scoring
 and summary13144728 afterok13144565; bounded soft-loop family13144730 afterok
 13144728,4mandatory fits + at most2extra generic density fits. Inspect actual
 Slurm statuses before any new action. No duplicate fits or old-output overwrite.

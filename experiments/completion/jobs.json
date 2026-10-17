@@ -74,8 +74,10 @@
       "command": "sbatch --dependency=afterok:13144554 experiments/completion/clean.sbatch 47fddc1",
       "depends_on": 13144554,
       "output": "results/reproduce/hai-normal-2021-v1",
-      "state": "PENDING (Priority)",
-      "scope": "Isolated committed source + six raw CSV links + disclosed shared locked environment; compare anchors only after fresh run."
+      "state": "RUNNING",
+      "scope": "Isolated committed source + six raw CSV links + disclosed shared locked environment; compare anchors only after fresh run.",
+      "node": "gpu3-6",
+      "raw_preparation": "COMPLETED with exact cache/scaler checks"
     },
     {
       "scheduler": "slurm",
