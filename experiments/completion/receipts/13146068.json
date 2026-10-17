@@ -1,0 +1,17 @@
+{
+  "scheduler": "slurm",
+  "host": "dm1",
+  "job_id": 13146068,
+  "job_name": "catch-raw-attack",
+  "partition": "i64m1tga40u",
+  "source_commit": "e276a7a",
+  "state": "COMPLETED",
+  "exit_code": "0:0",
+  "elapsed_seconds": 25,
+  "start": "2026-10-17T14:53:29+08:00",
+  "end": "2026-10-17T14:53:54+08:00",
+  "node": "gpu3-6",
+  "allocated_cpus": 4,
+  "requested_memory": "16G",
+  "evidence": "sacct -j 13146068 --format=JobID,State,ExitCode,Start,End,Elapsed,NodeList,AllocCPUS,ReqMem -P"
+}

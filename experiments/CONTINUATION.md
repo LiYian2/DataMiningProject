@@ -35,8 +35,9 @@ Independent scientific audit PASS; do not add seeds/strengths to rescue it.
 
 CPU saved-prediction metric replay13145746 COMPLETED in25s, source dd2134a:
 all four metric CSVs and label audit are byte-exact; no models, fit or threshold
-changes. A second execution from the portable capsule is still required. A separate bounded fresh-R50 raw-attack verification
-is being prepared to extend the already successful clean normal run; it uses
+changes. A second execution from the portable capsule is still required. Fresh-R50 raw-attack verification13146068 also COMPLETED in25s, source e276a7a:
+4normal replays,2raw-label prefix hashes and16reference checks exact; all four
+CSV tables byte-exact. It extends the successful fresh normal run using the
 existing raw test prefixes and frozen rules, not a new holdout or training.
 Final packaging, portable CPU replay and whole-project completion review remain
 necessary. Do not mark the goal complete from empty queues or failed candidates.

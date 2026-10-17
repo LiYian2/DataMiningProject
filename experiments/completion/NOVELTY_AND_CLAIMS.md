@@ -2,8 +2,9 @@
 
 2026-10-17。工作性主张台账，不是最终论文、报告或评分承诺。
 M6六主格和两copy辅助格的全表已完成；其独立数值审查另行归档。
-从raw重新拟合的正常anchor已实际运行并通过独立审查。LP soft-loop已COMPLETED，
-固定主候选为STOP；研究性训练可以收束，完整交付验证仍需单独完成。
+从raw重新拟合的正常anchor、fresh CATCH的raw攻击评分和CPU保存预测指标重算
+均已实际通过。LP soft-loop已COMPLETED，固定主候选为STOP；研究训练可以收束，
+证据包、reader重放入口及本地交付校验仍待完成。
 实际结果、冻结协议和完成凭据优先于旧文档中的状态描述。
 
 ## 一个主问题
@@ -86,8 +87,19 @@ CATCH time在13个部分直接目标事件中有12个top1跨三个训练seed相�
 固定T15全15目标损失的R50普通CATCH及PCA/IF，再生成五正常期评分；314项精确
 比较全部通过。CATCH完整训练12轮/1152更新，评分使用第11轮/1056更新选中模型。
 独立审查确认数据、训练历史、完整选中权重、baseline及分数/阈值一致。
-这复用已披露的`.venv`，验证的是该seed正常anchor，不是所有实验、攻击评价或
-跨环境可移植性。可复现性支撑实证贡献，本身不等于算法创新。
+该阶段复用已披露的`.venv`，验证的是该seed正常anchor。
+
+攻击计算链也已实际补齐：Slurm13146068使用上述fresh CATCH权重，从两份原始HAI
+feature CSV重建29个有效输入，先通过4项正常精确重放，再保存全部2份残差和6份
+评分，之后读取原始标签。2份标签prefix hash与16项权重/阈值/预测/表格比较全部
+通过；6行指标、156行事件、3行all13和6行分记录表不仅字段相同，也逐字节相同。
+test2仍按原行序在分钟精度核对，不认证分钟内顺序；已看prefix不变成新holdout。
+
+Slurm13145746另从M6三格的24份保存预测重新计算AP、event及检索，18/468/9/18行
+四表与label audit共5文件逐字节相同。这是同一冻结实现的功能重放，没有训练、
+forward或加载权重，不是三格从raw重新拟合。两条验证各自填补计算链，不增加
+科学结果或algorithm novelty。当前fresh攻击验证仅覆盖CATCH；PCA/IF实际clean
+验证覆盖正常拟合与评分。均不证明所有实验或跨环境可移植性。
 
 ## 运维含义与比较边界
 
@@ -158,20 +170,21 @@ generic1在相同342条已知非自连接边上的normal-validation pooled expec
 分别验证。它包含CATCH的优势、强简单对照的优势和受控扩展的失败，没有形成
 新SOTA或已验证的新算法。负结果的数量不是贡献，清楚且可复核的条件与反例才是。
 
-**可以结束本轮新增GPU研究训练。** 已失败的family不追加强度/模型/种子网格，
-也不为取得正结果重开已看的攻击标签。尚需完成并审阅fresh模型的raw→attack
-评分入口、已保存攻击预测的指标重算和证据包完整性；这些是必要交付验证，
-不是新研究选模。正常anchor的314项精确通过不能替代这条攻击计算链；未取得
-实际凭据前，不宣称完整workflow或全部proposal交付完成，也不据本文提前释放
-仍供交付验证使用的资源。
+**本轮已无必要的新GPU研究或GPU复现计算。** 已失败的family不追加强度/模型/
+种子网格，也不为取得正结果重开已看的攻击标签。代表性的raw正常数据→fresh
+CATCH拟合→raw攻击预测→原标签评价链已通过；CPU保存预测指标重算也已通过。
+剩余证据包构建、reader入口重放和本地完整性校验使用CPU即可，仍应取得实际凭据
+再宣布交付完成。资源释放由最终交付验收统筹，不把研究STOP或本轮两个PASS
+扩写为全部proposal、所有模型、全部数据集都已从raw独立重跑。
 
 M6只有一个训练seed；A40-R三seed不能充当M6/LP交互的不确定性。test1/test2均已看，
 train3已参与开发，train4未用于这些结论。52事件只有13个具有T15内的部分直接目标；
 没有完整根因真值。本文不作firstness、一般优越性、课程分数或全部proposal完成保证。
 
-证据入口：`results/completion/{semantics-v1,mask-summary-v1,loop-v1,loop-summary-v1}/`、
-`results/reproduce/hai-normal-2021-v1/`、`CLEAN_RUN_VERIFICATION.json`、
-`reviews/clean-run-results-audit.md`；早期完整表见
+证据入口：`results/completion/{semantics-v1,mask-summary-v1,loop-v1,loop-summary-v1,
+attack-metric-replay-v1}/`、`results/reproduce/{hai-normal-2021-v1,hai-attack-2021-v1}/`、
+`CLEAN_RUN_VERIFICATION.json`、`RAW_ATTACK_VERIFICATION.json`、
+`reviews/{clean-run-results-audit,raw-attack-results-audit}.md`；早期完整表见
 `results/evidence_paths/{context-utility-v1,context-source-attribution-v1,context-diagnosis-v1,
 path-ridge-v1,reference-attacks-v1,ridge-attacks-v1,normal-operating-point-v1}/`
 及`results/state_identity/summary-v1/`。研究停止与交付验证通过是两个不同状态。

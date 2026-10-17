@@ -192,8 +192,14 @@ IF没有残差定位，不制造channel ranks。所有CATCH2048窗口及同刻�
   byte exact。零训练/模型forward/阈值更新，不读模型权重、raw features或train4；这是
   saved-prediction到指标的功能重放，不是新模型推理或独立算法实现。
 
-fresh raw-attack验证、本轮打包及包内两summary和指标的只读重放仍待实际执行。
-已完成的CPU指标重放不能代替fresh raw-attack；脚本存在不构成包交付验收成功。
+- Fresh raw-attack13146068已COMPLETED（25s，source `e276a7a`）：读取两份原始HAI特征和
+  两份独立标签，使用上述fresh CATCH权重/scaler/正常阈值。4项正常重放、2项原标签
+  prefix重建和16项reference比较全部exact；6/156/3/6行四CSV也byte exact。结果为
+  `results/reproduce/hai-attack-2021-v1/`，见[凭据与范围](RAW_ATTACK_VERIFICATION.json)。
+  这补齐一个R50 CATCH seed2021的raw-normal→fresh fit→raw-attack→指标链；PCA/IF的
+  clean证据仍是正常期。test1/test2是已看prefix，test2分钟标签原行序限制不变。
+
+本轮打包及包内两summary和指标的只读重放仍待实际执行；脚本存在不构成包交付验收成功。
 
 主要合同入口：[SWaT](../swat/README.md)、[HAI expanded](../hai/EXPANDED_PROTOCOL.md)、
 [早期21输入](../context/TRAINED_MASK_PROTOCOL.md)、[strict语义](../context/STRICT_MASK_PROTOCOL.md)、

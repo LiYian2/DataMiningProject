@@ -103,10 +103,11 @@ and recomputes all52 events including misses and13 partial direct-target events.
 Four versioned small reference tables and their provenance support exact field
 comparison without old model/array dependencies. CSV byte equality is recorded
 separately. Require COMPLETED, four exact normal checks, two exact raw-label
-prefix reconstructions and16 exact comparison checks. The submitted validation
-is job13146068, source e276a7a; its actual outcome is still pending in this guide.
+prefix reconstructions and16 exact comparison checks. The actual validation is
+job13146068, source e276a7a: COMPLETED in25 seconds, all16 checks exact and all
+four CSVs also byte-exact. See [the receipt and scope](RAW_ATTACK_VERIFICATION.json).
 
-This closes a representative CATCH chain only after that validation passes.
+This closes one representative CATCH raw-normal-to-attack chain.
 PCA/IF fresh validation currently covers normal periods. These are already-seen
 prefixes; test2 labels have minute precision, preserve original row order and
 do not independently certify subminute alignment. This is not a new holdout or

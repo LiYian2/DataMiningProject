@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "job_receipt": "receipts/13146068.json",
+  "source_commit": "e276a7a",
+  "comparison_sha256": "1f081292bbd6a3ff776bf56b65cd561c99c59db8fd67888fff9faedd29862a4e",
+  "freeze_sha256": "8266e914ed6a19b5c073ee2dac7401e73a80ea18fec2348d283d9f266e7e44e4",
+  "normal_replay_checks": 4,
+  "raw_label_prefix_checks": 2,
+  "exact_comparison_checks": 16,
+  "byte_exact_csv_files": 4,
+  "rows": {
+    "metrics.csv": 6,
+    "events_and_localization.csv": 156,
+    "localization_all13.csv": 3,
+    "localization_by_record.csv": 6
+  },
+  "training_updates": 0,
+  "threshold_updates": 0,
+  "scope": "Same implementation, already-observed fixed prefixes; representative raw-to-attack reproduction, not a new holdout or all-model rerun.",
+  "label_limit": "Test2 original row order matches minute timestamps; subminute order not independently certified.",
+  "shared_existing_environment": true,
+  "baseline_attack_rerun": false,
+  "all_exploratory_models_rerun": false
+}

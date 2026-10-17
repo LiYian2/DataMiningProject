@@ -159,10 +159,16 @@
       "source_commit": "e276a7a",
       "command": "sbatch experiments/reproduce/attack.sbatch",
       "output": "results/reproduce/hai-attack-2021-v1",
-      "state": "PENDING",
+      "state": "COMPLETED",
       "training_updates": 0,
       "threshold_updates": 0,
-      "scope": "Fresh normal CATCH checkpoint + two original raw attack feature/label pairs; fixed seed2021 reference comparison."
+      "scope": "Fresh normal CATCH checkpoint + two original raw attack feature/label pairs; fixed seed2021 reference comparison.",
+      "exit_code": "0:0",
+      "elapsed_seconds": 25,
+      "all_exact": true,
+      "exact_checks": 16,
+      "byte_exact_csv_files": 4,
+      "receipt": "experiments/completion/receipts/13146068.json"
     }
   ],
   "pending_not_submitted": [],
