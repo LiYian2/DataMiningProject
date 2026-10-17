@@ -27,12 +27,25 @@
       "exit_code": "0:0",
       "elapsed_seconds": 20,
       "analysis_seconds": 16.841072922572494
+    },
+    {
+      "scheduler": "slurm",
+      "id": 13144453,
+      "name": "catch-mask-closure",
+      "partition": "i64m1tga40u",
+      "source_commit": "719cc7e",
+      "command": "sbatch experiments/completion/mask.sbatch",
+      "outputs": [
+        "results/completion/mask-v1/preflight-slurm-transfer",
+        "results/completion/mask-v1/shared-zero",
+        "results/completion/mask-v1/independent-zero",
+        "results/completion/mask-v1/independent-real"
+      ],
+      "state": "SUBMITTED",
+      "duplicate_guard": "All three output directories absent before submission; successful transfer preflight required."
     }
   ],
   "pending_not_submitted": [
-    "mask shared-zero",
-    "mask independent-zero",
-    "mask independent-real",
     "clean raw CATCH/PCA/IF reproduction",
     "soft-loop preflight and frozen experiment family"
   ],
