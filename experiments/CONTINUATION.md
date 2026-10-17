@@ -1,10 +1,29 @@
 # CATCH continuation — whole-project completion audit active
 
-Updated2026-10-17. New explicit persistent user goal: continue necessary research
+Updated2026-10-17. Current execution update: original container disconnected after
+the completed mask preflight39. `ssh docker` briefly reached mgmt-6 because a
+stale login-node reverse tunnel took port32222; its three verified self-loop
+processes were stopped with SIGTERM, with no SSH key/config changes. Port32222
+now refuses connection; user was asked to restore the container endpoint. Do not
+train on mgmt-6 or mistake its empty tsp server for the historical container.
+Continue using the user's previously authorized ordinary Slurm queues on dm1:
+semantic audit13144448 COMPLETED, three-mask-fit job13144453 submitted (ordinary
+A40, fresh anchor replay on replacement runtime), soft-loop implementation
+preflight13144554 depends afterok on13144453. Check actual queue/ledger before
+any submission or transfer back to the container. No duplicate fits.
+
+The35-item semantic ledger is complete; see completion/SEMANTIC_FINDINGS.md.
+DM-TIT02's predefined P1_TIT02 alternative has~0.01°C identity RMSE while the
+manual P1_TIT03 mapping has~8°C; preserve the documentation inconsistency and
+old inputs. Ten constant pairs cannot certify affine/lag identity. Remaining
+mask/soft-prior/clean-run work is still necessary; no completion claim yet.
+
+New explicit persistent user goal: continue necessary research
 until the parent AND independent subagents approve that no further allocated A40
 exploration is needed, with novelty, sufficient work, coherent complete evidence
 and practical meaning. Previous pilot STOP decisions remain intact; they do not
-prove whole-project completion. The container remains live and authorized.
+prove whole-project completion. Its use remains authorized when connectivity is
+restored and actual GPU/CPU resources have been verified.
 
 Independent audit: `completion/reviews/completion-scope-audit.md`. Required next
 work: (1)35-item semantic status ledger; (2)three missing full fits completing the

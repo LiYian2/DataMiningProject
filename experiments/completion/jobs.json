@@ -43,11 +43,24 @@
       ],
       "state": "SUBMITTED",
       "duplicate_guard": "All three output directories absent before submission; successful transfer preflight required."
+    },
+    {
+      "scheduler": "slurm",
+      "id": 13144554,
+      "name": "catch-loop-preflight",
+      "partition": "i64m1tga40u",
+      "source_commit": "c54d6ac",
+      "command": "sbatch --dependency=afterok:13144453 experiments/completion/loop_preflight.sbatch",
+      "depends_on": 13144453,
+      "output": "results/completion/loop-v1/preflight",
+      "state": "SUBMITTED",
+      "optimizer_updates": 0
     }
   ],
   "pending_not_submitted": [
     "clean raw CATCH/PCA/IF reproduction",
-    "soft-loop preflight and frozen experiment family"
+    "soft-loop fits: numerical lambda freeze awaits preflight",
+    "mask attack evaluation: checkpoint freeze awaits three new fits"
   ],
   "connection_diagnosis": {
     "observed": "2026-10-17",
