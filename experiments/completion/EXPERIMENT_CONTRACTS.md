@@ -199,7 +199,11 @@ IF没有残差定位，不制造channel ranks。所有CATCH2048窗口及同刻�
   这补齐一个R50 CATCH seed2021的raw-normal→fresh fit→raw-attack→指标链；PCA/IF的
   clean证据仍是正常期。test1/test2是已看prefix，test2分钟标签原行序限制不变。
 
-本轮打包及包内两summary和指标的只读重放仍待实际执行；脚本存在不构成包交付验收成功。
+本轮打包13146283与包内重放13146376均已COMPLETED，分别73s/23s，exit0:0。
+3,010个清单文件完成验证；16份mask、20份loop、5份指标输出逐字节重现，包前后未变。
+本地下载归档SHA/大小匹配，bundled verifier通过，两Git仓库实际clone/checkout恢复、
+158项source hash一致。见[交付凭据](DELIVERY_VERIFICATION.json)与[读者入口](READER_GUIDE.md)。
+这些是相同锁定环境的CPU重放与Git恢复，不是新环境安装或新的科学重复。
 
 主要合同入口：[SWaT](../swat/README.md)、[HAI expanded](../hai/EXPANDED_PROTOCOL.md)、
 [早期21输入](../context/TRAINED_MASK_PROTOCOL.md)、[strict语义](../context/STRICT_MASK_PROTOCOL.md)、

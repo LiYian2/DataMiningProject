@@ -8,7 +8,8 @@
 **当前不能写“全部 proposal 已完成”。** 35项语义审计、最小mask补格及其攻击/汇总
 已形成；clean raw→normal运行、M6和CATCH-specific soft-loop均已完成并通过独立审查。
 LP主候选未过预定门槛，按合同STOP；CPU指标重放5文件byte exact。fresh raw-attack、
-本轮包及包内重放仍待验收。P4、DC/AC、SI4和LP的STOP是各自冻结候选的科学结论，
+本轮包、41输出包内重放、本地完整性与两Git实际恢复均已通过；限定研究与技术交付
+取得[最终独立验收](reviews/completion-final-acceptance.md)。P4、DC/AC、SI4和LP的STOP是各自冻结候选的科学结论，
 不是整个项目完成证明；原范围缩减和人工/报告交付限制仍保留。
 
 状态含义：**完成**指对应的有界证据已实际形成，包括负结果；**明确缩减**记录原范围
@@ -42,14 +43,20 @@ LP主候选未过预定门槛，按合同STOP；CPU指标重放5文件byte exact
 | E18 | `L/catch-completion/results/completion/attack-metric-replay-v1/{status.json,manifest.json,input_sha256.json,source_sha256.json,inputs_to_package.json,comparison.json}`及5个重算文件；`P/experiments/completion/replay_attack_metrics.py` | 13145746已COMPLETED，25s，source `dd2134a`；原24预测数组、原阈值和4个标签/元数据输入，四CSV18/468/9/18行及label audit全部byte exact。零训练/forward/阈值更新；同一实现的功能重放，不是fresh attack或独立算法实现 |
 
 E14/E15/E16/E18均按成功manifest、必要断言和实际输出更新，未只替换状态词。
-`jobs.json`可能滞后于调度凭据，不能覆盖已形成的完整终态证据。fresh raw-attack、
-本轮打包与包内summary/指标重放仍待实际执行。
+`jobs.json`不能覆盖已形成的完整终态证据；现已补记所有完成作业。fresh raw-attack、
+本轮打包与包内summary/指标重放均已实际通过，见下列E19/E20。
 
 补充证据 **E19**：`L/catch-completion/results/reproduce/hai-attack-2021-v1/`、
 [RAW_ATTACK_VERIFICATION.json](RAW_ATTACK_VERIFICATION.json)和[作业凭据](receipts/13146068.json)。
 13146068于14:53:29–14:53:54 CST完成，source `e276a7a`；4正常/2标签/16比较exact，
 四CSV byte exact。使用fresh参考CATCH的同一权重/正常阈值，补齐一个代表性raw链。
 不增加训练或阈值更新，不覆盖其他变体、PCA/IF攻击重跑、新环境或新holdout。
+
+补充证据 **E20**：[交付说明](DELIVERY.md)、[机器凭据](DELIVERY_VERIFICATION.json)、
+[portable独立审查](reviews/completion-portable-results-audit.md)及[最终审查](reviews/completion-final-acceptance.md)。
+打包13146283与重放13146376均COMPLETED，73s/23s；3,010个文件核验，41个输出byte exact、
+包前后不变。本地归档SHA/大小一致，两repo实际恢复、gitlink/clean状态和158项source hash
+验证通过。这关闭技术交付，不证明新环境安装、跨硬件或人工成员独立重跑。
 
 ## 2. 逐项履约
 
@@ -81,9 +88,9 @@ E14/E15/E16/E18均按成功manifest、必要断言和实际输出更新，未只
 | 报告three seeds、paired differences与SD | E01 CATCH/IF；E06 GDN/self；E08 CATCH3完整seed；动态分支3seed单列 | **部分完成并明确缩减**：不对所有失败pilot/factorial补3seed；不主张这些单seed效应稳定/显著。新有用主候选若晋升，另冻结有限配对repeat，不能只借reference SD |
 | event count/runtime/peak memory、保留failed runs与tuning logs | E01/E02/E05/E08/E12/E17，各manifest/history/status、作业注册表 | **完成已有记录**；训练、推理、启动/I/O、队列等待分别解释；job分配时长不是账单；新family须继续记录，旧失败不可覆盖 |
 | offline HAI replay含signals/scores/thresholds/ranks | E05 `summary/replay`正常、A202检出但rank错、A209漏报、false-alarm案例；精确time score重建与PNG/PDF/选择规则 | **完成离线科研回放**；不声称实时在线演示、因果latency或交互产品；所有事件表独立于挑选案例保存 |
-| code/env/manifests/config/checkpoints/logs支持single-command rerun | E17已有bundle/table重放；E16实际raw→prepare→CATCH/PCA/IF→normal score，314项唯一exact；E18从saved predictions重算5个指标文件全部exact | **该normal anchor clean执行与指标功能重放已完成**。新拟合不依赖旧trained checkpoint；旧模型只在run成功后compare读取。固定metadata/config是显式source资产；E19已关闭代表性CATCH raw-attack链；synthetic和其他主表尚无本lane端到端保证，本轮包及包内重放仍待执行；同helper重放不是独立指标实现 |
+| code/env/manifests/config/checkpoints/logs支持single-command rerun | E17已有bundle/table重放；E16实际raw→prepare→CATCH/PCA/IF→normal score，314项唯一exact；E18从saved predictions重算5个指标文件全部exact | **该normal anchor clean执行与指标功能重放已完成**。新拟合不依赖旧trained checkpoint；旧模型只在run成功后compare读取。固定metadata/config是显式source资产；E19已关闭代表性CATCH raw-attack链；synthetic和其他主表尚无本lane端到端保证；E20的41输出包内重放及本地Git恢复均通过；同helper重放不是独立指标实现 |
 | 跨成员独立重跑、交叉审查 | E17及本轮独立审查；CLEAN从committed source导出新目录，fresh fit成功、独立代理审查PASS | **技术隔离重跑与独立审查完成；人工跨成员重跑尚无证据**。共享既有环境、未重装OS/venv；代理执行与审查不等于另一组员已经成功运行。无需安排四人分工，也不能将该承诺改写成已履约 |
-| 预期贡献：复现审计、context/prior/scoring何时帮助或失败 | E01–E13信息/关系/响应/校准/检索证据；E14/E15关闭有界mask/soft-loop缺口，E16/E18强化技术可重跑性 | **现有限定下研究证据充分，交付验收仍待完成**。无需为制造赢家增加GPU探索；贡献是可追溯机制/评价审计，不是新SOTA检测器或新模块首创。物理因果、普遍无效、全proposal履约和课程分数均不由这些实验保证 |
+| 预期贡献：复现审计、context/prior/scoring何时帮助或失败 | E01–E13信息/关系/响应/校准/检索证据；E14/E15关闭有界mask/soft-loop缺口，E16/E18强化技术可重跑性 | **现有限定下研究证据与技术交付均通过独立验收（E20）**。无需为制造赢家增加GPU探索；贡献是可追溯机制/评价审计，不是新SOTA检测器或新模块首创。物理因果、普遍无效、全proposal履约和课程分数均不由这些实验保证 |
 
 ## 3. 本轮新工作不会替换哪些旧结论
 
@@ -96,13 +103,13 @@ E14/E15/E16/E18均按成功manifest、必要断言和实际输出更新，未只
 - 观察到context有normal预测信息、模型确实使用某分支、扰动有单位响应，分别是信息、
   功能与代数证据；它们均不能替代独立normal误报与异常内部覆盖的实用门槛。
 
-## 4. 当前待完成验收与状态更新方式
+## 4. 当前验收结论与状态更新方式
 
-下列已完成状态由本地实际输出/哈希和父代理的2026-10-17完成凭据共同支持；本子审查
-没有SSH、训练或新的队列核验。M6与LP的独立终态审查均PASS，CPU指标重放也有
-五文件实际字节证据；E19的fresh raw-attack实际验证也已完成。包内重放仍待实际执行。
+下列状态由本地实际输出/哈希、独立代理审查和父代理2026-10-17的Slurm完成凭据共同支持。
+M6/LP、fresh raw-attack与portable的独立审查均PASS；本地恢复与最终范围审查也通过。
+最终队列无剩余作业。原文中明确缩减/人工交付项仍保留，不由本轮计算量抵销。
 
-| 工作 | 快照状态 | 转为完成所需的最小证据 |
+| 工作 | 最终状态 | 实际证据及边界 |
 |---|---|---|
 | semantic35，13144448 | **已完成**；本地status/manifest已实读 | 已有35行ledger、36候选、normal-only全表、六raw哈希与来源；未认证项继续保留 |
 | M6 fits13144453；评价/汇总13144728 | **实测COMPLETED**；新三fit各1152更新；后一个作业54s，攻击脚本47.007s | 12项normal replay exact；3权重状态不变；16份汇总CSV行数/hash已核对。已保存120正常score/1920probe/48点指标/1248事件/24 all13表行及全部contrasts；独立科学解读审查PASS；最大绝对AP交互0.003883，覆盖方向不一致，所有部分目标contrast为0；不宣称交互稳定、等价或实用优势 |
@@ -110,8 +117,8 @@ E14/E15/E16/E18均按成功manifest、必要断言和实际输出更新，未只
 | CLEAN，13144565 | **COMPLETED，389s，314/314唯一exact；独立审查PASS** | 新raw6、scaler/cache、完整1152更新与选中epoch11/1056、PCA/IF、五期normal score/阈值/完整选中tensor均有证据。`CLEAN_RUN_VERIFICATION.json`及receipt可追溯；只关闭该normal lane，不扩大为全主表或人工跨成员重跑 |
 | CPU指标重放13145746 | **COMPLETED，25s，五文件byte exact**；source `dd2134a` | 原24数组/阈值及4个标签/元数据输入闭合；18/468/9/18行四CSV与label audit逐文件一致。零模型forward/训练/阈值更新；仅同一已冻结实现功能重放，不能替代fresh raw-attack |
 | fresh raw-attack13146068 | **COMPLETED，25s；4normal/2label/16比较exact，四CSV byte exact** | E19代表性CATCH链实际完成，独立结果审查另存；仍使用已看prefix/相同环境，PCA/IF clean仍限正常期 |
-| 本轮证据包/包内重放 | **待实际执行和验收** | 新包内容与两repo完整Git bundles验收；包外fresh目录运行包内两summary及指标代码，实际输出byte exact且包前后不变。脚本存在不等于验收成功 |
-| 最后独立完成审查 | **待剩余交付核验；M6/LP独立终态审查已PASS** | 原承诺未删除；正面主结论有匹配证据和必要重复；未做项标缩减或待完成；story/claim→table可追溯。现有限定下无需额外GPU研究探索；课程成品、人工跨成员重跑/理解仍单列，不为寻找胜出模型扩大计算 |
+| 本轮证据包/包内重放 | **COMPLETED，E20独立验收PASS** | 3,010清单文件核验；41输出实际byte exact，包前后未变；本地归档SHA/大小、bundled verifier及两Git恢复/158项source hash均通过。相同环境重放，不是新环境训练 |
+| 最后独立完成审查 | **限定研究与技术交付PASS，见E20最终审查** | 原承诺未删除；正面主结论有匹配证据和必要重复；未做项标缩减或待完成；story/claim→table可追溯。现有限定下无需额外GPU研究探索；课程成品、人工跨成员重跑/理解仍单列，不为寻找胜出模型扩大计算 |
 
 如果新候选失败且检查证明干预有效，记录其有界负结论即可关闭该候选，不需要继续
 扩大seed/λ/模型网格。若generic密度控制没有成功，必须把“未识别物理语义相对稀疏的

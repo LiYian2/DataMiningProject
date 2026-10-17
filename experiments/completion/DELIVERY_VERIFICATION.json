@@ -1,0 +1,106 @@
+{
+  "status": "TECHNICAL_DELIVERY_PASS",
+  "verified_at_utc": "2026-10-17T07:10:19.599931+00:00",
+  "archive": {
+    "archive": "/hpc2hdd/home/aiaa3111_l02_011/dm/results/completion-package-v1/catch-completion.tar.gz",
+    "bytes": 573865063,
+    "sha256": "6bc61b0fcff2b0eabfa7505ffe53926be943bfa4088be284e9e3b6eb01d77826",
+    "files": 3010,
+    "included_bytes": 763665574,
+    "manifest_sha256": "02300130a139aa0f83e97a371f50bfe3b06d009da8c731980946266c55fd00b6",
+    "elapsed_seconds": 72.4669890217483,
+    "verification": {
+      "verified_files": 3010,
+      "verified_bytes": 763665574,
+      "loop_decision": "STOP",
+      "clean_all_exact": true,
+      "git_heads": {
+        "dm": "f3d1d73f4fdc90cbc297687a7826028b9e4a1d14",
+        "CATCH": "26ca0ae58905d133d53476fdd3f53172e8cdabf2"
+      },
+      "omitted_weight_files": 14,
+      "raw_data_included": false
+    }
+  },
+  "local_archive": "/home/leo/Documents/Codex/2026-10-11/wo/outputs/catch-completion/catch-completion.tar.gz",
+  "archive_size_and_sha256_match": true,
+  "local_verifier": {
+    "verified_files": 3010,
+    "verified_bytes": 763665574,
+    "loop_decision": "STOP",
+    "clean_all_exact": true,
+    "git_heads": {
+      "dm": "f3d1d73f4fdc90cbc297687a7826028b9e4a1d14",
+      "CATCH": "26ca0ae58905d133d53476fdd3f53172e8cdabf2"
+    },
+    "omitted_weight_files": 14,
+    "raw_data_included": false
+  },
+  "actual_local_git_restore": {
+    "repositories": {
+      "dm": {
+        "head": "f3d1d73f4fdc90cbc297687a7826028b9e4a1d14",
+        "commits_reachable_from_head": 30,
+        "status_porcelain": ""
+      },
+      "CATCH": {
+        "head": "26ca0ae58905d133d53476fdd3f53172e8cdabf2",
+        "commits_reachable_from_head": 24,
+        "status_porcelain": ""
+      }
+    },
+    "root_gitlink": "26ca0ae58905d133d53476fdd3f53172e8cdabf2",
+    "source_checks_count": 158,
+    "status": "PASS"
+  },
+  "portable_replay": {
+    "job": 13146376,
+    "files": 41,
+    "unique_files": 41,
+    "all_byte_equal": true,
+    "bundle_unchanged": true,
+    "elapsed_scheduler_seconds": 23,
+    "same_existing_environment": true
+  },
+  "small_evidence": {
+    "LOCAL_CAPSULE_VERIFICATION.json": {
+      "sha256": "3b308f2808437f22004774d5be02fccb09f0d67cfb3c39d202433b3655d66910",
+      "bytes": 306
+    },
+    "LOCAL_GIT_RESTORATION.json": {
+      "sha256": "3e806e3745d2d00bdf1724596cb01c634ba4db7614e8316f944498090054a9bf",
+      "bytes": 30301
+    },
+    "PORTABLE_REPLAY_VERIFICATION.json": {
+      "sha256": "8222f90d327556b332ce212df786a54c6834b9bdfa36f842978a9bf89f39243d",
+      "bytes": 19356
+    },
+    "receipts/13146283.json": {
+      "sha256": "899b16fd9912c342b36b5d471f4f64787b516f1b735e1fba5c60d27d0173a189",
+      "bytes": 508
+    },
+    "receipts/13146376.json": {
+      "sha256": "d9bf18576aadfbdfab5aa69a2c12939a560dd26e7bf1dc8f5a175acd73dacf90",
+      "bytes": 504
+    }
+  },
+  "source_snapshot": "f3d1d73f4fdc90cbc297687a7826028b9e4a1d14",
+  "final_acceptance_companion": "reviews/completion-final-acceptance.md",
+  "immutable_capsule_contains_final_acceptance": false,
+  "new_environment_installation_verified": false,
+  "independent_human_rerun_verified": false,
+  "all_original_proposal_promises_completed": false,
+  "raw_data_redistributed": false,
+  "additional_gpu_work_required": false,
+  "independent_acceptance": "PASS_FOR_BOUNDED_RESEARCH_AND_TECHNICAL_DELIVERY",
+  "independent_review_files": {
+    "reviews/completion-final-acceptance.md": {
+      "sha256": "b093266d23de47e3c121bde0346999a4ed76a9c8d86d6b0c24cd6962598fae9b",
+      "bytes": 22452
+    },
+    "reviews/completion-portable-results-audit.md": {
+      "sha256": "ca619c6a895eaff54bf3cfb045219902a124a512e9a178f5a4b4527dc767eaf5",
+      "bytes": 8015
+    }
+  }
+}

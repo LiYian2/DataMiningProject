@@ -1,4 +1,43 @@
-# CATCH continuation — whole-project completion audit active
+# CATCH continuation — research and technical delivery complete
+
+Updated 2026-10-17 after all actual results, portable replay and local restoration.
+Read `completion/DELIVERY.md`, `DELIVERY_VERIFICATION.json`,
+`reviews/completion-final-acceptance.md` and `reviews/completion-portable-results-audit.md`.
+The bounded research and technical evidence package have passed independent acceptance.
+No further GPU research, training, inference or CPU replay is necessary. Do not submit
+new grids, reopen failed gates, access train4, or restart the paused heartbeat.
+The A40 container is no longer needed for this approved research round; no resource
+was destroyed or released by the agent. No need to restore its disconnected endpoint.
+
+Actual closure: CLEAN13144565 has314 unique exact checks; raw-attack13146068 has
+4normal/2label/16reference exact checks and four byte-exact CSVs. Package13146283
+completed in73s and portable13146376 in23s, both exit0:0. All41 portable outputs are
+byte-exact; the3,010-file capsule is unchanged. Local download size/SHA and bundled
+verifier pass. Both Git bundles were actually restored: parentf3d1d73, CATCH26ca0ae;
+parent gitlink, clean worktrees and158 source hashes agree. Final queue check is empty.
+
+The immutable capsule is `results/completion-package-v1/catch-completion.tar.gz`
+on dm1 and `outputs/catch-completion/catch-completion.tar.gz` locally. Its source
+snapshot is f3d1d73; this final delivery documentation and acceptance are later
+companion records, not silently inserted into that archive. Do not change the capsule.
+Git source/history and recovery details are in `completion/DELIVERY.md`.
+
+Scientific closure preserves the negative LP main gate (8pass/8fail), small and
+heterogeneous M6 effects, semantic uncertainty, old P4/DC/SI4 failures, and bounded
+positive CATCH/LOO tradeoffs. No improved detector or algorithm-firstness claim.
+Original proposal reductions remain in `REQUIREMENTS_EVIDENCE.md`: neither all
+input grids/variant seeds/SWaT mechanisms nor valid4096 results were completed.
+Report/poster/Q&A, member understanding/reruns, contribution and AIGC disclosure
+remain human course deliverables. No A+ guarantee. Do not conflate these with
+uncompleted GPU experiments. Formal report main text is6–10pages.
+
+The dated notes below preserve the pre-delivery investigation and older rounds.
+Their pending-status phrases are historical and superseded by the verified closure
+above; frozen protocols and failed results remain unchanged.
+
+## Completion-round notes before final delivery
+
+### CATCH continuation — whole-project audit snapshot
 
 Updated2026-10-17. All three missing mask fits completed in ordinary
 A40 Slurm job13144453: shared-zero, independent-zero, independent-real each

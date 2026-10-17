@@ -4,7 +4,8 @@
 M6六主格和两copy辅助格的全表已完成；其独立数值审查另行归档。
 从raw重新拟合的正常anchor、fresh CATCH的raw攻击评分和CPU保存预测指标重算
 均已实际通过。LP soft-loop已COMPLETED，固定主候选为STOP；研究训练可以收束，
-证据包、reader重放入口及本地交付校验仍待完成。
+证据包、reader重放入口及本地交付校验也已通过：41输出byte exact，两Git仓库实际恢复，
+158项源哈希一致。最终审查与交付范围见[DELIVERY.md](DELIVERY.md)。
 实际结果、冻结协议和完成凭据优先于旧文档中的状态描述。
 
 ## 一个主问题
@@ -173,9 +174,9 @@ generic1在相同342条已知非自连接边上的normal-validation pooled expec
 **本轮已无必要的新GPU研究或GPU复现计算。** 已失败的family不追加强度/模型/
 种子网格，也不为取得正结果重开已看的攻击标签。代表性的raw正常数据→fresh
 CATCH拟合→raw攻击预测→原标签评价链已通过；CPU保存预测指标重算也已通过。
-剩余证据包构建、reader入口重放和本地完整性校验使用CPU即可，仍应取得实际凭据
-再宣布交付完成。资源释放由最终交付验收统筹，不把研究STOP或本轮两个PASS
-扩写为全部proposal、所有模型、全部数据集都已从raw独立重跑。
+CPU证据包构建、41输出reader重放、本地完整性与两Git实际恢复均已通过，
+凭据和最终独立审查见[交付说明](DELIVERY.md)。本轮没有剩余必要GPU或CPU实验。
+这不代表全部proposal、所有模型、全部数据集都已从raw独立重跑；课程人工交付另列。
 
 M6只有一个训练seed；A40-R三seed不能充当M6/LP交互的不确定性。test1/test2均已看，
 train3已参与开发，train4未用于这些结论。52事件只有13个具有T15内的部分直接目标；
@@ -187,4 +188,4 @@ attack-metric-replay-v1}/`、`results/reproduce/{hai-normal-2021-v1,hai-attack-2
 `reviews/{clean-run-results-audit,raw-attack-results-audit}.md`；早期完整表见
 `results/evidence_paths/{context-utility-v1,context-source-attribution-v1,context-diagnosis-v1,
 path-ridge-v1,reference-attacks-v1,ridge-attacks-v1,normal-operating-point-v1}/`
-及`results/state_identity/summary-v1/`。研究停止与交付验证通过是两个不同状态。
+及`results/state_identity/summary-v1/`。研究停止和交付验证现均有各自实际证据。

@@ -1,10 +1,12 @@
 # Reader entry points and reproduction scope
 
 This guide distinguishes fresh model execution, prediction-to-metric replay,
-and replay of saved research tables. The normal run and CPU metric check have
-completed; the new capsule and its portable replay still require their own
-successful verification records. Do not infer completion
-from the presence of a script. The current scientific scope is recorded in
+and replay of saved research tables. The normal run, representative raw-attack run and CPU metric check have
+completed. Capsule job13146283 and portable replay13146376 also completed:
+41 outputs are byte-exact, the capsule is unchanged, and local integrity and
+actual two-repository restoration checks pass. See [the delivery record](DELIVERY.md).
+Frozen documents inside the capsule retain their pre-delivery status; the
+external receipts and final review close those historical pending items. The current scientific scope is recorded in
 [REQUIREMENTS_EVIDENCE.md](REQUIREMENTS_EVIDENCE.md).
 
 ## Restore source outside the evidence capsule
@@ -12,8 +14,9 @@ from the presence of a script. The current scientific scope is recorded in
 Keep the extracted `catch-completion/` directory immutable. Use Python 3.11+
 and Git for verification; use the locked Linux x86-64 Python 3.13 environment for
 research execution. Replace the two absolute paths below. The source destination
-must not exist. These reader setup commands have been reviewed, not independently
-executed in a newly installed environment.
+must not exist. Verification, both Git clones, checkout, gitlink and158 source
+hashes were actually checked locally. Environment installation was not rerun;
+research execution used the disclosed existing environment.
 
 ```bash
 CATCH_CAPSULE=/absolute/path/to/catch-completion
@@ -115,7 +118,7 @@ a clean rerun of every exploratory variant.
 
 ## CPU replay and the main tables
 
-After capsule construction succeeds, run this from the separate source checkout
+With the verified capsule available, run this from the separate source checkout
 with its matching locked environment. No raw data, weights, fitting or inference
 is required; the output must be a fresh directory outside the capsule.
 
@@ -126,8 +129,11 @@ is required; the output must be a fresh directory outside the capsule.
 
 The wrapper verifies the capsule before and after, executes both bundled summary
 scripts and the saved-prediction metric replay with bytecode disabled, and compares
-every declared output against its saved SHA256. Read `status.json` and `comparison.json`; until this
-command actually succeeds, byte equality remains an unverified delivery claim.
+every declared output against its saved SHA256. The actual job13146376
+completed in23 seconds:16 mask outputs,20 loop outputs and5 metric outputs are
+byte-exact, with full verification before and after. Read `status.json` and
+`comparison.json` for any new invocation; an earlier pass does not certify a
+future run. The existing locked environment was shared, not freshly installed.
 
 | Result entry inside the capsule | What the reader can reproduce from it |
 |---|---|

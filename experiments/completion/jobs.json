@@ -169,6 +169,37 @@
       "exact_checks": 16,
       "byte_exact_csv_files": 4,
       "receipt": "experiments/completion/receipts/13146068.json"
+    },
+    {
+      "scheduler": "slurm",
+      "id": 13146283,
+      "name": "catch-completion-package",
+      "partition": "i64m512u",
+      "source_commit": "f3d1d73",
+      "output": "results/completion-package-v1",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 73,
+      "receipt": "experiments/completion/receipts/13146283.json",
+      "training_updates": 0,
+      "model_forwards": 0
+    },
+    {
+      "scheduler": "slurm",
+      "id": 13146376,
+      "name": "catch-summary-replay",
+      "partition": "i64m512u",
+      "source_commit": "f3d1d73",
+      "output": "results/completion-replay-v1",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 23,
+      "receipt": "experiments/completion/receipts/13146376.json",
+      "training_updates": 0,
+      "model_forwards": 0,
+      "depends_on": 13146283,
+      "files_byte_exact": 41,
+      "bundle_unchanged": true
     }
   ],
   "pending_not_submitted": [],
@@ -183,5 +214,15 @@
     "self_loop_cleanup": "Verified UID, hostname and exact command lines, then SIGTERM only mgmt-6 erroneous reverse-loop PIDs1574450/1574457/3375061; evidence results/completion/connection-self-loop-cleanup.json. No SSH config/key changes.",
     "after_cleanup": "ssh docker: connection refused on127.0.0.1:32222. Original container did not reconnect."
   },
-  "current_compute": "ordinary Slurm A40/CPU queues; original container disconnected"
+  "current_compute": "No remaining research or technical-delivery jobs; ordinary Slurm jobs completed; original container no longer required.",
+  "completion": {
+    "date": "2026-10-17",
+    "scope": "bounded research and technical delivery",
+    "all_required_jobs_completed": true,
+    "queue_empty_verified": true,
+    "more_gpu_work_required": false,
+    "human_course_deliverables_completed": false,
+    "evidence": "experiments/completion/DELIVERY_VERIFICATION.json",
+    "final_review": "experiments/completion/reviews/completion-final-acceptance.md"
+  }
 }
