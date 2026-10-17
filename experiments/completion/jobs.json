@@ -60,8 +60,10 @@
       "command": "sbatch --dependency=afterok:13144453 experiments/completion/loop_preflight.sbatch",
       "depends_on": 13144453,
       "output": "results/completion/loop-v1/preflight",
-      "state": "RUNNING",
-      "optimizer_updates": 0
+      "state": "COMPLETED",
+      "optimizer_updates": 0,
+      "exit_code": "0:0",
+      "preflight_seconds": 17.210295034572482
     },
     {
       "scheduler": "slurm",
@@ -72,13 +74,28 @@
       "command": "sbatch --dependency=afterok:13144554 experiments/completion/clean.sbatch 47fddc1",
       "depends_on": 13144554,
       "output": "results/reproduce/hai-normal-2021-v1",
-      "state": "PENDING (Dependency)",
+      "state": "PENDING (Priority)",
       "scope": "Isolated committed source + six raw CSV links + disclosed shared locked environment; compare anchors only after fresh run."
+    },
+    {
+      "scheduler": "slurm",
+      "id": 13144728,
+      "name": "catch-mask-evaluation",
+      "partition": "i64m1tga40u",
+      "source_commit": "d339f11",
+      "command": "sbatch --dependency=afterok:13144565 experiments/completion/mask_evaluation.sbatch",
+      "depends_on": 13144565,
+      "outputs": [
+        "results/completion/mask-attacks-v1",
+        "results/completion/mask-summary-v1"
+      ],
+      "state": "PENDING (Dependency)",
+      "training_updates": 0,
+      "threshold_updates": 0
     }
   ],
   "pending_not_submitted": [
-    "soft-loop fits: numerical lambda freeze awaits preflight",
-    "mask attack evaluation: checkpoint freeze awaits three new fits"
+    "soft-loop full fits: actual lambda and source now frozen; submit after commit"
   ],
   "connection_diagnosis": {
     "observed": "2026-10-17",
