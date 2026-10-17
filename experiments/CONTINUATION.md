@@ -1,3 +1,16 @@
+# CATCH continuation — state × identity pilot in preparation
+
+Updated: 2026-10-17. The user approved one bounded normal-only A40 follow-up.
+Read `state_identity/PROTOCOL.md` and its frozen `FREEZE.json` before acting.
+New results live in `results/state_identity/`; old evidence_paths results and
+archives remain immutable. Cell11 is the sole prospective promotion candidate;
+all four matched cells will be reported. No attack/train4 access. Source/protocol
+must be committed before preflight, followed by committed job and result records.
+Use the authorized dm1→docker allocation, tsp3 with one2-slot GPU job at a time.
+The old heartbeat remains paused. See `state_identity/jobs.json` when submitted.
+
+The following section records the completed previous round, not the new queue:
+
 # CATCH continuation — completed A40 round
 
 Updated: 2026-10-17 02:35 CST
