@@ -1,8 +1,8 @@
-"""Replay the two packaged summaries on CPU and compare every declared output.
+"""Replay two packaged summaries and saved-prediction metrics on CPU.
 
 Run after package.py, using the project's locked .venv. Output is a fresh
 directory outside the immutable evidence bundle. No raw data, model weights,
-residual arrays, fitting, or inference are used by the summary scripts.
+fitting, or inference are used. The metric stage reads saved residuals and labels.
 """
 import argparse
 from datetime import datetime, timezone
@@ -110,7 +110,17 @@ def main():
             write_json(out / 'output_checks.json', rows)
             # Compare actual bytes, not just a newly generated manifest's claims.
             assert all(row['replay_sha256'] == actual['output_sha256'][row['file']] for row in checks)
-        assert rows and all(row['byte_equal'] for row in rows), 'Summary output bytes differ; no tolerance is substituted.'
+        original = bundle / 'results/completion/mask-attacks-v1'
+        target = out / 'attack-metrics-v1'
+        run('attack-metrics-replay', bundle / 'experiments/completion/replay_attack_metrics.py',
+            '--root', bundle, '--out', target)
+        metric = json.loads((target / 'comparison.json').read_text())
+        assert metric['all_exact'] and len(metric['checks']) == 5
+        assert json.loads((target / 'status.json').read_text())['status'] == 'COMPLETED'
+        expected = {row['file']: row['expected_sha256'] for row in metric['checks']}
+        rows.extend(dict(summary='attack-metrics', **row) for row in output_checks(original, target, expected))
+        write_json(out / 'output_checks.json', rows)
+        assert rows and all(row['byte_equal'] for row in rows), 'Output bytes differ; no tolerance is substituted.'
     except Exception:
         errors.append(traceback.format_exc())
     finally:
@@ -125,7 +135,7 @@ def main():
                 unchanged = True
             except Exception:
                 errors.append(traceback.format_exc())
-        comparison = dict(all_byte_equal=bool(rows) and len({row['summary'] for row in rows}) == 2
+        comparison = dict(all_byte_equal=bool(rows) and {row['summary'] for row in rows} == {'mask', 'loop', 'attack-metrics'}
                           and all(row['byte_equal'] for row in rows), checks=rows,
             bundle_verified_before=before is not None, bundle_verified_after=after is not None,
             bundle_unchanged=unchanged,
@@ -134,9 +144,10 @@ def main():
             source_sha256={name: sha(out / 'source' / name) for name in ('replay_summaries.py', 'replay_summaries.sbatch')},
             elapsed_seconds=time.perf_counter() - started, errors=errors,
             manifest_timestamps_compared=False, raw_data_read=False, model_weights_loaded=False,
-            summary_residual_arrays_loaded=False, integrity_verifier_hashes_packaged_array_bytes=True,
+            summary_residual_arrays_loaded=False, metric_replay_residual_arrays_loaded=True,
+            integrity_verifier_hashes_packaged_array_bytes=True,
             training_updates=0, threshold_updates=0, train4_used=False,
-            scope='Same locked environment; actual byte replay of saved-table summaries, not an independent model replication.')
+            scope='Same locked environment; exact summary and prediction-to-metric replay, not independent model replication.')
         write_json(out / 'comparison.json', comparison)
         write_json(out / 'status.json', dict(status='FAILED' if errors else 'COMPLETED'))
     if errors:

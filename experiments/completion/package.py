@@ -14,7 +14,7 @@ import subprocess
 import tarfile
 import time
 
-from verify_bundle import (CLEAN, COMPLETION, OLD_ATTACKS, OLD_TRAINING, SUMMARIES,
+from verify_bundle import (CLEAN, RAW_ATTACK, COMPLETION, METRIC_REPLAY, OLD_ATTACKS, OLD_TRAINING, SUMMARIES,
                            completion_gate, relative, sha, verify, verify_git)
 
 
@@ -72,7 +72,7 @@ def source_inventory(root):
                 assert path.suffix != '.pt'
                 name = str(path.relative_to(root))
                 paths.setdefault(name, sha(path))
-    for name in ('pyproject.toml', 'uv.lock', 'AGENTS.md', 'experiments/CONTINUATION.md'):
+    for name in ('pyproject.toml', 'uv.lock', 'README.md', 'AGENTS.md', 'experiments/CONTINUATION.md'):
         paths[name] = sha(root / name)
     return paths
 
@@ -100,7 +100,7 @@ def main():
     assert __debug__, 'Run without python -O: integrity assertions must be enabled.'
     root = args.root.resolve()
     dest = args.out.resolve() if args.out else root / 'results/completion-package-v1'
-    assert not any(dest.is_relative_to(root / folder) for folder in (COMPLETION, CLEAN))
+    assert not any(dest.is_relative_to(root / folder) for folder in (COMPLETION, CLEAN, RAW_ATTACK))
     started = time.perf_counter()
     gates = completion_gate(root)  # Refuse incomplete work before creating an output directory.
     sources = source_inventory(root)
@@ -147,7 +147,7 @@ def main():
                 copy(path)
 
     try:
-        for folder in (COMPLETION, CLEAN):
+        for folder in (COMPLETION, CLEAN, RAW_ATTACK):
             results_tree(root / folder)
         for folder in (*OLD_TRAINING, *OLD_ATTACKS):
             for path in sorted((root / folder).rglob('*')):
@@ -163,6 +163,9 @@ def main():
                 path = root / relative(name)
                 assert path.suffix in ('.csv', '.json')
                 copy(path, expected=digest)
+        metric_inputs = json.loads((root / METRIC_REPLAY / 'inputs_to_package.json').read_text())
+        for name, digest in metric_inputs['input_sha256'].items():
+            copy(root / relative(name), expected=digest)
         for name, digest in sources.items():
             copy(root / name, expected=digest)  # At root-relative paths, not under an extra source/ prefix.
         log_paths = sorted((root / 'logs').glob('completion-*'))
@@ -186,7 +189,8 @@ def main():
 
 This capsule covers the completed semantic35 audit, six main mask/input cells
 (plus two auxiliary copy controls), bounded CATCH soft-loop screen, and fresh
-normal-data CATCH/PCA/Isolation Forest rerun. It does not claim every proposal
+normal-data CATCH/PCA/Isolation Forest rerun, and a representative fresh CATCH
+raw-attack evaluation with the fixed seed2021 model. It does not claim every proposal
 deliverable is finished or that a new detector succeeded. See
 experiments/completion/REQUIREMENTS_EVIDENCE.md and the saved scientific gates.
 
@@ -210,7 +214,11 @@ The reviewed wrapper `experiments/completion/replay_summaries.py`, run from that
 separate checkout with its locked .venv, verifies before/after bundle integrity
 and compares every declared summary output byte-for-byte. Give it an absolute
 `--bundle` path and a fresh `--out` path outside the capsule. No raw data or
-model weights are needed for this saved-table replay.
+model weights are needed for the summary replay. The wrapper also executes the
+frozen scoring code on the included 24 prediction arrays and four label/metadata
+assets, comparing four metric CSVs and the label audit exactly. That functional
+metric replay uses already-observed labels; it is not new model inference or an
+independent implementation. See experiments/completion/READER_GUIDE.md.
 
 All newly generated numerical outputs are retained except the three prepared
 normal training arrays and *.pt neural weights. Weight SHA values come from
@@ -224,7 +232,11 @@ and exact comparison remain under results/reproduce/hai-normal-2021-v1. The
 environment was shared, not independently reinstalled. Rerunning raw-data
 training requires the original six normal CSVs and locked environment; see
 experiments/reproduce/README.md. Saved-result summary replay needs neither raw
-data nor weights. Git bundles preserve history; source snapshots preserve the
+data nor weights. The raw-attack lane reads four original HAI feature/label CSVs
+and the fresh normal checkpoint, regenerates eight prediction files, and compares
+the four tables against versioned prior reference values. Its actual results and
+limitations are under results/reproduce/hai-attack-2021-v1 and the reader guide.
+Git bundles preserve history; source snapshots preserve the
 actual frozen versions used by each experiment. Integrity checks are not an
 independent replication or a claim of attack generalization.
 '''

@@ -6,6 +6,22 @@
 `https://github.com/decisionintelligence/CATCH.git`，上游提交
 `3647c69be5eb56649b072596cf89098e689e20c3`。
 
+## 当前科研入口
+
+HAI 的复现入口、完整工作目录恢复方式和各项验证的实际范围见
+[读者指南](experiments/completion/READER_GUIDE.md)。该入口从原始正常 CSV
+重新准备数据并训练 CATCH/PCA/Isolation Forest；不依赖下文的 CATCH 数据压缩包。
+计算请在已分配的 GPU 容器或普通 Slurm 计算节点中执行。
+
+- [实验合同](experiments/completion/EXPERIMENT_CONTRACTS.md)区分不同训练损失、输入和评分支持。
+- [贡献与结论](experiments/completion/NOVELTY_AND_CLAIMS.md)连接信息来源、正常适应、持续报警与部分目标检索。
+- [proposal 完成图](experiments/completion/REQUIREMENTS_EVIDENCE.md)逐项保留完成、缩减和待交付事项。
+- [运行记录](experiments/completion/jobs.json)与 [continuation](experiments/CONTINUATION.md)记录最新作业和下一步；以实际结果文件为准。
+
+本轮输入/关系对照、语义审计和软回路先验已完成。软先验没有通过固定实用门槛，
+不据此追加调参。正常数据 clean run 与保存预测的指标重算已通过；原始攻击推理
+及最终证据包验收仍按各自实际凭据更新。没有已验证的新 SOTA 检测器或课程评分承诺。
+
 ## 环境
 
 - Python **3.13.16**，由 uv 管理；`requires-python = ">=3.13,<3.14"`。

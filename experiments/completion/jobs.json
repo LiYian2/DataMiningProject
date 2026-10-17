@@ -150,6 +150,19 @@
       "all_exact": true,
       "exact_files": 5,
       "receipt": "experiments/completion/receipts/13145746.json"
+    },
+    {
+      "scheduler": "slurm",
+      "id": 13146068,
+      "name": "catch-raw-attack",
+      "partition": "i64m1tga40u",
+      "source_commit": "e276a7a",
+      "command": "sbatch experiments/reproduce/attack.sbatch",
+      "output": "results/reproduce/hai-attack-2021-v1",
+      "state": "PENDING",
+      "training_updates": 0,
+      "threshold_updates": 0,
+      "scope": "Fresh normal CATCH checkpoint + two original raw attack feature/label pairs; fixed seed2021 reference comparison."
     }
   ],
   "pending_not_submitted": [],

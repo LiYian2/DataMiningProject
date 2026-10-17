@@ -14,6 +14,8 @@ import tempfile
 
 COMPLETION = Path('results/completion')
 CLEAN = Path('results/reproduce/hai-normal-2021-v1')
+RAW_ATTACK = Path('results/reproduce/hai-attack-2021-v1')
+METRIC_REPLAY = COMPLETION / 'attack-metric-replay-v1'
 NEW_MASK = ('shared-zero', 'independent-zero', 'independent-real')
 OLD_TRAINING = tuple(Path('results/evidence_paths') / name for name in (
     'reference-2021-v1', 'factorial-frequency-real-2021-v1',
@@ -125,10 +127,48 @@ def completion_gate(root):
         assert read(CLEAN / suffix)['historical_results_read'] is False
     isolation = read(CLEAN / 'isolation.json')
     assert isolation['prior_results_or_prepared_cache_copied'] is False
+    completed(METRIC_REPLAY)
+    metric = read(METRIC_REPLAY / 'manifest.json')
+    assert metric['all_exact'] is True and metric['prediction_arrays'] == 24
+    assert metric['training_updates'] == metric['threshold_updates'] == metric['model_forwards'] == 0
+    assert metric['weights_loaded'] is metric['raw_features_read'] is metric['train4_used'] is False
+    metric_comparison = read(METRIC_REPLAY / 'comparison.json')
+    assert metric_comparison['all_exact'] and len(metric_comparison['checks']) == 5
+    assert all(row['exact'] for row in metric_comparison['checks'])
+    assert metric['output_rows'] == {'metrics.csv': 18, 'events_and_localization.csv': 468,
+                                    'localization_all13.csv': 9, 'localization_by_record.csv': 18}
+    assert len(read(METRIC_REPLAY / 'inputs_to_package.json')['input_sha256']) == 4
+    completed(RAW_ATTACK)
+    fresh_attack = read(RAW_ATTACK / 'manifest.json')
+    assert fresh_attack['all_exact'] and fresh_attack['reference_seed'] == 2021
+    assert fresh_attack['training_updates'] == fresh_attack['threshold_updates'] == 0
+    assert fresh_attack['historical_model_or_array_reads'] is fresh_attack['train4_used'] is False
+    assert fresh_attack['raw_feature_files'] == fresh_attack['raw_label_files'] == 2
+    assert fresh_attack['predictions_saved_before_labels'] is fresh_attack['normal_replay_exact'] is True
+    assert fresh_attack['selected_state_sha256'] == states['fresh']
+    assert fresh_attack['rows'] == {'metrics.csv': 6, 'events_and_localization.csv': 156,
+                                    'localization_all13.csv': 3, 'localization_by_record.csv': 6}
+    raw_comparison = read(RAW_ATTACK / 'comparison.json')
+    assert raw_comparison['all_exact'] and len(raw_comparison['checks']) == 16
+    assert all(row['exact'] for row in raw_comparison['checks'])
+    normal_replay = read(RAW_ATTACK / 'normal_replay.json')
+    assert len(normal_replay) == 4 and all(row['exact'] for row in normal_replay)
+    raw_barrier = read(RAW_ATTACK / 'prediction_status.json')
+    assert raw_barrier['status'] == 'ALL3_FORMS_BOTH_RECORDS_SAVED_BEFORE_LABEL_LOAD'
+    assert raw_barrier['labels_parsed'] is False
+    assert raw_barrier['residual_arrays'] == 2 and raw_barrier['score_arrays'] == 6
+    assert raw_barrier['prediction_sha256'] == fresh_attack['prediction_sha256']
+    raw_state = read(RAW_ATTACK / 'model_state_checks.json')
+    assert raw_state['before'] == raw_state['after'] == states['fresh']
+    assert raw_state['exact'] and raw_state['all_gradients_none'] and raw_state['requires_grad_flags_preserved']
+    raw_labels = read(RAW_ATTACK / 'label_audit.json')
+    assert len(raw_labels['records']) == 2 and all(row['historical_prefix_digest_exact'] for row in raw_labels['records'])
+    assert raw_labels['labels_parsed_after_all_predictions'] is True
     return dict(checked_json_sha256=hashes, new_mask_fits=3,
                 new_loop_fits=len(loop['cells']) - 1, clean_catch_fits=1,
                 clean_exact_checks=len(comparison['checks']), loop_decision=gate['decision'],
-                density_matching=gate['density_control_status'], train4_used=False)
+                density_matching=gate['density_control_status'], metric_replay_exact_files=5,
+                fresh_attack_exact_checks=16, train4_used=False)
 
 
 def verify_git(bundle, expected_head):
@@ -169,6 +209,20 @@ def verify(root):
     for name, digest in attack_inputs['array_sha256'].items():
         # The evaluator stores paths relative to its output folder.
         assert records[str(attack / relative(name))]['sha256'] == digest, name
+    metric_inputs = json.loads((root / METRIC_REPLAY / 'inputs_to_package.json').read_text())
+    for name, digest in metric_inputs['input_sha256'].items():
+        assert records[str(relative(name))]['sha256'] == digest, f'Missing metric input: {name}'
+    metric_checks = json.loads((root / METRIC_REPLAY / 'comparison.json').read_text())
+    for row in metric_checks['checks']:
+        assert records[str(METRIC_REPLAY / relative(row['file']))]['sha256'] == row['actual_sha256']
+        assert records[str(attack / relative(row['file']))]['sha256'] == row['expected_sha256']
+    raw_manifest = json.loads((root / RAW_ATTACK / 'manifest.json').read_text())
+    for field in ('output_sha256', 'prediction_sha256'):
+        for name, digest in raw_manifest[field].items():
+            assert records[str(RAW_ATTACK / relative(name))]['sha256'] == digest, name
+    for name, expected in raw_manifest['rows'].items():
+        with (root / RAW_ATTACK / relative(name)).open(newline='') as stream:
+            assert sum(1 for _ in csv.DictReader(stream)) == expected, name
     for folder in SUMMARIES:
         summary = json.loads((root / folder / 'manifest.json').read_text())
         for name, digest in summary['input_sha256'].items():
