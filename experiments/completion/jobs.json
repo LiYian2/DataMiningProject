@@ -41,9 +41,15 @@
         "results/completion/mask-v1/independent-zero",
         "results/completion/mask-v1/independent-real"
       ],
-      "state": "RUNNING",
+      "state": "COMPLETED",
       "duplicate_guard": "All three output directories absent before submission; successful transfer preflight required.",
-      "observed": "2026-10-17T05:33Z"
+      "observed": "2026-10-17T05:33Z",
+      "exit_code": "0:0",
+      "fit_elapsed_seconds": [
+        352.2226202469319,
+        357.8994632214308,
+        357.7454115077853
+      ]
     },
     {
       "scheduler": "slurm",
@@ -54,7 +60,7 @@
       "command": "sbatch --dependency=afterok:13144453 experiments/completion/loop_preflight.sbatch",
       "depends_on": 13144453,
       "output": "results/completion/loop-v1/preflight",
-      "state": "PENDING (Dependency)",
+      "state": "RUNNING",
       "optimizer_updates": 0
     },
     {
