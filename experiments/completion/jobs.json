@@ -14,13 +14,25 @@
       "exit_code": 0,
       "elapsed_seconds": 24.900431144982576,
       "source_commit": "a42d2cc"
+    },
+    {
+      "scheduler": "slurm",
+      "id": 13144448,
+      "name": "catch-semantic-audit",
+      "partition": "i64m512u",
+      "source_commit": "89dcc58",
+      "command": "sbatch experiments/completion/semantics/audit.sbatch",
+      "output": "results/completion/semantics-v1",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 20,
+      "analysis_seconds": 16.841072922572494
     }
   ],
   "pending_not_submitted": [
     "mask shared-zero",
     "mask independent-zero",
     "mask independent-real",
-    "semantic 35 correspondence audit",
     "clean raw CATCH/PCA/IF reproduction",
     "soft-loop preflight and frozen experiment family"
   ],
