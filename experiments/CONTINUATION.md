@@ -36,9 +36,13 @@ Remote results: `~/dm/results/state_identity/`. Evidence package target:
 `/home/leo/Documents/Codex/2026-10-11/wo/outputs/a40-state-identity/`.
 The package records Git history, code, tables, normal arrays, diagnostics and
 figures. Four large weights remain remote with recorded hashes; training arrays
-are in earlier artifacts. Packaging completion and local verification must be
-confirmed in the job ledger and separate delivery metadata, not inferred from
-these planned paths. Every meaningful source/results milestone must be committed.
+are in earlier artifacts. Packaging37 and isolated replay38 have completed. Local archive size118309095
+and SHA2563542951f7f39a981d36211778878c8676e5a90913aba2d17649820457eb67ce9
+match; all823 files/136924207 bytes passed local verification. Both Git bundles
+restore successfully. Independent saved-array replay reproduced28 tables/docs
+and5 PNG figures byte-for-byte, without training arrays or model forward calls.
+This is not a raw-data training rerun. See `state_identity/DELIVERY.md` and the
+verification JSON files. Every meaningful milestone must remain committed.
 
 Next priority is a minimal readable raw→prepare→train→score workflow and a clean
 independent rerun, then the6–10page report, poster and Q&A. The original broad

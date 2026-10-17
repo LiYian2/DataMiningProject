@@ -49,6 +49,8 @@ dm-restored`。CATCH内容另从其bundle恢复到父仓库记录的gitlink提�
 中运行 `experiments/state_identity/analyze.py` 和 `figures.py`。分析器核对来源
 哈希、四组顺序/初始化、所有案例及保存分数，不做新 forward 或阈值重选。
 源码 `FREEZE.json` 中未分发的训练数组仅在训练入口校验，表格重放不会读取它们。
+上述独立目录重放已验证：24个CSV、4个判决/检查/说明文件及5幅PNG逐字节相同。
+`DELIVERY.md` 和 `replay-verification.json` 记录验证范围，原分发归档保持不变。
 
 完整重训还需既有正常对齐数组、backbone配置、初始化摘要和固定探针；入口是
 `pilot.py --preflight` 及 `pilot.py --arm 00/10/01/11`，逐个选择一个arm。

@@ -81,8 +81,37 @@
     }
   ],
   "all_submitted_utc": "2026-10-17T02:49:54.720340+00:00",
-  "updated_utc": "2026-10-17T03:25:48.528560+00:00",
+  "updated_utc": "2026-10-17T03:28:27.248978+00:00",
   "candidate": "11",
   "decision": "STOP_FIXED_PILOT_FAILED",
-  "required_scientific_jobs_remaining": 0
+  "required_scientific_jobs_remaining": 0,
+  "packaging": {
+    "job_id": 37,
+    "name": "package",
+    "status": "COMPLETED",
+    "exit_code": 0,
+    "tsp_wall_seconds": 17.588972,
+    "artifact": "results/state-identity-package-v1/archive.json",
+    "source_commit": "08c8b8a5915c516aa64bf6b8c0ab5b7a0b17d783"
+  },
+  "package_replay": {
+    "job_id": 38,
+    "name": "isolated-table-and-figure-replay",
+    "status": "COMPLETED",
+    "artifact": "results/state-identity-replay-v1/verification.json",
+    "source_commit": "8c54a4d",
+    "matched_tables_and_documents": 28,
+    "matched_png_figures": 5,
+    "exit_code": 0,
+    "tsp_wall_seconds": 18.085672
+  },
+  "delivery": {
+    "local_path": "/home/leo/Documents/Codex/2026-10-11/wo/outputs/a40-state-identity",
+    "archive_bytes": 118309095,
+    "archive_sha256": "3542951f7f39a981d36211778878c8676e5a90913aba2d17649820457eb67ce9",
+    "verified_files": 823,
+    "verified_bytes": 136924207,
+    "git_bundle_restore_verified": true,
+    "remaining_required_jobs": 0
+  }
 }
