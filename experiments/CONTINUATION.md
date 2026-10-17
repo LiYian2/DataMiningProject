@@ -1,15 +1,55 @@
-# CATCH continuation — state × identity pilot in preparation
+# CATCH continuation — completed state × identity pilot
 
-Updated: 2026-10-17. The user approved one bounded normal-only A40 follow-up.
-Read `state_identity/PROTOCOL.md` and its frozen `FREEZE.json` before acting.
-New results live in `results/state_identity/`; old evidence_paths results and
-archives remain immutable. Cell11 is the sole prospective promotion candidate;
-all four matched cells will be reported. No attack/train4 access. Source/protocol
-must be committed before preflight, followed by committed job and result records.
-Use the authorized dm1→docker allocation, tsp3 with one2-slot GPU job at a time.
-The old heartbeat remains paused. See `state_identity/jobs.json` when submitted.
+Updated: 2026-10-17. The user approved a bounded normal-only A40 round.
+All four matched cells and analyses have completed; candidate11 failed its frozen
+promotion gate (8 of19 conditions pass,11 fail). STOP_FIXED_PILOT_FAILED. Do not
+submit additional seeds, switch candidate, tune thresholds or access attack/train4.
+The old path/DC stop decisions remain unchanged. The heartbeat remains paused.
 
-The following section records the completed previous round, not the new queue:
+Read `state_identity/RESULTS.md`, `STORY_UPDATE.md`, `DELIVERY_PLAN.md` and
+`reviews/state_identity-results-audit.md`. Main source was committed before jobs
+at98f87ae; source/data freeze is `state_identity/FREEZE.json`. Job registry is
+`state_identity/jobs.json`; check actual tsp states before action. Jobs27–36 cover
+preflight, four full fits, analyses/figures and a32-forward fixed-weight use audit.
+No scientific GPU work remains necessary. Packaging/verification are tracked
+separately. Use dm1→docker, never heavy analysis on the login node. No new chat,
+automation or goal was created for this round.
+
+Key findings: cell11 train3 MSE1.14182→0.75421 (33.95% gain) relative to new00,
+but validation1/2 FPR3.381%/2.527% exceed2%; step512/ramp512 new coverage is only
+4.727%/16.133%, interior4.059%/21.737%. All15 targets and four backgrounds have
+lower long-shape coverage than00. State has a conditional DC benefit with ID on;
+overall11–00 prediction gain is mostly AC, and interaction is not consistent
+across periods. Disabling trained state/ID changes outputs (RMS.825/.716), so
+functional use is established on the four fixed windows, not detection benefit
+or causal importance. Train3 PCV02 residual bias is not an established cause of
+validation-period false alarms. Do not replace coverage with hit rate.
+
+Four fits each completed12 epochs/1152 updates with matched initialization,
+order/RNG and386,735,936 instantiated parameters; best epochs1/12/11/12 are not
+convergence proof. All direct-target replacement/replay/integrity checks passed.
+New00 contains a common learned token and differs from the historical reference.
+Only one training seed and four reused backgrounds; no significance claim.
+
+Remote results: `~/dm/results/state_identity/`. Evidence package target:
+`~/dm/results/state-identity-package-v1/a40-state-identity.tar.gz`; local target:
+`/home/leo/Documents/Codex/2026-10-11/wo/outputs/a40-state-identity/`.
+The package records Git history, code, tables, normal arrays, diagnostics and
+figures. Four large weights remain remote with recorded hashes; training arrays
+are in earlier artifacts. Packaging completion and local verification must be
+confirmed in the job ledger and separate delivery metadata, not inferred from
+these planned paths. Every meaningful source/results milestone must be committed.
+
+Next priority is a minimal readable raw→prepare→train→score workflow and a clean
+independent rerun, then the6–10page report, poster and Q&A. The original broad
+proposal is not fully complete: input×mask grid,35-point semantic certification,
+CATCH-specific soft-loop sensitivities and fullSWaT mechanism replication remain
+outside completed scope. Explain the justified narrowed scope. See DELIVERY_PLAN.
+The story now spans information utility, target-excluding interfaces, calibration
+transfer, sustained response and partial-target retrieval. Do not inflate it into
+a universal algorithmic breakthrough or promised course grade.
+
+The following section preserves the completed previous round:
 
 # CATCH continuation — completed A40 round
 

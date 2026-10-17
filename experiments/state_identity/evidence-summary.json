@@ -1,0 +1,624 @@
+{
+  "source_commit": "98f87ae5f16c4563a3210ed74259cf6b1b4062b9",
+  "decision": {
+    "candidate": "11",
+    "passed": false,
+    "decision": "STOP_FIXED_PILOT_FAILED",
+    "conditions": [
+      {
+        "condition": "integrity_and_target_exclusion",
+        "passed": true
+      },
+      {
+        "condition": "normal_fpr_at_most_2pct",
+        "actual": 0.0338134765625,
+        "operator": "<=",
+        "boundary": 0.02,
+        "passed": false,
+        "period": "validation1"
+      },
+      {
+        "condition": "mse_at_most_90pct_new00",
+        "actual": 1.0515536420290856,
+        "operator": "<=",
+        "boundary": 1.1971382260284336,
+        "passed": true,
+        "period": "validation1"
+      },
+      {
+        "condition": "normal_fpr_at_most_2pct",
+        "actual": 0.0252685546875,
+        "operator": "<=",
+        "boundary": 0.02,
+        "passed": false,
+        "period": "validation2"
+      },
+      {
+        "condition": "mse_at_most_90pct_new00",
+        "actual": 0.8192027351936667,
+        "operator": "<=",
+        "boundary": 0.9754836166891395,
+        "passed": true,
+        "period": "validation2"
+      },
+      {
+        "condition": "normal_fpr_at_most_2pct",
+        "actual": 0.0052830430327868855,
+        "operator": "<=",
+        "boundary": 0.02,
+        "passed": true,
+        "period": "train3"
+      },
+      {
+        "condition": "mse_at_most_90pct_new00",
+        "actual": 0.7542109299092298,
+        "operator": "<=",
+        "boundary": 1.0276392180968992,
+        "passed": true,
+        "period": "train3"
+      },
+      {
+        "condition": "gain_over_new00_at_least_20pp",
+        "actual": -0.10128580729166667,
+        "operator": ">=",
+        "boundary": 0.2,
+        "passed": false,
+        "pattern": "step512",
+        "metric": "new_coverage",
+        "unit": "fraction"
+      },
+      {
+        "condition": "deficit_to_loo_at_most_5pp",
+        "actual": -0.9139973958333334,
+        "operator": ">=",
+        "boundary": -0.05,
+        "passed": false,
+        "pattern": "step512",
+        "metric": "new_coverage",
+        "unit": "fraction"
+      },
+      {
+        "condition": "gain_over_new00_at_least_20pp",
+        "actual": -0.11660087719298246,
+        "operator": ">=",
+        "boundary": 0.2,
+        "passed": false,
+        "pattern": "step512",
+        "metric": "interior132_new_coverage",
+        "unit": "fraction"
+      },
+      {
+        "condition": "deficit_to_loo_at_most_5pp",
+        "actual": -0.9245394736842104,
+        "operator": ">=",
+        "boundary": -0.05,
+        "passed": false,
+        "pattern": "step512",
+        "metric": "interior132_new_coverage",
+        "unit": "fraction"
+      },
+      {
+        "condition": "post132_new_coverage_at_most_5pct",
+        "actual": 0.0,
+        "operator": "<=",
+        "boundary": 0.05,
+        "passed": true,
+        "pattern": "step512"
+      },
+      {
+        "condition": "gain_over_new00_at_least_20pp",
+        "actual": -0.046305338541666685,
+        "operator": ">=",
+        "boundary": 0.2,
+        "passed": false,
+        "pattern": "ramp512",
+        "metric": "new_coverage",
+        "unit": "fraction"
+      },
+      {
+        "condition": "deficit_to_loo_at_most_5pp",
+        "actual": -0.5435384114583333,
+        "operator": ">=",
+        "boundary": -0.05,
+        "passed": false,
+        "pattern": "ramp512",
+        "metric": "new_coverage",
+        "unit": "fraction"
+      },
+      {
+        "condition": "gain_over_new00_at_least_20pp",
+        "actual": -0.062390350877192996,
+        "operator": ">=",
+        "boundary": 0.2,
+        "passed": false,
+        "pattern": "ramp512",
+        "metric": "interior132_new_coverage",
+        "unit": "fraction"
+      },
+      {
+        "condition": "deficit_to_loo_at_most_5pp",
+        "actual": -0.6971271929824562,
+        "operator": ">=",
+        "boundary": -0.05,
+        "passed": false,
+        "pattern": "ramp512",
+        "metric": "interior132_new_coverage",
+        "unit": "fraction"
+      },
+      {
+        "condition": "post132_new_coverage_at_most_5pct",
+        "actual": 0.0,
+        "operator": "<=",
+        "boundary": 0.05,
+        "passed": true,
+        "pattern": "ramp512"
+      },
+      {
+        "condition": "short_shape_mean_loss_at_most_10pp",
+        "actual": -0.08945312499999998,
+        "operator": ">=",
+        "boundary": -0.1,
+        "passed": true,
+        "reference": "00",
+        "patterns": [
+          "step8",
+          "step128",
+          "sine128"
+        ],
+        "unit": "fraction"
+      },
+      {
+        "condition": "short_shape_mean_loss_at_most_10pp",
+        "actual": -0.8307074652777778,
+        "operator": ">=",
+        "boundary": -0.1,
+        "passed": false,
+        "reference": "loo29",
+        "patterns": [
+          "step8",
+          "step128",
+          "sine128"
+        ],
+        "unit": "fraction"
+      }
+    ],
+    "coordinate_cases_per_model": 600,
+    "coordinated_cases_reported_per_model": 80,
+    "historical_path_and_dc_stop_decisions_unchanged": true,
+    "attack_evaluation_authorized": false,
+    "interpretation": "Exploratory resource gate, not significance, causal proof, or deployment validation."
+  },
+  "normal": [
+    {
+      "model": "00",
+      "period": "validation1",
+      "points": "32768",
+      "mse": "1.3301535844760373",
+      "threshold": "2.364232086662808",
+      "normal_fpr": "0.01873779296875",
+      "alarm_points": "614",
+      "alarm_episodes": "38",
+      "alarm_episodes_per_hour": "4.1748046875",
+      "longest_alarm_episode": "86"
+    },
+    {
+      "model": "00",
+      "period": "validation2",
+      "points": "32768",
+      "mse": "1.083870685210155",
+      "threshold": "2.364232086662808",
+      "normal_fpr": "0.021026611328125",
+      "alarm_points": "689",
+      "alarm_episodes": "27",
+      "alarm_episodes_per_hour": "2.96630859375",
+      "longest_alarm_episode": "243"
+    },
+    {
+      "model": "00",
+      "period": "calibration1",
+      "points": "32768",
+      "mse": "1.0322889049818995",
+      "threshold": "2.364232086662808",
+      "normal_fpr": "0.010955810546875",
+      "alarm_points": "359",
+      "alarm_episodes": "23",
+      "alarm_episodes_per_hour": "2.52685546875",
+      "longest_alarm_episode": "175"
+    },
+    {
+      "model": "00",
+      "period": "calibration2",
+      "points": "32768",
+      "mse": "1.0154664463624639",
+      "threshold": "2.364232086662808",
+      "normal_fpr": "0.009063720703125",
+      "alarm_points": "297",
+      "alarm_episodes": "17",
+      "alarm_episodes_per_hour": "1.86767578125",
+      "longest_alarm_episode": "109"
+    },
+    {
+      "model": "00",
+      "period": "train3",
+      "points": "124928",
+      "mse": "1.141821353440999",
+      "threshold": "2.364232086662808",
+      "normal_fpr": "0.007684426229508197",
+      "alarm_points": "960",
+      "alarm_episodes": "50",
+      "alarm_episodes_per_hour": "1.4408299180327868",
+      "longest_alarm_episode": "97"
+    },
+    {
+      "model": "10",
+      "period": "validation1",
+      "points": "32768",
+      "mse": "1.0971837393897619",
+      "threshold": "2.0612025431977656",
+      "normal_fpr": "0.026947021484375",
+      "alarm_points": "883",
+      "alarm_episodes": "45",
+      "alarm_episodes_per_hour": "4.94384765625",
+      "longest_alarm_episode": "100"
+    },
+    {
+      "model": "10",
+      "period": "validation2",
+      "points": "32768",
+      "mse": "0.8743108328001603",
+      "threshold": "2.0612025431977656",
+      "normal_fpr": "0.027008056640625",
+      "alarm_points": "885",
+      "alarm_episodes": "54",
+      "alarm_episodes_per_hour": "5.9326171875",
+      "longest_alarm_episode": "233"
+    },
+    {
+      "model": "10",
+      "period": "calibration1",
+      "points": "32768",
+      "mse": "0.7462390057685027",
+      "threshold": "2.0612025431977656",
+      "normal_fpr": "0.01300048828125",
+      "alarm_points": "426",
+      "alarm_episodes": "15",
+      "alarm_episodes_per_hour": "1.64794921875",
+      "longest_alarm_episode": "187"
+    },
+    {
+      "model": "10",
+      "period": "calibration2",
+      "points": "32768",
+      "mse": "0.7379169007555042",
+      "threshold": "2.0612025431977656",
+      "normal_fpr": "0.00701904296875",
+      "alarm_points": "230",
+      "alarm_episodes": "12",
+      "alarm_episodes_per_hour": "1.318359375",
+      "longest_alarm_episode": "122"
+    },
+    {
+      "model": "10",
+      "period": "train3",
+      "points": "124928",
+      "mse": "0.8187956689726863",
+      "threshold": "2.0612025431977656",
+      "normal_fpr": "0.007900550717213115",
+      "alarm_points": "987",
+      "alarm_episodes": "33",
+      "alarm_episodes_per_hour": "0.9509477459016393",
+      "longest_alarm_episode": "170"
+    },
+    {
+      "model": "01",
+      "period": "validation1",
+      "points": "32768",
+      "mse": "1.2560282976012802",
+      "threshold": "2.34342186330835",
+      "normal_fpr": "0.0179443359375",
+      "alarm_points": "588",
+      "alarm_episodes": "24",
+      "alarm_episodes_per_hour": "2.63671875",
+      "longest_alarm_episode": "86"
+    },
+    {
+      "model": "01",
+      "period": "validation2",
+      "points": "32768",
+      "mse": "1.0668413087517894",
+      "threshold": "2.34342186330835",
+      "normal_fpr": "0.015350341796875",
+      "alarm_points": "503",
+      "alarm_episodes": "19",
+      "alarm_episodes_per_hour": "2.08740234375",
+      "longest_alarm_episode": "234"
+    },
+    {
+      "model": "01",
+      "period": "calibration1",
+      "points": "32768",
+      "mse": "1.0216456426747587",
+      "threshold": "2.34342186330835",
+      "normal_fpr": "0.01080322265625",
+      "alarm_points": "354",
+      "alarm_episodes": "10",
+      "alarm_episodes_per_hour": "1.0986328125",
+      "longest_alarm_episode": "175"
+    },
+    {
+      "model": "01",
+      "period": "calibration2",
+      "points": "32768",
+      "mse": "1.0021498378914622",
+      "threshold": "2.34342186330835",
+      "normal_fpr": "0.00921630859375",
+      "alarm_points": "302",
+      "alarm_episodes": "12",
+      "alarm_episodes_per_hour": "1.318359375",
+      "longest_alarm_episode": "83"
+    },
+    {
+      "model": "01",
+      "period": "train3",
+      "points": "124928",
+      "mse": "1.1582154305949377",
+      "threshold": "2.34342186330835",
+      "normal_fpr": "0.00822873975409836",
+      "alarm_points": "1028",
+      "alarm_episodes": "45",
+      "alarm_episodes_per_hour": "1.2967469262295082",
+      "longest_alarm_episode": "105"
+    },
+    {
+      "model": "11",
+      "period": "validation1",
+      "points": "32768",
+      "mse": "1.0515536420290856",
+      "threshold": "2.040554633795015",
+      "normal_fpr": "0.0338134765625",
+      "alarm_points": "1108",
+      "alarm_episodes": "49",
+      "alarm_episodes_per_hour": "5.38330078125",
+      "longest_alarm_episode": "172"
+    },
+    {
+      "model": "11",
+      "period": "validation2",
+      "points": "32768",
+      "mse": "0.8192027351936667",
+      "threshold": "2.040554633795015",
+      "normal_fpr": "0.0252685546875",
+      "alarm_points": "828",
+      "alarm_episodes": "32",
+      "alarm_episodes_per_hour": "3.515625",
+      "longest_alarm_episode": "223"
+    },
+    {
+      "model": "11",
+      "period": "calibration1",
+      "points": "32768",
+      "mse": "0.7074583669720149",
+      "threshold": "2.040554633795015",
+      "normal_fpr": "0.01214599609375",
+      "alarm_points": "398",
+      "alarm_episodes": "13",
+      "alarm_episodes_per_hour": "1.42822265625",
+      "longest_alarm_episode": "181"
+    },
+    {
+      "model": "11",
+      "period": "calibration2",
+      "points": "32768",
+      "mse": "0.6625392499251032",
+      "threshold": "2.040554633795015",
+      "normal_fpr": "0.00787353515625",
+      "alarm_points": "258",
+      "alarm_episodes": "13",
+      "alarm_episodes_per_hour": "1.42822265625",
+      "longest_alarm_episode": "127"
+    },
+    {
+      "model": "11",
+      "period": "train3",
+      "points": "124928",
+      "mse": "0.7542109299092298",
+      "threshold": "2.040554633795015",
+      "normal_fpr": "0.0052830430327868855",
+      "alarm_points": "660",
+      "alarm_episodes": "33",
+      "alarm_episodes_per_hour": "0.9509477459016393",
+      "longest_alarm_episode": "162"
+    },
+    {
+      "model": "historical-hidden-fixed",
+      "period": "validation1",
+      "points": "32768",
+      "mse": "1.3309289474094546",
+      "threshold": "2.359106065267887",
+      "normal_fpr": "0.017974853515625",
+      "alarm_points": "589",
+      "alarm_episodes": "35",
+      "alarm_episodes_per_hour": "3.84521484375",
+      "longest_alarm_episode": "86"
+    },
+    {
+      "model": "historical-hidden-fixed",
+      "period": "validation2",
+      "points": "32768",
+      "mse": "1.079732424087239",
+      "threshold": "2.359106065267887",
+      "normal_fpr": "0.0184326171875",
+      "alarm_points": "604",
+      "alarm_episodes": "30",
+      "alarm_episodes_per_hour": "3.2958984375",
+      "longest_alarm_episode": "240"
+    },
+    {
+      "model": "historical-hidden-fixed",
+      "period": "calibration1",
+      "points": "32768",
+      "mse": "1.0317525051796725",
+      "threshold": "2.359106065267887",
+      "normal_fpr": "0.011474609375",
+      "alarm_points": "376",
+      "alarm_episodes": "15",
+      "alarm_episodes_per_hour": "1.64794921875",
+      "longest_alarm_episode": "175"
+    },
+    {
+      "model": "historical-hidden-fixed",
+      "period": "calibration2",
+      "points": "32768",
+      "mse": "1.0154700995497623",
+      "threshold": "2.359106065267887",
+      "normal_fpr": "0.008544921875",
+      "alarm_points": "280",
+      "alarm_episodes": "13",
+      "alarm_episodes_per_hour": "1.42822265625",
+      "longest_alarm_episode": "109"
+    },
+    {
+      "model": "historical-hidden-fixed",
+      "period": "train3",
+      "points": "124928",
+      "mse": "1.1429418120456207",
+      "threshold": "2.359106065267887",
+      "normal_fpr": "0.007684426229508197",
+      "alarm_points": "960",
+      "alarm_episodes": "48",
+      "alarm_episodes_per_hour": "1.3831967213114753",
+      "longest_alarm_episode": "97"
+    },
+    {
+      "model": "loo29",
+      "period": "validation1",
+      "points": "32768",
+      "mse": "0.1344276450614617",
+      "threshold": "0.6765190008313298",
+      "normal_fpr": "0.003082275390625",
+      "alarm_points": "101",
+      "alarm_episodes": "9",
+      "alarm_episodes_per_hour": "0.98876953125",
+      "longest_alarm_episode": "59"
+    },
+    {
+      "model": "loo29",
+      "period": "validation2",
+      "points": "32768",
+      "mse": "0.2530700721067784",
+      "threshold": "0.6765190008313298",
+      "normal_fpr": "0.00323486328125",
+      "alarm_points": "106",
+      "alarm_episodes": "12",
+      "alarm_episodes_per_hour": "1.318359375",
+      "longest_alarm_episode": "41"
+    },
+    {
+      "model": "loo29",
+      "period": "calibration1",
+      "points": "32768",
+      "mse": "0.1001336770432921",
+      "threshold": "0.6765190008313298",
+      "normal_fpr": "0.00189208984375",
+      "alarm_points": "62",
+      "alarm_episodes": "3",
+      "alarm_episodes_per_hour": "0.32958984375",
+      "longest_alarm_episode": "29"
+    },
+    {
+      "model": "loo29",
+      "period": "calibration2",
+      "points": "32768",
+      "mse": "0.3206339902094951",
+      "threshold": "0.6765190008313298",
+      "normal_fpr": "0.01812744140625",
+      "alarm_points": "594",
+      "alarm_episodes": "22",
+      "alarm_episodes_per_hour": "2.4169921875",
+      "longest_alarm_episode": "221"
+    },
+    {
+      "model": "loo29",
+      "period": "train3",
+      "points": "124928",
+      "mse": "0.4422518847599744",
+      "threshold": "0.6765190008313298",
+      "normal_fpr": "0.00341796875",
+      "alarm_points": "427",
+      "alarm_episodes": "92",
+      "alarm_episodes_per_hour": "2.651127049180328",
+      "longest_alarm_episode": "67"
+    }
+  ],
+  "costs": [
+    {
+      "model": "00",
+      "parameters": "386735936",
+      "best_epoch": "1.0",
+      "fit_seconds": "337.29224702343345",
+      "elapsed_seconds": "379.35021902341396",
+      "normal_seconds": "5.640892995521426",
+      "input_window_equivalents_per_scored_window": "15.0",
+      "inference_contract": ""
+    },
+    {
+      "model": "10",
+      "parameters": "386735936",
+      "best_epoch": "12.0",
+      "fit_seconds": "343.5036531081423",
+      "elapsed_seconds": "385.332174600102",
+      "normal_seconds": "5.598397066816688",
+      "input_window_equivalents_per_scored_window": "15.0",
+      "inference_contract": ""
+    },
+    {
+      "model": "01",
+      "parameters": "386735936",
+      "best_epoch": "11.0",
+      "fit_seconds": "344.60723916999996",
+      "elapsed_seconds": "387.0202120449394",
+      "normal_seconds": "5.739214841276407",
+      "input_window_equivalents_per_scored_window": "15.0",
+      "inference_contract": ""
+    },
+    {
+      "model": "11",
+      "parameters": "386735936",
+      "best_epoch": "12.0",
+      "fit_seconds": "351.55034670606256",
+      "elapsed_seconds": "394.0518685122952",
+      "normal_seconds": "5.738490955904126",
+      "input_window_equivalents_per_scored_window": "15.0",
+      "inference_contract": ""
+    },
+    {
+      "model": "historical-hidden-fixed",
+      "parameters": "386726720",
+      "best_epoch": "6.0",
+      "fit_seconds": "335.2757674790919",
+      "elapsed_seconds": "373.66334936302155",
+      "normal_seconds": "5.61826020758599",
+      "input_window_equivalents_per_scored_window": "15.0",
+      "inference_contract": ""
+    },
+    {
+      "model": "loo29",
+      "parameters": "435",
+      "best_epoch": "",
+      "fit_seconds": "",
+      "elapsed_seconds": "1.8576817056164145",
+      "normal_seconds": "",
+      "input_window_equivalents_per_scored_window": "",
+      "inference_contract": "contemporaneous linear predictor"
+    }
+  ],
+  "artifacts": {
+    "summary-v1/decision.json": "9304136896f60295b1081f012ea0fcee6dc3bf17e5d514c96285f70d52a67c6b",
+    "summary-v1/checks.json": "650128bb1ad42f86fec9e097300d5091cd4e8201c7f5eeec62a749feefab7b56",
+    "summary-v1/normal_all.csv": "67a0518709c6a2f98fc7a41dc91d1b7bc2f506f1d6037258cab1ca708c2bf87c",
+    "summary-v1/costs.csv": "4ad342aab703fa7e498bb57c3f913a5c05db2af5e49eb8be7ae69c99ccdd4b72",
+    "summary-v1/synthetic_by_shape.csv": "edec802d487305e21c8c0354849b374333188ed62c5ae9e176d4dd5939d62c24",
+    "use-audit-v1/checks.json": "2e68e7b82704db4b01e357dbe6c467ccc344c9c9810b845b9ced0df62e521c3c",
+    "use-audit-v1/prediction_changes.csv": "d69471a88e1fc1982d753e93bf789a58b616c4f97eb5a6a0b30f92576ff4537b"
+  }
+}

@@ -11,69 +11,78 @@
     {
       "job_id": 27,
       "name": "preflight",
-      "status": "SUBMITTED",
-      "artifact": "results/state_identity/preflight-v1"
+      "status": "COMPLETED",
+      "artifact": "results/state_identity/preflight-v1",
+      "exit_code": 0,
+      "tsp_wall_seconds": 48.842842
     },
     {
       "job_id": 28,
       "name": "00",
       "dependency": 27,
-      "status": "SUBMITTED",
-      "artifact": "results/state_identity/00-2021-v1"
+      "status": "COMPLETED",
+      "artifact": "results/state_identity/00-2021-v1",
+      "exit_code": 0,
+      "tsp_wall_seconds": 384.61853
     },
     {
       "job_id": 29,
       "name": "10",
       "dependency": 28,
-      "status": "SUBMITTED",
-      "artifact": "results/state_identity/10-2021-v1"
+      "status": "COMPLETED",
+      "artifact": "results/state_identity/10-2021-v1",
+      "exit_code": 0,
+      "tsp_wall_seconds": 396.559967
     },
     {
       "job_id": 30,
       "name": "01",
       "dependency": 29,
-      "status": "SUBMITTED",
-      "artifact": "results/state_identity/01-2021-v1"
+      "status": "COMPLETED",
+      "artifact": "results/state_identity/01-2021-v1",
+      "exit_code": 0,
+      "tsp_wall_seconds": 398.338348
     },
     {
       "job_id": 31,
       "name": "11",
       "dependency": 30,
-      "status": "SUBMITTED",
-      "artifact": "results/state_identity/11-2021-v1"
+      "status": "COMPLETED",
+      "artifact": "results/state_identity/11-2021-v1",
+      "exit_code": 0,
+      "tsp_wall_seconds": 407.04541
     },
     {
       "job_id": 32,
       "name": "analysis",
       "dependency": 31,
-      "status": "SUBMITTED",
-      "artifact": "results/state_identity/summary-v1"
+      "status": "COMPLETED",
+      "artifact": "results/state_identity/summary-v1",
+      "exit_code": 0,
+      "tsp_wall_seconds": 11.437441
     },
     {
       "job_id": 33,
       "name": "figures",
       "dependency": 32,
-      "status": "SUBMITTED",
-      "artifact": "results/state_identity/summary-v1/figures"
-    },
-    {
-      "job_id": 34,
-      "name": "interim-00-10",
       "status": "COMPLETED",
-      "artifact": "results/state_identity/interim-00-10-v1",
-      "source_commit": "791c47e",
-      "purpose": "Frozen analysis functions on completed cells and historical references; no gate or new forward"
+      "artifact": "results/state_identity/summary-v1/figures",
+      "exit_code": 0,
+      "tsp_wall_seconds": 3.706534
     },
     {
-      "job_id": 35,
-      "name": "fixed-weight-use-audit",
-      "dependency": 31,
-      "status": "SUBMITTED",
-      "artifact": "results/state_identity/use-audit-v1",
-      "source_commit": "33af9e4",
-      "purpose": "Exploratory normal-only fixed-weight interface-use check; main gate unchanged"
+      "job_id": 36,
+      "name": "extra-figures",
+      "artifact": "results/state_identity/summary-v1/figures-extra",
+      "source_commit": "630407e",
+      "status": "COMPLETED",
+      "exit_code": 0,
+      "tsp_wall_seconds": 3.76685
     }
   ],
   "all_submitted_utc": "2026-10-17T02:49:54.720340+00:00",
-  "updated_utc": "2026-10-17T03:14:46.727621+00:00"
+  "updated_utc": "2026-10-17T03:25:48.528560+00:00",
+  "candidate": "11",
+  "decision": "STOP_FIXED_PILOT_FAILED",
+  "required_scientific_jobs_remaining": 0
 }
