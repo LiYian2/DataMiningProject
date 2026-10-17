@@ -21,7 +21,9 @@ normal scoring in the disclosed existing environment, not all tables or new OS.
 Mask attack scoring/summary13144728 completed in54s, exit0:0, source d339f11;
 all3new cells ×3score forms,24prediction files saved before labels,12exact normal
 replay checks. Six main cells and two copy controls are in mask-summary-v1;
-independent results review is active. Bounded soft-loop family13144730 started
+independent results review PASS. See completion/MASK_FINDINGS.md: effects are
+small and heterogeneous; A212 gains only1/128 alarmed points, also in copy3.
+No M6 seed extension or superiority claim is warranted. Bounded soft-loop family13144730 started
 14:03:28CST on gpu3-6, source d07f1a3,4mandatory fits + at most2extra generic
 density fits. Inspect actual Slurm before actions; no duplicate fits/overwrite.
 Packaging and locked-environment summary replay sources are prepared, not yet

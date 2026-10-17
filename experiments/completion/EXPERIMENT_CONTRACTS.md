@@ -57,6 +57,10 @@ batch32、12完整 epochs、1152 updates；每轮3042个训练窗口。损失是
 `1e-4`、mask `1e-5`，每 batch 都更新。按两个正常 validation 的平均 MSE 选 checkpoint，
 不以攻击或 probe 选 epoch，不以最终 epoch 最佳宣称收敛。
 
+A40-R2021及本轮CLEAN的实际训练均走完12 epochs/1152 updates，评分使用正常
+validation选出的epoch11/1056-update checkpoint；“训练预算”与“选中权重所在迭代”
+分别记录。这是这两次运行的实际选择结果，不是对其他R50模型强制指定epoch11。
+
 频率骨干 patch256/stride64 与**评分** patch256/stride32 是两件事。后期评分为：
 time=`r²`；frequency=各256点残差 FFT 幅值均值按几何覆盖数映回；joint=
 `time+.05*frequency`；再对15目标取均值。几何覆盖数避免全零误差的 `0/0`，差异已有
@@ -82,15 +86,15 @@ ties 与工况迁移都可能使实际 FPR 偏离1%。后期 validation 与 cali
 | **R50 21个End上下文比较** | T15固定；base29+21 zero/real/cyclic-copy/noise，50槽；fit-only共同50列 scaler，取前29旧值 | 上述R50完整1152更新；frequency mask；另有T15+35零槽的pure-target正常边界控制 | 5正常期、各3 scores、每格240个central128 probe；4输入主格另有全部已看攻击；pure-target未加入攻击候选 |
 | **A40-R 参考种子** | R50 existing：base29+21零槽；直接复用旧 float32 cache/scaler | 同R50；A40训练2021/3021/4021，训练初始化/顺序随seed，评价RNG统一2021 | 正常与全部3 scores、52事件/13部分定位已完成。A800→A40匹配初始化和合同，不承诺跨硬件训练逐位一致 |
 | **C3 real3/copy3×mask** | 原base29逐位不动；slots29:32=固定3个End或前3目标副本；18零槽。新extra scaler仅拟合R50 fit的393216行 | frequency/shared四格；R50 full15 loss、50槽/1152更新、seed2021 | 完成正常/240 probe/所有已看攻击3 scores。副本随被扰动源同步更新。不是旧21-copy，也不使用下面U3重新拟合的scaler |
-| **M6 最小3mask×2input补齐** | 与C3相同real3；zero=slots29:50全零；A40-R2021作为frequency-zero锚点 | 复用frequency-real/shared-real；新增shared-zero、independent-zero、independent-real；同R50，严格独立/共享语义与旧锚点重放先验收 | 3新fit正在执行；攻击评价与六主格+两copy辅助汇总待完成。只补zero/real小矩形，不代表全target-only/real/copy/noise交叉完成 |
+| **M6 最小3mask×2input补齐** | 与C3相同real3；zero=slots29:50全零；A40-R2021作为frequency-zero锚点 | 复用frequency-real/shared-real；新增shared-zero、independent-zero、independent-real已各完成12 epochs/1152更新、seed2021；同R50，严格独立/共享语义与旧锚点重放已验收 | 3新fit、3cell×3score=9个新候选攻击评价、六主格+两copy辅助汇总均已形成；独立科学解读审查待完成。只补zero/real小矩形，不代表全target-only/real/copy/noise交叉完成 |
 | **U3 context utility Ridge** | 对每个目标排除自身当前值；base29加zero/real/copy/noise/stale3，31 predictors+intercept/目标；480名义参数 | 每段统一去前2048点：fit389120，val/cal各30720，train3 122880；重新fit base/extra scales；mean-loss Ridge `.001`，无神经训练 | 五正常期、target误差/单位/排列诊断；无攻击。因行支持/scaler不同，只能作为C3动机，不能当作C3或LOO29的匹配架构基线 |
 | **L15 与 L29 target-excluding Ridge** | L15：其余14个目标、225参数；L29：其余28个base变量、435参数；自身当前值系数严格0；R50原scaler/fit | 全393216 fit点、float64计算、mean-loss Ridge `.001`，未惩罚截距；同刻他通道，不是因果预测。与CATCH优化/重叠窗口权重/参数/算力不同 | L15属于observability atlas，正常公共历史支持有132点排除；L29使用R50完整5期，680 atlas及后续time-only攻击均已完成。两者不得统称一个LOO分数 |
 | **GDN适配关系基线** | 50个real-context节点、T15 loss；R50 scaler和角色边界 | 作者结构现代PyTorch适配；前5点预测当前点，64维、top5、batch256；原有限训练对照10 epochs/15360 updates；self-only有3配对种子正常诊断 | 时间MSE与正常validation拟合median/IQR的robust-max；各自正常cal q99；attack共同去8点。不同信息访问、horizon、参数/优化成本，不能做纯架构因果比较 |
 | **P4 selected-target paths** | base29+21零槽，R50旧scaler；visible/hidden × own/fixed RevIN统计量；每例只重构循环选定的一个目标，contrastive仍all50 | 同386726720参数、12 epochs/1152 updates；每窗口展开15个目标视图评分，是15 input-window equivalents，不等于实测15倍耗时 | time-only、R50 pooled-cal q99、680 atlas；4格全完成，hidden-fixed未过覆盖门槛停止。与full15-loss参考有objective差异；没有该候选的攻击结论 |
 | **SI4 state×identity** | 仍hidden/fixed；4格都有新共享token；ID/可见通道状态分别开关。目标自身/零槽无state；R50旧scaler | selected-target loss、15视图、12 epochs/1152 updates；四格共同386735936参数，较P4多9216；new00不是旧hidden-fixed | 5正常期+680 atlas；11候选19条件中11失败，停止。固定权重32次B15移除分支是功能使用检查，不是训练消融、因果或效用证明 |
 | **DC/AC固定readout** | 冻结A40-R2021形状 + L29窗口均值；5个预定readout；无scaler/模型重拟合 | CATCH一视图；仅保存数组的float64运算；time score | 各自R50正常cal q99；候选train3 FPR未过2%门槛，停在normal，未跑atlas/攻击。不是selected-target imputer |
-| **LP CATCH soft-loop** | base29+21零槽、T15、R50 scaler；19个有文档分组节点，未知/self/padding直接penalty豁免 | 原R50 full15 loss加soft penalty，无新参数；no-prior锚点+physical-main、full-shuffle、generic、physical-weak；4–6新fits，每格1152更新 | main λ由两fit batch初始梯度标度冻结；generic只按normal-val已知342边密度匹配，最多3fit；5正常期/480唯一probe、3 scores；目前只排队preflight，尚无已完成family结论 |
-| **CLEAN raw→normal score** | 独立raw6文件重建R50 50列scaler/cache；CATCH取base29+零槽，PCA/IF只T15；协议/config是显式source资产 | 新完整CATCH2021 1152更新 + PCA95%/IF100trees；prepare/normal不读历史结果/模型；compare是完成后的独立可选步骤 | 仅5正常期与模型/score重放；不含synthetic或attack。作业尚待完成；运行完成不自动证明comparison `all_exact`，也不代表所有主表clean重跑 |
+| **LP CATCH soft-loop** | base29+21零槽、T15、R50 scaler；19个有文档分组节点，未知/self/padding直接penalty豁免 | 原R50 full15 loss加soft penalty，无新参数；复用no-prior锚点，physical-main、full-shuffle、physical-weak、generic1四必需新fit，加最多generic2/3；每fit1152更新 | preflight已完成且main λ=`0.00030057065500668816`、weak=main/10已冻结；generic只按normal-val已知342边密度匹配；5正常期/480唯一probe、3 scores。family13144730已启动，终态、密度匹配及效果仍待验收 |
+| **CLEAN raw→normal score** | 独立raw6文件重建R50 50列scaler/cache；固定T15、full15重构loss，CATCH取base29+零槽，PCA/IF只T15；协议/config是显式source资产 | 新CATCH2021完整12 epochs/1152更新，选中epoch11/1056；另拟合PCA95%/IF100trees。prepare/normal不读历史结果/模型，compare只在新run成功后执行 | 已完成：Slurm389s，314个唯一检查全部exact，五期正常结果/阈值及选中权重/PCA/IF均匹配，独立审查PASS。只证明该normal anchor；未覆盖synthetic、attack或所有主表，且复用既有环境 |
 
 GDN原始上限/early-stop设置与已完成10 epochs的实际预算分别见其协议和manifest；
 追加配对seed固定到10 epochs。PCA的full-SVD95%与IF的100树/256样本是独立指定
@@ -135,7 +139,7 @@ IF没有残差定位，不制造channel ranks。所有CATCH2048窗口及同刻�
 | E21同预算strict/finite对照 | 指定屏蔽语义的受控效果 | 有限预算、单seed；不是等价补丁 |
 | R50四输入组 | 给定base29再增加21个End/副本/噪声的效果 | all-token contrastive也受内容影响；零槽与真实删除不同 |
 | C3 real−copy及frequency−shared交互 | 固定real3对比copy3、指定两种mask的单seed作用差 | 单seed、已看攻击、copy缺乏独立信息但频谱未匹配；不证零效应 |
-| M6 real−zero及三组mask交互 | 同50槽、同原29与R50预算下，三种关系访问的增量效果 | 待完成；strict-independent还有共享训练路径；copy辅助另列，不替代zero |
+| M6 real−zero及三组mask交互 | 同50槽、同原29与R50预算下，三种关系访问的增量效果；完整表已生成 | 单训练seed、已看攻击；独立结果审查待完成。strict-independent还有共享训练路径；copy辅助另列，不替代zero |
 | P4内部四格；SI4内部四格 | 所选内容/统计返回接口；新增ID/state的条件作用 | full15→selected loss、15视图成本、新00/shared token与新增参数不可跨族隐藏 |
 | CATCH与LOO/GDN/PCA/IF | 相同目标/支持/校准下的实际操作取舍 | 目标访问、输入信息、重构vs预测、容量和算力不同；不是单因素架构消融 |
 | LP physical−shuffle/generic | 指定文档偏好相对错误知识/普通稀疏的作用 | generic必须真正密度匹配；只有活梯度及实际关系变化才能解释有效干预；失败匹配限制结论 |
@@ -143,15 +147,39 @@ IF没有残差定位，不制造channel ranks。所有CATCH2048窗口及同刻�
 
 ## 6. 当前状态与原始入口
 
-本次文档编制采用父代理提供的2026-10-17调度快照，未在此审查中SSH或重新读取队列：
+本次更新实读本地小型结果，并采用父代理提供的2026-10-17调度快照；没有SSH或重新
+查询队列。LP按14:03:28 CST启动时的状态记录，尚未取得其family终态。此时本地
+`jobs.json`中的13144728/13144730仍有旧PENDING条目，不能覆盖已完成结果或新调度凭据。
 
 - semantic35 Slurm13144448已完成；本地
   `outputs/catch-completion/results/completion/semantics-v1/status.json`与manifest实读验证。
   35原条目+1预定温度替代候选、17个候选lag、9个报告period；这不是35项物理认证。
-- M6 preflight已完成；13144453在`gpu3-6`运行3个新fit。旧preflight不等于3个fit完成；
-  mask攻击评价与八格汇总尚待checkpoint冻结和实际运行。
-- LP preflight13144554等待依赖；numeric λ和后续fit尚待完成，不能标soft-loop已验证。
-- CLEAN13144565等待依赖；不能将已有source/recipe标成clean重跑成功。
+- M6三新fit的`mask-v1/{shared-zero,independent-zero,independent-real}/status.json`
+  和manifest均COMPLETED；各12 epochs/1152更新、386726720参数、seed2021。
+  13144728已完成（调度耗时54s；攻击脚本自身47.007s），输出为
+  `results/completion/{mask-attacks-v1,mask-summary-v1}/`。12项正常重放全部exact；
+  3个权重状态前后不变，6个残差+18个score数组先保存，再解析labels。
+  八格汇总保留120行正常score、600行target-MSE、1920行配对probe、48行点指标、
+  1248行事件结果、24行all13定位、7776行主contrast和3888行copy辅助contrast。
+  这些是8格/3score对相同52事件、13部分定位事件的表行，不能当独立事件样本数。
+  本次核对全部16份CSV的实际行数与原manifest摘要一致；独立科学解读审查仍待完成。
+- LP preflight13144554已COMPLETED（17.210s），observer输出/RNG与anchor重放exact，
+  blocked attention mass为0；两fit batch梯度给出上述main/weak λ。来源为
+  `results/completion/loop-v1/preflight/{manifest.json,strength.json}`及
+  `experiments/completion/LOOP_FREEZE.json`，numeric/source冻结commit为`d07f1a3`。
+  family13144730于14:03:28 CST启动；四必需新fit、至多两额外generic与复用reference
+  的输出、匹配终态和主候选门槛均仍待完整验收，不能将preflight当效果验证。
+- CLEAN13144565已COMPLETED（13:48:28–13:54:57 CST，389s，exit0:0）。入口为
+  `results/reproduce/hai-normal-2021-v1/{isolation.json,artifacts/data,artifacts/run,comparison}/`；
+  314个检查名称唯一且全部exact，comparison SHA为
+  `19da9858a3bdc97240fa95ad4a040215ba5c496a97f9f462cf83a3eea4139e35`。
+  完整1152更新与选中epoch11/1056分别记录；389s是整个作业耗时。
+  [验收摘要](CLEAN_RUN_VERIFICATION.json)、[Slurm凭据](receipts/13144565.json)与
+  [独立审查PASS](reviews/clean-run-results-audit.md)均已保存。源隔离和fresh fit实际完成；
+  环境未重装，人工跨成员重跑、其他seed/数据集/攻击与probe clean重跑尚无该条证据。
+
+本轮打包与包内两份summary的CPU字节重放脚本已准备，仍需在LP终态后实际执行；
+代码存在不构成已打包或已重放成功。
 
 主要合同入口：[SWaT](../swat/README.md)、[HAI expanded](../hai/EXPANDED_PROTOCOL.md)、
 [早期21输入](../context/TRAINED_MASK_PROTOCOL.md)、[strict语义](../context/STRICT_MASK_PROTOCOL.md)、
