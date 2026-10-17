@@ -9,7 +9,8 @@ train on mgmt-6 or mistake its empty tsp server for the historical container.
 Continue using the user's previously authorized ordinary Slurm queues on dm1:
 semantic audit13144448 COMPLETED, three-mask-fit job13144453 submitted (ordinary
 A40, fresh anchor replay on replacement runtime), soft-loop implementation
-preflight13144554 depends afterok on13144453. Check actual queue/ledger before
+preflight13144554 depends afterok on13144453; isolated raw-to-score rerun
+13144565 depends afterok on13144554 (source47fddc1). Check actual queue/ledger before
 any submission or transfer back to the container. No duplicate fits.
 
 The35-item semantic ledger is complete; see completion/SEMANTIC_FINDINGS.md.
@@ -32,9 +33,9 @@ prior with documented groups/exemptions, shuffled and density-matched sparsity
 controls and one second strength; (4)clean raw→prepare→fullCATCH/PCA/IF→score rerun;
 (5)unified claim/contracts/novelty evidence and final independent completion audit.
 Methods and gates must be frozen before results; preserve all historical evidence.
-Train4 stays unread, failed state11/path/DC candidates are not revived. All heavy
-work runs in dm1→docker via tsp, one2-slotGPU job plus at most1-slotCPU work,
-4threads each, total8CPU. Check queue and `completion/jobs.json` before action.
+Train4 stays unread, failed state11/path/DC candidates are not revived. Current heavy work uses ordinary Slurm queues on dm1 while the container is
+disconnected. If restored, verified dm1→docker can use tsp with one2-slotGPU
+job plus at most1-slotCPU work,4threads each,total8CPU; check Slurm first. Check queue and `completion/jobs.json` before action.
 
 This is meaningful new work, not a resumed heartbeat; old automation stays paused.
 The active thread goal must not be marked complete merely because queues are empty

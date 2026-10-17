@@ -1,5 +1,5 @@
 {
-  "host": "dm1 via ssh docker",
+  "host": "dm1",
   "allocation": "8 CPU / A40 (currently connection unavailable)",
   "historical_container": "b1ceecf898a3",
   "jobs": [
@@ -41,8 +41,9 @@
         "results/completion/mask-v1/independent-zero",
         "results/completion/mask-v1/independent-real"
       ],
-      "state": "SUBMITTED",
-      "duplicate_guard": "All three output directories absent before submission; successful transfer preflight required."
+      "state": "RUNNING",
+      "duplicate_guard": "All three output directories absent before submission; successful transfer preflight required.",
+      "observed": "2026-10-17T05:33Z"
     },
     {
       "scheduler": "slurm",
@@ -53,12 +54,23 @@
       "command": "sbatch --dependency=afterok:13144453 experiments/completion/loop_preflight.sbatch",
       "depends_on": 13144453,
       "output": "results/completion/loop-v1/preflight",
-      "state": "SUBMITTED",
+      "state": "PENDING (Dependency)",
       "optimizer_updates": 0
+    },
+    {
+      "scheduler": "slurm",
+      "id": 13144565,
+      "name": "catch-clean-reproduce",
+      "partition": "i64m1tga40u",
+      "source_commit": "47fddc1",
+      "command": "sbatch --dependency=afterok:13144554 experiments/completion/clean.sbatch 47fddc1",
+      "depends_on": 13144554,
+      "output": "results/reproduce/hai-normal-2021-v1",
+      "state": "PENDING (Dependency)",
+      "scope": "Isolated committed source + six raw CSV links + disclosed shared locked environment; compare anchors only after fresh run."
     }
   ],
   "pending_not_submitted": [
-    "clean raw CATCH/PCA/IF reproduction",
     "soft-loop fits: numerical lambda freeze awaits preflight",
     "mask attack evaluation: checkpoint freeze awaits three new fits"
   ],
@@ -72,5 +84,6 @@
     "host_key_settings_changed": false,
     "self_loop_cleanup": "Verified UID, hostname and exact command lines, then SIGTERM only mgmt-6 erroneous reverse-loop PIDs1574450/1574457/3375061; evidence results/completion/connection-self-loop-cleanup.json. No SSH config/key changes.",
     "after_cleanup": "ssh docker: connection refused on127.0.0.1:32222. Original container did not reconnect."
-  }
+  },
+  "current_compute": "ordinary Slurm A40/CPU queues; original container disconnected"
 }
