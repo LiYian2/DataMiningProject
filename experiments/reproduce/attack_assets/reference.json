@@ -1,0 +1,48 @@
+{
+  "seed": 2021,
+  "prediction_sha256": {
+    "reference-2021_test1_residuals.npy": "af10927068cf0ec6479ac79600ad51c52a4b93285a0b74584de1c955f21f9648",
+    "reference-2021-time_test1_scores.npy": "4ee8a530e166bbeb87f57e0bb4e4aa794ce84c519463335f3866eb31dd4b4e9c",
+    "reference-2021-frequency_test1_scores.npy": "b1474259fd6c08eaeda10dce14f0334f4d5cbe4980abbce024a5bcb961682973",
+    "reference-2021-joint_test1_scores.npy": "4521ec60b1b51b95aa4c8e82f6b111c57e600f898a7f15846a19fe1ff89f1615",
+    "reference-2021_test2_residuals.npy": "89d2639395a11702a0c87809631552fe1352c7a6709c555560a01faf8b362bbd",
+    "reference-2021-time_test2_scores.npy": "ab62189d278991b4948394644466c3b900bfa92dfeea1b72840293480e602f57",
+    "reference-2021-frequency_test2_scores.npy": "f1fdb07151534ebf846fadc2e4430c5677a0b330e997cc8593aa4db507b005e0",
+    "reference-2021-joint_test2_scores.npy": "92a3ab0398099283aa69e62a26b2798559afe1196750968a895dc70e39b0d5bb"
+  },
+  "thresholds": {
+    "time": 0.09169670033469621,
+    "frequency": 1.4533373736552992,
+    "joint": 0.14739325103127343
+  },
+  "selected_state_sha256": "4c5b2e04253ea4d2e8331c00aac8e1421d00ab21d5686ee34868f5ff8fc3363e",
+  "sources": {
+    "results/evidence_paths/reference-attacks-v1/metrics.csv": {
+      "sha256": "ba50014abc9a439d9b8c769273b5e048b858017b549f5d923b2a7fc05ad545a3",
+      "filter": "seed == 2021; original order, columns and value strings preserved",
+      "rows": 6
+    },
+    "results/evidence_paths/reference-attacks-v1/events_and_localization.csv": {
+      "sha256": "b1b515d8bef5eb177a18afeba0273b160ac83a04a1e6e8290c827c67d53ebd88",
+      "filter": "seed == 2021; original order, columns and value strings preserved",
+      "rows": 156
+    },
+    "results/evidence_paths/reference-attacks-v1/localization_all13.csv": {
+      "sha256": "250595e7bdc47fc3ba32a3d1ca3c6894128c043c538b1beaaa0c4f1a0fb35aa9",
+      "filter": "seed == 2021; original order, columns and value strings preserved",
+      "rows": 3
+    },
+    "results/evidence_paths/reference-attacks-v1/localization_by_record.csv": {
+      "sha256": "93e4af38b0b003284be079e4040945ec5e4323a58609cf58764246e8594c1ae9",
+      "filter": "seed == 2021; original order, columns and value strings preserved",
+      "rows": 6
+    },
+    "results/context/attack-eligibility/event_eligibility.csv": {
+      "sha256": "3a184fff2eb98c92dd1abbde87b6aa64d9688809480c31fdafc5fd062850c03c",
+      "filter": "none; copied byte-for-byte"
+    }
+  },
+  "prediction_status_sha256": "2e1e52250202e77008d66ef7992fac14df0c20bec5cf94151a3027a598396b94",
+  "model_state_checks_sha256": "11cb47eaae6861a1f90804a7b46293335931d6dd2b3ac146dd07646017855d24",
+  "interpretation": "Expected results of the already-observed reference; compare only after new predictions are saved. No historical numerical arrays or model weights are execution dependencies."
+}

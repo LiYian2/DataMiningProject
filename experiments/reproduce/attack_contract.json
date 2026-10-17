@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "seed": 2021,
+  "upstream_hai_commit": "2a814cebc9a66b06c9e5cd545e2d72e65d383737",
+  "records": {
+    "1": {
+      "rows": 54000,
+      "prefix_rows": 53248,
+      "start": "2022-08-12 16:00:01",
+      "end": "2022-08-13 07:00:00",
+      "label_alignment": "exact_seconds"
+    },
+    "2": {
+      "rows": 230400,
+      "prefix_rows": 229376,
+      "start": "2022-08-17 00:00:01",
+      "end": "2022-08-19 16:00:00",
+      "label_alignment": "original_row_order_minute_precision"
+    }
+  },
+  "raw_files": {
+    "dataset/hai-23.05/hai-test1.csv": {
+      "sha256": "78c7f1d4de1f2ab9ccc2f8c719f80f831033543adb0c81d0d78f84f40838d4be",
+      "bytes": 31255559,
+      "url": "https://media.githubusercontent.com/media/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-23.05/hai-test1.csv"
+    },
+    "dataset/hai-23.05/label-test1.csv": {
+      "sha256": "eaf69edb9c5834bc393afd7bf658b5e408d34fd7bfc3261f80516765fb818fbc",
+      "bytes": 1242017,
+      "url": "https://media.githubusercontent.com/media/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-23.05/label-test1.csv"
+    },
+    "dataset/hai-23.05/hai-test2.csv": {
+      "sha256": "b2b8dd295aefd87e39260fe43cb4c73ee86d6264b0ac4b0761e7efb0c2b545c3",
+      "bytes": 132946575,
+      "url": "https://media.githubusercontent.com/media/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-23.05/hai-test2.csv"
+    },
+    "dataset/hai-23.05/label-test2.csv": {
+      "sha256": "8090c44981176e39b0f01a7126a80248ac0b93355c00f9db4d4e2f2106452b92",
+      "bytes": 4500018,
+      "url": "https://media.githubusercontent.com/media/icsdataset/hai/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai-23.05/label-test2.csv"
+    }
+  },
+  "labels_prefix_sha256": {
+    "1": "86dac93f47714b4734211b9f9278381c1b7e7a1ddd42ae4a4a2c65df544bb229",
+    "2": "82e2fb9dedcebd9e9fce11d0cef93b47bc2c43156109a50a159748891f69fd31"
+  },
+  "asset_sha256": {
+    "attack_assets/event_eligibility.csv": "3a184fff2eb98c92dd1abbde87b6aa64d9688809480c31fdafc5fd062850c03c",
+    "attack_assets/events_and_localization.csv": "545026887c7b8abca9493e5b555632a5bfe23e99ec2f5e07251bb1a163a5299f",
+    "attack_assets/localization_all13.csv": "24f357179dad2174edda8f25982372fdcee7bd953f664783832d4b301db24366",
+    "attack_assets/localization_by_record.csv": "cc8fc51c20e39022b498faa39a437a4f7fefcb55c29c7d07f73b128ba7569aa5",
+    "attack_assets/metrics.csv": "3051b30422c440d078be53537468e72502017fc207e09feb126cc94a597049e1",
+    "attack_assets/reference.json": "e454796432f423e79a37e2997f2561b10fd4f2c96febf060771359935bccac13"
+  },
+  "reference_tables": {
+    "metrics.csv": 6,
+    "events_and_localization.csv": 156,
+    "localization_all13.csv": 3,
+    "localization_by_record.csv": 6
+  },
+  "inference": "B1 C-contiguous float32; strict frequency attention; all parameters keep their trained flags",
+  "attack_rng": "2021 + record * 1000000 + window",
+  "normal_rng": "2021 + record * 100000 + absolute_start // 2048",
+  "warmup_excluded": 8,
+  "score_forms": [
+    "time",
+    "frequency",
+    "joint"
+  ],
+  "events": 52,
+  "partial_direct_eligible_events": 13,
+  "fully_covered_root_cause_events": 0,
+  "train4_used": false,
+  "comparison_assets_are_versioned_metadata_not_historical_execution_dependencies": true
+}
