@@ -1,0 +1,61 @@
+{
+  "round": "state_identity_v1",
+  "source_commit": "98f87ae5f16c4563a3210ed74259cf6b1b4062b9",
+  "created_utc": "2026-10-17T02:49:04.003385+00:00",
+  "remote": "dm1",
+  "compute": "docker",
+  "tsp_slots": 3,
+  "gpu_job_slots": 2,
+  "threads": 4,
+  "jobs": [
+    {
+      "job_id": 27,
+      "name": "preflight",
+      "status": "SUBMITTED",
+      "artifact": "results/state_identity/preflight-v1"
+    },
+    {
+      "job_id": 28,
+      "name": "00",
+      "dependency": 27,
+      "status": "SUBMITTED",
+      "artifact": "results/state_identity/00-2021-v1"
+    },
+    {
+      "job_id": 29,
+      "name": "10",
+      "dependency": 28,
+      "status": "SUBMITTED",
+      "artifact": "results/state_identity/10-2021-v1"
+    },
+    {
+      "job_id": 30,
+      "name": "01",
+      "dependency": 29,
+      "status": "SUBMITTED",
+      "artifact": "results/state_identity/01-2021-v1"
+    },
+    {
+      "job_id": 31,
+      "name": "11",
+      "dependency": 30,
+      "status": "SUBMITTED",
+      "artifact": "results/state_identity/11-2021-v1"
+    },
+    {
+      "job_id": 32,
+      "name": "analysis",
+      "dependency": 31,
+      "status": "SUBMITTED",
+      "artifact": "results/state_identity/summary-v1"
+    },
+    {
+      "job_id": 33,
+      "name": "figures",
+      "dependency": 32,
+      "status": "SUBMITTED",
+      "artifact": "results/state_identity/summary-v1/figures"
+    }
+  ],
+  "all_submitted_utc": "2026-10-17T02:49:54.720340+00:00"
+}
