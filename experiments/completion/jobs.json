@@ -1,0 +1,38 @@
+{
+  "host": "dm1 via ssh docker",
+  "allocation": "8 CPU / A40 (currently connection unavailable)",
+  "historical_container": "b1ceecf898a3",
+  "jobs": [
+    {
+      "scheduler": "tsp",
+      "id": 39,
+      "container": "b1ceecf898a3",
+      "name": "completion-mask-preflight",
+      "command": "bash experiments/completion/run.sh mask_closure.py --preflight",
+      "output": "results/completion/mask-v1/preflight",
+      "state": "COMPLETED",
+      "exit_code": 0,
+      "elapsed_seconds": 24.900431144982576,
+      "source_commit": "a42d2cc"
+    }
+  ],
+  "pending_not_submitted": [
+    "mask shared-zero",
+    "mask independent-zero",
+    "mask independent-real",
+    "semantic 35 correspondence audit",
+    "clean raw CATCH/PCA/IF reproduction",
+    "soft-loop preflight and frozen experiment family"
+  ],
+  "connection_diagnosis": {
+    "observed": "2026-10-17",
+    "docker_hostname": "mgmt-6",
+    "nvidia_smi_available": false,
+    "tsp_queue": "empty; run=0/1; not the historical container queue",
+    "slurm_queue": "empty",
+    "reason": "Reverse tunnel loop is running on mgmt-6 and forwarding its own port22; user asked to restore container mapping. No GPU work submitted on login node.",
+    "host_key_settings_changed": false,
+    "self_loop_cleanup": "Verified UID, hostname and exact command lines, then SIGTERM only mgmt-6 erroneous reverse-loop PIDs1574450/1574457/3375061; evidence results/completion/connection-self-loop-cleanup.json. No SSH config/key changes.",
+    "after_cleanup": "ssh docker: connection refused on127.0.0.1:32222. Original container did not reconnect."
+  }
+}

@@ -1,0 +1,979 @@
+{
+  "schema_version": 1,
+  "title": "35 documented HAI/HAIEnd correspondences; audit hypotheses, not certifications",
+  "manual_source": {
+    "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+    "provided_text_path": "work/research/hai-technical-layout.txt",
+    "provided_text_sha256": "edc1582c73e13f0c51c395cf77920ff98d7ae76a24dc5a4742dd577ad791fbc1",
+    "version": "technical manual v4; printed pp12–15 and21–23"
+  },
+  "original_mapping_list_sha256": "f22a85ef5d04bf1feabe043fec388db5c97f7defe0eafb4c1f5a30ae2eaa13b8",
+  "candidate_policy": "35 original table rows plus one predeclared DM-TIT02/P1_TIT02 alternative. No pair search.",
+  "mappings": [
+    {
+      "mapping_id": "M01",
+      "manual_hai": "P1_B2016",
+      "end": "1001.15-OUT",
+      "hai_documentation": {
+        "unit": "bar",
+        "minimum": 0,
+        "maximum": 10,
+        "meaning_zh": "热功率控制的压力需求",
+        "page": 12,
+        "line": 567
+      },
+      "end_documentation": {
+        "unit": null,
+        "minimum": null,
+        "maximum": null,
+        "meaning_zh": "1001.15模块输出；表中未给单位与范围",
+        "page": 15,
+        "line": 805
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_then_one_frozen_alias_hypothesis",
+      "allowed_alias": "x1001_15_ASSIGN_OUT",
+      "document_conflict": false,
+      "notes_zh": [
+        "原手册HAI名可能在当前CSV缺失；只检验预先指定的current-name别名，数值吻合也不认证别名的物理单位。"
+      ],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M02",
+      "manual_hai": "P1_FCV01D",
+      "end": "DM-FCV01-D",
+      "hai_documentation": {
+        "unit": "%",
+        "minimum": 0,
+        "maximum": 100,
+        "meaning_zh": "FCV01阀位指令",
+        "page": 12,
+        "line": 581
+      },
+      "end_documentation": {
+        "unit": "%",
+        "minimum": 0,
+        "maximum": 100,
+        "meaning_zh": "FCV01阀位指令",
+        "page": 21,
+        "line": 1149
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M03",
+      "manual_hai": "P1_FCV01Z",
+      "end": "DM-FCV01-Z",
+      "hai_documentation": {
+        "unit": "%",
+        "minimum": 0,
+        "maximum": 100,
+        "meaning_zh": "FCV01实际阀位",
+        "page": 12,
+        "line": 583
+      },
+      "end_documentation": {
+        "unit": "%",
+        "minimum": 0,
+        "maximum": 100,
+        "meaning_zh": "FCV01实际阀位",
+        "page": 21,
+        "line": 1152
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M04",
+      "manual_hai": "P1_FCV02D",
+      "end": "DM-FCV02-D",
+      "hai_documentation": {
+        "unit": "%",
+        "minimum": 0,
+        "maximum": 100,
+        "meaning_zh": "FCV02阀位指令",
+        "page": 12,
+        "line": 585
+      },
+      "end_documentation": {
+        "unit": "%",
+        "minimum": 0,
+        "maximum": 100,
+        "meaning_zh": "FCV02阀位指令",
+        "page": 21,
+        "line": 1155
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M05",
+      "manual_hai": "P1_FCV02Z",
+      "end": "DM-FCV02-Z",
+      "hai_documentation": {
+        "unit": "%",
+        "minimum": 0,
+        "maximum": 100,
+        "meaning_zh": "FCV02实际阀位",
+        "page": 12,
+        "line": 587
+      },
+      "end_documentation": {
+        "unit": "%",
+        "minimum": 0,
+        "maximum": 100,
+        "meaning_zh": "FCV02实际阀位",
+        "page": 21,
+        "line": 1158
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M06",
+      "manual_hai": "P1_FCV03D",
+      "end": "DM-FCV03-D",
+      "hai_documentation": {
+        "unit": "%",
+        "minimum": 0,
+        "maximum": 100,
+        "meaning_zh": "FCV03阀位指令",
+        "page": 12,
+        "line": 589
+      },
+      "end_documentation": {
+        "unit": "%",
+        "minimum": 0,
+        "maximum": 100,
+        "meaning_zh": "FCV03阀位指令",
+        "page": 21,
+        "line": 1161
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M07",
+      "manual_hai": "P1_FCV03Z",
+      "end": "DM-FCV03-Z",
+      "hai_documentation": {
+        "unit": "%",
+        "minimum": 0,
+        "maximum": 100,
+        "meaning_zh": "FCV03实际阀位",
+        "page": 12,
+        "line": 591
+      },
+      "end_documentation": {
+        "unit": "%",
+        "minimum": 0,
+        "maximum": 100,
+        "meaning_zh": "FCV03实际阀位",
+        "page": 21,
+        "line": 1164
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M08",
+      "manual_hai": "P1_FT01",
+      "end": "DM-FT01",
+      "hai_documentation": {
+        "unit": "mmH2O",
+        "minimum": 0,
+        "maximum": 2500,
+        "meaning_zh": "回流水箱流量原始测量",
+        "page": 12,
+        "line": 593
+      },
+      "end_documentation": {
+        "unit": "mmH2O",
+        "minimum": 0,
+        "maximum": 2500,
+        "meaning_zh": "回流水箱流量原始测量",
+        "page": 21,
+        "line": 1167
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M09",
+      "manual_hai": "P1_FT01Z",
+      "end": "DM-FT01Z",
+      "hai_documentation": {
+        "unit": "l/h",
+        "minimum": 0,
+        "maximum": 3190,
+        "meaning_zh": "由FT01换算的回流水箱流入流量",
+        "page": 12,
+        "line": 595
+      },
+      "end_documentation": {
+        "unit": "l/h",
+        "minimum": 0,
+        "maximum": 3190,
+        "meaning_zh": "由FT01换算的回流水箱流入流量",
+        "page": 21,
+        "line": 1170
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M10",
+      "manual_hai": "P1_FT02",
+      "end": "DM-FT02",
+      "hai_documentation": {
+        "unit": "mmH2O",
+        "minimum": 0,
+        "maximum": 2500,
+        "meaning_zh": "加热水箱流量原始测量",
+        "page": 12,
+        "line": 597
+      },
+      "end_documentation": {
+        "unit": "mmH2O",
+        "minimum": 0,
+        "maximum": 2500,
+        "meaning_zh": "加热水箱流量原始测量",
+        "page": 21,
+        "line": 1173
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M11",
+      "manual_hai": "P1_FT02Z",
+      "end": "DM-FT02Z",
+      "hai_documentation": {
+        "unit": "l/h",
+        "minimum": 0,
+        "maximum": 3190,
+        "meaning_zh": "由FT02换算的加热水箱流出流量",
+        "page": 12,
+        "line": 599
+      },
+      "end_documentation": {
+        "unit": "l/h",
+        "minimum": 0,
+        "maximum": 3190,
+        "meaning_zh": "由FT02换算的加热水箱流出流量",
+        "page": 21,
+        "line": 1176
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M12",
+      "manual_hai": "P1_FT03",
+      "end": "DM-FT03",
+      "hai_documentation": {
+        "unit": "mmH2O",
+        "minimum": 0,
+        "maximum": 2500,
+        "meaning_zh": "回流水箱流量原始测量",
+        "page": 12,
+        "line": 601
+      },
+      "end_documentation": {
+        "unit": "mmH2O",
+        "minimum": 0,
+        "maximum": 2500,
+        "meaning_zh": "回流水箱流量原始测量",
+        "page": 21,
+        "line": 1179
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M13",
+      "manual_hai": "P1_FT03Z",
+      "end": "DM-FT03Z",
+      "hai_documentation": {
+        "unit": "l/h",
+        "minimum": 0,
+        "maximum": 3190,
+        "meaning_zh": "由FT03换算的回流水箱流出流量",
+        "page": 12,
+        "line": 603
+      },
+      "end_documentation": {
+        "unit": "l/h",
+        "minimum": 0,
+        "maximum": 3190,
+        "meaning_zh": "由FT03换算的回流水箱流出流量",
+        "page": 21,
+        "line": 1182
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M14",
+      "manual_hai": "P1_LCV01D",
+      "end": "DM-LCV01-D",
+      "hai_documentation": {
+        "unit": "%",
+        "minimum": 0,
+        "maximum": 100,
+        "meaning_zh": "LCV01阀位指令",
+        "page": 12,
+        "line": 605
+      },
+      "end_documentation": {
+        "unit": "%",
+        "minimum": 0,
+        "maximum": 100,
+        "meaning_zh": "LCV01阀位指令",
+        "page": 21,
+        "line": 1187
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M15",
+      "manual_hai": "P1_LCV01Z",
+      "end": "DM-LCV01-Z",
+      "hai_documentation": {
+        "unit": "%",
+        "minimum": 0,
+        "maximum": 100,
+        "meaning_zh": "LCV01实际阀位",
+        "page": 12,
+        "line": 607
+      },
+      "end_documentation": {
+        "unit": "%",
+        "minimum": 0,
+        "maximum": 100,
+        "meaning_zh": "LCV01实际阀位",
+        "page": 21,
+        "line": 1195
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M16",
+      "manual_hai": "P1_LIT01",
+      "end": "DM-LIT01",
+      "hai_documentation": {
+        "unit": "mm",
+        "minimum": 0,
+        "maximum": 720,
+        "meaning_zh": "回流水箱液位",
+        "page": 13,
+        "line": 615
+      },
+      "end_documentation": {
+        "unit": "mm",
+        "minimum": 0,
+        "maximum": 720,
+        "meaning_zh": "回流水箱液位",
+        "page": 22,
+        "line": 1204
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M17",
+      "manual_hai": "P1_PCV01D",
+      "end": "DM-PCV01-D",
+      "hai_documentation": {
+        "unit": "%",
+        "minimum": 0,
+        "maximum": 100,
+        "meaning_zh": "PCV01阀位指令",
+        "page": 13,
+        "line": 617
+      },
+      "end_documentation": {
+        "unit": "%",
+        "minimum": 0,
+        "maximum": 100,
+        "meaning_zh": "PCV01阀位指令",
+        "page": 22,
+        "line": 1221
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M18",
+      "manual_hai": "P1_PCV01Z",
+      "end": "DM-PCV01-Z",
+      "hai_documentation": {
+        "unit": "%",
+        "minimum": 0,
+        "maximum": 100,
+        "meaning_zh": "PCV01实际阀位",
+        "page": 13,
+        "line": 619
+      },
+      "end_documentation": {
+        "unit": "%",
+        "minimum": 0,
+        "maximum": 100,
+        "meaning_zh": "PCV01实际阀位",
+        "page": 22,
+        "line": 1226
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M19",
+      "manual_hai": "P1_PCV02D",
+      "end": "DM-PCV02-D",
+      "hai_documentation": {
+        "unit": "%",
+        "minimum": 0,
+        "maximum": 100,
+        "meaning_zh": "PCV02阀位指令",
+        "page": 13,
+        "line": 621
+      },
+      "end_documentation": {
+        "unit": "%",
+        "minimum": 0,
+        "maximum": 100,
+        "meaning_zh": "PCV02阀位指令",
+        "page": 22,
+        "line": 1229
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M20",
+      "manual_hai": "P1_PCV02Z",
+      "end": "DM-PCV02-Z",
+      "hai_documentation": {
+        "unit": "%",
+        "minimum": 0,
+        "maximum": 100,
+        "meaning_zh": "PCV02实际阀位",
+        "page": 13,
+        "line": 623
+      },
+      "end_documentation": {
+        "unit": "%",
+        "minimum": 0,
+        "maximum": 100,
+        "meaning_zh": "PCV02实际阀位",
+        "page": 22,
+        "line": 1232
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M21",
+      "manual_hai": "P1_PIT01_HH",
+      "end": "DM-PIT01-HH",
+      "hai_documentation": {
+        "unit": "bar",
+        "minimum": 0,
+        "maximum": 10,
+        "meaning_zh": "换热器出口压力的最高值标签；不据名称推断实际编码",
+        "page": 13,
+        "line": 627
+      },
+      "end_documentation": {
+        "unit": "bar",
+        "minimum": 0,
+        "maximum": 10,
+        "meaning_zh": "换热器出口压力的最高值标签；不据名称推断实际编码",
+        "page": 22,
+        "line": 1235
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M22",
+      "manual_hai": "P1_PIT01",
+      "end": "DM-PIT01",
+      "hai_documentation": {
+        "unit": "bar",
+        "minimum": 0,
+        "maximum": 10,
+        "meaning_zh": "换热器出口压力",
+        "page": 13,
+        "line": 625
+      },
+      "end_documentation": {
+        "unit": "bar",
+        "minimum": 0,
+        "maximum": 10,
+        "meaning_zh": "换热器出口压力",
+        "page": 22,
+        "line": 1238
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M23",
+      "manual_hai": "P1_PIT02",
+      "end": "DM-PIT02",
+      "hai_documentation": {
+        "unit": "bar",
+        "minimum": 0,
+        "maximum": 10,
+        "meaning_zh": "加热水泵供水压力",
+        "page": 13,
+        "line": 629
+      },
+      "end_documentation": {
+        "unit": "bar",
+        "minimum": 0,
+        "maximum": 10,
+        "meaning_zh": "加热水泵供水压力",
+        "page": 22,
+        "line": 1241
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M24",
+      "manual_hai": "P1_PP01AD",
+      "end": "DM-PP01A-D",
+      "hai_documentation": {
+        "unit": "Boolean",
+        "minimum": 0,
+        "maximum": 1,
+        "meaning_zh": "主水泵PP01A启动指令",
+        "page": 13,
+        "line": 631
+      },
+      "end_documentation": {
+        "unit": "Boolean",
+        "minimum": 0,
+        "maximum": 1,
+        "meaning_zh": "主水泵PP01A启动指令",
+        "page": 22,
+        "line": 1246
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M25",
+      "manual_hai": "P1_PP01AR",
+      "end": "DM-PP01A-R",
+      "hai_documentation": {
+        "unit": "Boolean",
+        "minimum": 0,
+        "maximum": 1,
+        "meaning_zh": "主水泵PP01A运行状态",
+        "page": 13,
+        "line": 633
+      },
+      "end_documentation": {
+        "unit": "Boolean",
+        "minimum": 0,
+        "maximum": 1,
+        "meaning_zh": "主水泵PP01A运行状态",
+        "page": 22,
+        "line": 1249
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M26",
+      "manual_hai": "P1_PP01BD",
+      "end": "DM-PP01B-D",
+      "hai_documentation": {
+        "unit": "Boolean",
+        "minimum": 0,
+        "maximum": 1,
+        "meaning_zh": "主水泵PP01B启动指令",
+        "page": 13,
+        "line": 635
+      },
+      "end_documentation": {
+        "unit": "Boolean",
+        "minimum": 0,
+        "maximum": 1,
+        "meaning_zh": "主水泵PP01B启动指令",
+        "page": 22,
+        "line": 1252
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M27",
+      "manual_hai": "P1_PP01BR",
+      "end": "DM-PP01B-R",
+      "hai_documentation": {
+        "unit": "Boolean",
+        "minimum": 0,
+        "maximum": 1,
+        "meaning_zh": "主水泵PP01B运行状态",
+        "page": 13,
+        "line": 637
+      },
+      "end_documentation": {
+        "unit": "Boolean",
+        "minimum": 0,
+        "maximum": 1,
+        "meaning_zh": "主水泵PP01B运行状态",
+        "page": 22,
+        "line": 1255
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M28",
+      "manual_hai": "P1_PP02D",
+      "end": "DM-PP02-D",
+      "hai_documentation": {
+        "unit": "Boolean",
+        "minimum": 0,
+        "maximum": 1,
+        "meaning_zh": "加热水泵PP02启动指令",
+        "page": 13,
+        "line": 639
+      },
+      "end_documentation": {
+        "unit": "Boolean",
+        "minimum": 0,
+        "maximum": 1,
+        "meaning_zh": "加热水泵PP02启动指令",
+        "page": 22,
+        "line": 1258
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M29",
+      "manual_hai": "P1_PP02R",
+      "end": "DM-PP02-R",
+      "hai_documentation": {
+        "unit": "Boolean",
+        "minimum": 0,
+        "maximum": 1,
+        "meaning_zh": "加热水泵PP02运行状态",
+        "page": 13,
+        "line": 641
+      },
+      "end_documentation": {
+        "unit": "Boolean",
+        "minimum": 0,
+        "maximum": 1,
+        "meaning_zh": "加热水泵PP02运行状态",
+        "page": 22,
+        "line": 1261
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M30",
+      "manual_hai": "P1_SOL01D",
+      "end": "DM-SOL01-D",
+      "hai_documentation": {
+        "unit": "Boolean",
+        "minimum": 0,
+        "maximum": 1,
+        "meaning_zh": "主水箱供水阀打开指令",
+        "page": 13,
+        "line": 647
+      },
+      "end_documentation": {
+        "unit": "Boolean",
+        "minimum": 0,
+        "maximum": 1,
+        "meaning_zh": "主水箱供水阀打开指令",
+        "page": 22,
+        "line": 1272
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M31",
+      "manual_hai": "P1_SOL03D",
+      "end": "DM-SOL03-D",
+      "hai_documentation": {
+        "unit": "Boolean",
+        "minimum": 0,
+        "maximum": 1,
+        "meaning_zh": "主水箱排水阀打开指令",
+        "page": 13,
+        "line": 649
+      },
+      "end_documentation": {
+        "unit": "Boolean",
+        "minimum": 0,
+        "maximum": 1,
+        "meaning_zh": "主水箱排水阀打开指令",
+        "page": 23,
+        "line": 1287
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M32",
+      "manual_hai": "P1_STSP",
+      "end": "DM-ST-SP",
+      "hai_documentation": {
+        "unit": "Boolean",
+        "minimum": 0,
+        "maximum": 1,
+        "meaning_zh": "锅炉DCS启停指令",
+        "page": 13,
+        "line": 651
+      },
+      "end_documentation": {
+        "unit": "Boolean",
+        "minimum": 0,
+        "maximum": 1,
+        "meaning_zh": "锅炉DCS启停指令",
+        "page": 23,
+        "line": 1294
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M33",
+      "manual_hai": "P1_TIT01",
+      "end": "DM-TIT01",
+      "hai_documentation": {
+        "unit": "degC",
+        "minimum": -50,
+        "maximum": 150,
+        "meaning_zh": "换热器出口温度",
+        "page": 13,
+        "line": 653
+      },
+      "end_documentation": {
+        "unit": "degC",
+        "minimum": -50,
+        "maximum": 150,
+        "meaning_zh": "换热器出口温度",
+        "page": 23,
+        "line": 1303
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [],
+      "alternatives": []
+    },
+    {
+      "mapping_id": "M34",
+      "manual_hai": "P1_TIT03",
+      "end": "DM-TIT02",
+      "hai_documentation": {
+        "unit": "degC",
+        "minimum": -50,
+        "maximum": 150,
+        "meaning_zh": "主水箱温度",
+        "page": 13,
+        "line": 657
+      },
+      "end_documentation": {
+        "unit": "degC",
+        "minimum": -50,
+        "maximum": 150,
+        "meaning_zh": "加热水箱温度",
+        "page": 23,
+        "line": 1306
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": true,
+      "notes_zh": [
+        "End表括号指向P1_TIT03，但原文描述为加热水箱，HAI表P1_TIT03为主水箱；冲突保留。"
+      ],
+      "alternatives": [
+        {
+          "hai": "P1_TIT02",
+          "basis": "manual_description_conflict_alternative",
+          "hai_documentation": {
+            "unit": "degC",
+            "minimum": -50,
+            "maximum": 150,
+            "meaning_zh": "加热水箱温度",
+            "page": 13,
+            "line": 655
+          },
+          "note": "唯一预先指定的替代对应；依据两表对加热水箱温度的描述，非数值搜索。"
+        }
+      ]
+    },
+    {
+      "mapping_id": "M35",
+      "manual_hai": "P4_ST_GOV",
+      "end": "GATEOPEN",
+      "hai_documentation": {
+        "unit": null,
+        "minimum": 0,
+        "maximum": 27648,
+        "meaning_zh": "蒸汽轮机模型的阀门开度",
+        "page": 15,
+        "line": 765
+      },
+      "end_documentation": {
+        "unit": null,
+        "minimum": 0,
+        "maximum": 10,
+        "meaning_zh": "蒸汽轮机模型的阀门开度",
+        "page": 23,
+        "line": 1319
+      },
+      "source_url": "https://github.com/icsdataset/hai/blob/2a814cebc9a66b06c9e5cd545e2d72e65d383737/hai_dataset_technical_details.pdf",
+      "resolution_rule": "exact_name_only",
+      "allowed_alias": null,
+      "document_conflict": false,
+      "notes_zh": [
+        "两表未指定物理单位且量程不同：End为0–10，HAI为0–27648；不能直接认证数值相同。"
+      ],
+      "alternatives": []
+    }
+  ]
+}
