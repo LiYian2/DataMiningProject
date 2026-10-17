@@ -9,7 +9,8 @@ Evaluation is frozen atd339f11, with all three checkpoints and all score forms.
 Soft-loop no-update preflight13144554 completed in17.21s. Output/RNG/anchor replay
 are exact, blocked attention mass0, finite nonzero gradients. Pooled gradient
 ratio0.1 gives main lambda0.00030057065500668816, weak one tenth. The77-source
-family freeze was committed atd07f1a3 before scheduling. No full-prior outcome yet.
+family freeze was committed atd07f1a3 before scheduling. The complete family now
+has a scientifically negative STOP, with eight passing and eight failing gates.
 
 Clean raw CATCH/PCA/IF rerun13144565 completed in389s, exit0:0. From the six
 raw normal CSVs, all314 unique comparisons are exact, including selected CATCH
@@ -23,11 +24,22 @@ all3new cells ×3score forms,24prediction files saved before labels,12exact norm
 replay checks. Six main cells and two copy controls are in mask-summary-v1;
 independent results review PASS. See completion/MASK_FINDINGS.md: effects are
 small and heterogeneous; A212 gains only1/128 alarmed points, also in copy3.
-No M6 seed extension or superiority claim is warranted. Bounded soft-loop family13144730 started
-14:03:28CST on gpu3-6, source d07f1a3,4mandatory fits + at most2extra generic
-density fits. Inspect actual Slurm before actions; no duplicate fits/overwrite.
-Packaging and locked-environment summary replay sources are prepared, not yet
-submitted. Actual final family results and reviews are still required.
+No M6 seed extension or superiority claim is warranted. Soft-loop family13144730
+completed14:03:28–14:28:25CST,1497s,exit0:0. Four mandatory fits and unchanged
+reference completed; generic1 matched on the first attempt, actual pooled gap
+2.912813062e-6. All normal FPR/MSE guards pass, but all six interior-gain and two
+post128 guards fail. Physical512 interior193/107520=0.1795%;128 interior0.
+The expected-density intervention is small (−0.0196944 percentage points), so
+this is a bounded negative result, not evidence that physical knowledge is useless.
+Independent scientific audit PASS; do not add seeds/strengths to rescue it.
+
+CPU saved-prediction metric replay13145746 COMPLETED in25s, source dd2134a:
+all four metric CSVs and label audit are byte-exact; no models, fit or threshold
+changes. A second execution from the portable capsule is still required. A separate bounded fresh-R50 raw-attack verification
+is being prepared to extend the already successful clean normal run; it uses
+existing raw test prefixes and frozen rules, not a new holdout or training.
+Final packaging, portable CPU replay and whole-project completion review remain
+necessary. Do not mark the goal complete from empty queues or failed candidates.
 
 The original8CPU/A40 containerb1ceecf898a3 disconnected after preflight39.
 A stale login-node reverse loop briefly mapped ssh docker to mgmt-6; three

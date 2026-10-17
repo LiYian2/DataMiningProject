@@ -82,6 +82,11 @@ def main():
             ax.plot(x, table.loc[cells, metric] * 100, marker=marker, color=color, label=f'Step {length}')
     axes[1, 0].set(ylabel='New interior coverage (%)', title='Sustained response; trim 32 points per end', ylim=(0, 100))
     axes[1, 1].set(ylabel='New post-interval coverage (%)', title='Alarms in the next 128 points', ylim=(0, 100))
+    primary = probe[probe.scoring.eq('time') & probe.cell.eq('physical')].set_index('length')
+    axes[1, 0].text(.04, .53,
+        f"Physical: {100 * primary.loc[128, 'interior_new_coverage']:.4f}% (128)\n"
+        f"                 {100 * primary.loc[512, 'interior_new_coverage']:.4f}% (512)",
+        transform=axes[1, 0].transAxes, fontsize=9)
     axes[1, 1].axhline(5, color='#A33C36', linestyle='--', linewidth=1, label='5% gate')
     for ax in axes.flat:
         ax.set_xticks(x, labels, rotation=25, ha='right')
