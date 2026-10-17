@@ -92,11 +92,25 @@
       "state": "PENDING (Dependency)",
       "training_updates": 0,
       "threshold_updates": 0
+    },
+    {
+      "scheduler": "slurm",
+      "id": 13144730,
+      "name": "catch-soft-loop-family",
+      "partition": "i64m1tga40u",
+      "source_commit": "d07f1a3",
+      "command": "sbatch --dependency=afterok:13144728 experiments/completion/loop_family.sbatch",
+      "depends_on": 13144728,
+      "outputs": [
+        "results/completion/loop-v1",
+        "results/completion/loop-summary-v1"
+      ],
+      "state": "PENDING (Dependency)",
+      "new_fit_budget": "4 mandatory + at most2 generic matching",
+      "lambda_primary": 0.00030057065500668816
     }
   ],
-  "pending_not_submitted": [
-    "soft-loop full fits: actual lambda and source now frozen; submit after commit"
-  ],
+  "pending_not_submitted": [],
   "connection_diagnosis": {
     "observed": "2026-10-17",
     "docker_hostname": "mgmt-6",
