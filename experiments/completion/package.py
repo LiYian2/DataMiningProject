@@ -190,15 +190,27 @@ normal-data CATCH/PCA/Isolation Forest rerun. It does not claim every proposal
 deliverable is finished or that a new detector succeeded. See
 experiments/completion/REQUIREMENTS_EVIDENCE.md and the saved scientific gates.
 
-From this extracted directory, verify content and both complete Git bundles:
+Keep this extracted capsule immutable. Do not create a virtual environment,
+install packages, write outputs, or allow Python bytecode caches inside it.
+Use Python 3.11 or newer and Git to verify content and both complete Git bundles:
 
-    python experiments/completion/verify_bundle.py .
+    python -B experiments/completion/verify_bundle.py .
 
 Replay the two summaries into fresh sibling directories (NumPy/Pandas; the
 soft-loop helper also imports the locked Torch package, without model execution):
 
-    python experiments/completion/mask_summary.py --root . --out ../mask-summary-replay
-    python experiments/completion/loop_summary.py --root . --out ../loop-summary-replay
+    python -B experiments/completion/mask_summary.py --root . --out ../mask-summary-replay
+    python -B experiments/completion/loop_summary.py --root . --out ../loop-summary-replay
+
+Here `python` must refer to the appropriate environment located outside the
+capsule. Restore the Git bundles into a separate source checkout and install
+the locked environment there, not in this extracted directory. Fresh environment
+installation and cross-hardware training equality were not tested in this round.
+The reviewed wrapper `experiments/completion/replay_summaries.py`, run from that
+separate checkout with its locked .venv, verifies before/after bundle integrity
+and compares every declared summary output byte-for-byte. Give it an absolute
+`--bundle` path and a fresh `--out` path outside the capsule. No raw data or
+model weights are needed for this saved-table replay.
 
 All newly generated numerical outputs are retained except the three prepared
 normal training arrays and *.pt neural weights. Weight SHA values come from
