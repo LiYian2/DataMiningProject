@@ -1,23 +1,38 @@
 # CATCH continuation — whole-project completion audit active
 
-Updated2026-10-17. Current execution update: original container disconnected after
-the completed mask preflight39. `ssh docker` briefly reached mgmt-6 because a
-stale login-node reverse tunnel took port32222; its three verified self-loop
-processes were stopped with SIGTERM, with no SSH key/config changes. Port32222
-now refuses connection; user was asked to restore the container endpoint. Do not
-train on mgmt-6 or mistake its empty tsp server for the historical container.
-Continue using the user's previously authorized ordinary Slurm queues on dm1:
-semantic audit13144448 COMPLETED, three-mask-fit job13144453 submitted (ordinary
-A40, fresh anchor replay on replacement runtime), soft-loop implementation
-preflight13144554 depends afterok on13144453; isolated raw-to-score rerun
-13144565 depends afterok on13144554 (source47fddc1). Check actual queue/ledger before
-any submission or transfer back to the container. No duplicate fits.
+Updated2026-10-17,13:50CST. All three missing mask fits completed in ordinary
+A40 Slurm job13144453: shared-zero, independent-zero, independent-real each
+12epochs/1152updates. Transfer preflight exactly replayed all old anchors;
+trained independent-forward replacements are exact on the fixed checked window.
+Evaluation is frozen atd339f11, with all three checkpoints and all score forms.
 
-The35-item semantic ledger is complete; see completion/SEMANTIC_FINDINGS.md.
-DM-TIT02's predefined P1_TIT02 alternative has~0.01°C identity RMSE while the
-manual P1_TIT03 mapping has~8°C; preserve the documentation inconsistency and
-old inputs. Ten constant pairs cannot certify affine/lag identity. Remaining
-mask/soft-prior/clean-run work is still necessary; no completion claim yet.
+Soft-loop no-update preflight13144554 completed in17.21s. Output/RNG/anchor replay
+are exact, blocked attention mass0, finite nonzero gradients. Pooled gradient
+ratio0.1 gives main lambda0.00030057065500668816, weak one tenth. The77-source
+family freeze was committed atd07f1a3 before scheduling. No full-prior outcome yet.
+
+Next queued jobs, in order: clean raw CATCH/PCA/IF rerun13144565 (source47fddc1,
+last observed PENDING/Priority, no scheduler start estimate); mask attack scoring
+and summary13144728 afterok13144565; bounded soft-loop family13144730 afterok
+13144728,4mandatory fits + at most2extra generic density fits. Inspect actual
+Slurm statuses before any new action. No duplicate fits or old-output overwrite.
+Latest ledger/packaging source commitf56f56a; package is NOT submitted yet.
+
+The original8CPU/A40 containerb1ceecf898a3 disconnected after preflight39.
+A stale login-node reverse loop briefly mapped ssh docker to mgmt-6; three
+verified self-loop processes were stopped, no SSH key/config changes. Port32222
+then refused connection; user was asked to restore its endpoint. Never train on
+a login node or confuse its empty tsp queue with the old container. Current work
+uses the previously authorized ordinary Slurm queues on dm1. If the container
+returns, first verify hostname/resources and inspect Slurm to avoid duplicates.
+
+The35-item semantic audit13144448 is complete, independently checked. See
+completion/SEMANTIC_FINDINGS.md: one predeclared temperature mapping alternative
+matches normal readings much better; ten constant pairs cannot identify slope
+or lag. No input mapping or prior grouping was changed from these outcomes.
+Current contracts, proposal coverage and prior-art claim limits are in
+completion/{EXPERIMENT_CONTRACTS,REQUIREMENTS_EVIDENCE,NOVELTY_AND_CLAIMS}.md.
+These remain working documents with the pending outcomes explicitly uncompleted.
 
 New explicit persistent user goal: continue necessary research
 until the parent AND independent subagents approve that no further allocated A40
