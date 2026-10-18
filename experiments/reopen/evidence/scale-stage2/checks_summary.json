@@ -1,0 +1,27 @@
+{
+  "total": 3379,
+  "exact_array_checks": 3376,
+  "exact_table_checks": 3,
+  "all_pass": true,
+  "table_checks": [
+    {
+      "check": "normal_replay.csv",
+      "table_fields_exact": true,
+      "csv_bytes_equal": true,
+      "rows": 20
+    },
+    {
+      "check": "loo_cases_replay.csv",
+      "table_fields_exact": true,
+      "csv_bytes_equal": true,
+      "rows": 680
+    },
+    {
+      "check": "loo_response_replay.csv",
+      "table_fields_exact": true,
+      "csv_bytes_equal": true,
+      "rows": 680
+    }
+  ],
+  "full_checks_sha256": "d763e2af460254f24271956413ec8057ade64ded243c557d519eb0dacf4f9b1c"
+}

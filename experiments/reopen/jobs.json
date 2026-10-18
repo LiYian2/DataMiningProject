@@ -40,23 +40,35 @@
       "source_freeze_sha256": "7fa3cac4b1fee36ddef975e807963dcc3b14ae058c2293c075a93c7be8f1b03d",
       "normal_gate_pass": true,
       "stage2_run": false
-    }
-  ],
-  "planned": [
+    },
     {
-      "name": "catch-scale-probes",
-      "stage": 2,
-      "partition": "i64m512u",
+      "job_id": 13169272,
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed_seconds": 23,
       "cpus": 4,
       "memory": "8G",
-      "wall_limit": "00:10:00",
+      "partition": "i64m512u",
+      "node": "cpu1-25",
+      "start_cluster_local": "2026-10-18T15:24:09",
+      "end_cluster_local": "2026-10-18T15:24:32",
+      "source_commit": "52aa0c7182caf19d8745c71e05a56f7d193a644f",
       "output": "results/reopen/conditional-scale-probes-v1",
-      "status": "SOURCE_FROZEN_AWAITING_SUBMISSION",
-      "catch_comparator": "Current reference 95b178 checkpoint has no full 680 atlas; three CATCH gates must remain pending GPU unless separately evaluated.",
+      "verification": "Parent live dm1 sacct and output-status read on 2026-10-18; copied receipt, not an independent rerun.",
+      "batch_sacct_maxrss": "3176K",
+      "script_peak_rss_KiB": 799292,
+      "memory_note": "Slurm batch sampling missed the process peak; keep distinct from script ru_maxrss.",
+      "script_elapsed_seconds": 15.604209993034601,
+      "source_manifest_sha256": "3513720432f28b184326e1899005f45f95a0288bdb7a3849be3b9076eaa5211b",
       "freeze_sha256": "8b7d1b11addc4905131750746724ef1a16d47f207fe2915e7e635b2465d87c93",
-      "protocol": "experiments/reopen/SCALE_PROBE_PROTOCOL.md"
+      "decision": "STOP",
+      "evaluated_gate_pass": 5,
+      "evaluated_gate_fail": 7,
+      "reference_catch_pending": 3,
+      "reference_gpu_needed_for_candidate_decision": false
     }
   ],
+  "planned": [],
   "gpu_jobs": [],
   "train4_used": false,
   "gpu_prepared": {

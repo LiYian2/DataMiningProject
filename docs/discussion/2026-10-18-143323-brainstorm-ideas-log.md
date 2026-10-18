@@ -152,3 +152,49 @@ The preparation shell initially used systempython lackinghashlib.file_digest; sw
 to lockedprojectPython3.13 for hashing only. No experiment had been submitted or failed.
 Independent AST-only syntheticgate fixture verifies STOP/WAIT and keeps3null gates.
 Source/protocol and successful normal findings are committed before submitting probes.
+
+
+## Phase 7: actual fixed-probe results and bounded next question
+
+Assistant: 验证已提交为 CPU 作业 **13169272**，源码和协议先提交到了 Git（`52aa0c7`）。这轮会同时给出三个尺度方案与原 LOO 的结果，判断低误报是否以损失异常持续覆盖为代价。
+
+The job initially waitedPriority; no duplicate submitted. The parent used the interval
+for a small-table figure script and an analytic residual/score note. Mechanism note
+has Δs=(2δC+δ²A)/15; baseline cancellation can lower squared score despite unchanged
+own-target prediction/unit signed residual response. No new estimator or parameter.
+
+Assistant: 任务暂时因队列优先级等待，尚未开始计算。我在补充一段解释：即使某个目标的原始残差保留了异常偏移，经过尺度加权和统一阈值后，报警也可能减弱。这能把后续的覆盖率结果与模型机制联系起来。
+
+Assistant: 解析结果说明了一个容易混淆的点：如果扰动方向恰好抵消原有预测偏差，平方残差分数会先下降，尽管带符号的残差完整响应了扰动。因此，正常误报、原始残差响应和实际报警覆盖必须分别评价；这段解释已写入研究记录。
+
+Actual13169272: completed15:24:09–15:24:32CST,cpu1-25,23s,exit0:0; script15.60s,
+peak799292KiB (scheduler3176K is separate sampling). Four680-case arms,3379checks,
+normal/oldLOO CSVs byteexact, all5curve arrays exact. Source52aa0c7182caf19d8745c71e05a56f7d193a644f.
+Five of12science gates pass(allposttail),7coverage/jointHit fail. Three95b178CATCH gates
+remainpending; candidateSTOPdoesnotrequire their GPU completion. No seeds/retuning.
+
+Assistant: 探针验证已完成，发现了明确的代价：**512 点持续偏移的新增覆盖率从原 LOO 的 96.1% 降到 57.7%，联合 Hit@1 从 83.5% 降到 67.0%。** 低正常误报并没有保住异常证据，这个尺度候选未通过预定门槛，我会保留结果并停止追加种子。
+
+接下来仍值得检验结构方向：先用固定权重检查跨回路遥测污染，以及闭合图能否阻断它。
+
+Independent review checks45outputhashes/11sources and all3379checks. 13/15target
+mean coordinatecoverage decreases, twoimprove; all4background×5shape and2sign×5shape
+meansdecrease. All600unconditionalrank1improves84.833→90.667%, eventhitfalls97.333→70.833%,
+joint83.5→67%. All80coordinatedcasecoverage improves56.467→82.185%, butconstant96.743%
+androlled95.967%dobetter. Do not generalize all-direction harm or unique contextbenefit.
+
+Assistant: 细分结果让故事更清楚了：新尺度方案的目标排名准确率其实提高了，但报警触发减少，最终联合定位反而下降；协调扰动的覆盖也有所改善，不过简单尺度对照做得更好。因此，结论是它改变了检测取舍，未达到预定的综合要求，而不是“所有方面都变差”。
+
+Figure generated only from verifiednormal/byshapeCSV, visually inspected; source and
+inputhashes recorded. SCALE_RESULTS.md includes full main gates, counterevidence,
+analyticnote andnextstep. GraphStageA still unrun awaiting usercontainer; firsthardcap5min,
+only useful functional evidence can justify separatelyfrozen correct+wrong-group fits.
+No old completion capsule, training source, failed gate or unreadtrain4 was changed.
+
+
+Additional full-direction audit: coordinated means conceal retained-pc1 gain22.12→90.66%
+anddiscarded-projection loss90.82→73.71%; bothsimplecontrols outperformreal onbothdirections.
+Allfigures/mainresultstables and independentreviewretainthiscounterevidence. Stage2result
+audit completed with no substantive reporting error and no furthercandidatecompute.
+
+Assistant: 本轮 CPU 工作已全部完成，正在归档最后的独立审查和 Git 备份。下一步确实需要恢复 **dm1 → docker 的 A40 容器**：先运行已冻结、硬上限 5 分钟的结构筛查；若有足够信号，再准备正确分组与匹配错误分组的训练对照。

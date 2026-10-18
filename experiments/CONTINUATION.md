@@ -11,17 +11,24 @@ accepts99.9416% of normal train3 despite sustained PCV02 LOO bias; it does not
 certify reliable prediction. Additional review flags also add workload. This is
 not an attack result or a new accepted detector. No train4 or new datasets.
 
-Conditional-error-scale Stage1 job13168863 completed42s, exit0:0, source6bebc7c.
-All6 normal numeric gates pass; read reopen/SCALE_FINDINGS.md and receipt.
-Worst noncalibration FPR real0.0092%, originalLOO0.3418%, constant1.9379%,
-rolled1.6357%. Calibration tail is concentrated652/656 points in cal2; this
-is not yet detection improvement. Implement/freeze/run the fixed680 CPU probes
-without changing heads or thresholds. Current reference95b178 has no680 atlas;
-three CATCH comparison gates remain PENDING_REFERENCE_GPU. Known-gate failure
-means STOP, all known pass means WAIT_REFERENCE_ATLAS, never overall PASS.
-Separate <=5min fixed-weight graph-path screen is frozen in GRAPH_FREEZE.json,
-but no GPU job has run. Await user container availability. These are new
-questions, not retuning old DC/SI4/LP. Commit source before submission.
+Conditional-error-scale full pilot now STOP: Stage1 job13168863 completed42s,
+source6bebc7c, all6 normal numeric gates pass. Stage2 job13169272 completed23s,
+exit0:0, source52aa0c7. Read reopen/SCALE_RESULTS.md and receipts. All3379 exact
+checks pass; four arms each680 probes complete. Of12 necessary science gates,
+5post-tail checks pass and7coverage/joint-localization checks fail. Candidate real
+worst normal FPR0.0092% vs original0.3418%, but step512 added coverage57.72% vs
+96.13%, internal57.77% vs96.51%, jointHit@1 67% vs83.5%. Coordinated directions
+improve relative to original but simple constant/rolled controls do better.
+No seeds, threshold changes, candidate swaps or reference GPU atlas for this
+failed candidate. Three current-reference CATCH gates remain explicitly pending,
+not fabricated; known necessary failures already decide STOP.
+
+The independent <=5min fixed-weight graph-path screen remains frozen in
+GRAPH_FREEZE.json; no GPU job has run. User has been asked to restore dm1→docker
+A40 availability. Verify actual allocation, queue and processes before one run.
+This screen asks about actual cross-loop telemetry propagation and functional
+closure; it is not another scale rescue or weakLP retuning. No full graph fits
+until a useful mechanism signal and a separate matched-training freeze.
 
 Three existing review agents reconsidered scientific value, conditional support
 and actual structural interventions. No new GPU job is authorized by the CPU
