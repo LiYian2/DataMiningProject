@@ -198,3 +198,14 @@ Allfigures/mainresultstables and independentreviewretainthiscounterevidence. Sta
 audit completed with no substantive reporting error and no furthercandidatecompute.
 
 Assistant: 本轮 CPU 工作已全部完成，正在归档最后的独立审查和 Git 备份。下一步确实需要恢复 **dm1 → docker 的 A40 容器**：先运行已冻结、硬上限 5 分钟的结构筛查；若有足够信号，再准备正确分组与匹配错误分组的训练对照。
+
+
+## Final response
+
+还有值得探索的方向。之前的“完成”适用于上一轮实验包，不能说明继续研究没有价值。
+
+这轮已补做三项 CPU 实验：条件尺度将三个非校准正常时段的最高误报率从 **0.342% 降至 0.0092%**，但512点单目标偏移的新增覆盖从 **96.1% 降至57.7%**。目标排名改善也没有弥补漏检，因此该候选按预定规则停止。
+
+**现在需要恢复 dm1 → docker 的 A40 容器。** 下一项已准备好：先用固定权重检查跨回路遥测污染，以及闭合图能否阻断传播，硬上限 **5分钟**；有明确作用后再做匹配训练对照。
+
+[完整结果与下一步](/home/leo/Documents/Codex/2026-10-11/wo/work/remote-files/experiments/reopen/SCALE_RESULTS.md)。结果已提交 Git：`3a15898`，历史另有本地备份。
