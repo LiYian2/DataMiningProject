@@ -23,20 +23,22 @@ No seeds, threshold changes, candidate swaps or reference GPU atlas for this
 failed candidate. Three current-reference CATCH gates remain explicitly pending,
 not fabricated; known necessary failures already decide STOP.
 
-The independent <=5min fixed-weight graph-path screen remains frozen in
-GRAPH_FREEZE.json; no GPU job has run. The user now explicitly requests a debug
-Slurm task. Live debug partition has A40 GPUs, MaxTime30min. Use
-reopen/graph_debug.sbatch with its GRAPH_DEBUG_EXECUTION.md addendum: oneA40,
-4CPU,32GiB,6min allocation, unchanged300s experiment watchdog. Verify no duplicate
-or existing output before submission. Original graph source/protocol stays frozen.
-This screen asks about actual cross-loop telemetry propagation and functional
-closure; it is not another scale rescue or weakLP retuning. No full graph fits
-until a useful mechanism signal and a separate matched-training freeze.
+The user-requested debug A40 graph screen13173933 completed in61s, exit0:0,
+sourcea52ddfd, gpu3-9. Read reopen/GRAPH_RESULTS.md and receipt. All358 forwards,
+256cases/1024target-responses complete; reference replay,24 closure and6 uninstall
+checks are exact. All four scientific entrance cells fail:0/256 ratio>=0.10 each,
+overall median0.0047244,maximum0.054687. Effects are small but nonzero; all doses
+are nonzero. Closure proves implementation isolation, not semantic/utility gains.
+STOP: no graph fits or new GPU run for this failed entrance. Original protocol,
+freeze and results remain unchanged; debug execution addendum records permission.
+One bounded CPU-only saved-prediction diagnostic is being prepared to distinguish
+same-group selectivity from globally weak command responses, using all15 targets.
+It is explicitly post hoc, with no new gate, raw-data access or model execution.
 
 Three existing review agents reconsidered scientific value, conditional support
-and actual structural interventions. No new GPU job is authorized by the CPU
-protocol. The user asked to be told when a container would help; prepare a
-concrete small mechanism test before requesting it. Check jobs before submission.
+and actual structural interventions. The graph GPU screen was subsequently
+explicitly authorized in debug by the user; the CPU follow-up requires no GPU.
+Check existing outputs and jobs before any submission; do not repeat either run.
 No recurring automation has been resumed. Commit source before jobs and actual
 findings afterward; old completion/source packages stay immutable.
 

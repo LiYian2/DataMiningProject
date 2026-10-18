@@ -1,0 +1,502 @@
+[
+  {
+    "check": "normal_residual_replay",
+    "period": "validation1",
+    "exact": true,
+    "max_absolute_error": 0.0
+  },
+  {
+    "check": "normal_score_replay",
+    "period": "validation1",
+    "scoring": "time",
+    "exact": true
+  },
+  {
+    "check": "normal_score_replay",
+    "period": "validation1",
+    "scoring": "frequency",
+    "exact": true
+  },
+  {
+    "check": "normal_score_replay",
+    "period": "validation1",
+    "scoring": "joint",
+    "exact": true
+  },
+  {
+    "check": "normal_residual_replay",
+    "period": "validation2",
+    "exact": true,
+    "max_absolute_error": 0.0
+  },
+  {
+    "check": "normal_score_replay",
+    "period": "validation2",
+    "scoring": "time",
+    "exact": true
+  },
+  {
+    "check": "normal_score_replay",
+    "period": "validation2",
+    "scoring": "frequency",
+    "exact": true
+  },
+  {
+    "check": "normal_score_replay",
+    "period": "validation2",
+    "scoring": "joint",
+    "exact": true
+  },
+  {
+    "check": "outside_block_replacement",
+    "graph": "correct",
+    "inference_base": 2021,
+    "protected_indices": [
+      0,
+      1,
+      4,
+      12,
+      22,
+      23
+    ],
+    "outside_includes_all_unknown_and_padding": true,
+    "prediction_exact": true,
+    "residual_exact": true,
+    "rng_exact": true,
+    "maximum_prediction_difference": 0.0
+  },
+  {
+    "check": "outside_block_replacement",
+    "graph": "correct",
+    "inference_base": 2021,
+    "protected_indices": [
+      2,
+      5,
+      6,
+      7,
+      24,
+      25
+    ],
+    "outside_includes_all_unknown_and_padding": true,
+    "prediction_exact": true,
+    "residual_exact": true,
+    "rng_exact": true,
+    "maximum_prediction_difference": 0.0
+  },
+  {
+    "check": "outside_block_replacement",
+    "graph": "correct",
+    "inference_base": 2021,
+    "protected_indices": [
+      8,
+      9,
+      10,
+      26,
+      27
+    ],
+    "outside_includes_all_unknown_and_padding": true,
+    "prediction_exact": true,
+    "residual_exact": true,
+    "rng_exact": true,
+    "maximum_prediction_difference": 0.0
+  },
+  {
+    "check": "outside_block_replacement",
+    "graph": "correct",
+    "inference_base": 2021,
+    "protected_indices": [
+      14,
+      28
+    ],
+    "outside_includes_all_unknown_and_padding": true,
+    "prediction_exact": true,
+    "residual_exact": true,
+    "rng_exact": true,
+    "maximum_prediction_difference": 0.0
+  },
+  {
+    "check": "outside_block_replacement",
+    "graph": "correct",
+    "inference_base": 3021,
+    "protected_indices": [
+      0,
+      1,
+      4,
+      12,
+      22,
+      23
+    ],
+    "outside_includes_all_unknown_and_padding": true,
+    "prediction_exact": true,
+    "residual_exact": true,
+    "rng_exact": true,
+    "maximum_prediction_difference": 0.0
+  },
+  {
+    "check": "outside_block_replacement",
+    "graph": "correct",
+    "inference_base": 3021,
+    "protected_indices": [
+      2,
+      5,
+      6,
+      7,
+      24,
+      25
+    ],
+    "outside_includes_all_unknown_and_padding": true,
+    "prediction_exact": true,
+    "residual_exact": true,
+    "rng_exact": true,
+    "maximum_prediction_difference": 0.0
+  },
+  {
+    "check": "outside_block_replacement",
+    "graph": "correct",
+    "inference_base": 3021,
+    "protected_indices": [
+      8,
+      9,
+      10,
+      26,
+      27
+    ],
+    "outside_includes_all_unknown_and_padding": true,
+    "prediction_exact": true,
+    "residual_exact": true,
+    "rng_exact": true,
+    "maximum_prediction_difference": 0.0
+  },
+  {
+    "check": "outside_block_replacement",
+    "graph": "correct",
+    "inference_base": 3021,
+    "protected_indices": [
+      14,
+      28
+    ],
+    "outside_includes_all_unknown_and_padding": true,
+    "prediction_exact": true,
+    "residual_exact": true,
+    "rng_exact": true,
+    "maximum_prediction_difference": 0.0
+  },
+  {
+    "check": "uninstall_restores_reference",
+    "graph": "correct",
+    "inference_base": 2021,
+    "all_outputs_exact": true,
+    "rng_exact": true
+  },
+  {
+    "check": "uninstall_restores_reference",
+    "graph": "correct",
+    "inference_base": 3021,
+    "all_outputs_exact": true,
+    "rng_exact": true
+  },
+  {
+    "check": "outside_block_replacement",
+    "graph": "wrong1",
+    "inference_base": 2021,
+    "protected_indices": [
+      0,
+      4,
+      6,
+      7,
+      22,
+      25
+    ],
+    "outside_includes_all_unknown_and_padding": true,
+    "prediction_exact": true,
+    "residual_exact": true,
+    "rng_exact": true,
+    "maximum_prediction_difference": 0.0
+  },
+  {
+    "check": "outside_block_replacement",
+    "graph": "wrong1",
+    "inference_base": 2021,
+    "protected_indices": [
+      1,
+      2,
+      5,
+      12,
+      23,
+      24
+    ],
+    "outside_includes_all_unknown_and_padding": true,
+    "prediction_exact": true,
+    "residual_exact": true,
+    "rng_exact": true,
+    "maximum_prediction_difference": 0.0
+  },
+  {
+    "check": "outside_block_replacement",
+    "graph": "wrong1",
+    "inference_base": 2021,
+    "protected_indices": [
+      8,
+      9,
+      10,
+      26,
+      27
+    ],
+    "outside_includes_all_unknown_and_padding": true,
+    "prediction_exact": true,
+    "residual_exact": true,
+    "rng_exact": true,
+    "maximum_prediction_difference": 0.0
+  },
+  {
+    "check": "outside_block_replacement",
+    "graph": "wrong1",
+    "inference_base": 2021,
+    "protected_indices": [
+      14,
+      28
+    ],
+    "outside_includes_all_unknown_and_padding": true,
+    "prediction_exact": true,
+    "residual_exact": true,
+    "rng_exact": true,
+    "maximum_prediction_difference": 0.0
+  },
+  {
+    "check": "outside_block_replacement",
+    "graph": "wrong1",
+    "inference_base": 3021,
+    "protected_indices": [
+      0,
+      4,
+      6,
+      7,
+      22,
+      25
+    ],
+    "outside_includes_all_unknown_and_padding": true,
+    "prediction_exact": true,
+    "residual_exact": true,
+    "rng_exact": true,
+    "maximum_prediction_difference": 0.0
+  },
+  {
+    "check": "outside_block_replacement",
+    "graph": "wrong1",
+    "inference_base": 3021,
+    "protected_indices": [
+      1,
+      2,
+      5,
+      12,
+      23,
+      24
+    ],
+    "outside_includes_all_unknown_and_padding": true,
+    "prediction_exact": true,
+    "residual_exact": true,
+    "rng_exact": true,
+    "maximum_prediction_difference": 0.0
+  },
+  {
+    "check": "outside_block_replacement",
+    "graph": "wrong1",
+    "inference_base": 3021,
+    "protected_indices": [
+      8,
+      9,
+      10,
+      26,
+      27
+    ],
+    "outside_includes_all_unknown_and_padding": true,
+    "prediction_exact": true,
+    "residual_exact": true,
+    "rng_exact": true,
+    "maximum_prediction_difference": 0.0
+  },
+  {
+    "check": "outside_block_replacement",
+    "graph": "wrong1",
+    "inference_base": 3021,
+    "protected_indices": [
+      14,
+      28
+    ],
+    "outside_includes_all_unknown_and_padding": true,
+    "prediction_exact": true,
+    "residual_exact": true,
+    "rng_exact": true,
+    "maximum_prediction_difference": 0.0
+  },
+  {
+    "check": "uninstall_restores_reference",
+    "graph": "wrong1",
+    "inference_base": 2021,
+    "all_outputs_exact": true,
+    "rng_exact": true
+  },
+  {
+    "check": "uninstall_restores_reference",
+    "graph": "wrong1",
+    "inference_base": 3021,
+    "all_outputs_exact": true,
+    "rng_exact": true
+  },
+  {
+    "check": "outside_block_replacement",
+    "graph": "wrong2",
+    "inference_base": 2021,
+    "protected_indices": [
+      0,
+      2,
+      5,
+      12,
+      22,
+      24
+    ],
+    "outside_includes_all_unknown_and_padding": true,
+    "prediction_exact": true,
+    "residual_exact": true,
+    "rng_exact": true,
+    "maximum_prediction_difference": 0.0
+  },
+  {
+    "check": "outside_block_replacement",
+    "graph": "wrong2",
+    "inference_base": 2021,
+    "protected_indices": [
+      1,
+      4,
+      6,
+      7,
+      23,
+      25
+    ],
+    "outside_includes_all_unknown_and_padding": true,
+    "prediction_exact": true,
+    "residual_exact": true,
+    "rng_exact": true,
+    "maximum_prediction_difference": 0.0
+  },
+  {
+    "check": "outside_block_replacement",
+    "graph": "wrong2",
+    "inference_base": 2021,
+    "protected_indices": [
+      8,
+      9,
+      10,
+      26,
+      27
+    ],
+    "outside_includes_all_unknown_and_padding": true,
+    "prediction_exact": true,
+    "residual_exact": true,
+    "rng_exact": true,
+    "maximum_prediction_difference": 0.0
+  },
+  {
+    "check": "outside_block_replacement",
+    "graph": "wrong2",
+    "inference_base": 2021,
+    "protected_indices": [
+      14,
+      28
+    ],
+    "outside_includes_all_unknown_and_padding": true,
+    "prediction_exact": true,
+    "residual_exact": true,
+    "rng_exact": true,
+    "maximum_prediction_difference": 0.0
+  },
+  {
+    "check": "outside_block_replacement",
+    "graph": "wrong2",
+    "inference_base": 3021,
+    "protected_indices": [
+      0,
+      2,
+      5,
+      12,
+      22,
+      24
+    ],
+    "outside_includes_all_unknown_and_padding": true,
+    "prediction_exact": true,
+    "residual_exact": true,
+    "rng_exact": true,
+    "maximum_prediction_difference": 0.0
+  },
+  {
+    "check": "outside_block_replacement",
+    "graph": "wrong2",
+    "inference_base": 3021,
+    "protected_indices": [
+      1,
+      4,
+      6,
+      7,
+      23,
+      25
+    ],
+    "outside_includes_all_unknown_and_padding": true,
+    "prediction_exact": true,
+    "residual_exact": true,
+    "rng_exact": true,
+    "maximum_prediction_difference": 0.0
+  },
+  {
+    "check": "outside_block_replacement",
+    "graph": "wrong2",
+    "inference_base": 3021,
+    "protected_indices": [
+      8,
+      9,
+      10,
+      26,
+      27
+    ],
+    "outside_includes_all_unknown_and_padding": true,
+    "prediction_exact": true,
+    "residual_exact": true,
+    "rng_exact": true,
+    "maximum_prediction_difference": 0.0
+  },
+  {
+    "check": "outside_block_replacement",
+    "graph": "wrong2",
+    "inference_base": 3021,
+    "protected_indices": [
+      14,
+      28
+    ],
+    "outside_includes_all_unknown_and_padding": true,
+    "prediction_exact": true,
+    "residual_exact": true,
+    "rng_exact": true,
+    "maximum_prediction_difference": 0.0
+  },
+  {
+    "check": "uninstall_restores_reference",
+    "graph": "wrong2",
+    "inference_base": 2021,
+    "all_outputs_exact": true,
+    "rng_exact": true
+  },
+  {
+    "check": "uninstall_restores_reference",
+    "graph": "wrong2",
+    "inference_base": 3021,
+    "all_outputs_exact": true,
+    "rng_exact": true
+  },
+  {
+    "check": "fixed_model",
+    "before_sha256": "4c5b2e04253ea4d2e8331c00aac8e1421d00ab21d5686ee34868f5ff8fc3363e",
+    "after_sha256": "4c5b2e04253ea4d2e8331c00aac8e1421d00ab21d5686ee34868f5ff8fc3363e",
+    "gradients_none": true,
+    "requires_grad_unchanged": true,
+    "optimizer_updates": 0
+  }
+]
