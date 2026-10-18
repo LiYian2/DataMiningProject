@@ -1,0 +1,22 @@
+{
+  "job_id": 13168863,
+  "state": "COMPLETED",
+  "exit_code": "0:0",
+  "elapsed_seconds": 42,
+  "cpus": 4,
+  "memory": "8G",
+  "partition": "i64m512u",
+  "node": "cpu1-15",
+  "start_cluster_local": "2026-10-18T15:04:09",
+  "end_cluster_local": "2026-10-18T15:04:51",
+  "source_commit": "6bebc7cc0f2b2d96b8504c0d7c08a29a504f0df2",
+  "output": "results/reopen/conditional-scale-v1",
+  "verification": "Parent agent live dm1 sacct read after completion at 2026-10-18 15:12 CST; copied scheduler receipt, not an independent rerun.",
+  "batch_sacct_maxrss": "791868K",
+  "script_elapsed_seconds": 28.355611758306623,
+  "script_ru_maxrss_KiB": 873328,
+  "source_manifest_sha256": "c68445dcbdf28cf4a7c1816fc6a1195006a63471ce89192fb4c4bc48b48e285d",
+  "source_freeze_sha256": "7fa3cac4b1fee36ddef975e807963dcc3b14ae058c2293c075a93c7be8f1b03d",
+  "normal_gate_pass": true,
+  "stage2_run": false
+}

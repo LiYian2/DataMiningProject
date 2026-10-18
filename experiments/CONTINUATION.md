@@ -11,11 +11,17 @@ accepts99.9416% of normal train3 despite sustained PCV02 LOO bias; it does not
 certify reliable prediction. Additional review flags also add workload. This is
 not an attack result or a new accepted detector. No train4 or new datasets.
 
-Prepare one normal-only CPU conditional-error-scale candidate with constant and
-misaligned-context controls, and a separate <=5min fixed-weight GPU graph-path
-mechanism screen. Each needs its own source freeze and prospective gates; only
-passing candidates may enter their next stage. These are new questions, not
-retuning old DC/SI4/LP. Source must be committed before submission.
+Conditional-error-scale Stage1 job13168863 completed42s, exit0:0, source6bebc7c.
+All6 normal numeric gates pass; read reopen/SCALE_FINDINGS.md and receipt.
+Worst noncalibration FPR real0.0092%, originalLOO0.3418%, constant1.9379%,
+rolled1.6357%. Calibration tail is concentrated652/656 points in cal2; this
+is not yet detection improvement. Implement/freeze/run the fixed680 CPU probes
+without changing heads or thresholds. Current reference95b178 has no680 atlas;
+three CATCH comparison gates remain PENDING_REFERENCE_GPU. Known-gate failure
+means STOP, all known pass means WAIT_REFERENCE_ATLAS, never overall PASS.
+Separate <=5min fixed-weight graph-path screen is frozen in GRAPH_FREEZE.json,
+but no GPU job has run. Await user container availability. These are new
+questions, not retuning old DC/SI4/LP. Commit source before submission.
 
 Three existing review agents reconsidered scientific value, conditional support
 and actual structural interventions. No new GPU job is authorized by the CPU

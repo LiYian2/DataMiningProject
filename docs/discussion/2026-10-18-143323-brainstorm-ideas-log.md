@@ -103,3 +103,34 @@ New GRAPH stageA: 358fixedweight forwards/256cases/1024targetresponses, hard300s
 Source review corrected .venv path inclusion; pure Boolean50×50 certificate passed.
 Actual GPU closure/replay/functional effect remain unknown. Source and20input hashes
 frozen prospectively. No automatic fits after the mechanism entry gate.
+
+
+## Phase 5: actual normal-scale result, before fixed probes
+
+The complete source/protocol freezes for scale Stage1 and graph StageA were committed
+at6bebc7cc0f2b2d96b8504c0d7c08a29a504f0df2 before execution. CPU job13168863 completed
+15:04:09–15:04:51CST,42s,exit0:0; manifest computation28.3556s. A live sacct recheck
+confirmed empty queue and completion. Receipt preserves scheduler and script memory
+observations separately. No GPU or new container execution occurred.
+
+Assistant: 正常阶段通过了预定门槛：三个非校准时段里，新尺度方案最差的误报率为 **0.0092%**，原 LOO 为 **0.342%**，两个尺度对照分别为 **1.94% 和 1.64%**。
+
+但现在还不能称为检测改进：新方案的校准报警几乎都集中在一个正常时段，低误报可能伴随异常敏感度下降。我正在准备固定的 680 个扰动案例验证，先查持续覆盖和目标检索是否受损。
+
+Independent Stage1 audit verified68/68outputhashes,7/7archivedsources,41checks, full
+20/300/225tables,2031parameters,4608updates/arm, pairedinitialization/order. Real chose
+epoch3,rolled1. Its cal2 has652/656calibrationalarms,maxrun366seconds; periodmean
+score ratio6.13 versus original3.20. This is not proof of reliable calibration.
+
+Assistant: 进一步检查发现，低误报可能来自报警边界整体变宽：虽然预测的误差尺度变小了，但校准阈值升高后，15 个目标的典型容忍边界都比常量尺度对照更宽。这让下一步更明确：检查减少正常报警的同时，是否漏掉了原本能发现的异常。
+
+The algebraic axis intercept q_j*sqrt(15*h) assumes other residuals zero; median
+real/constant train3 intercept ratios1.268–3.159,PCV02 1.530. It is a readout-geometry
+diagnostic, not actual detection performance. No threshold, head or margin changed.
+
+Before Stage2 results, parent verified the current reference95b178 checkpoint has
+only240partialprobes, no matching680atlas; older fullatlas usesa175af and cannot
+substitute. Prospective Stage2 anchor clarification keeps three current-reference
+CATCH gates pendingGPU. Any known necessary failure stops the candidate; all12CPU
+gates passing only permits WAIT_REFERENCE_ATLAS, never overallPASS. Scale candidate
+and12+3numerical criteria remain fixed. This is documented before execution.

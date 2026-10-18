@@ -1,0 +1,57 @@
+{
+  "stage": 1,
+  "stage1_pass": true,
+  "decision": "PROCEED_TO_FROZEN_PROBES",
+  "candidate": "real",
+  "noncalibration_periods": [
+    "validation1",
+    "validation2",
+    "train3"
+  ],
+  "worst_fpr": {
+    "original": 0.00341796875,
+    "constant": 0.019378662109375,
+    "real": 9.1552734375e-05,
+    "rolled": 0.016357421875
+  },
+  "checks": [
+    {
+      "check": "validation1_fpr_at_most_2pct",
+      "value": 9.1552734375e-05,
+      "limit": 0.02,
+      "passed": true
+    },
+    {
+      "check": "validation2_fpr_at_most_2pct",
+      "value": 0.0,
+      "limit": 0.02,
+      "passed": true
+    },
+    {
+      "check": "train3_fpr_at_most_2pct",
+      "value": 0.0,
+      "limit": 0.02,
+      "passed": true
+    },
+    {
+      "check": "worst_no_higher_than_original_loo",
+      "value": 9.1552734375e-05,
+      "limit": 0.00341796875,
+      "passed": true
+    },
+    {
+      "check": "worst_relative_improvement_over_constant",
+      "value": 0.9952755905511811,
+      "minimum": 0.2,
+      "passed": true
+    },
+    {
+      "check": "worst_relative_improvement_over_rolled",
+      "value": 0.9944029850746269,
+      "minimum": 0.2,
+      "passed": true
+    }
+  ],
+  "stage2_run": false,
+  "interpretation": "Exploratory resource gate, not a significance test."
+}
