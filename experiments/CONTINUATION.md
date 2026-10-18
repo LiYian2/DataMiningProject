@@ -1,3 +1,24 @@
+# CATCH continuation — user reopened bounded exploration, 2026-10-18
+
+The user explicitly asked for further exploration that could strengthen the
+course project; the previous bounded acceptance is not a proof that no useful
+research remains. Preserve the completed capsule and all previous STOP gates.
+Read `reopen/README.md`, `reopen/SUPPORT_PROTOCOL.md` and `reopen/jobs.json`.
+The first new job is a CPU-only normal-context support diagnostic, with frozen
+fit/calibration and unchanged CATCH/LOO predictors/alarms. It is not an attack
+result or a new accepted detector. No train4 or new datasets.
+
+Three existing review agents reconsidered scientific value, conditional support
+and actual structural interventions. No new GPU job is authorized by the CPU
+protocol. The user asked to be told when a container would help; prepare a
+concrete small mechanism test before requesting it. Check jobs before submission.
+No recurring automation has been resumed. Commit source before jobs and actual
+findings afterward; old completion/source packages stay immutable.
+
+The dated completed round below remains an accepted historical deliverable.
+Its STOP NEW GPU advice applied to that scope and is superseded only by the
+user's new exploration request, not by retuning old failed candidate gates.
+
 # CATCH continuation — research and technical delivery complete
 
 Updated 2026-10-17 after all actual results, portable replay and local restoration.

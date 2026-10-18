@@ -8,6 +8,9 @@
 
 ## 当前科研入口
 
+2026-10-18 用户已重开有界探索。当前先做[正常工况支持度诊断](experiments/reopen/README.md)，
+保留上一轮已验收的证据包和失败结论；下方“本轮完成”指 2026-10-17 交付。
+
 HAI 的复现入口、完整工作目录恢复方式和各项验证的实际范围见
 [读者指南](experiments/completion/READER_GUIDE.md)。该入口从原始正常 CSV
 重新准备数据并训练 CATCH/PCA/Isolation Forest；不依赖下文的 CATCH 数据压缩包。

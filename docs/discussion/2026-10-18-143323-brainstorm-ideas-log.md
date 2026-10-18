@@ -1,0 +1,53 @@
+# Ideas Session — 2026-10-18 14:33 CST
+
+New exploration following the accepted 2026-10-17 bounded research round.
+User background, objective and scope are already known; no onboarding/advisor
+selection is needed. Project .knowledge directory is absent; primary literature
+is checked via web. This is not a new persistent goal or resumed heartbeat.
+
+## Phase 1: reopened question
+
+User: 你确信没有可能对更好的分数有帮助的任何探索的需要了吗? 完全可以再探索一下嘛. 有容器需要记得喊我.
+
+Assistant: 不能确信。我之前“可以收束”的判断是针对已批准实验范围；把它说成“不再有值得探索的方向”就过头了。现有证据足以支持一个完整项目，但仍可以寻找更有价值的改进。
+
+我会重新检查哪些缺口会实质影响研究说服力，并结合文献筛选少量值得验证的方向。先做不需要 GPU 的分析；如果某个方向确实需要训练，再给出具体假设、对照和预算，并告诉你需要容器。
+
+Assistant: 我会沿用 `brainstorm-ideas` 的调研流程，并让三位审查 agent 分别检查结构约束、工况适应和评分标准下的研究价值。
+
+目前最值得追问的是：**模型如何区分正常工况变化与异常偏移？** 之前的实验已经显示两者之间存在取舍，这可能比继续补模型网格更有实际意义。另一个缺口是软先验实际改变关系的幅度很小，尚不足以回答强结构约束是否有用。
+
+## Search and independent challenges
+
+Primary references inspected, with access scope (no firstness claim):
+
+- Tibshirani et al. 2019, https://arxiv.org/abs/1904.06019 and NeurIPS publisher record: weighted conformal under covariate shift needs weighted-exchangeability/density-ratio assumptions; empirical distance q99 does not obtain that guarantee.
+- Chen et al. https://arxiv.org/abs/2310.14838, abstract: contextual residual dependence and sample-level contextual adaptation have precedent. It is forecasting, not an implementation comparison here. A guessed v3 HTML path returned404; no claim to have read it.
+- Kamulete 2022 https://proceedings.mlr.press/v180/kamulete22a.html, publisher abstract: statistical shift and adverse performance shift are distinct. The proposed diagnostic is not that paper's test.
+- Park et al. https://arxiv.org/abs/2506.15831 and v1 HTML introduction: adaptive anomaly detection/concept drift is an established problem. The accessible HTML introduction has incomplete main methods; do not claim detailed reproduction of AnDri.
+- PCU https://proceedings.mlr.press/v337/allaoui26a.html, publisher abstract: perturbation-response representation/uncertainty exists in tabular AD; no claim it establishes effectiveness in this industrial time-series contract.
+
+Existing observability work already covers two data domains, residual normalization,
+coordinated perturbations and temporal-shape responses. Repeating generic shape
+or residual-scaling grids adds little. Existing path/DC/SI4 STOPs stand.
+
+Independent preliminary review: target-excluded context-support feasibility is a
+useful first CPU decision. Global ellipsoid support can miss normal target shifts;
+rejecting most transfer points can make a route operationally unusable. Multiple
+per-target q99 flags do not imply pooled1% support alarms. Strong structural work
+needs closed multi-hop paths: exempt unknown/padding tokens can bridge hard
+cross-loop masks. Own-RevIN shift symmetry remains a separate mechanism.
+
+## Phase 2: first concrete diagnostic
+
+Assistant: 重新审查后，工况适应是目前的首选方向，但有两个关键风险：调阈值可能把持续攻击也当成正常变化；把困难样本标成“不确定”，也不能算检测成功。
+
+我先做一个 CPU 诊断：检查排除被检测变量自身后，其余观测能否提示“当前工况超出了训练经验”，以及这会带来多少额外排查工作。这个检查不改旧模型或报警阈值，暂时不需要容器。
+
+Implementation/protocol: experiments/reopen/SUPPORT_PROTOCOL.md and support_audit.py.
+All15targets/fiveperiods; covariance fit on original393216rows, .001 regularizer;
+per-target28context and common non-target14, cal1/2q99. Saved CATCH/LOO scores
+and thresholds must replay exactly. Report target bias/MSE by support stratum,
+whole-period alarm/reject unions and conditional denominators, perwindow burden,
+fit constants/eigenspectra/condition, empirical-range coverage. No new detector,
+no neural forward/fit, no attack/train4, no conditional validity guarantee.
