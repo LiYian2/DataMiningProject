@@ -24,8 +24,11 @@ failed candidate. Three current-reference CATCH gates remain explicitly pending,
 not fabricated; known necessary failures already decide STOP.
 
 The independent <=5min fixed-weight graph-path screen remains frozen in
-GRAPH_FREEZE.json; no GPU job has run. User has been asked to restore dm1→docker
-A40 availability. Verify actual allocation, queue and processes before one run.
+GRAPH_FREEZE.json; no GPU job has run. The user now explicitly requests a debug
+Slurm task. Live debug partition has A40 GPUs, MaxTime30min. Use
+reopen/graph_debug.sbatch with its GRAPH_DEBUG_EXECUTION.md addendum: oneA40,
+4CPU,32GiB,6min allocation, unchanged300s experiment watchdog. Verify no duplicate
+or existing output before submission. Original graph source/protocol stays frozen.
 This screen asks about actual cross-loop telemetry propagation and functional
 closure; it is not another scale rescue or weakLP retuning. No full graph fits
 until a useful mechanism signal and a separate matched-training freeze.

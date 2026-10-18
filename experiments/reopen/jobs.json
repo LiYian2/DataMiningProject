@@ -76,8 +76,14 @@
     "output": "results/reopen/graph-stage-a-v1",
     "protocol": "experiments/reopen/GRAPH_PROTOCOL.md",
     "hard_limit_seconds": 300,
-    "status": "AWAITING_CONTAINER_AVAILABILITY",
+    "status": "DEBUG_A40_SOURCE_READY",
     "submitted": false,
-    "training": false
+    "training": false,
+    "partition": "debug",
+    "gpus": 1,
+    "cpus": 4,
+    "memory": "32G",
+    "slurm_wall_limit": "00:06:00",
+    "execution_addendum": "experiments/reopen/GRAPH_DEBUG_EXECUTION.md"
   }
 }
