@@ -83,3 +83,23 @@ SOLID full v2 HTML https://arxiv.org/html/2310.14838v2 was accessible; forecast
 output-head adaptation based on context has precedent, not anomaly-preservation
 validation. New graph question is actual multi-hop contamination and matched
 wrong-group controls, not scaling old weakLP strength.
+
+
+## Phase 4: prospective controlled candidates
+
+Assistant: 这次结果已整理成图表，并通过独立核验。一个实际代价很清楚：若把距离提示也交给人复核，两个验证时段的处理点数会变成原 LOO 报警的约 **3.9 倍和 8.6 倍**。所以，“剔除不确定点后误报更低”不能直接算改进。
+
+接下来的尺度试验会与固定逐通道尺度、错位上下文比较；只有正常阶段胜过对照，才继续检验是否掩盖了异常。
+
+Resource question sent asynchronously: 接下来确实有一项值得用 GPU：固定现有 CATCH 权重，检查跨回路遥测失真是否影响其他回路的预测，以及闭合图能否阻断传播。代码和对照已准备，首次运行硬上限 5 分钟；有信号才另做训练。你方便何时恢复 dm1 → docker 的 8 核 A40 容器？CPU 尺度试验会继续推进。
+Options: 现在恢复，先跑5分钟筛查；先看CPU结果，再恢复。No answer received yet; no GPU job submitted.
+
+Support findings/reviews/figure/receipt committed at a2b6c981e8e51a52c25d22dcdd947607502835aa.
+New SCALE stage1: fixedLOO, constant/real/rolled scale, paired2031parameter heads,
+12epochs4608updates each, CPU4/8G/20min. Only pooledcalq99 perarm. Real worstnormal
+FPR must beat original and improve20% over bothcontrols before680 probes. All source
+and failure-state preservation reviewed; no model training done in source review.
+New GRAPH stageA: 358fixedweight forwards/256cases/1024targetresponses, hard300s.
+Source review corrected .venv path inclusion; pure Boolean50×50 certificate passed.
+Actual GPU closure/replay/functional effect remain unknown. Source and20input hashes
+frozen prospectively. No automatic fits after the mechanism entry gate.

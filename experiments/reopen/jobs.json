@@ -20,7 +20,27 @@
       "source_manifest_sha256": "dbf65b28a88507b42163810945b6786a1877e0a3557f8e6a52398b48c78288d1"
     }
   ],
-  "planned": [],
+  "planned": [
+    {
+      "name": "catch-conditional-scale",
+      "partition": "i64m512u",
+      "cpus": 4,
+      "memory": "8G",
+      "wall_limit": "00:20:00",
+      "output": "results/reopen/conditional-scale-v1",
+      "protocol": "experiments/reopen/SCALE_PROTOCOL.md",
+      "stage": 1
+    }
+  ],
   "gpu_jobs": [],
-  "train4_used": false
+  "train4_used": false,
+  "gpu_prepared": {
+    "name": "graph-stage-a-v1",
+    "output": "results/reopen/graph-stage-a-v1",
+    "protocol": "experiments/reopen/GRAPH_PROTOCOL.md",
+    "hard_limit_seconds": 300,
+    "status": "AWAITING_CONTAINER_AVAILABILITY",
+    "submitted": false,
+    "training": false
+  }
 }
