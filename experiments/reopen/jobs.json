@@ -32,7 +32,7 @@
       "end_cluster_local": "2026-10-18T15:04:51",
       "source_commit": "6bebc7cc0f2b2d96b8504c0d7c08a29a504f0df2",
       "output": "results/reopen/conditional-scale-v1",
-      "verification": "Parent agent live dm1 sacct read after completion at 2026-10-18 15:12 CST; copied scheduler receipt, not an independent rerun.",
+      "verification": "Parent agent live dm1 sacct read after completion on 2026-10-18; copied scheduler receipt, not an independent rerun.",
       "batch_sacct_maxrss": "791868K",
       "script_elapsed_seconds": 28.355611758306623,
       "script_ru_maxrss_KiB": 873328,
@@ -51,8 +51,10 @@
       "memory": "8G",
       "wall_limit": "00:10:00",
       "output": "results/reopen/conditional-scale-probes-v1",
-      "status": "SOURCE_IN_PREPARATION",
-      "catch_comparator": "Current reference 95b178 checkpoint has no full 680 atlas; three CATCH gates must remain pending GPU unless separately evaluated."
+      "status": "SOURCE_FROZEN_AWAITING_SUBMISSION",
+      "catch_comparator": "Current reference 95b178 checkpoint has no full 680 atlas; three CATCH gates must remain pending GPU unless separately evaluated.",
+      "freeze_sha256": "8b7d1b11addc4905131750746724ef1a16d47f207fe2915e7e635b2465d87c93",
+      "protocol": "experiments/reopen/SCALE_PROBE_PROTOCOL.md"
     }
   ],
   "gpu_jobs": [],

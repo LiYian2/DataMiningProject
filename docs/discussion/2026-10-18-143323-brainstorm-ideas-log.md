@@ -134,3 +134,21 @@ substitute. Prospective Stage2 anchor clarification keeps three current-referenc
 CATCH gates pendingGPU. Any known necessary failure stops the candidate; all12CPU
 gates passing only permits WAIT_REFERENCE_ATLAS, never overallPASS. Scale candidate
 and12+3numerical criteria remain fixed. This is documented before execution.
+
+
+## Phase 6: complete fixed-probe source before execution
+
+Assistant: 正常阶段的结果已独立核验并提交 Git。探针比较也发现一个需要纠正的缺口：旧的 680 案例 CATCH 结果使用了不同权重，不能直接当作当前基线。我会先完成 CPU 能判定的必要条件；只有全部通过，才补当前 CATCH 权重的 GPU 对照。
+
+Assistant: 680 案例的验证脚本已经写好，正在检查评分和时间索引。它会沿用已训练的尺度头与阈值，保留全部目标和漏检案例，同时检查持续覆盖及定位；不会在看到探针结果后调整方法。
+
+Stage1 result milestone committed568363ad5310530e93593cbac76f77bff2cedfe7.
+New source scale_probes.py f61b9240…; independently audited with no remaining blockers.
+11source/104input freeze8b7d1b11addc4905131750746724ef1a16d47f207fe2915e7e635b2465d87c93.
+Five normal periods, full-record1024head inference/roll, original2180case BLAS,
+600coordinate+80coordinated/arm, no score/threshold updates. Currentreference95b178
+identity/config/timeq99/B1 RNG is prospectively bound but CATCH outcomes pending.
+The preparation shell initially used systempython lackinghashlib.file_digest; switched
+to lockedprojectPython3.13 for hashing only. No experiment had been submitted or failed.
+Independent AST-only syntheticgate fixture verifies STOP/WAIT and keeps3null gates.
+Source/protocol and successful normal findings are committed before submitting probes.
