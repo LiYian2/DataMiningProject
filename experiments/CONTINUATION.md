@@ -4,9 +4,18 @@ The user explicitly asked for further exploration that could strengthen the
 course project; the previous bounded acceptance is not a proof that no useful
 research remains. Preserve the completed capsule and all previous STOP gates.
 Read `reopen/README.md`, `reopen/SUPPORT_PROTOCOL.md` and `reopen/jobs.json`.
-The first new job is a CPU-only normal-context support diagnostic, with frozen
-fit/calibration and unchanged CATCH/LOO predictors/alarms. It is not an attack
-result or a new accepted detector. No train4 or new datasets.
+The CPU-only support diagnostic13168451 completed in8s, exit0:0, with28/28 exact
+checks and all four tables. See `reopen/SUPPORT_FINDINGS.md` and its receipt.
+The original predictors/thresholds remain unchanged. The14-context distance
+accepts99.9416% of normal train3 despite sustained PCV02 LOO bias; it does not
+certify reliable prediction. Additional review flags also add workload. This is
+not an attack result or a new accepted detector. No train4 or new datasets.
+
+Prepare one normal-only CPU conditional-error-scale candidate with constant and
+misaligned-context controls, and a separate <=5min fixed-weight GPU graph-path
+mechanism screen. Each needs its own source freeze and prospective gates; only
+passing candidates may enter their next stage. These are new questions, not
+retuning old DC/SI4/LP. Source must be committed before submission.
 
 Three existing review agents reconsidered scientific value, conditional support
 and actual structural interventions. No new GPU job is authorized by the CPU

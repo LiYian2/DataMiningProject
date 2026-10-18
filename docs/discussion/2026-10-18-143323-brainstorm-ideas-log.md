@@ -51,3 +51,35 @@ and thresholds must replay exactly. Report target bias/MSE by support stratum,
 whole-period alarm/reject unions and conditional denominators, perwindow burden,
 fit constants/eigenspectra/condition, empirical-range coverage. No new detector,
 no neural forward/fit, no attack/train4, no conditional validity guarantee.
+
+
+## Phase 3: actual support result and candidate decision
+
+Assistant: CPU 诊断已提交为作业 `13168451`，源码和协议已先提交到 Git。
+
+结构方向也发现了一个值得验证的问题：即便把跨回路的直接连接置零，信息仍可能通过其他节点和多层网络绕过去。因此，下一步若使用 GPU，应先检查最终输出是否真的隔离了这些影响，再决定是否训练硬分组模型。
+
+Assistant: 第一项 CPU 诊断已完成，接下来核对具体结果。另一个关键边界也确认了：普通 LOO 的正常误报率本来就很低，高误报出现在之前失败的混合方案里。因此，新方法必须胜过这些简单对照，并保住异常持续覆盖，不能只展示误报率下降。
+
+Assistant: 诊断发现了一个有用的反例：在正常 train3 中，PCV02 的数值始终超出训练范围，但排除目标后的 14 维上下文仍有 **99.94%** 的时间被距离指标接受；LOO 在这些被接受的点上仍有明显预测偏差。也就是说，这个简单的工况距离指标无法解释该变化。
+
+我会据此保留两条小规模探索：检验“按上下文调整误差尺度”能否胜过固定尺度，以及检查跨回路信息是否真的污染其他回路的预测。前者可用 CPU，后者先准备几分钟的固定权重 GPU 筛查。
+
+Actual job13168451: COMPLETED8s, exit0:0, source b41604494c7052bb04e40d928423975f8fcdb1cf.
+28/28checks, 80/900/180/4500rows,10outputhashes. Readable findings:
+experiments/reopen/SUPPORT_FINDINGS.md. All15targets retained; accepted-context
+LOO PCV02 bias remains−2.42468fitSD (prediction too high), common14 accepts
+124855/124928. Review union adds work on validation1/2. No detector success claim.
+Existing independent audit accepts numerical/denominator evidence, agrees one
+conditional-scale CPU pilot still has independent value: support failure does
+not imply all context is identical. Constant scale and shifted-context controls,
+fixednormalcalq99, strong worst-period normal gate before any680 probes.
+
+Structural primary literature: NPP-GTAD author preprint posted2026-04-06,
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6528706 (primary search abstract;
+page access403, not fulltext), already describes process-constrained grouping
+and HAI evaluation. Do not claim hard physical groups firstness. Additional
+SOLID full v2 HTML https://arxiv.org/html/2310.14838v2 was accessible; forecast
+output-head adaptation based on context has precedent, not anomaly-preservation
+validation. New graph question is actual multi-hop contamination and matched
+wrong-group controls, not scaling old weakLP strength.
