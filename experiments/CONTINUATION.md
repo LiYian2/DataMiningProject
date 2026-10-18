@@ -31,9 +31,15 @@ overall median0.0047244,maximum0.054687. Effects are small but nonzero; all dose
 are nonzero. Closure proves implementation isolation, not semantic/utility gains.
 STOP: no graph fits or new GPU run for this failed entrance. Original protocol,
 freeze and results remain unchanged; debug execution addendum records permission.
-One bounded CPU-only saved-prediction diagnostic is being prepared to distinguish
-same-group selectivity from globally weak command responses, using all15 targets.
-It is explicitly post hoc, with no new gate, raw-data access or model execution.
+CPU saved-prediction diagnostic13174440 also completed in9s, exit0:0,
+source981942f. All3840 full-target rows complete; original1024 CSV is byte-exact.
+Full-window same/opposite means0.008504/0.008296; two commands favor same-group,
+two opposite-group. All full responses positive, max0.098719; keep segment
+exceptions (one unknown pre and five same-group post rows exceed0.10).
+Read reopen/GRAPH_RESPONSE_RESULTS.md. Explicitly post hoc, no new gate,
+raw-data access, model execution or GPU allocation. No further compute remains
+for these candidates; do not retune or re-run. This is not a proof that no other
+well-motivated project exploration could ever help.
 
 Three existing review agents reconsidered scientific value, conditional support
 and actual structural interventions. The graph GPU screen was subsequently

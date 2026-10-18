@@ -209,3 +209,47 @@ Assistant: 本轮 CPU 工作已全部完成，正在归档最后的独立审查�
 **现在需要恢复 dm1 → docker 的 A40 容器。** 下一项已准备好：先用固定权重检查跨回路遥测污染，以及闭合图能否阻断传播，硬上限 **5分钟**；有明确作用后再做匹配训练对照。
 
 [完整结果与下一步](/home/leo/Documents/Codex/2026-10-11/wo/work/remote-files/experiments/reopen/SCALE_RESULTS.md)。结果已提交 Git：`3a15898`，历史另有本地备份。
+
+
+## Follow-up: explicit debug allocation, 2026-10-18
+
+User replied to the prepared A40 screen request: “申请debug节点任务”.
+The parent checked live debug resources (A40, 30min limit), preserved the original
+scientific freeze, and added an execution-only launcher/addendum: 1A40,4CPU,32GiB,
+6min allocation with unchanged300s experiment watchdog. Source committed a52ddfdb
+before submission; no duplicate or existing output.
+
+Actual Slurm13173933 completed on gpu3-9 at17:16:56–17:17:57CST,61s,exit0:0.
+All358forwards/256cases/1024opposite-target responses complete, reference replay and
+24closure/6uninstall checks exact, model state unchanged. Four scientific gate cells
+each0/256 ratio>=.10; all1024effects positive, median.0047244,max.054687. Thus original
+STOP, not an implementation failure or evidence of absolutely no influence. Correct
+and wrong graphs both isolate; this does not prove semantic usefulness.
+
+The parent proposed a bounded CPU saved-prediction interpretation: all15targets,
+full/pre768/inside512/post768 RMS and unchanged calibration denominator, exact replay
+of old1024rows. It is explicitly post hoc with no promotion gate, fitting, new GPU or
+raw-data read. Existing subagent implemented; parent reviewed and froze3source/328inputs
+at981942f7506e7798ced4edf9cfc543eb9ac093d2 before CPU debug13174440.
+
+Actual13174440 completed17:29:07–17:29:16CST,9s,exit0:0. Scheduler used gpu3-9 for
+CPU only: requested/allocated TRES contain cpu4,mem8G,node1,noGPU. All3840rows complete,
+original1024fields andCSVbytes exact;13outputhashes/3sources/328inputs verified. Same
+versus opposite mean ratio.008504/.008296; FCV01/02 favor same, FCV03/LCV01 opposite.
+All full-window effects positive,max.098719. Keep one unknown pre and five same post
+responses above.10 (maximum.131741); do not replace full-windowgate or infer physical
+anticipation from an offline whole-window model.
+
+Independent agent audits passed for both saved results and copied scheduler receipts;
+no second GPU run or independent remote scheduler query claimed. Parent clarified
+Boolean support closure `(A @ A > 0) == A` in mutable findings, leaving old frozen
+protocol/source untouched. Complete60-cell descriptive figure rendered from small
+CSV, inspected visually, and supplied PNG/SVG/PDF with provenance.
+
+Current interpretation: reachable paths, measured prediction dependence, and detector
+utility are different evidentiary layers. The tested mechanism is too weak for the
+frozen graph-training entrance; no graphfits or rescuegrid. Conditional-scale failure
+and these graph findings remain bounded findings, not proof that no other research
+can improve the project. User does not need to restore a container for this completed
+screen. Results/readable handoff will be committed and a fresh Git bundle preserved;
+the earlier accepted capsule and git-backup-v1 stay unchanged.
