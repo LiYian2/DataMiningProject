@@ -1,3 +1,19 @@
+# CATCH continuation — two new bounded questions, 2026-10-19
+
+The user explicitly requested exploration beyond the prior branches, with debug
+GPU jobs individually <=30min and notice before long GPU use. Read next19/README.md,
+PHASE_PROTOCOL.md and LOCALIZATION_PROTOCOL.md. The two independent development
+pilots ask about value/power-preserving timing faults and fixed-alarm localization.
+Only existing train1/2/3 normal data are allowed; train4 and attacks remain unread
+in this round. The old680 probes are development. All previous STOPs and archives
+remain unchanged. No firstness claim for spectral relations or LOVO/RBC/GLRT.
+
+Source/protocol must be committed and inputs hash-frozen before each job. Check
+next19/jobs.json plus actual dm1 queue/output before submitting. CPU-only work uses
+debug compute; the separate fixed-CATCH timing diagnostic requests A40/10min with
+540s internal deadline and no fitting. No long GPU job is currently authorized
+without first notifying the user. No new chat or resumed heartbeat.
+
 # CATCH continuation — user reopened bounded exploration, 2026-10-18
 
 The user explicitly asked for further exploration that could strengthen the
