@@ -48,3 +48,21 @@ Assistant: 定位方向出现了实质收益：在不改检测分数、阈值和
 Assistant: 定位结果还有一个值得保留的解释：在理想线性协方差条件下，传播方向匹配可以化简为残差尺度标准化；我们实际使用的正则化版本并不严格等价。这说明简单基线打平复杂方法并不偶然，也提醒我们不能把所有收益归给“建模传播”。
 
 新的压力测试将专门检查弱故障、多变量故障及context失真，继续区分“推荐了哪个变量”和“找到了物理原因”。这部分只需短 CPU 作业，暂时不需要长 GPU 资源。
+
+Independent results audit verified all163 manifest products across the first three experiments (221,715,307 bytes) and matching source/inputs. Localization main gain is concentrated:76/80 additional successes arise from FCV02Z/TIT02, with all16 original missed events onPCV02. This limits broad uniform-improvement claims. Current fixed readout and threshold remain unchanged for832 prospective development stress cases; no new holdout claim.
+
+Assistant: 三个已完成实验的完整文件、分母和重放结果已经通过独立复核。定位收益主要集中在少数原来容易排错的变量，所以我不会把平均提升写成“所有故障都更好”。新压力测试固定了832例，并同时统计内部覆盖率、背景已有报警和真正新增的报警点，避免只用事件命中率讲故事。
+
+Assistant: 新的832例压力测试已完成，定位收益在更弱偏移、卡死和置零场景中仍然存在：600个单目标案例的联合首位定位从 **2.0% 提升到20.3%**，RMS与GLRT再次打平；120个双变量案例中，RMS同时找对两者的联合成功率 **30.8%**，高于GLRT的21.7%。
+
+同时，固定检测器只命中24.7%的单目标事件，平均内部覆盖率只有6.9%。因此这是一项有证据的归因改进，检测灵敏度仍是主要瓶颈。我正在把这种收益、简单基线优势和context歧义一起整理进完整研究故事，并核对最终包与Git备份。
+
+Assistant: 最后复核还发现，新测试中部分收益集中在某个正常背景，因此目前应称为“开发数据上的压力测试收益”，不能直接声称跨工况泛化。已有证据足以把简单的尺度归因保留为实用基线，也足以说明复杂GLRT暂时不值得追加训练。
+
+本轮四个作业都已结束，GPU作业实际占用了38秒；我正在完成证据归档、报告图和可恢复的Git备份。
+
+## Final checkpoint — bounded exploration complete
+
+Four actual jobs completed: phase CPU13200110(8s), localization13200120(7s), fixed-CATCH13200229(38s A40), new localization stress13200345(6s CPU). All complete denominators, old exact checks and final data/source hashes passed; independent reviewers accepted all196 output products across four packages. Phase remains STOP. GLRT passes both declared localization gates, while simpleRMS matches single-target success and wins11 additional paired cases. Weak-event detection/coverage remains inadequate, and target-only retrieval does not identify context origins. Keep these scope limits and all negative results. No long GPU allocation is required for this completed round; no train4 or attack labels were accessed.
+
+Results, exportable figures, source/protocol/receipt/evidence ledgers and the explanatory matched-geometry derivation are in experiments/next19. The final Git bundle verification is a companion outside tracked source to avoid a self-referential commit hash. Next scientific priority, if separately frozen, is independent normal-period confirmation and attribution with a fault-candidate set that includes context; neither is claimed completed here.

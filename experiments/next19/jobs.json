@@ -35,5 +35,24 @@
   },
   "prior_stops_unchanged": true,
   "train4_used": false,
-  "attack_data_used": false
+  "attack_data_used": false,
+  "localization_stress": {
+    "status": "COMPLETED",
+    "job_id": "13200345",
+    "source_commit": "a82e2d2",
+    "output": "results/next19/localization-stress-v1",
+    "gpu_requested": false,
+    "cpu": 4,
+    "memory_gib": 8,
+    "time_limit_seconds": 300,
+    "elapsed": "00:00:06",
+    "exit_code": "0:0",
+    "decision": "PASS_DEVELOPMENT_STRESS"
+  },
+  "round_status": "COMPLETE_BOUNDED_RESEARCH_AND_INDEPENDENT_REVIEW",
+  "remaining_compute_jobs": [],
+  "independent_results_reviews": [
+    "reviews/next19-results-audit.md",
+    "reviews/next19-stress-results-audit.md"
+  ]
 }

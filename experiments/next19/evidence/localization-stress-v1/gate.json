@@ -1,0 +1,54 @@
+{
+  "candidate": "glrt",
+  "decision": "PASS_DEVELOPMENT_STRESS",
+  "passed": true,
+  "single_cases": 600,
+  "paired_cases": 120,
+  "context_cases": 112,
+  "checks": [
+    {
+      "check": "joint_hit1_gain_over_raw_at_least_5pp",
+      "cases": 600,
+      "count_difference": 110,
+      "passed": true
+    },
+    {
+      "check": "joint_hit1_not_below_RMS",
+      "count_difference": 0,
+      "passed": true
+    },
+    {
+      "check": "at_least10_targets_nonworse_than_raw",
+      "targets": 15,
+      "passed": true
+    },
+    {
+      "check": "single_bias_no_loss_over5pp",
+      "cases": 480,
+      "count_difference": 78,
+      "passed": true
+    },
+    {
+      "check": "flatline_no_loss_over5pp",
+      "cases": 60,
+      "count_difference": 19,
+      "passed": true
+    },
+    {
+      "check": "dropout_no_loss_over5pp",
+      "cases": 60,
+      "count_difference": 13,
+      "passed": true
+    },
+    {
+      "check": "frozen_detector_and_replay_checks",
+      "passed": true
+    }
+  ],
+  "alternative_arm_promotion": false,
+  "glrt_minus_rms_joint_hit1_cases": 0,
+  "observed_positive_joint_difference_over_rms": false,
+  "train3_is_development": true,
+  "unseen_holdout_success": false,
+  "causal_localization_claim": false
+}

@@ -1,0 +1,54 @@
+{
+  "job_id": "13200345",
+  "ssh_alias": "dm1",
+  "queried_utc": "2026-10-19T02:08:45.229068+00:00",
+  "sacct": [
+    {
+      "JobID": "13200345",
+      "JobName": "catch-localization-stress",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "Start": "2026-10-19T10:02:03",
+      "End": "2026-10-19T10:02:09",
+      "Elapsed": "00:00:06",
+      "NodeList": "gpu3-9",
+      "NCPUS": "4",
+      "MaxRSS": "",
+      "ReqTRES": "billing=4,cpu=4,mem=8G,node=1",
+      "AllocTRES": "billing=4,cpu=4,mem=8G,node=1"
+    },
+    {
+      "JobID": "13200345.batch",
+      "JobName": "batch",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "Start": "2026-10-19T10:02:03",
+      "End": "2026-10-19T10:02:09",
+      "Elapsed": "00:00:06",
+      "NodeList": "gpu3-9",
+      "NCPUS": "4",
+      "MaxRSS": "2848K",
+      "ReqTRES": "",
+      "AllocTRES": "cpu=4,mem=8G,node=1"
+    },
+    {
+      "JobID": "13200345.extern",
+      "JobName": "extern",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "Start": "2026-10-19T10:02:03",
+      "End": "2026-10-19T10:02:09",
+      "Elapsed": "00:00:06",
+      "NodeList": "gpu3-9",
+      "NCPUS": "4",
+      "MaxRSS": "696K",
+      "ReqTRES": "",
+      "AllocTRES": "billing=4,cpu=4,mem=8G,node=1"
+    }
+  ],
+  "application_status": {
+    "status": "COMPLETED",
+    "decision": "PASS_DEVELOPMENT_STRESS",
+    "elapsed_seconds": 5.601026233052835
+  }
+}

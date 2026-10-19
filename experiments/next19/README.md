@@ -3,6 +3,13 @@
 This round follows the user's 2026-10-19 request for motivated, useful research
 extensions. It does not require a positive result and does not reopen old STOPs.
 
+**Completed:** all four bounded jobs and independent results reviews. Read
+`RESULTS.md` for the Chinese research narrative, `DELIVERY.md` for recovery,
+and `jobs.json`/`receipts/` for actual Slurm status. The phase candidate failed;
+localization passed both fixed development gates, but simple RMS matches GLRT
+for single targets and does better on the paired stress. No GLRT-specific
+advantage or causal root-source claim. No necessary compute remains this round.
+
 1. **Can temporal relationships reveal otherwise plausible channel readings?**
    `PHASE_PROTOCOL.md` fixes an amplitude/power-preserving timing stress, linear
    real/complex shared/frequency controls, a simple power-profile null and the

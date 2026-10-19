@@ -1,18 +1,38 @@
-# CATCH continuation — two new bounded questions, 2026-10-19
+# CATCH continuation — timing and attribution round complete, 2026-10-19
 
-The user explicitly requested exploration beyond the prior branches, with debug
-GPU jobs individually <=30min and notice before long GPU use. Read next19/README.md,
-PHASE_PROTOCOL.md and LOCALIZATION_PROTOCOL.md. The two independent development
-pilots ask about value/power-preserving timing faults and fixed-alarm localization.
-Only existing train1/2/3 normal data are allowed; train4 and attacks remain unread
-in this round. The old680 probes are development. All previous STOPs and archives
-remain unchanged. No firstness claim for spectral relations or LOVO/RBC/GLRT.
+The user requested broader motivated exploration, authorizing individual debug
+GPU jobs <=30min and notice before long GPU use. Four bounded jobs completed;
+read next19/RESULTS.md, jobs.json, receipts and the independent source/results
+reviews. No necessary compute remains in this round. No heartbeat was resumed.
 
-Source/protocol must be committed and inputs hash-frozen before each job. Check
-next19/jobs.json plus actual dm1 queue/output before submitting. CPU-only work uses
-debug compute; the separate fixed-CATCH timing diagnostic requests A40/10min with
-540s internal deadline and no fitting. No long GPU job is currently authorized
-without first notifying the user. No new chat or resumed heartbeat.
+Timing CPU13200110: 8s, exit0:0, source3117b71. All512 probes complete;
+frequency-complex candidate passes2/12 conditions and remains STOP. Train3 new
+window-q95 FPR23/61; new target-shift alarms61/480 vs oldLOO108/480. This scoring
+unit differs from prior point-q99 results. No rescue by candidate/threshold swap.
+Fixed CATCH diagnostic13200229: A40/38s, exit0:0, sourceb130676,637forwards,
+20exact normal replays, unchanged state/flags/RNG. All480 target shifts give0 new
+alarms for all3scores; common shifts give2/6/5 of32. Circular seam limits physical
+interpretation. No training or independent promotion gate.
+
+Localization CPU13200120: 7s, exit0:0, source3117b71,4699checks;600 old single
+cases raw501 vs GLRT/RMS581 jointHit1, all9entrance gates pass. Old680 are development.
+New CPU stress13200345: 6s, exit0:0, sourcea82e2d2,832new cases/4160rows,
+1679checks. New600 singles raw12 vs GLRT/RMS122 jointHit1; all7gates pass. Detection
+remains148/600, mean internal coverage6.893%; conditional82.43% is not joint20.33%.
+Pairs120 jointboth2: raw5, GLRT26, RMS37. Context112 have no T15 cause label;
+34 detected but only19 show newly alarming points. No causal-root-source claim.
+Matched-geometry GLRT can reduce to scaled residuals; actual loaded geometry is
+not strictly RMS-equivalent. GLRT-specific advantage is not established. Preserve
+its literal PASS and the stronger RMS control rather than promoting a new winner.
+
+All model/geometry/scaler/threshold objects stayed fixed in the new stress.
+Train1/2 normal fit and calibration, existing train3 development only; no train4
+or attack labels accessed in this round. No additional seeds/loading search,
+old-gate revival, graph fits or long GPU allocation follows automatically. The
+new evidence supports a practical attribution baseline and a broader story about
+normal adaptation, anomaly observability, internal coverage and source ambiguity.
+Source was committed before each job; old archives and historical results remain
+unchanged. See next19/DELIVERY.md for final Git/source recovery once written.
 
 # CATCH continuation — user reopened bounded exploration, 2026-10-18
 
