@@ -12,17 +12,26 @@
     "decision": "STOP"
   },
   "localization": {
-    "status": "SUBMITTED",
+    "status": "COMPLETED",
     "output": "results/next19/localization-pilot-v1",
     "job_id": "13200120",
     "source_commit": "3117b71",
-    "gpu_requested": false
+    "gpu_requested": false,
+    "decision": "FREEZE_NEW_STRESS",
+    "elapsed": "00:00:07",
+    "exit_code": "0:0"
   },
   "phase_catch": {
-    "status": "FROZEN_NOT_SUBMITTED",
+    "status": "COMPLETED",
     "output": "results/next19/phase-catch-v1",
     "gpu_requested": true,
-    "time_limit_seconds": 600
+    "time_limit_seconds": 600,
+    "source_commit": "b130676",
+    "job_id": "13200229",
+    "elapsed": "00:00:38",
+    "exit_code": "0:0",
+    "forward_calls": 637,
+    "decision": "DIAGNOSTIC_COMPLETE_NO_PROMOTION_GATE"
   },
   "prior_stops_unchanged": true,
   "train4_used": false,

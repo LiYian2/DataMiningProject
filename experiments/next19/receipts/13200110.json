@@ -1,0 +1,53 @@
+{
+  "job_id": "13200110",
+  "ssh_alias": "dm1",
+  "queried_utc": "2026-10-19T01:57:14.692001+00:00",
+  "sacct": [
+    {
+      "JobID": "13200110",
+      "JobName": "catch-phase-cpu",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "Start": "2026-10-19T09:49:01",
+      "End": "2026-10-19T09:49:09",
+      "Elapsed": "00:00:08",
+      "NodeList": "gpu3-9",
+      "NCPUS": "4",
+      "MaxRSS": "",
+      "ReqTRES": "billing=4,cpu=4,mem=8G,node=1",
+      "AllocTRES": "billing=4,cpu=4,mem=8G,node=1"
+    },
+    {
+      "JobID": "13200110.batch",
+      "JobName": "batch",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "Start": "2026-10-19T09:49:01",
+      "End": "2026-10-19T09:49:09",
+      "Elapsed": "00:00:08",
+      "NodeList": "gpu3-9",
+      "NCPUS": "4",
+      "MaxRSS": "3180K",
+      "ReqTRES": "",
+      "AllocTRES": "cpu=4,mem=8G,node=1"
+    },
+    {
+      "JobID": "13200110.extern",
+      "JobName": "extern",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "Start": "2026-10-19T09:49:01",
+      "End": "2026-10-19T09:49:09",
+      "Elapsed": "00:00:08",
+      "NodeList": "gpu3-9",
+      "NCPUS": "4",
+      "MaxRSS": "692K",
+      "ReqTRES": "",
+      "AllocTRES": "billing=4,cpu=4,mem=8G,node=1"
+    }
+  ],
+  "application_status": {
+    "status": "COMPLETED",
+    "decision": "STOP"
+  }
+}

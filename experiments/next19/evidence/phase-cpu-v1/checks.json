@@ -1,0 +1,37 @@
+[
+  {
+    "check": "original_loo_replay",
+    "period": "validation1",
+    "exact": true
+  },
+  {
+    "check": "original_loo_replay",
+    "period": "validation2",
+    "exact": true
+  },
+  {
+    "check": "original_loo_replay",
+    "period": "calibration1",
+    "exact": true
+  },
+  {
+    "check": "original_loo_replay",
+    "period": "calibration2",
+    "exact": true
+  },
+  {
+    "check": "original_loo_replay",
+    "period": "train3",
+    "exact": true
+  },
+  {
+    "check": "all_column_multisets_preserved",
+    "cases": 512,
+    "exact": true
+  },
+  {
+    "check": "power_and_common_shift_score_invariance",
+    "tolerance": 1e-10,
+    "passed": true
+  }
+]

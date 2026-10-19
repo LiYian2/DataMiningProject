@@ -1,0 +1,54 @@
+{
+  "job_id": "13200120",
+  "ssh_alias": "dm1",
+  "queried_utc": "2026-10-19T01:57:14.801406+00:00",
+  "sacct": [
+    {
+      "JobID": "13200120",
+      "JobName": "catch-localization",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "Start": "2026-10-19T09:50:33",
+      "End": "2026-10-19T09:50:40",
+      "Elapsed": "00:00:07",
+      "NodeList": "gpu3-9",
+      "NCPUS": "4",
+      "MaxRSS": "",
+      "ReqTRES": "billing=4,cpu=4,mem=8G,node=1",
+      "AllocTRES": "billing=4,cpu=4,mem=8G,node=1"
+    },
+    {
+      "JobID": "13200120.batch",
+      "JobName": "batch",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "Start": "2026-10-19T09:50:33",
+      "End": "2026-10-19T09:50:40",
+      "Elapsed": "00:00:07",
+      "NodeList": "gpu3-9",
+      "NCPUS": "4",
+      "MaxRSS": "3184K",
+      "ReqTRES": "",
+      "AllocTRES": "cpu=4,mem=8G,node=1"
+    },
+    {
+      "JobID": "13200120.extern",
+      "JobName": "extern",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "Start": "2026-10-19T09:50:33",
+      "End": "2026-10-19T09:50:40",
+      "Elapsed": "00:00:07",
+      "NodeList": "gpu3-9",
+      "NCPUS": "4",
+      "MaxRSS": "696K",
+      "ReqTRES": "",
+      "AllocTRES": "billing=4,cpu=4,mem=8G,node=1"
+    }
+  ],
+  "application_status": {
+    "status": "COMPLETED",
+    "development_gate_passed": true,
+    "elapsed_seconds": 5.737740775803104
+  }
+}

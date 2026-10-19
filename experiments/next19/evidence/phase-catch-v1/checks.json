@@ -1,0 +1,143 @@
+[
+  {
+    "check": "normal_residual_exact",
+    "period": "validation1",
+    "exact": true
+  },
+  {
+    "check": "normal_point_score_exact",
+    "period": "validation1",
+    "scoring": "time",
+    "exact": true
+  },
+  {
+    "check": "normal_point_score_exact",
+    "period": "validation1",
+    "scoring": "frequency",
+    "exact": true
+  },
+  {
+    "check": "normal_point_score_exact",
+    "period": "validation1",
+    "scoring": "joint",
+    "exact": true
+  },
+  {
+    "check": "normal_residual_exact",
+    "period": "validation2",
+    "exact": true
+  },
+  {
+    "check": "normal_point_score_exact",
+    "period": "validation2",
+    "scoring": "time",
+    "exact": true
+  },
+  {
+    "check": "normal_point_score_exact",
+    "period": "validation2",
+    "scoring": "frequency",
+    "exact": true
+  },
+  {
+    "check": "normal_point_score_exact",
+    "period": "validation2",
+    "scoring": "joint",
+    "exact": true
+  },
+  {
+    "check": "normal_residual_exact",
+    "period": "calibration1",
+    "exact": true
+  },
+  {
+    "check": "normal_point_score_exact",
+    "period": "calibration1",
+    "scoring": "time",
+    "exact": true
+  },
+  {
+    "check": "normal_point_score_exact",
+    "period": "calibration1",
+    "scoring": "frequency",
+    "exact": true
+  },
+  {
+    "check": "normal_point_score_exact",
+    "period": "calibration1",
+    "scoring": "joint",
+    "exact": true
+  },
+  {
+    "check": "normal_residual_exact",
+    "period": "calibration2",
+    "exact": true
+  },
+  {
+    "check": "normal_point_score_exact",
+    "period": "calibration2",
+    "scoring": "time",
+    "exact": true
+  },
+  {
+    "check": "normal_point_score_exact",
+    "period": "calibration2",
+    "scoring": "frequency",
+    "exact": true
+  },
+  {
+    "check": "normal_point_score_exact",
+    "period": "calibration2",
+    "scoring": "joint",
+    "exact": true
+  },
+  {
+    "check": "normal_residual_exact",
+    "period": "train3",
+    "exact": true
+  },
+  {
+    "check": "normal_point_score_exact",
+    "period": "train3",
+    "scoring": "time",
+    "exact": true
+  },
+  {
+    "check": "normal_point_score_exact",
+    "period": "train3",
+    "scoring": "frequency",
+    "exact": true
+  },
+  {
+    "check": "normal_point_score_exact",
+    "period": "train3",
+    "scoring": "joint",
+    "exact": true
+  },
+  {
+    "check": "fixed_weights_and_flags",
+    "exact": true,
+    "state_sha256": "4c5b2e04253ea4d2e8331c00aac8e1421d00ab21d5686ee34868f5ff8fc3363e",
+    "optimizer_updates": 0
+  },
+  {
+    "check": "all_cases_paired_rng",
+    "exact": true,
+    "cases": 512
+  },
+  {
+    "check": "all_column_multisets_and_power",
+    "exact_multisets": true,
+    "cases": 512,
+    "maximum_magnitude_relative_error": 1.6307824102696403e-16
+  },
+  {
+    "check": "strict_blocked_attention",
+    "maximum": 0.0,
+    "forward_calls": 637
+  },
+  {
+    "check": "source_and_inputs_unchanged",
+    "passed": true
+  }
+]

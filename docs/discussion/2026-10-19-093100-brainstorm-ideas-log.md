@@ -32,3 +32,19 @@ Assistant: 文献和代码审查提示了两个重要边界：频谱关系检测
 审查还发现共享复数频谱对照在 DC/Nyquist 频点的拟合目标与评分不一致；我正在修正，并加入移位接缝前后的对照，避免把构造伪影误当成改进。
 
 Independent synthetic review verified the corrected shared-complex real block normal equations against explicit real time-domain design matrices (coefficient discrepancy about2.66e-15). The source now explicitly makes FFT endpoint predictions real and records paired clean/corrupt seam and away score changes. Gate comparisons use integer count boundaries. No real arrays or models were executed during these local checks.
+
+Assistant: 第一项 CPU 实验已提交 debug（13200110），源码和协议已提交到 Git：`3117b71`。它会完整比较 512 个移位案例，包括“所有通道一起移动”的正常对照，以及恒定信号导致的零变化案例。
+
+定位实验也已准备好，最后核对通过后就会提交；随后会用同一组案例检查固定权重的 CATCH，GPU 作业上限为 10 分钟。
+
+Assistant: 时间关系的线性模型实验已完成，但没有通过晋级条件：频率复数模型的新报警率为 **12.7%**，低于原 LOO 的 **22.5%**；在正常 train3 上，窗口误报率仍达 **37.7%**。暂时不值得扩大训练或换参数继续试。
+
+固定 CATCH 的同案例诊断会继续，它回答的是另一个问题：已有模型能否识别这种“单通道数值和功率谱不变、相对时序改变”的异常。定位实验 13200120 也已提交。
+
+Assistant: 定位方向出现了实质收益：在不改检测分数、阈值和报警的前提下，联合“检测到且首位定位正确”从 **83.5% 提高到 96.8%**。不过，简单的残差尺度标准化也达到同样结果，暂时没有证据说明复杂的传播匹配更好。
+
+我会冻结一轮新的弱偏移、卡死、丢值和双变量压力测试，检验这个收益是否稳健。GPU 诊断已在 **38 秒**完成：CATCH 对480个单通道移位均未新增报警，却对部分整体移位报警；循环接缝仍是重要解释限制，不能直接推成真实时钟故障结论。
+
+Assistant: 定位结果还有一个值得保留的解释：在理想线性协方差条件下，传播方向匹配可以化简为残差尺度标准化；我们实际使用的正则化版本并不严格等价。这说明简单基线打平复杂方法并不偶然，也提醒我们不能把所有收益归给“建模传播”。
+
+新的压力测试将专门检查弱故障、多变量故障及context失真，继续区分“推荐了哪个变量”和“找到了物理原因”。这部分只需短 CPU 作业，暂时不需要长 GPU 资源。

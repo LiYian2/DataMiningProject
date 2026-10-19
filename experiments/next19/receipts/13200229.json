@@ -1,0 +1,56 @@
+{
+  "job_id": "13200229",
+  "ssh_alias": "dm1",
+  "queried_utc": "2026-10-19T01:57:14.908448+00:00",
+  "sacct": [
+    {
+      "JobID": "13200229",
+      "JobName": "catch-phase-response",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "Start": "2026-10-19T09:51:15",
+      "End": "2026-10-19T09:51:53",
+      "Elapsed": "00:00:38",
+      "NodeList": "gpu3-9",
+      "NCPUS": "4",
+      "MaxRSS": "",
+      "ReqTRES": "billing=4,cpu=4,gres/gpu:a40=1,gres/gpu=1,mem=32G,node=1",
+      "AllocTRES": "billing=4,cpu=4,gres/gpu:a40=1,gres/gpu=1,mem=32G,node=1"
+    },
+    {
+      "JobID": "13200229.batch",
+      "JobName": "batch",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "Start": "2026-10-19T09:51:15",
+      "End": "2026-10-19T09:51:53",
+      "Elapsed": "00:00:38",
+      "NodeList": "gpu3-9",
+      "NCPUS": "4",
+      "MaxRSS": "1443960K",
+      "ReqTRES": "",
+      "AllocTRES": "cpu=4,gres/gpu:a40=1,gres/gpu=1,mem=32G,node=1"
+    },
+    {
+      "JobID": "13200229.extern",
+      "JobName": "extern",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "Start": "2026-10-19T09:51:15",
+      "End": "2026-10-19T09:51:53",
+      "Elapsed": "00:00:38",
+      "NodeList": "gpu3-9",
+      "NCPUS": "4",
+      "MaxRSS": "696K",
+      "ReqTRES": "",
+      "AllocTRES": "billing=4,cpu=4,gres/gpu:a40=1,gres/gpu=1,mem=32G,node=1"
+    }
+  ],
+  "application_status": {
+    "status": "COMPLETED",
+    "cases": 512,
+    "forward_calls": 637,
+    "slurm_job_id": "13200229",
+    "elapsed_seconds": 36.09083558782004
+  }
+}

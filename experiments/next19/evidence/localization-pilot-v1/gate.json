@@ -1,0 +1,64 @@
+{
+  "candidate": "glrt",
+  "development_only": true,
+  "new_method_success": false,
+  "decision": "FREEZE_NEW_STRESS",
+  "passed": true,
+  "checks": [
+    {
+      "check": "joint_hit1_gain_over_raw_at_least_5pp",
+      "value": 0.13333333333333341,
+      "count_difference": 80,
+      "passed": true
+    },
+    {
+      "check": "joint_hit1_not_below_RMS",
+      "value": 0.9683333333333334,
+      "comparator": 0.9683333333333334,
+      "passed": true
+    },
+    {
+      "check": "at_least_10_of_15_targets_nonworse_than_raw",
+      "value": 15,
+      "passed": true
+    },
+    {
+      "check": "ramp512_joint_hit1_no_loss_over_5pp",
+      "value": 0.14166666666666672,
+      "count_difference": 17,
+      "passed": true
+    },
+    {
+      "check": "sine128_joint_hit1_no_loss_over_5pp",
+      "value": 0.1333333333333333,
+      "count_difference": 16,
+      "passed": true
+    },
+    {
+      "check": "step128_joint_hit1_no_loss_over_5pp",
+      "value": 0.13333333333333341,
+      "count_difference": 16,
+      "passed": true
+    },
+    {
+      "check": "step512_joint_hit1_no_loss_over_5pp",
+      "value": 0.13333333333333341,
+      "count_difference": 16,
+      "passed": true
+    },
+    {
+      "check": "step8_joint_hit1_no_loss_over_5pp",
+      "value": 0.125,
+      "count_difference": 15,
+      "passed": true
+    },
+    {
+      "check": "all_replays_and_algebra_certificates_passed",
+      "passed": true
+    }
+  ],
+  "original_detector_unchanged": true,
+  "eligible_coordinate_cases": 600,
+  "coordinated_cases": 80,
+  "alternative_arm_promotion": false
+}

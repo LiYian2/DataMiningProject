@@ -1,0 +1,114 @@
+{
+  "candidate": "frequency_complex",
+  "decision": "STOP",
+  "checks": [
+    {
+      "check": "normal_window_fpr",
+      "period": "validation1",
+      "value": 0.0,
+      "limit": 0.1,
+      "passed": true
+    },
+    {
+      "check": "normal_window_fpr",
+      "period": "validation2",
+      "value": 0.0,
+      "limit": 0.1,
+      "passed": true
+    },
+    {
+      "check": "normal_window_fpr",
+      "period": "train3",
+      "value": 0.3770491803278688,
+      "limit": 0.1,
+      "passed": false
+    },
+    {
+      "check": "new_window_alarm_gain",
+      "control": "time_loo",
+      "value": -0.09791666666666668,
+      "limit": 0.05,
+      "count_gain": -47,
+      "required_count_gain": 24,
+      "denominator": 480,
+      "passed": false
+    },
+    {
+      "check": "new_window_alarm_gain",
+      "control": "shared_real",
+      "value": -0.06458333333333335,
+      "limit": 0.05,
+      "count_gain": -31,
+      "required_count_gain": 24,
+      "denominator": 480,
+      "passed": false
+    },
+    {
+      "check": "new_window_alarm_gain",
+      "control": "shared_complex",
+      "value": -0.05833333333333335,
+      "limit": 0.05,
+      "count_gain": -28,
+      "required_count_gain": 24,
+      "denominator": 480,
+      "passed": false
+    },
+    {
+      "check": "new_window_alarm_gain",
+      "control": "frequency_real",
+      "value": -0.0062500000000000056,
+      "limit": 0.05,
+      "count_gain": -3,
+      "required_count_gain": 24,
+      "denominator": 480,
+      "passed": false
+    },
+    {
+      "check": "targets_nonworse_than_time_loo",
+      "value": 3,
+      "limit": 10,
+      "passed": false
+    },
+    {
+      "check": "shift_not_materially_worse",
+      "shift": -64,
+      "value": -0.11666666666666664,
+      "limit": -0.05,
+      "count_delta": -14,
+      "minimum_count_delta": -6,
+      "denominator": 120,
+      "passed": false
+    },
+    {
+      "check": "shift_not_materially_worse",
+      "shift": -16,
+      "value": -0.075,
+      "limit": -0.05,
+      "count_delta": -9,
+      "minimum_count_delta": -6,
+      "denominator": 120,
+      "passed": false
+    },
+    {
+      "check": "shift_not_materially_worse",
+      "shift": 16,
+      "value": -0.075,
+      "limit": -0.05,
+      "count_delta": -9,
+      "minimum_count_delta": -6,
+      "denominator": 120,
+      "passed": false
+    },
+    {
+      "check": "shift_not_materially_worse",
+      "shift": 64,
+      "value": -0.12499999999999997,
+      "limit": -0.05,
+      "count_delta": -15,
+      "minimum_count_delta": -6,
+      "denominator": 120,
+      "passed": false
+    }
+  ],
+  "meaning": "Development entrance only; no real-attack or algorithm-firstness claim."
+}
