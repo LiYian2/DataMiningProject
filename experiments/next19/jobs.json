@@ -2,16 +2,27 @@
   "round": "2026-10-19",
   "ssh_alias": "dm1",
   "phase_cpu": {
-    "status": "NOT_SUBMITTED",
-    "output": "results/next19/phase-cpu-v1"
+    "status": "COMPLETED",
+    "output": "results/next19/phase-cpu-v1",
+    "job_id": "13200110",
+    "source_commit": "3117b71",
+    "elapsed": "00:00:08",
+    "exit_code": "0:0",
+    "gpu_requested": false,
+    "decision": "STOP"
   },
   "localization": {
-    "status": "NOT_SUBMITTED",
-    "output": "results/next19/localization-pilot-v1"
+    "status": "SUBMITTED",
+    "output": "results/next19/localization-pilot-v1",
+    "job_id": "13200120",
+    "source_commit": "3117b71",
+    "gpu_requested": false
   },
   "phase_catch": {
-    "status": "SOURCE_REVIEW",
-    "output": "results/next19/phase-catch-v1"
+    "status": "FROZEN_NOT_SUBMITTED",
+    "output": "results/next19/phase-catch-v1",
+    "gpu_requested": true,
+    "time_limit_seconds": 600
   },
   "prior_stops_unchanged": true,
   "train4_used": false,
