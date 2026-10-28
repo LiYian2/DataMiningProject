@@ -203,11 +203,20 @@ def main():
         bg=singles.groupby(['arm','window']).joint_first1.sum().unstack(0)
         conditions=dict(integrity=True,normal_fpr_le_2pct=nb['normal_fpr']<=.02,
                         first_hit_gain_ge_30=improvement>=30,
-                        joint_coverage_nondecreased=candidate.joint_coverage1.mean()>=raw.joint_coverage1.mean(),
+                        joint_coverage_nondecreased=bool(candidate.joint_coverage1.mean()>=raw.joint_coverage1.mean()),
                         at_least3_backgrounds_nondecreased=int((bg.fit_rms>=bg.raw).sum())>=3)
         write(out/'confirmation.json',dict(candidate='frozen LOO fit-RMS readout',conditions=conditions,
              passed=all(conditions.values()),joint_first_hit_gain=improvement,
              scope='normal-record and synthetic-background transfer; no new real attack holdout'))
+        # The first execution completed every computation but failed to serialize
+        # a NumPy bool in confirmation.json. Preserve and exactly replay its files.
+        failed=ROOT/'results/triage/cpu-v1'
+        assert read(failed/'status.json')['status']=='FAILED'
+        assert 'not JSON serializable' in read(failed/'status.json')['traceback']
+        for prior in sorted(failed.iterdir()):
+            if prior.is_file() and prior.name not in ('status.json','freeze.json'):
+                assert sha(prior)==sha(out/prior.name),f'Retry changed computed product: {prior.name}'
+                checks.append('retry_byte_exact/'+prior.name)
         verify(ROOT,frozen)
         write(out/'checks.json',checks)
         products={p.name:sha(p) for p in out.iterdir() if p.is_file() and p.name!='status.json'}
