@@ -1217,14 +1217,16 @@
     "experiments/swat/summarize_controls.py": "87045a365a0cd0f82ff59b90103982d6adab26d2e3432f0fa02e9628f7f385d9",
     "experiments/triage/PROTOCOL.md": "43a4d31d22640569fe62a27e72f13a6ef95bd2cb670d1c1aa89e1e6e5ee073dd",
     "experiments/triage/catch.sbatch": "d68d7444b3ba6173232feb0adc47cf0fadd42e871e6489919dc1e106ce1e7d31",
-    "experiments/triage/check_metrics.py": "f5520903b6511902a89c442f4920fc230e8cc5cb617977a882effba8bf710109",
+    "experiments/triage/check_metrics.py": "0d7b118436a716062d491ffe171b07858e3df0abb1c54df3d535e248c539201a",
     "experiments/triage/cpu.sbatch": "61f7e24b4898e70139975a468cf477d51739d99dce05e29685ffd0936aed8906",
     "experiments/triage/freeze.py": "4a7a2ed137159f90bbd3a2222a313c56529bf31a14b89a8514767985981acf67",
     "experiments/triage/run_catch.py": "7a84185e5866e0223cd419d26e4708d127e635e350a3f888e0cbf681a81a61ea",
-    "experiments/triage/run_cpu.py": "dad4e5cb2ebeec043c17d9955fdb69f98e1d8302196afbe4cf03c9ea6c5bcc6d",
-    "experiments/triage/triage_core.py": "40d7099039ddabe2c0153380a3a810193aa75a4c5dd502ec54bab07749d15344",
+    "experiments/triage/run_cpu.py": "7f78cf69ea94f69d5a5b7b8d381c495a496ff2638b0599673714fdee5c44edc9",
+    "experiments/triage/triage_core.py": "612313d88827fabc075b0f45dc8b963e300808bf5e466623e0b568f4692412f0",
     "pyproject.toml": "5480948c2c9048571485ff842a9a715ac25ee59c400b1f5a31eb725820a24206",
-    "uv.lock": "396017e6cf8a1729a1df407997f0358fab8aed67c60f433fa012639689d2672e"
+    "uv.lock": "396017e6cf8a1729a1df407997f0358fab8aed67c60f433fa012639689d2672e",
+    "experiments/triage/SERIALIZATION_REPAIR.md": "bcc617b254c4d4c293292a3cfcca6bee9b91ffb5563e630630480c6a899d36a2",
+    "experiments/triage/FREEZE-v1.json": "ffaac1dc7ae74355bfc88bb02a1c7c09e6335f84d29afaa4a771057bcb66c33a"
   },
   "input_sha256": {
     "dataset/hai-23.05/hai-train4.csv": "56658c83657d42a65db982b864362e0d0ffeb96d1f7b357d5e76e3a5c522d940",
@@ -1312,6 +1314,7 @@
     "results/evidence_paths/reference-2021-v1/checkpoint.pt": "95b1788749f0bedad60d0f4d97ad275a21d6917bc85a88a63ea16f054c2a8f7d",
     "results/evidence_paths/reference-2021-v1/backbone_config.json": "0035c3fecf53d5bea0e28a4907ac459d9e65a2d1d5185a191e4ee91e368386e0"
   },
-  "raw_values_parsed": false,
-  "source_commit": "11f045c045329d0de0391ed1107a423bada324b0"
+  "raw_values_parsed": true,
+  "source_commit": "5983f94bc23927e9763a257106b96092250e2d72",
+  "retry_of": "16946a9 / CPU13378220; serialization-only, unchanged inputs and scientific protocol"
 }
