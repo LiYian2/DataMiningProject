@@ -79,9 +79,10 @@ locations are recorded in experiment manifests and the evidence-package inventor
 Existing A40 archives are immutable: this Git repair does not replace their
 source snapshots or claim that today's commits existed when those jobs ran.
 
-The remote repositories now use the user's existing local Git author settings,
-scoped to these two repositories. There is no configured root remote. A commit is
-a local history checkpoint, not a push to an external hosting service.
+At the October17 recovery checkpoint, the remote repositories used the user's
+existing local Git author settings, scoped to these two repositories, and the
+root had no configured hosting remote. Since October28, publication is performed
+from the local checkout described above. HPC still needs no hosting credentials.
 
 ## Portable backup and migration
 

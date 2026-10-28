@@ -1,3 +1,58 @@
+# CATCH continuation — alarm-time and normal-transfer round complete, 2026-10-28
+
+The user asked whether the story supports an A+ ambition, authorized clearly
+valuable experiments, and requested publication via local GitHub authentication.
+Read triage/RESULTS.md, STORY_AND_NEXT.md, PROTOCOL.md, STREAM_PROTOCOL.md and
+jobs.json. No new heartbeat or chat was created. All own compute jobs completed.
+
+CPU13378220 failed after42s only when serializing a NumPy bool at the final
+confirmation writer. Its directory/status is retained. Repair source5983f94,
+freeze099c0c1: CPU13378232 completed18s,892checks including27 byte-exact products
+from the failed run. All models, thresholds, perturbations and scientific gates
+are unchanged. Train4 was first parsed by the original frozen16946a9 job; the
+retry is not a second fresh holdout.
+
+Initial train4 confirmation:196608 points/54.61hours,1392-tail exclusion,832
+nonzero probes. Fixed LOO fit-RMS first-alarm jointHit1 rises19->69/600 versusraw;
+raw/fit-RMS/GLRT/calibration-RMS all retained. But LOO normal pointFPR25.1175%
+fails the <=2% condition: confirmation STOP. Fixed CATCH13378239 completed72s,
+930forwards,A40,unchanged weights/RNG anchors; train4 FPR1.0462%, weak-single
+coverage0.319%. LOO's26.90% coverage includes25.00% already-alarming clean
+background; new coverage2.066%, so it is not a high-quality detection victory.
+
+Existing attacks remain development:52 events,13 partial direct-target labels.
+LOO fit-RMS first-alarm jointTop1 is7/13 vs raw5/13; all three old CATCH seeds
+have0/13 first-alarm Top1. No causal root-source or algorithm-firstness claim.
+CPU diagnosis13378334 completed12s. PCV02 contributes90.94% of LOO false-alarm
+energy; the final two of eight normal blocks have97.59%/100% FPR after a small
+normal valve-position change. Opposite signed biases cancel in the full mean.
+
+A separate declared information-availability screen13378472 completed97s,A40,
+5686forwards,source746bdf2. Fixed weights,2048 historical input,report128,
+normal-only recalibration,common1920-point warmup. A101 is fully warmup and stays
+in the52 denominator as missed. Available-before-end events rise2->25/52;
+point AP falls and validation1 FPR2.6184% fails the frozen2% guard. STOP this
+cadence; do not adjust thresholds/cadence or add seeds to rescue it. This later
+screen treats train4 as development, not another unseen confirmation.
+
+All93 primary manifest products were downloaded and verified locally; small
+tables, manifests, two figure pairs and failure records are tracked in triage/.
+Bulk artifacts live under results/triage on dm1 and outputs/catch-triage locally.
+The original paper reproduction, prior STOP records and old capsules remain
+unchanged. Original proposal reductions still apply. Highest-value next work is
+the final report/poster, targeted human replay and members' explanation of the
+evidence; no necessary new training or GPU remains in this bounded round.
+
+Git publication uses local work/dm-publish and the user's authenticated GitHub
+account. Repository: https://github.com/LiYian2/DataMiningProject.git (private).
+main preserves parent history; catch-runtime preserves24 CATCH commits and the
+recorded26ca0ae gitlink. A real recursive GitHub clone succeeded. No GitHub token
+was copied to HPC. Source transfers to dm1 use fast-forward Git bundles. Commit
+meaningful changes and push from the local publishing checkout; keep datasets,
+weights, environments and bulk arrays outside Git.
+
+The dated completed records below remain historical evidence, not live job state.
+
 # CATCH continuation — timing and attribution round complete, 2026-10-19
 
 The user requested broader motivated exploration, authorizing individual debug

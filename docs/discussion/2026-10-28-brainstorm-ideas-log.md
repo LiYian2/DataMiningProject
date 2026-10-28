@@ -46,3 +46,40 @@ CPU重跑已完成，先前保存的结果全部逐字节一致。固定权重�
 出现了一个重要的边界：不用完整事件范围后，RMS定位仍有收益；但冻结的LOO检测器在新正常记录上的点误报率达到25.1%，因此没有通过部署可靠性的确认条件。我们可以保留“排查方向更准”的结论，却不能据此说检测器已经可靠。我会把这段误报对应的正常偏移查清楚，作为实际意义和局限的一部分。
 
 Actual CPU13378232 completed18s,892checks,30products locally verified. GPU13378239 completed72s,oneA40,no training,all allocation released. Train4 normal pointFPR:CATCH1.0462%,LOO25.1175%. LOO fit-RMS first-alarm jointHit1 on600new single perturbations:69/600 vs raw19/600; candidate fails its normal-FPR guard. Existing13partially annotated real attacks:LOO fit-RMS7/13 first-alarm top1 vs raw5/13; CATCH all3seeds0/13 atfirstalarm. These are exploratory real-attack summaries. The previous known-event readout cannot substitute for first-alarm support. Full tables preserve calibration-RMS and GLRT controls.
+
+## Final research checkpoint
+
+Availability inspection found that the offline2048 replay backdates scores to
+points inside a window whose full input is not yet available. Only2/52 observed
+attacks receive a score before their end under that configuration. This is a
+configuration-specific timing bound, not proof that CATCH inherently cannot be
+used online. A single fixed128-report historical-window screen was therefore
+frozen before execution, with unchanged weights and normal-only calibration.
+
+Normal-drift diagnosis13378334 completed12s. PCV02 contributes90.94% of LOO
+false-alarm residual energy. Its last two normal blocks move from earlier means
+near11.67–11.69% to12.26–12.27%, while prediction remains near11.8%. Earlier and
+later signed biases cancel in the global mean, so the full-record average hides
+the long local false alarms. All15 targets and eight blocks are retained; no
+target deletion, recentering or threshold rescue was performed.
+
+每128秒输出一次的对照也完成了，用时97秒。在统一暖机范围、保留全部52个事件的口径下，事件结束前可获得的报警从2/52提升到25/52；但一段正常验证期的误报率为2.62%，超过预先规定的2%，首次报警Top‑1也只有1/13。
+
+这个结果值得保留：输出时钟确实改善了及时性，但没有同时解决误报和定位。该方案未通过完整门槛，我不会再通过调整节奏或阈值来把它“调过关”。
+
+Screen13378472 executed5686forwards in97s, source746bdf2, with both prediction
+records saved before reading labels. AP falls on both development attack files.
+The previously untouched train4 is explicitly development for this later screen.
+All93 manifest products across the four successful packages were downloaded and
+SHA256 checked; the CPU-v1 failure remains intact. Source files were frozen and
+committed before each job. The final scheduler snapshot has no queued jobs.
+
+关键补充实验都已结束，已经把检测、定位、误报和输出时机之间的关系补齐了。现在我在整理可复核的结论，并完成GitHub的最终提交与克隆验证；不再追加没有明确问题的新实验。
+
+Decision: enough controlled empirical/mechanistic depth to aim at Excellent
+rubric bands, without a grade guarantee or algorithm-firstness claim. The useful
+next deliverables are a coherent6–10-page report, poster, diagnostic case figure,
+and human rerun/Q&A preparation. Preserve reduced proposal scope and all failed
+gates; do not label a detector reliable simply because a rank or timely-hit count
+improves. Final GitHub publication receipts live outside the repository to avoid
+self-referential commit assertions. No further compute is required in this round.

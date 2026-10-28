@@ -43,8 +43,29 @@
     "decision": "CONFIRMATION_FAILED_NORMAL_FPR"
   },
   "diagnosis": {
-    "status": "READY_TO_SUBMIT",
+    "status": "COMPLETED",
     "gpu_requested": false,
-    "limit_seconds": 300
-  }
+    "limit_seconds": 300,
+    "job_id": "13378334",
+    "source_commit": "fe8e40e",
+    "elapsed": "00:00:12",
+    "exit_code": "0:0",
+    "output": "results/triage/diagnosis-v1"
+  },
+  "stream128": {
+    "job_id": "13378472",
+    "status": "COMPLETED",
+    "source_commit": "746bdf2",
+    "output": "results/triage/stream128-v1",
+    "gpu": "A40",
+    "limit_seconds": 600,
+    "training": false,
+    "exploratory": true,
+    "elapsed": "00:01:37",
+    "exit_code": "0:0",
+    "forward_calls": 5686,
+    "decision": "STOP_VALIDATION1_FPR"
+  },
+  "remaining_compute_jobs": [],
+  "round_status": "COMPLETE_BOUNDED_RESEARCH"
 }
