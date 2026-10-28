@@ -1,0 +1,50 @@
+{
+  "round": "2026-10-28",
+  "ssh_alias": "dm1",
+  "source_commit": "16946a9",
+  "gpu": {
+    "job_id": "13378239",
+    "status": "COMPLETED",
+    "source_commit": "099c0c1",
+    "elapsed": "00:01:12",
+    "exit_code": "0:0",
+    "limit_seconds": 600,
+    "gpu": "A40",
+    "forward_calls": 930,
+    "output": "results/triage/catch-v1",
+    "training": false
+  },
+  "prior_results_unchanged": true,
+  "cpu_v1": {
+    "job_id": "13378220",
+    "status": "FAILED_FINAL_JSON_SERIALIZATION",
+    "partition": "debug",
+    "cpus": 4,
+    "gpu_requested": false,
+    "limit_seconds": 600,
+    "output": "results/triage/cpu-v1",
+    "elapsed": "00:00:42",
+    "exit_code": "1:0",
+    "checks_passed": 865
+  },
+  "cpu_v2": {
+    "job_id": "13378232",
+    "status": "COMPLETED",
+    "source_commit": "099c0c1",
+    "output": "results/triage/cpu-v2",
+    "partition": "debug",
+    "cpus": 4,
+    "gpu_requested": false,
+    "limit_seconds": 600,
+    "repair_only": true,
+    "elapsed": "00:00:18",
+    "exit_code": "0:0",
+    "checks": 892,
+    "decision": "CONFIRMATION_FAILED_NORMAL_FPR"
+  },
+  "diagnosis": {
+    "status": "READY_TO_SUBMIT",
+    "gpu_requested": false,
+    "limit_seconds": 300
+  }
+}
