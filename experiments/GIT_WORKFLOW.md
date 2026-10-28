@@ -1,5 +1,21 @@
 # Git history and research checkpoints
 
+## Local GitHub publication, 2026-10-28
+
+The user authorized publication to the existing private repository
+`https://github.com/LiYian2/DataMiningProject.git`. GitHub authentication stays on
+the local workstation. `main` preserves the complete parent history; the separate
+`catch-runtime` branch preserves all 24 CATCH commits through `26ca0ae`, including
+upstream ancestry. The submodule URL now points to that repository so a recursive
+clone can fetch the recorded gitlink without an extra bundle-import step.
+
+The local publishing checkout is restored from verified complete bundles and
+compared with dm1 before work. Pushes use explicit branches, without force.
+Source transfers to dm1 use a Git bundle and a fast-forward after a clean-tree
+check. Dataset, environments, checkpoints and bulk arrays remain excluded.
+The historical upstream-plus-incremental-bundle recovery below is still valid
+for old snapshots and is retained as a record of that earlier workflow.
+
 ## Diagnosis on 2026-10-17
 
 Both dm and dm1 root repositories had an unborn `main`: no branch references,

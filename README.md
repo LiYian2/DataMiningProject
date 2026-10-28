@@ -2,16 +2,29 @@
 
 本目录管理 Python 3.13 环境、依赖锁文件、兼容补丁、数据集和 HPC 作业脚本。
 当前科研进展、已完成实验和边界见 [CONTINUATION.md](experiments/CONTINUATION.md)。
-官方实现保存在 `CATCH/` Git 子模块中：
+官方实现保存在 `CATCH/` Git 子模块中，来源为
 `https://github.com/decisionintelligence/CATCH.git`，上游提交
 `3647c69be5eb56649b072596cf89098e689e20c3`。
 
+## 从 GitHub 获取完整源码
+
+```bash
+git clone --recurse-submodules https://github.com/LiYian2/DataMiningProject.git
+cd DataMiningProject
+```
+
+私有仓库需要当前 Git 客户端有访问权限。`main` 保存研究项目历史；同一仓库的
+`catch-runtime` 分支保存完整 CATCH 上游历史及已固定的兼容修改，供子模块取用。
+无需在 HPC 配置 GitHub 凭据；可以在本地克隆、提交和推送，再将源码或 Git bundle
+传到计算账号。数据、环境、权重与大型结果另按读者指南恢复，不在 Git 中。
+
 ## 当前科研入口
 
-2026-10-18 用户已重开有界探索。[正常工况支持度诊断已完成](experiments/reopen/SUPPORT_FINDINGS.md)，
-该距离代理没有隔离已知正常偏差。[条件误差尺度完整试验已停止](experiments/reopen/SCALE_RESULTS.md)：
-正常误报降低，但固定单目标扰动的持续覆盖与定位未保住。闭合关系图筛查已冻结，等待容器。
-保留上一轮已验收的证据包和失败结论；下方“本轮完成”指 2026-10-17 交付。
+2026-10-19 的[时序关系与定位实验](experiments/next19/RESULTS.md)已完成：
+频率关系候选未通过固定门槛；固定报警后的 RMS 读出改善了受控扰动定位，GLRT
+没有相对 RMS 的优势。检测漏报、事件内部覆盖不足及来源歧义仍然存在。
+2026-10-28 用户批准进一步补强报警到排查的实际价值；最新范围与状态见 continuation。
+保留此前证据包和所有失败结论；下方“本轮完成”指 2026-10-17 的限定交付。
 
 HAI 的复现入口、完整工作目录恢复方式和各项验证的实际范围见
 [读者指南](experiments/completion/READER_GUIDE.md)。该入口从原始正常 CSV
@@ -70,7 +83,8 @@ PyTorch wheel 自带 CUDA 用户态依赖，无需加载系统 CUDA module。
 提交为 `26ca0ae58905d133d53476fdd3f53172e8cdabf2`；根仓库记录该指针、
 可读补丁和 `patches/catch-runtime.bundle`。该本地提交尚不在公共上游中。
 
-新克隆总仓库后，先导入随仓库保存的 runtime 提交，再初始化对应子模块：
+GitHub 新克隆使用上面的 `--recurse-submodules` 即可。旧离线 bundle 或仍指向上游
+的历史提交可继续使用以下恢复方式：
 
 ```bash
 git submodule init
