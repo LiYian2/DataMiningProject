@@ -28,7 +28,8 @@ Top5也未全面改善。所有种子、完整分母、失败与对照均已归�
 
 [课程报告与展示准备](reports/course/README.md)提供可编辑报告、图表、海报内容和证据入口；
 这些是需成员核验与改写的辅助草稿。[成员 issue #1 的审查](docs/collaboration/ISSUE_1_REVIEW.md)
-和[整体进度说明](docs/collaboration/PROJECT_PROGRESS_ISSUE.md)支持后续协作。
+和[整体进度 issue #2](https://github.com/LiYian2/DataMiningProject/issues/2)支持后续协作，
+[正文快照](docs/collaboration/PROJECT_PROGRESS_ISSUE.md)保留固定证据链接。
 
 2026-10-28 的[报警时间、正常迁移和实际排查实验](experiments/triage/RESULTS.md)已完成。
 RMS改善了部分固定LOO定位，但新正常期误报25.12%，迁移确认未过门槛；固定权重

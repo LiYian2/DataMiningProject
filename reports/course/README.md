@@ -8,6 +8,8 @@ This directory contains an **AI-assisted, editable preparation draft** for AIAA3
 - [build_report.py](build_report.py): template-preserving DOCX builder owned by the main task. It supports headings, plain-text equations, simple tables, whole-line image references, `<!-- members -->` and `<!-- pagebreak -->`.
 - [evidence/overview-README.md](evidence/overview-README.md): source and scope of the overview figures. The report uses `overview-swat-report` and `overview-hai-report`; larger versions suit a poster or standalone viewing.
 
+Project-wide narrative and collaboration updates: [GitHub issue #2](https://github.com/LiYian2/DataMiningProject/issues/2).
+
 ## Current drafting status
 
 The report separates official SWaT score/label reproduction from common normal calibration; early 18/21 context redundancy from the later real3 set; C3 real−copy interactions from M6 real−zero effects; first-alarm from whole-event retrieval; and sample time from score availability. It does not combine distinct experimental stages into a new detector. It preserves failed conditions, partial annotations and reduced proposal scope.

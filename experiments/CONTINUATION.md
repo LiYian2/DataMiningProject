@@ -53,7 +53,8 @@ pages (15 total), all visually checked; source, DOCX and PDF hashes are recorded
 SWaT originals are now in `swat/evidence/`; no new reproduction was run to replace
 missing published tables. The review of EnjiXiong's issue #1 is recorded in
 `../docs/collaboration/ISSUE_1_REVIEW.md`; the overall progress issue has a saved
-body in `../docs/collaboration/PROJECT_PROGRESS_ISSUE.md`.
+body in `../docs/collaboration/PROJECT_PROGRESS_ISSUE.md`. It is published at
+https://github.com/LiYian2/DataMiningProject/issues/2 (body verified byte-for-byte).
 
 Publication uses the local authenticated GitHub checkout `work/dm-publish`,
 then fast-forward bundles to dm1. No GitHub credential is placed on HPC. Preserve
