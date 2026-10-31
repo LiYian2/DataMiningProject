@@ -1,0 +1,191 @@
+{
+  "archived_on": "2026-10-31",
+  "source_local_directory": "/home/leo/Documents/Codex/2026-10-11/wo/outputs/swat",
+  "source_compute_directory": "historical dm/dm1 ~/dm/results/swat; copied local companion is the source for this publication",
+  "kind": "byte-identical archived scalar metrics, event tables and provenance; no model execution",
+  "runs": {
+    "catch-label": [
+      2021,
+      2022,
+      2023
+    ],
+    "catch-score": [
+      2021,
+      2022,
+      2023
+    ],
+    "iforest": [
+      2021,
+      2022,
+      2023
+    ],
+    "pca": [
+      2021
+    ]
+  },
+  "published_protocol_rows": 6,
+  "common_evaluation_rows": 10,
+  "event_rows_per_run": 35,
+  "total_original_files": 36,
+  "total_original_bytes": 62233,
+  "verification": {
+    "per_seed_numeric_fields_vs_metrics_json": 180,
+    "published_numeric_fields_vs_metrics_json": 21,
+    "summary_statistics_vs_per_seed": 72,
+    "event_table_count_checks": 10,
+    "all_copied_files_byte_identical": true
+  },
+  "limitations": [
+    "Archived scalar evidence does not rerun training or inference.",
+    "Published-score and published-label protocols remain separate from common operational evaluation.",
+    "PCA has one deterministic fit; no sample standard deviation is claimed.",
+    "The longest-event exclusion is post-hoc diagnosis only, not the primary benchmark.",
+    "Three SWaT seeds are 2021/2022/2023; HAI CATCH reference seeds are 2021/3021/4021."
+  ],
+  "files": {
+    "completion.json": {
+      "sha256": "75af9d39ca1d4cacfb52b891da953c1a7cc87a04f3e66aaad0ab3190cff333de",
+      "bytes": 389
+    },
+    "per_seed.csv": {
+      "sha256": "7d3df1c0d81f517e8310ea09f4ec824a5047b2a41fb2b9007a4e2ba4a30bb94d",
+      "bytes": 3102
+    },
+    "published_protocol.csv": {
+      "sha256": "fdf52b4671473381b069b5c30baef22f40746a5e819d063160439b80d153be6a",
+      "bytes": 487
+    },
+    "summary.csv": {
+      "sha256": "feab061e82c718462038b507cbce7daa03abba4972444ba677d8eda507403475",
+      "bytes": 1308
+    },
+    "event_duration_audit.csv": {
+      "sha256": "59731750aa972b915ed2a4ebe47a5e3ed6fa27723aa3e993781a2b52ba68e24b",
+      "bytes": 2215
+    },
+    "long_event_diagnostic.json": {
+      "sha256": "6d504854a97dbdc52326da459d1512c48dde84c8c9cdfd9a662f72ab48caa2f3",
+      "bytes": 2978
+    },
+    "full/catch-label-2021/metadata.json": {
+      "sha256": "d9ae44ab84f1f8ee7d5809791ec9e3d5212269b807eddead55a388147f5bc05d",
+      "bytes": 2661
+    },
+    "full/catch-label-2021/metrics.json": {
+      "sha256": "ebc3e62ab10ebfba1ab9f6924a61e6ad55f2f0b6f56b3130ad24c542ad1f7deb",
+      "bytes": 803
+    },
+    "full/catch-label-2022/metadata.json": {
+      "sha256": "baf7092604ad07d6509bcd93c6b38863d0c513f0b643bcdfc1ba32a341eed105",
+      "bytes": 2661
+    },
+    "full/catch-label-2022/metrics.json": {
+      "sha256": "f8daba1e1219f1d5700a9eb90a7d1fab2d7455cce7b80423ae36b0a65b291a86",
+      "bytes": 796
+    },
+    "full/catch-label-2023/metadata.json": {
+      "sha256": "cb0a36cff2db61182d6c2dc5e2dd6dcf8a5fda5fa51f06158a09a587c408121f",
+      "bytes": 2661
+    },
+    "full/catch-label-2023/metrics.json": {
+      "sha256": "935865ad0ce26a8d532f0e3d50211486cf0a427f94460f86dcf62291558a843b",
+      "bytes": 816
+    },
+    "full/catch-score-2021/metadata.json": {
+      "sha256": "85f399df48e169464004e3c82224517945e7a1d775ee2634a1053fc29ef19567",
+      "bytes": 2766
+    },
+    "full/catch-score-2021/metrics.json": {
+      "sha256": "d702613cd11b1fad7567c69e200ffa951cf84fda63b72942c136b756e996ce5e",
+      "bytes": 792
+    },
+    "full/catch-score-2022/metadata.json": {
+      "sha256": "b8f734873d408b8fccd5e4df9c64944542f26a9b487a9cb2016f3c0f0e529dd6",
+      "bytes": 2766
+    },
+    "full/catch-score-2022/metrics.json": {
+      "sha256": "b760b179a2c2434410d0350a4f5874735f8804fceef01adf205cc71ae0279d57",
+      "bytes": 790
+    },
+    "full/catch-score-2023/metadata.json": {
+      "sha256": "00c4c9d1509b563b07098b3503b917ff7e6e7da98dfbf57e319fd1a8f15e7bfb",
+      "bytes": 2766
+    },
+    "full/catch-score-2023/metrics.json": {
+      "sha256": "bdc76730ce09799fb122a0e2b207cbc081a1a14b1862b3371e2304d239784a2f",
+      "bytes": 777
+    },
+    "full/iforest-2021/metadata.json": {
+      "sha256": "28a5c068bd8e219397ead7717f1395f4039e010252cf8abc80a3ad961bc2c815",
+      "bytes": 1558
+    },
+    "full/iforest-2021/metrics.json": {
+      "sha256": "8f1d5fb804501de7ff0eee8318b6e611ce01831efaf6e293ac65249ab1ed2f8d",
+      "bytes": 673
+    },
+    "full/iforest-2022/metadata.json": {
+      "sha256": "f8c0565989b3de3ff420ebe78ddfb9275e5cd4ae74d3e52bfd816cbbb5d6eac4",
+      "bytes": 1558
+    },
+    "full/iforest-2022/metrics.json": {
+      "sha256": "dd9de79ec60cb614b0701eded4404ce8b46506ddc2b9e37ceb881354ea7bd1d2",
+      "bytes": 668
+    },
+    "full/iforest-2023/metadata.json": {
+      "sha256": "9f9fb613cc71b37e826171bcc109a6cc364019e0f88cf7fb81019932c34b8b52",
+      "bytes": 1558
+    },
+    "full/iforest-2023/metrics.json": {
+      "sha256": "8f3c37c577b77c40230687f3084acaa12fef51b38566138c0c1ebbdc159fce8b",
+      "bytes": 668
+    },
+    "full/pca-2021/metadata.json": {
+      "sha256": "03390dc14dd4d7fbd5c26d0328bcf3d8035626d66b7b5fd8fe98b7d1674da6e3",
+      "bytes": 1508
+    },
+    "full/pca-2021/metrics.json": {
+      "sha256": "af1b51fc3aa33e8e2ae2b20e1d5b0facdc100f9514f64c8e822648c33056acb0",
+      "bytes": 669
+    },
+    "full/catch-label-2021/events.csv": {
+      "sha256": "b2fba6a5ef921dd6d6e23d677acaf425428114a1fa4518391d6a0895d5d73392",
+      "bytes": 2321
+    },
+    "full/catch-label-2022/events.csv": {
+      "sha256": "4b58f9bd5154ec633db586318f19307763d491381965a957f1bcce72ad3df7e2",
+      "bytes": 2323
+    },
+    "full/catch-label-2023/events.csv": {
+      "sha256": "5c968918efb9d98470170dcb0752477d06a5dd37536aeda87b4d5d8922bad7e4",
+      "bytes": 2277
+    },
+    "full/catch-score-2021/events.csv": {
+      "sha256": "b2a057932233bd142f1050ed40f0def152ec4306879666fbd5700ec63b20e4fb",
+      "bytes": 2231
+    },
+    "full/catch-score-2022/events.csv": {
+      "sha256": "c5d6d4b6eb36b1eb4824f3907c43dc8d5e870ff163316dd150d293bfd9e3ac9b",
+      "bytes": 2290
+    },
+    "full/catch-score-2023/events.csv": {
+      "sha256": "eda75e18f7e0cf1bd5f49285492d04b4d9f337904d7dfbcecce05b40b198a732",
+      "bytes": 2281
+    },
+    "full/iforest-2021/events.csv": {
+      "sha256": "1198379ea639bdb780c7c54b42abd8afeaa1ea27591ae0b295b2550701089820",
+      "bytes": 2067
+    },
+    "full/iforest-2022/events.csv": {
+      "sha256": "1df3d2646aa0687a76288f36c82b7137e76ac94d7cbb3451e84402544d17374d",
+      "bytes": 2061
+    },
+    "full/iforest-2023/events.csv": {
+      "sha256": "2bceb363e21a788dc42ca6b2e039098266eb3063bf45f02a7d101444f6352304",
+      "bytes": 2058
+    },
+    "full/pca-2021/events.csv": {
+      "sha256": "76f8cd6b767386fabb5dd43be431725792a6213798755044fec7adad58ae2e89",
+      "bytes": 1930
+    }
+  }
+}

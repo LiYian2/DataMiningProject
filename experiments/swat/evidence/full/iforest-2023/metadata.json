@@ -1,0 +1,57 @@
+{
+  "model": "iforest",
+  "seed": 2023,
+  "pilot": false,
+  "dataset_sha256": "a8bad2c5f770dbd04e7ad44f58f565caf1c4fe1a68ab62d2d8625adb4d4cdceb",
+  "protocol": {
+    "dataset": "SWAT.csv",
+    "train_end": 495000,
+    "fit_end": 396000,
+    "calibration_end": 494304,
+    "test_evaluation_length": 448512,
+    "validation_false_positive_rate": 0.01,
+    "sample_period_seconds_assumption": 1,
+    "alarm_merge_gap_samples": 0,
+    "seeds": [
+      2021,
+      2022,
+      2023
+    ],
+    "pca": {
+      "n_components": 0.95,
+      "svd_solver": "full"
+    },
+    "isolation_forest": {
+      "n_estimators": 100,
+      "max_samples": 256,
+      "contamination": "auto",
+      "max_features": 1.0,
+      "bootstrap": false
+    },
+    "paper": {
+      "url": "https://arxiv.org/html/2410.12261v5",
+      "table": 2,
+      "catch_score_roc_auc": 0.345,
+      "catch_label_affiliation_f1": 0.755,
+      "note": "Paper PCA uses TODS PCAODetector and IF uses Merlion; our sklearn baselines are independently specified, not exact reproductions of those wrappers."
+    }
+  },
+  "python": "3.13.16 (main, Oct  9 2026, 15:23:36) [Clang 22.1.3 ]",
+  "job_id": "12989360",
+  "versions": {
+    "torch": "2.13.0+cu126",
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "upstream_commit": "3647c69be5eb56649b072596cf89098e689e20c3",
+  "hyperparameters": {
+    "n_estimators": 100,
+    "max_samples": 256,
+    "contamination": "auto",
+    "max_features": 1.0,
+    "bootstrap": false
+  },
+  "peak_host_rss_kib": 1237804
+}

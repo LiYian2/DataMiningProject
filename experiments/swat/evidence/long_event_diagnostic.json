@@ -1,0 +1,85 @@
+{
+  "longest_label_run": {
+    "label_run_id": 22,
+    "test_start_index": 227828,
+    "test_end_index_exclusive": 263728,
+    "length": 35900,
+    "detected": true,
+    "fraction_flagged": 0.0548746518105849,
+    "mean_score": 0.0060475920327007
+  },
+  "positive_points_share": 0.6572563665989272,
+  "note": "Post-hoc diagnostic only; primary benchmark unchanged. Exclusion retains all normal points and removes the single longest labeled run.",
+  "runs": [
+    {
+      "run": "catch-label-2021",
+      "AP_without_longest": 0.12611339878889233,
+      "ROC_without_longest": 0.6168168580189798,
+      "macro_event_point_coverage": 0.0966548383586322,
+      "median_event_point_coverage": 0.0185185185185185
+    },
+    {
+      "run": "catch-label-2022",
+      "AP_without_longest": 0.1284513967007827,
+      "ROC_without_longest": 0.6186158942804931,
+      "macro_event_point_coverage": 0.09898403825537114,
+      "median_event_point_coverage": 0.0111111111111111
+    },
+    {
+      "run": "catch-label-2023",
+      "AP_without_longest": 0.12225136659387541,
+      "ROC_without_longest": 0.6122727182473842,
+      "macro_event_point_coverage": 0.08637641208773927,
+      "median_event_point_coverage": 0.0145530145530145
+    },
+    {
+      "run": "catch-score-2021",
+      "AP_without_longest": 0.19193372931838293,
+      "ROC_without_longest": 0.7414986839961308,
+      "macro_event_point_coverage": 0.20224714160133245,
+      "median_event_point_coverage": 0.0172166427546628
+    },
+    {
+      "run": "catch-score-2022",
+      "AP_without_longest": 0.18655840998694165,
+      "ROC_without_longest": 0.7429989481505483,
+      "macro_event_point_coverage": 0.1933809510574941,
+      "median_event_point_coverage": 0.037037037037037
+    },
+    {
+      "run": "catch-score-2023",
+      "AP_without_longest": 0.20074674699120146,
+      "ROC_without_longest": 0.7525260755154992,
+      "macro_event_point_coverage": 0.20742838975481254,
+      "median_event_point_coverage": 0.0320781032078103
+    },
+    {
+      "run": "iforest-2021",
+      "AP_without_longest": 0.0657838600229661,
+      "ROC_without_longest": 0.5890336180902883,
+      "macro_event_point_coverage": 0.15032084458410835,
+      "median_event_point_coverage": 0.0
+    },
+    {
+      "run": "iforest-2022",
+      "AP_without_longest": 0.07519361693633742,
+      "ROC_without_longest": 0.6068280748938418,
+      "macro_event_point_coverage": 0.22802774238146173,
+      "median_event_point_coverage": 0.0156657963446475
+    },
+    {
+      "run": "iforest-2023",
+      "AP_without_longest": 0.08074282853961195,
+      "ROC_without_longest": 0.5871216494682086,
+      "macro_event_point_coverage": 0.21039885904045938,
+      "median_event_point_coverage": 0.0011834319526627
+    },
+    {
+      "run": "pca-2021",
+      "AP_without_longest": 0.21546565973422518,
+      "ROC_without_longest": 0.5479633814748388,
+      "macro_event_point_coverage": 0.6860465605925646,
+      "median_event_point_coverage": 1.0
+    }
+  ]
+}
