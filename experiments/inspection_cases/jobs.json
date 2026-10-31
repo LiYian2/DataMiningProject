@@ -1,0 +1,44 @@
+{
+  "created_utc": "2026-10-31T03:23:35.375018+00:00",
+  "host": "dm1",
+  "base_commit": "d044cf0c2eb7fef2ecf267be05d65a91d87bbf54",
+  "scheduler_note": "Two GPU jobs subsequently ran concurrently; pending limits are snapshot-specific, not a permanent one-job account claim.",
+  "jobs": [
+    {
+      "job_id": "13429343",
+      "task": "fixed CATCH alarms / inspection and normal cases",
+      "limit_minutes": 5,
+      "gpus": 0,
+      "source_commit": "d69bf21",
+      "status_at_submit": "SUBMITTED",
+      "state": "FAILED",
+      "elapsed_seconds": 8,
+      "exit_code": "1:0",
+      "failure_phase": "figures",
+      "cause": "Matplotlib Axes.set does not accept linthresh; numerical stages passed."
+    },
+    {
+      "job_id": "13429442",
+      "task": "inspection plot API repair and exact numerical replay",
+      "limit_minutes": 5,
+      "gpus": 0,
+      "source_commit": "54748e3",
+      "status_at_submit": "SUBMITTED",
+      "state": "CANCELLED",
+      "elapsed_seconds": 0,
+      "exit_code": "0:0",
+      "reason": "Pending shared debug MaxJobsPerAccount; moved unchanged CPU task to authorized ordinary CPU queue."
+    },
+    {
+      "job_id": "13429633",
+      "task": "inspection plot API repair and exact replay",
+      "partition": "i64m512u",
+      "limit_minutes": 5,
+      "gpus": 0,
+      "source_commit": "54748e3",
+      "state": "COMPLETED",
+      "elapsed_seconds": 19,
+      "exit_code": "0:0"
+    }
+  ]
+}

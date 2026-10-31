@@ -1,0 +1,40 @@
+{
+  "cases": [
+    {
+      "attack_id": "A102",
+      "record": 1,
+      "selection_rule": "earliest eligible",
+      "target": "P1_PIT01",
+      "target_index": 10,
+      "start_index": 5700,
+      "end_exclusive": 5899,
+      "plot_start": 5444,
+      "plot_end": 6272,
+      "feature_start_time": "2022-08-12 17:35:01",
+      "seed2021_first_positive_index": 5750,
+      "seed2021_available_index": 6143,
+      "prediction_definition": "fixed-fit-standardized observation minus saved residual",
+      "case_is_additional_independent_evidence": false
+    },
+    {
+      "attack_id": "A233",
+      "record": 2,
+      "selection_rule": "longest eligible",
+      "target": "P1_LIT01",
+      "target_index": 7,
+      "start_index": 197160,
+      "end_exclusive": 199212,
+      "plot_start": 196904,
+      "plot_end": 199468,
+      "feature_start_time": "2022-08-19 06:46:01",
+      "seed2021_first_positive_index": 197160,
+      "seed2021_available_index": 198655,
+      "prediction_definition": "fixed-fit-standardized observation minus saved residual",
+      "case_is_additional_independent_evidence": false
+    }
+  ],
+  "selection_uses_outcomes": false,
+  "figure_seed": 2021,
+  "attacks_are_evaluation_annotations": true,
+  "retrospective_sample_ranks_are_not_online_alarms": true
+}
