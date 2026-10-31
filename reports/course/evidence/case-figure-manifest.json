@@ -1,0 +1,94 @@
+{
+  "rendered_on": "2026-10-31",
+  "source_file": "reports/course/build_case_figures.py",
+  "source_sha256": "9361c6eabbb1f3fe902bb5402aa4ac2d2e1f78551276a68f213a26553444a24b",
+  "evidence_package": "experiments/inspection_cases/evidence/cpu-v2",
+  "inputs": {
+    "experiments/inspection_cases/evidence/cpu-v2/case_selection.json": {
+      "sha256": "4ae294a093f2816400b87b578de26d1b29048011caadbc7354fbb69b28c00313",
+      "bytes": 1285
+    },
+    "experiments/inspection_cases/evidence/cpu-v2/case-A102-seed2021.csv": {
+      "sha256": "8a8009f87ac59e1830ce2279f302b53a49f5c178d94d0a9c27b6d60f3f5f11f4",
+      "bytes": 152964
+    },
+    "experiments/inspection_cases/evidence/cpu-v2/case-A233-seed2021.csv": {
+      "sha256": "5d6f4a27bb30dc8f3dbfa9f2431b6cce833550736bb5c65de455bc9eac37d61a",
+      "bytes": 458285
+    },
+    "experiments/inspection_cases/evidence/cpu-v2/train4-pcv02-display60.csv": {
+      "sha256": "e3ad5f7ba49a4225c9bc2a6b3d56af9c448d74a1054e359516d523d9b89cc9a8",
+      "bytes": 326472
+    },
+    "experiments/inspection_cases/evidence/cpu-v2/train4-pcv02-blocks.csv": {
+      "sha256": "364730862260416ab3555abc1938d1b527061f8701f2e138ccf21bb74bbc8f5e",
+      "bytes": 1350
+    },
+    "experiments/inspection_cases/evidence/cpu-v2/normal_metadata.json": {
+      "sha256": "6ca6b058677a47efba0c2a38e0336c3fda9e3b56036429492e3c12562ca5e0e2",
+      "bytes": 387
+    }
+  },
+  "outputs": {
+    "reports/course/figures/case-A102-report.png": {
+      "sha256": "db257083b70f5cfe124860971536417b7059dcf1e8f183177d9d35ef294d7ff3",
+      "bytes": 227884
+    },
+    "reports/course/figures/case-A102-report.pdf": {
+      "sha256": "5fcaa73ef35e57dcc206cb8ed7d39647ab7b591ad594ce95fe5342cf79e64b51",
+      "bytes": 66112
+    },
+    "reports/course/figures/case-A233-report.png": {
+      "sha256": "879e731a70bd96526f8baea309cee9fabd13f6f2d24294b8219ff3e7648ecb90",
+      "bytes": 298988
+    },
+    "reports/course/figures/case-A233-report.pdf": {
+      "sha256": "f3bf93d3cdb30e30b90a139e933f2897b557d2667f350702037e2c73935de89e",
+      "bytes": 118096
+    },
+    "reports/course/figures/normal-pcv02-report.png": {
+      "sha256": "a3be4b3e8068ff525b608edf2cc25f74740f974085075710d044508a7ef59fe5",
+      "bytes": 113173
+    },
+    "reports/course/figures/normal-pcv02-report.pdf": {
+      "sha256": "42ae103109b2d588e85fc2550d3d4b234f2e4ac42b30fc48149f7d424b854de5",
+      "bytes": 75162
+    }
+  },
+  "scope": {
+    "model_calls": 0,
+    "raw_data_parsed": false,
+    "changed_thresholds": false,
+    "case_selection": "metadata-only frozen earliest eligible A102 and longest eligible A233",
+    "seed": 2021,
+    "case_axis_units": "Observed/predicted in original fixed-fit SD coordinates; scores divided by unchanged thresholds; trailing64 rank 1 through15",
+    "clocks": "t = first positive CATCH sample; q = containing2048-window end. Diamond LOO ranks use contemporaneous contributions through q. Gray interval is annotation only.",
+    "normal_case": "Complete196608-sample54.6133h normal prefix; 60s descriptive bins (last short bin retained), metrics from full-resolution8 equal blocks."
+  },
+  "print_layouts": {
+    "case-A102-report": {
+      "width_inches": 6.4,
+      "height_inches": 6.5
+    },
+    "case-A233-report": {
+      "width_inches": 6.4,
+      "height_inches": 6.5
+    },
+    "normal-pcv02-report": {
+      "width_inches": 6.4,
+      "height_inches": 4.7
+    }
+  },
+  "font_points": "8\u201310",
+  "verification": {
+    "all_six_input_files_match_completed_package": true,
+    "source_ast_valid": true,
+    "all_three_final_pngs_visually_inspected": true,
+    "visual_repairs": [
+      "Set symlog with set_yscale API, set score lower limit to zero",
+      "Move t/q labels into score panel to avoid title collision",
+      "Move signal/score legends to header strips and rank legend below axes"
+    ],
+    "no_clipped_labels_or_legend_overlap_observed": true
+  }
+}

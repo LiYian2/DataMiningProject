@@ -1,0 +1,101 @@
+{
+  "rendered_on": "2026-10-31",
+  "computation": "Local redraw from saved small scalar tables; no training, inference, raw-data parsing or threshold selection.",
+  "source_script_sha256": "4fea28682f84bdeb20850a013f09b3ca3ffb2fb765f25f48ef42b456cfc0cfc8",
+  "inputs": {
+    "reports/course/evidence/overview-context-redundancy.csv": {
+      "sha256": "e24ddd1262e7967a13b9f9c23b37470915d0cafcc81af32c1aa6a74f1b1559e0",
+      "bytes": 19739
+    },
+    "reports/course/evidence/overview-m6-metrics.csv": {
+      "sha256": "ea857b1be0d32ef65e82499d36376b504a70f78c77c46d810a00c878e7b7be60",
+      "bytes": 15277
+    },
+    "reports/course/evidence/overview-m6-normal-scores.csv": {
+      "sha256": "80432bb902e65a93a087228575da37cfbef2149729faeff5296f91dda5150bb6",
+      "bytes": 16313
+    },
+    "reports/course/evidence/overview-m6-training-assets.csv": {
+      "sha256": "389f3a64646905a629930c1e115de5d8ff2e900b5bed4dde8d45dc7b3cec4729",
+      "bytes": 3178
+    },
+    "experiments/swat/evidence/published_protocol.csv": {
+      "sha256": "fdf52b4671473381b069b5c30baef22f40746a5e819d063160439b80d153be6a",
+      "bytes": 487
+    },
+    "experiments/swat/evidence/per_seed.csv": {
+      "sha256": "7d3df1c0d81f517e8310ea09f4ec824a5047b2a41fb2b9007a4e2ba4a30bb94d",
+      "bytes": 3102
+    },
+    "experiments/swat/protocol.json": {
+      "sha256": "ba03285f988bb8b36ce2fabc51727f6f17b6ee2f02b512cd5c6a1efe311cd999",
+      "bytes": 790
+    },
+    "reports/course/evidence/overview-source-manifest.json": {
+      "sha256": "b50b165232894ef7cd9bb05fbca7aaea5fbe392eac24530e0f50d7f3e09cadaa",
+      "bytes": 1411
+    }
+  },
+  "outputs": {
+    "reports/course/figures/overview-workflow.png": {
+      "sha256": "95e26bdd728ebf59e7d5308785c393af8f1fb6fa385cd0a1ac6726971fcd9b35",
+      "bytes": 327104
+    },
+    "reports/course/figures/overview-workflow.pdf": {
+      "sha256": "a976e054d836048f88a96f16972a8e492803b6da907f49debd7dbcaa37f4751b",
+      "bytes": 35095
+    },
+    "reports/course/figures/overview-swat.png": {
+      "sha256": "552a113492b49bbb3d50cdf23981b69815616a4edb1c0e9f5cbd846f2a0c119a",
+      "bytes": 277740
+    },
+    "reports/course/figures/overview-swat.pdf": {
+      "sha256": "ee1cd0b3389a69886fe6178d774a765856cefed19034f0b378925211a6a7dc55",
+      "bytes": 37101
+    },
+    "reports/course/evidence/overview-swat-published-summary.csv": {
+      "sha256": "1160feec5abfca0d5343123daea1ec6ad444e5fba39b87c1805472d5229eb995",
+      "bytes": 177
+    },
+    "reports/course/evidence/overview-context-five-period-summary.csv": {
+      "sha256": "6e563ed9e0af55a016759db10772b6cbf6274b142ba0902add2b38086de5e05b",
+      "bytes": 1083
+    },
+    "reports/course/evidence/overview-m6-time-effects.csv": {
+      "sha256": "7ded12c91cae40419c1576af4a92e13fd1076389befd9f78aaea860a194599b9",
+      "bytes": 965
+    },
+    "reports/course/figures/overview-hai-information-relations.png": {
+      "sha256": "93247c3a3f2c11e6acf126a4382edc5e18888b8daa9e5a4ee2497e9a2c91dc6a",
+      "bytes": 247257
+    },
+    "reports/course/figures/overview-hai-information-relations.pdf": {
+      "sha256": "6b84273dd5e57e069ac897da948c015fac4936128b7a0f59f567414a4a9c0be9",
+      "bytes": 34186
+    },
+    "reports/course/figures/overview-swat-report.png": {
+      "sha256": "a141fe06176795c143386794eb8d3d9caf0ca3fe8be174f878381278566e87cf",
+      "bytes": 120255
+    },
+    "reports/course/figures/overview-swat-report.pdf": {
+      "sha256": "6f4ec90a705266fee1d042cc54d3042829703dc0b63a77361467b309b7744f2a",
+      "bytes": 30263
+    },
+    "reports/course/figures/overview-hai-report.png": {
+      "sha256": "216c56ba0cf68512bab5f5e455a89fcce8d984ea854031bef852cee18f2e15f7",
+      "bytes": 118783
+    },
+    "reports/course/figures/overview-hai-report.pdf": {
+      "sha256": "dfd4315838db98ced02d42c3035603fdb2b6eb7eabbe8cbc5fd901c20e6a8a3f",
+      "bytes": 34622
+    }
+  },
+  "scope": {
+    "overview-workflow": "Conceptual evidence workflow; separate interventions, not a trained combined architecture.",
+    "overview-swat": "Three SWaT seeds 2021/2022/2023; published score and label runs separate from normal-q99 common evaluation. No error bars. PCA one deterministic fit.",
+    "overview-hai-information-relations": "Early21-field five-normal-period predictability is distinct from later real3. M6 TIME real-zero effects are descriptive seed2021 estimates, not significance/equivalence claims. Copy effects not merged with zero effects.",
+    "overview-swat-report": "6.4-inch print layout of the same SWaT source tables, with 8\u20139-point body labels. Long scope notes belong in the report caption; no new results.",
+    "overview-hai-report": "6.4-inch print layout of the same early21-field and M6 source tables. Three stacked panels, 8\u20139-point labels. Report caption must state distinct field sets and single seed2021; no new results."
+  },
+  "plot_units": "Published ROC/affiliation:0\u20131. Common AP:percentage points. FPR:percent. M6 differences:percentage points. Redundancy:field counts."
+}

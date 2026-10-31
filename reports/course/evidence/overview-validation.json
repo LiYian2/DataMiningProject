@@ -1,0 +1,56 @@
+{
+  "checked_on": "2026-10-31",
+  "scope": "Scalar-table and artifact verification; no model execution",
+  "m6_against_historical_contrasts": {
+    "historical_source": "/home/leo/Documents/Codex/2026-10-11/wo/outputs/catch-completion/results/completion/mask-summary-v1/contrasts_main.csv",
+    "historical_source_sha256": "eca7a1c7f7a4be14a62ce206f950c5c7f8e0b56a8b1a78a4563d422003355842",
+    "derived_file": "reports/course/evidence/overview-m6-time-effects.csv",
+    "derived_sha256": "7ded12c91cae40419c1576af4a92e13fd1076389befd9f78aaea860a194599b9",
+    "comparisons": 18,
+    "metrics": [
+      "AP difference",
+      "event macro coverage difference",
+      "normal FPR difference"
+    ],
+    "records": [
+      1,
+      2
+    ],
+    "masks": [
+      "frequency",
+      "shared",
+      "independent"
+    ],
+    "comparison_unit": "percentage points",
+    "rtol": 1e-10,
+    "atol": 1e-11,
+    "passed": true
+  },
+  "all_figure_input_output_hashes_verified": true,
+  "source_ast_valid": true,
+  "visual_review": {
+    "all_three_pngs_inspected": true,
+    "repairs": [
+      "Workflow right card moved inside canvas",
+      "SWaT legend moved below x-axis labels",
+      "Compact HAI legend separated from bottom x-axis label"
+    ],
+    "final_no_clipped_labels_observed": true,
+    "compact_report_pngs_inspected": [
+      "overview-swat-report.png",
+      "overview-hai-report.png"
+    ]
+  },
+  "print_layouts": {
+    "overview-swat-report": {
+      "width_inches": 6.4,
+      "height_inches": 4.9,
+      "label_font_points": "8\u20139"
+    },
+    "overview-hai-report": {
+      "width_inches": 6.4,
+      "height_inches": 5.8,
+      "label_font_points": "8.1\u20139"
+    }
+  }
+}
