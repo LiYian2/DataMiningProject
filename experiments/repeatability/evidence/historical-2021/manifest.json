@@ -1,0 +1,41 @@
+{
+  "completed_utc": "2026-10-16T18:19:29.424791+00:00",
+  "elapsed_seconds": 72.6975113870576,
+  "gpu": "NVIDIA A40",
+  "torch_version": "2.13.0+cu126",
+  "python_version": "3.13.16 (main, Oct  9 2026, 15:23:36) [Clang 22.1.3 ]",
+  "peak_gpu_allocated_bytes": 1570128896,
+  "cells": [
+    "frequency-real",
+    "frequency-copy",
+    "shared-real",
+    "shared-copy"
+  ],
+  "seed": 2021,
+  "score_forms": [
+    "time",
+    "frequency",
+    "joint"
+  ],
+  "candidate_count": 12,
+  "training_updates": 0,
+  "threshold_updates": 0,
+  "train4_used": false,
+  "prediction_files": 32,
+  "all_predictions_saved_before_labels": true,
+  "source_freeze_sha256": "3d8ac1755c400fad2a18b7cfc2616a37207ea407c1e403ac76ad3ae02259c55f",
+  "source_inventory_sha256": "08827aa713e95cfe5b02c5c3e0163ccbb8154e7430a1b470523320c00ae02f66",
+  "attack_inputs_manifest_sha256": "04c5b35ec956b759c3a9901f3042f8c018e24113a4f47725fd2ca6022cd861a0",
+  "best_epochs": {
+    "frequency-real": 11,
+    "frequency-copy": 11,
+    "shared-real": 11,
+    "shared-copy": 11
+  },
+  "interaction": "(frequency-real minus frequency-copy) minus (shared-real minus shared-copy)",
+  "selection": "None: all four cells and three score forms are reported.",
+  "uncertainty": "One training seed; no significance, cross-seed consistency, or fresh attack confirmation.",
+  "evaluation_role": "Exploratory on already-observed attacks.",
+  "localization_scope": "13 partially direct-target-covered events; misses retained; no causal root truth.",
+  "latency_scope": "Offline window uses future observations; first-hit row offset is not causal latency."
+}

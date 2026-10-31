@@ -25,6 +25,13 @@ contemporary trailing 64 samples at q. The earlier t readout is retrospective;
 CATCH's window is not available at t. These are directly named target retrievals,
 not validated physical root causes or a new alarm detector.
 
+Test2 timing is conditional on the original audited row mapping. Features are
+unique at 1 Hz, but label timestamps have minute precision; all rows match their
+feature minute, without independently certifying sub-minute label order. See the
+[original alignment addendum](../hai/TEST2_ALIGNMENT_ADDENDUM.md). Case durations
+and before-end counts use that fixed mapping, not independently verified physical
+attack timestamps. No alignment was selected from model performance.
+
 This is a limited improvement in Top1 inspection under fixed CATCH alarms. It is
 not uniform across k: report-time Top5 is **4/13** for LOO fit-RMS in every seed,
 versus **6/13** for CATCH raw in every seed. Report-time Top3 is 3/13 for fit-RMS,
