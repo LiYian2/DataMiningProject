@@ -150,3 +150,14 @@ report128 输出时刻使用 LOO 的最近 64 点，需要另行定义时钟，�
 有界核心补强；CATCH alarm + LOO RMS 作为保存输出可回答的独立读出对照。
 不启动新的先验强度 sweep、大型架构搜索或为正结果追加 seed。完成后把新结果
 与报告主张连接，保留原 proposal 明确缩减项以及人工跨成员重跑/报告/海报工作。
+
+
+## 2026-10-31 执行后更新
+
+上文保留审查时的建议与状态。随后按独立冻结协议实际执行，未修改原 issue：
+
+- **C3 配对重复完成。** 新增 3021/4021 两个 seed 的八次拟合，每臂完整 12 epochs / 1,152 updates；同 seed 初始化、顺序和实际 RNG 配对，跨 seed 不同。评价 RNG 固定为 2021。主 TIME AP 交互在 test1/test2 都是两正一负，均值±样本 SD 分别 +0.000224692±0.001164996、+0.000654359±0.000684123（AP 0–1）。test1 覆盖交互三次均正，均值 +0.5188 pp；误报片段交互也三次均正，均值 +0.5253/h，不利。不能把结果写成稳定 AP 优势或所有指标均无效。见[结果](../../experiments/repeatability/RESULTS.md)、[训练审查](../../experiments/repeatability/TRAINING_REVIEW.md)、[汇总审查](../../experiments/repeatability/RESULTS_REVIEW.md)。没有追加 seed，M6 和其他分支仍是各自原有重复数。
+- **固定 CATCH 报警读出与案例完成。** 最终冻结比较为 CATCH raw、LOO raw、LOO fit-RMS 三种读出，不包含上文建议过的 CATCH calibration-RMS。检测仍为每个参考 seed 34/52、及时首分数 2/52。LOO fit-RMS 联合 Top1 为样本时刻 3/13、报告时刻 2/13、事件结束前 1/13；报告 Top5 为 4/13，低于 CATCH raw 的 6/13。A102/A233 按元数据选取；PCV02 展示全部正常期。见[结果与时间精度边界](../../experiments/inspection_cases/RESULTS.md)和[审查](../../experiments/inspection_cases/REVIEW.md)。旧 LOO 自身报警的 7/13 不能代替新结果。
+- **证据与协作材料。** 形成包含全部新结果的[课程报告草稿、图与展示素材](../../reports/course/README.md)；实际主文 8 页、含披露/参考/附录共 15 页，全部页面检查完成。人工科学核验、成员独立复跑、改写、实际贡献记录和正式海报仍未完成，不把自动审查冒充人工验收。
+
+所有作业终态、失败现场和小证据均已记录。新证据支持把原研究问题与操作效用连接起来，但没有建立全面胜出的检测器，也没有创造新 holdout。当前应先由团队理解、重放和完善交付，再决定需要什么新的独立证据。

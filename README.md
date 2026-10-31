@@ -20,6 +20,16 @@ cd DataMiningProject
 
 ## 当前科研入口
 
+2026-10-31 的[配对三种子重复](experiments/repeatability/RESULTS.md)和
+[固定报警后的变量排查](experiments/inspection_cases/RESULTS.md)已完成。
+C3 的 TIME AP 交互在两个记录上均为两正一负；test1 内部覆盖交互有小幅一致收益，
+同时保留误报负担。固定 CATCH 报警的 RMS 读出改善部分 Top1，但及时成功只有1/13，
+Top5也未全面改善。所有种子、完整分母、失败与对照均已归档。
+
+[课程报告与展示准备](reports/course/README.md)提供可编辑报告、图表、海报内容和证据入口；
+这些是需成员核验与改写的辅助草稿。[成员 issue #1 的审查](docs/collaboration/ISSUE_1_REVIEW.md)
+和[整体进度说明](docs/collaboration/PROJECT_PROGRESS_ISSUE.md)支持后续协作。
+
 2026-10-28 的[报警时间、正常迁移和实际排查实验](experiments/triage/RESULTS.md)已完成。
 RMS改善了部分固定LOO定位，但新正常期误报25.12%，迁移确认未过门槛；固定权重
 每128秒报告使及时报警2/52→25/52，却降低AP且验证期误报超过门槛。正负结果均保留。

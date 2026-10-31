@@ -1,3 +1,70 @@
+# CATCH continuation — paired repetition and inspection round complete, 2026-10-31
+
+The user authorized the highest-value follow-up, GitHub publication, a project
+progress issue and review of member issues. All own jobs in this round finished;
+no required GPU computation remains. The original proposal's question is still
+whether additional industrial observations become useful anomaly evidence through
+CATCH's frequency-dependent channel relationships. Do not narrow the whole
+project to localization or call all proposal grids completed.
+
+Read `repeatability/RESULTS.md`, `inspection_cases/RESULTS.md` and their protocols,
+job ledgers, Slurm receipts and independent automated reviews. New C3 seeds 3021
+and 4021 add exactly eight fits to the old 2021 four cells. Every fit completed
+12 epochs / 1152 updates; initialization, order and actual RNG are paired within
+seed and differ across seeds. Four debug A40 training jobs13429340/13429341/
+13429459/13429460 completed763/722/776/723s. Evaluation13429890 completed122s,
+zero training/threshold updates, exact normal replay, no train4 access.
+
+C3 TIME AP interaction is two positive / one negative seed on both records:
+test1 mean +0.000224692, sample SD0.001164996; test2 +0.000654359,
+SD0.000684123 (AP0–1). This does not establish a stable positive AP interaction.
+Keep test1's positive coverage interaction in all seeds, mean +0.5188pp, and
+unfavorable episode interaction +0.5253 per normal hour. These are differences
+of differences, not absolute effects of real context. Test2 coverage is mixed;
+TIME whole-event jointTop1 is1/13 in every cell. All scores/k, both records and
+all denominators remain. No extra seeds or outcome-driven threshold rescue.
+M6 real−zero stays single seed; this C3 study uses real−copy. Existing CATCH
+reference seeds in the inspection study are different fits with the same labels.
+
+Fixed CATCH alarms retain34/52 detected events, only2/52 available before event
+end. Under those alarms, LOO fit-RMS jointTop1 is3/13 at sample t,2/13 at report q,
+1/13 before event end; reportTop5 is4/13 versus CATCH6/13. These results do not
+change detection or normal FPR and differ from LOO-own-alarm7/13. Earliest A102
+and longest A233 were selected by metadata before analysis. All54.61h of normal
+PCV02 transfer remain: LOO25.1175% FPR, CATCH2021 1.0462%, last two blocks97.59%
+and100%; no recentering/channel removal. The report explains how timing and
+normal model error limit otherwise useful variable recommendations.
+
+Inspection13429343 failed8s in plotting only; original numerical evidence is
+retained. Corrected source54748e3 preserves17 numerical products byte-for-byte.
+Pending debug replacement13429442 was cancelled; identical CPU work completed
+as13429633 on ordinary i64m512u in19s. All25 manifest products,32 named checks
+and a separate independent table audit passed. This is analysis of saved
+outputs, not new confirmation. Test2 labels only independently certify minute
+precision, so sample-level event times are conditional on the original audited
+row mapping (`hai/TEST2_ALIGNMENT_ADDENDUM.md`). Ignoring compute/transport
+makes timely-event counts optimistic upper bounds.
+
+`reports/course/` contains the editable course report, evidence-linked figures,
+poster text, five-minute talk and Q&A preparation. These are AI-assisted drafts,
+not student-approved deliverables. Member rewriting, actual contribution records,
+independent replay and the final poster/presentation remain. The final render has 8 main pages, 1 disclosures/reference page and 6 appendix
+pages (15 total), all visually checked; source, DOCX and PDF hashes are recorded. Historical
+SWaT originals are now in `swat/evidence/`; no new reproduction was run to replace
+missing published tables. The review of EnjiXiong's issue #1 is recorded in
+`../docs/collaboration/ISSUE_1_REVIEW.md`; the overall progress issue has a saved
+body in `../docs/collaboration/PROJECT_PROGRESS_ISSUE.md`.
+
+Publication uses the local authenticated GitHub checkout `work/dm-publish`,
+then fast-forward bundles to dm1. No GitHub credential is placed on HPC. Preserve
+main history and CATCH gitlink26ca0ae/catch-runtime. All original paper results,
+failed records and STOP decisions remain. No new heartbeat/chat was created.
+Next priority is collaborative understanding and independent replay, followed by
+fresh operating-regime/intervention evidence if a later method is proposed;
+more tuning on already observed attacks is not a substitute.
+
+The dated completed records below remain historical evidence, not live job state.
+
 # CATCH continuation — alarm-time and normal-transfer round complete, 2026-10-28
 
 The user asked whether the story supports an A+ ambition, authorized clearly

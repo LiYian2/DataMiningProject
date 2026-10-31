@@ -1,0 +1,52 @@
+{
+  "date": "2026-10-31",
+  "artifact_role": "AI-assisted editable preparation draft; not student-approved submission",
+  "files": {
+    "Report.md": "702b2b3e0bfb33d74a93a4b0a203ef561e969d7f839bd5047eedd462a48b3825",
+    "Report-draft.docx": "b4676a507fa1f76c94410c4beb747eb0249d96a6b0f5912dbce63efb1095b6c9",
+    "Report-draft.pdf": "2e215101bec33f3052a46554b4ed6e3fccc0759ef50fcddd2e778b0cc9ff9ba6",
+    "Report-draft.build.json": "6f5403cae32eda3f4f492fb380062b2d1c1fa0301bdf0470269225320a73ff31"
+  },
+  "rendered_pages": 15,
+  "main_body_pages": 8,
+  "disclosures_and_references_pages": 1,
+  "appendix_pages": 6,
+  "visual_review": {
+    "reviewer": "primary Codex agent",
+    "pages_inspected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "result": "All pages inspected. Figures, captions, tables and page numbers readable; no clipping, unintended blank page or overflow found."
+  },
+  "template_checks": {
+    "template_sha256": "e9bbc608969d0c0e405491af1383cbf430a779de6b8494d25f41699e9105d8c8",
+    "preserved_parts_byte_equal": 15,
+    "original_footer_and_page_field_preserved": true,
+    "source_matches_build_receipt": true,
+    "docx_matches_build_receipt": true
+  },
+  "scientific_evidence_reviews": [
+    "../../experiments/repeatability/TRAINING_REVIEW.md",
+    "../../experiments/repeatability/RESULTS_REVIEW.md",
+    "../../experiments/inspection_cases/REVIEW.md",
+    "../../docs/collaboration/ISSUE_1_REVIEW.md"
+  ],
+  "scientific_scope": "Preserves per-seed mixed AP interactions, positive test1 coverage and unfavorable episode interactions, report-time Top5 regression, annotation/timing qualification and observed-data boundaries.",
+  "student_review_completed": false,
+  "independent_member_replay_completed": false,
+  "rendered_poster_completed": false
+}
