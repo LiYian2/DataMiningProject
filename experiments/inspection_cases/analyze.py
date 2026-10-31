@@ -278,6 +278,8 @@ def normal_case(cutoff, out, checks):
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('--out',type=Path,default=Path('results/inspection_cases/cpu-v1'))
+    parser.add_argument('--freeze',type=Path,default=HERE/'FREEZE.json')
+    parser.add_argument('--compare-tables',type=Path)
     args=parser.parse_args();out=ROOT/args.out
     out.mkdir(parents=True,exist_ok=False)
     start=time.perf_counter();checks=[];phase='freeze'
@@ -285,8 +287,8 @@ def main():
     def stop(*args): raise TimeoutError('Frozen270s CPU budget reached; preserve output.')
     signal.signal(signal.SIGALRM,stop);signal.signal(signal.SIGTERM,stop);signal.alarm(270)
     try:
-        frozen=read(HERE/'FREEZE.json');verify(frozen,checks,'before')
-        shutil.copyfile(HERE/'FREEZE.json',out/'freeze.json')
+        frozen=read(args.freeze);verify(frozen,checks,'before')
+        shutil.copyfile(args.freeze,out/'freeze.json')
         eligibility=csv(ROOT/ELIGIBILITY,keep_default_na=False)
         assert len(eligibility)==52 and int(eligibility.direct_eligible.sum())==13
         targets=read(ROOT/DATA/'columns.json')['targets'];assert len(targets)==15
@@ -299,6 +301,16 @@ def main():
         detections=evaluate(eligibility,targets,cache,out,checks)
         phase='case_tables';case_tables(eligibility,targets,cache,cutoff,detections,out,checks)
         phase='normal_replay';normal_case(cutoff,out,checks)
+        if args.compare_tables:
+            phase='failed_run_numeric_replay'
+            original=ROOT/args.compare_tables
+            assert read(original/'status.json')['phase']=='figures'
+            saved=[p for p in original.iterdir() if p.suffix=='.csv' or p.name in
+                   ('thresholds.json','case_selection.json','normal_metadata.json')]
+            assert len(saved)==17, 'Expected every numerical product of failed v1.'
+            for prior in saved:
+                assert sha(out/prior.name)==sha(prior), f'Changed numerical product: {prior.name}'
+                checks.append('byte_exact_failed_run/'+prior.name)
         phase='figures';render(out,out/'figures')
         verify(frozen,checks,'after')
         write(out/'checks.json',dict(passed=checks,model_forwards=0,model_fits=0,threshold_updates=0,

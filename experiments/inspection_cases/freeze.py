@@ -1,5 +1,6 @@
 """Bind saved inputs using existing verified manifests; do not read data arrays."""
 import hashlib
+import argparse
 import json
 from pathlib import Path
 
@@ -40,6 +41,10 @@ def input_names():
 
 
 def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--out',type=Path,default=HERE/'FREEZE.json')
+    output=parser.parse_args().out
+    assert not output.exists(), 'Do not replace an existing freeze.'
     known={}
     provenance={}
     for name in ('FREEZE.json','STREAM_FREEZE.json'):
@@ -69,7 +74,11 @@ def main():
         normal_threshold_updates=0,new_holdout=False,seeds=[2021,3021,4021],
         partial_target_events=13,detection_events=52,trailing_samples=64,window=2048,
         case_selection=['earliest eligible: A102','longest eligible: A233'],runtime_budget_seconds=270)
-    (HERE/'FREEZE.json').write_text(json.dumps(result,indent=2,allow_nan=False)+'\n')
+    result['implementation_freeze_file']=output.name
+    if output.name=='FREEZE-v2.json':
+        result['prior_failed_freeze_sha256']=sha(HERE/'FREEZE.json')
+        result['repair_scope']='Matplotlib axis API and exact replay of 17 saved numerical products.'
+    output.write_text(json.dumps(result,indent=2,allow_nan=False)+'\n')
     print(f'Frozen {len(sources)} sources and {len(inputs)} existing saved inputs; no result arrays read.')
 
 

@@ -39,7 +39,8 @@ def render(data, destination):
         axes[1].plot(x, frame.catch_score / frame.catch_threshold, color=COLORS['catch'], label='CATCH TIME / frozen threshold')
         axes[1].plot(x, frame.loo_score / frame.loo_threshold, color=COLORS['loo'], label='LOO TIME / frozen threshold')
         axes[1].axhline(1, color='black', linestyle='--', linewidth=1, label='Alarm threshold = 1')
-        axes[1].set(yscale='symlog', linthresh=1, ylabel='Score / threshold')
+        axes[1].set_yscale('symlog', linthresh=1)
+        axes[1].set_ylabel('Score / threshold')
         axes[1].legend(loc='best', fontsize=9)
         for column, label, color in (
                 ('catch_raw_rank', 'CATCH raw', COLORS['catch']),
