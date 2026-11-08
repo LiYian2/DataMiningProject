@@ -36,15 +36,16 @@ def main(source, out):
         axes[0, 1].scatter(anchor.point_fpr*100, anchor.timely, s=90, facecolors='none', edgecolors=color, linewidths=1.5)
         axes[1, 0].plot(frontier.alpha*100, frontier.timely, color=color, marker=marker,
                         linestyle=line, markersize=4)
-    axes[0, 0].set(xlabel='Response deadline from onset (s)', ylabel='Timely events / 52',
+    axes[0, 0].set(xlabel='Response deadline from onset (s; symlog)', ylabel='Timely events / 52',
                     ylim=(-1, 53), title='a  Original q99; release before event end')
     axes[0, 0].set_xscale('symlog', linthresh=30)
-    axes[0, 0].set_xticks([0, 60, 300, 1024, 2048], ['0', '60', '300', '1024', '2048'])
+    axes[0, 0].set_xlim(0, 2300)
+    axes[0, 0].set_xticks([0, 60, 300, 2048], ['0', '60', '300', '2048'])
     axes[0, 0].legend(fontsize=8, loc='upper left')
     axes[0, 1].set(xlabel='Train4 point false-positive rate (%)', ylabel='Timely events / 52',
                     ylim=(-1, 53), xlim=(0, max(30, normal[normal.period == 'train4'].point_fpr.max()*105)),
                     title='b  All five budgets; ring = original q99')
-    axes[1, 0].set(xlabel='Nominal calibration point budget (%)', ylabel='Timely events / 52',
+    axes[1, 0].set(xlabel='Nominal calibration point budget (%; log)', ylabel='Timely events / 52',
                     ylim=(-1, 53), title='c  Sensitivity; no budget selected')
     axes[1, 0].set_xscale('log')
     axes[1, 0].set_xticks([.1, .5, 1, 2, 5], ['0.1', '0.5', '1', '2', '5'])
@@ -54,7 +55,8 @@ def main(source, out):
         part = normal[(normal.method == method) & (normal.alpha == .01)].set_index('period').loc[periods]
         axes[1, 1].plot(positions, part.positive_reports_per_hour, color=color, marker=marker, linestyle=line, label=label)
     axes[1, 1].set_xticks(positions, ['Val1', 'Val2', 'Train3', 'Train4'])
-    axes[1, 1].set(ylabel='Positive reports / normal hour', ylim=(0, None),
+    axes[1, 1].set_yscale('log')
+    axes[1, 1].set(ylabel='Positive reports / normal hour (log)', ylim=(.5, 1500),
                     xlabel='Separate normal periods; no cross-run merging',
                     title='d  Original q99; report load, not episodes')
     for ax in axes.flat:
