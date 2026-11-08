@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-09",
+  "execution": "local CPU",
+  "hpc_jobs": 0,
+  "gpu_jobs": 0,
+  "training_updates": 0,
+  "model_forwards": 0,
+  "remote_source_commit": "c127570523a6c3929fd60f038d0868fc322fcc66",
+  "archive": {
+    "path": "/home/wrrr/files/DataMiningProject/results/operating_envelope/inputs.tar",
+    "bytes": 17899520,
+    "sha256": "7cfdd2a1f564bd6c1b50658e1474167308cb68471b12d34ddc15430586b61ffa"
+  },
+  "runs": [
+    {
+      "run": "run-v1",
+      "status": "COMPLETED",
+      "source_commit": "e1e8879dbd0b3b1a5d4a0e77c0a07d08e22b6b41",
+      "seconds": 0.757001358000025,
+      "checks": 65
+    },
+    {
+      "run": "run-v2",
+      "status": "COMPLETED",
+      "source_commit": "dbcd216f9aa2f5dda21e9c51bf278f269db8924f",
+      "seconds": 0.7388072539999939,
+      "checks": 65
+    },
+    {
+      "run": "isolated-replay-v1",
+      "status": "COMPLETED",
+      "source_commit": "dbcd216f9aa2f5dda21e9c51bf278f269db8924f",
+      "seconds": 0.788758338999969,
+      "checks": 65
+    }
+  ],
+  "revision_note": "v2 changes only figure scales/labels and adds restore/replay tooling; all nine v1 numerical/check products are byte-identical. No failed numerical run.",
+  "verification": {
+    "analytic_oracle_test_methods": 11,
+    "historical_and_integrity_checks": 65,
+    "isolated_replay_exact_products": 9,
+    "ssh_restore_command": "PASS; idempotent restore into isolated input root",
+    "source_hashes": "PASS",
+    "committed_output_hashes": "PASS",
+    "new_local_markdown_links": "PASS",
+    "git_diff_check": "PASS",
+    "pdf_rendering": "Both vector PDFs rendered with Poppler and inspected"
+  }
+}
