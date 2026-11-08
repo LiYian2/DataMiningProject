@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "date": "2026-11-09",
+  "purpose": "Exploratory operating-envelope audit of saved predictions; no method promotion",
+  "methods": {"offline2048": 2048, "stream128": 128, "loo": 1},
+  "primary_alpha": 0.01,
+  "calibration_alphas": [0.001, 0.005, 0.01, 0.02, 0.05],
+  "quantile_method": "linear",
+  "deadlines_seconds": [0, 30, 60, 128, 300, 600, 1024, 2048],
+  "test2_shift_seconds": [-59, 0, 59],
+  "warmup": 1920,
+  "normal_periods": {"calibration1": 32768, "calibration2": 32768, "validation1": 32768, "validation2": 32768, "train3": 124928, "train4": 196608},
+  "test_lengths": {"1": 53248, "2": 229376},
+  "seed": 2021,
+  "expected_events": 52,
+  "calibration": "Pooled original calibration1/2 point scores only; not release-max quantiles",
+  "availability": "q(t) = (floor(t/cadence)+1)*cadence-1; zero compute/transport cost",
+  "timely": "An event-positive score is released strictly before event end; all52 denominator",
+  "ceiling": "First score release for a valid sample within the event, even under perfect scores",
+  "normal_reports": "One positive message per release if any newly released valid point exceeds threshold",
+  "held_state": "Positive/negative state starts at release and lasts until the next release, clipped to record end",
+  "interpretation": "All data previously observed; no new holdout, significance, causal localization or deployment guarantee; original STOP remains"
+}
