@@ -39,8 +39,8 @@ on a single benign example is not evidence of robustness.
 
 ## Independent splits and replicates
 
-Each of3 paired replicates2021/3021/4021 generates1024 normal fit records,256
-normal validation,512 normal calibration and512 clean test records from separate
+Each of3 paired replicates2021/3021/4021 generates320 normal fit records,128
+normal validation,512 normal calibration and256 clean test records from separate
 seed offsets in config.json. All arms in a replicate share data, initialization,
 training orders and the number of mask random draws. Replicates change both data
 and training initialization; their sample SD is combined synthetic-data/training
@@ -61,7 +61,7 @@ avoids silently borrowing the old HAI time-only training objective.
 
 Retain the released mask-update ordering: main optimizer each batch; mask
 optimizer step/zero before the current backward every max(1,min(batches//10,100))
-batches, accumulating mask gradients in between. The CPU profile uses20 epochs,
+batches, accumulating mask gradients in between. The CPU profile uses10 epochs,
 batch32, constant main/mask LR1e-3/1e-4, and normal-validation MSE checkpoint
 selection. These size, data, LR and fixed-budget choices are NOT the published
 benchmark hyperparameters or a claim of full CATCH reproduction. No early stop,
@@ -105,7 +105,7 @@ strict greater-than.5% is a WINDOW false-positive budget, not a point FPR.
 For each anomalous family, report AP against its paired clean set (50% anomaly
 prevalence), recall at frozen threshold, clean FPR and newly-alarming fraction
 after removing background alarms. Benign families have FPR only, not fictitious
-positive labels. Keep all512 examples/family and all3 replicates. Report per-seed
+positive labels. Keep all256 examples/family and all3 replicates. Report per-seed
 rows, mean/sample SD and paired frequency-minus-control differences; no test of
 statistical significance with3 replicates. Compare anomaly tracking by the
 frozen model: projection of prediction change onto input change and residual
@@ -132,7 +132,7 @@ all-open attention model can also express varying relationships.
 Source/configuration/protocol and upstream SHA256s are committed before training.
 Normal-only preflight checks shapes/finite losses and measures20 update costs;
 it does not inspect formal test draws. Each full fit has a240-second CPU wall
-limit and records20epochs/640updates, best epoch, losses, checkpoint hash, peak
+limit and records10epochs/100updates, best epoch, losses, checkpoint hash, peak
 RSS and elapsed time. One fit at a time,2 CPU threads. No GPU fallback under the
 latest user instruction; retain a failure receipt if the pilot exceeds budget.
 Dataset arrays/weights/predictions stay outside Git. Small evidence, plots, source

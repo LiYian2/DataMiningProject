@@ -296,7 +296,7 @@ def execute(out, preflight_only):
         elapsed = time.perf_counter()-tick
         write(out/'profile.json', dict(fixture_only=True, formal_test_generated=False, updates=20,
                                       seconds=elapsed, seconds_per_update=elapsed/20,
-                                      rough_training_seconds_18fits=elapsed/20*640*18,
+                                      rough_training_seconds_18fits=elapsed/20*(CONFIG['split_sizes']['fit']//CONFIG['batch_size'])*CONFIG['epochs']*18,
                                       parameters=sum(p.numel() for p in model.parameters())))
         return
     normal_hashes, training = {}, []
@@ -311,7 +311,7 @@ def execute(out, preflight_only):
         rows = training[-len(CONFIG['arms']):]
         assert len({r['initial_state_sha256'] for r in rows}) == 1
         assert len({r['training_order_sha256'] for r in rows}) == 1
-        assert all(r['updates'] == 640 for r in rows)
+        assert all(r['updates'] == CONFIG['epochs']*(len(normal['fit'])//CONFIG['batch_size']) for r in rows)
     numerical = evaluate(out, training)
     assert freeze == verify_source()
     assert all(sha(out/name) == digest for name, digest in normal_hashes.items())
