@@ -1,9 +1,12 @@
 {
   "date": "2026-11-09",
-  "status": "PREFLIGHT_PASSED",
+  "status": "COMPLETED_A_EXPERIMENTS_CLOSED",
   "source_freeze_commit": "d8cefae",
+  "preflight_and_execution_commit": "8d15723507e29a6dce2debe4285534d102178830",
+  "source_freeze_sha256": "509042e0ee9edca1cfa436c4f2134ca18868f7760ab2f2ca09c3696143d32b1d",
+  "frozen_files": 49,
   "environment_spec_hash": "532da155",
-  "fresh_agent_doc_check": "PASSED",
+  "fresh_agent_doc_check": "PASSED: /root/environment_doc_check, verbatim command, no reported divergence",
   "profile": {
     "fixture_seed": 999,
     "warmup_updates": 20,
@@ -25,7 +28,119 @@
     "rough_max_training_seconds_18fits": 371.669582159986,
     "formal_data_used": false
   },
-  "formal_fits_started": 0,
+  "raw_directory": "results/relation_closeout/closeout-v1",
+  "evidence_directory": "experiments/relation_closeout/evidence/closeout-v1",
+  "manifest": {
+    "status": "COMPLETED",
+    "task": "neural",
+    "source_commit": "8d15723507e29a6dce2debe4285534d102178830",
+    "source_freeze_sha256": "509042e0ee9edca1cfa436c4f2134ca18868f7760ab2f2ca09c3696143d32b1d",
+    "seconds": 362.5514210520005,
+    "fits": 18,
+    "updates": 24784,
+    "gpu_jobs": 1,
+    "hpc_jobs": 0,
+    "process_peak_rss_kib": 1587600
+  },
+  "manifest_sha256": "714c7eda708e125a125fa2fb60be9a91c8df0a308a7db39cef04cb57055667fc",
+  "environment": {
+    "python": "3.12.3",
+    "torch": "2.7.1+cu126",
+    "numpy": "2.2.6",
+    "device": "cuda:0",
+    "cuda_used": true,
+    "cuda_runtime": "12.6",
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "gpu_memory_bytes": 8184725504,
+    "driver": "580.178.04",
+    "threads": 2,
+    "deterministic_algorithms": true,
+    "tf32": false,
+    "mixed_precision": false,
+    "cublas_workspace_config": ":4096:8",
+    "source_commit": "8d15723507e29a6dce2debe4285534d102178830",
+    "source_freeze_sha256": "509042e0ee9edca1cfa436c4f2134ca18868f7760ab2f2ca09c3696143d32b1d"
+  },
+  "assessment": {
+    "expected_fits": 18,
+    "completed_fits": 18,
+    "non_plateau_fits": [],
+    "pattern_counts": {
+      "small": {
+        "mixed_or_other_outcome": 3
+      },
+      "large": {
+        "mixed_or_other_outcome": 3
+      }
+    },
+    "capacity_contrasts": {
+      "positive": {
+        "paired_replicates": 3,
+        "mean": -0.2820112503507947,
+        "sample_sd": 0.01029747435354041,
+        "consistent_capacity_gain": false
+      },
+      "negative": {
+        "paired_replicates": 3,
+        "mean": -0.3246473830440872,
+        "sample_sd": 0.05327894985839621,
+        "consistent_capacity_gain": false
+      },
+      "mixed": {
+        "paired_replicates": 3,
+        "mean": 0.0006879312041348321,
+        "sample_sd": 0.002790676217774073,
+        "consistent_capacity_gain": false
+      }
+    },
+    "closeout": "Stop A after reporting every frozen cell, including mixed/capped outcomes. No automatic next method experiment."
+  },
+  "training_adequacy": {
+    "fits_completed": 18,
+    "expected_fits": 18,
+    "plateau_fits": 18,
+    "deferred": [],
+    "interpretation": "Normal validation plateau is an operational criterion, not proof of a global optimum; three paired draws/fits on a single GPU backend."
+  },
+  "audit": {
+    "status": "REPLAY_VERIFIED",
+    "task": "neural",
+    "python": "3.12.3",
+    "numpy": "2.2.6",
+    "input_manifest_sha256": "714c7eda708e125a125fa2fb60be9a91c8df0a308a7db39cef04cb57055667fc",
+    "output_files_hash_verified": 83,
+    "data_arrays": 81,
+    "score_arrays": 630,
+    "thresholds": 90,
+    "parameter_arrays": 72,
+    "metric_rows": 540,
+    "checkpoint_replays": 18,
+    "summary_rows_verified": 180,
+    "seconds": 15.21075656300036,
+    "new_neural_fits": 0,
+    "gpu_inference_used": true,
+    "hpc_jobs": 0,
+    "qualification": "Same-environment automated replay, independent AP/count arithmetic; not independent human replication."
+  },
+  "formal_fits": 18,
+  "formal_updates": 24784,
+  "max_gpu_allocated_bytes": 127747584,
+  "dependency_installations": 0,
+  "ssh_hpc_jobs": 0,
   "pending_jobs": [],
-  "scope": "Exactly18 sign-by-size fits, then close Extension A; no objective modification."
+  "not_started": [
+    "Leave-one-out/objective changes",
+    "Sign-aware architecture",
+    "Further capacity/seed/mask search",
+    "Formal report/poster regeneration"
+  ],
+  "scope": "Finished prescribed18 fits, all outcomes and replay; no automatic experiment continuation.",
+  "qualifications": [
+    "One preset bundle of width/depth/heads, not parameter-count-only causal ablation.",
+    "Validation plateau is operational, not proof of global optimization.",
+    "All6 seed-by-size simple pattern categories were mixed_or_other_outcome; thresholds unchanged.",
+    "Fresh-agent environment validation is not independent human scientific replication.",
+    "Neural audit repeats inference, not training.",
+    "AP at50pct prevalence on synthetic whole windows; partner task remains single-seed neural diagnosis."
+  ]
 }
