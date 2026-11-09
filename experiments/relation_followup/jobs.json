@@ -1,0 +1,260 @@
+{
+  "date": "2026-11-09",
+  "status": "CPU_STAGES_COMPLETED",
+  "user_scope": "Start both follow-ups; use CPU for small tests and defer genuinely GPU-dependent work to a coordinated round.",
+  "source_freeze_commits": {
+    "neural": "341ddab306327140d7f8f13077562d16de20b304",
+    "partner": "f902af8b3258b4a0bf41ad761bf580544c06e0a6"
+  },
+  "development_acceptance_commit": "f9fdc364713a50171224493f5e41a48b6e0739be",
+  "source_freezes": {
+    "FREEZE_neural.json": {
+      "sha256": "4c62c7635622bdfee561bac73ae9d9d234845484ce280d8d8524c878e0e8f7ac",
+      "files": 21
+    },
+    "FREEZE_partner.json": {
+      "sha256": "ad4257d502add66a2ef0531def6829399a0c7ac73563b610da8c34a6f9dcd6b8",
+      "files": 11
+    }
+  },
+  "resources": {
+    "device": "cpu",
+    "threads": 2,
+    "neural_formal_fits": 12,
+    "neural_formal_updates": 22304,
+    "partner_baseline_suites": 24,
+    "gpu_jobs": 0,
+    "ssh_hpc_jobs": 0,
+    "dependency_installations_this_round": 0,
+    "catch_submodule_modified": false
+  },
+  "fixture_checks": {
+    "neural": {
+      "status": "PASSED",
+      "fixture_seed": 999,
+      "tests": 6,
+      "formal_data_used": false,
+      "source_sha256": "78311cd0c274abd45b6b230a4ad886bd61be7545fedf15aa7efb876f292f98e1"
+    },
+    "partner": {
+      "status": "PASSED",
+      "fixture_seed": 999,
+      "tests": 6,
+      "formal_data_used": false,
+      "source_sha256": "550eb59945507e234db1616d527311623b3e91473f1de5826d2738b254cd4bdc"
+    }
+  },
+  "profile": {
+    "evidence_directory": "experiments/relation_followup/evidence/neural-profile-v1",
+    "profile": {
+      "fixture_seed": 999,
+      "warmup_updates": 20,
+      "measured_updates": 50,
+      "seconds": 0.6011910830002307,
+      "seconds_per_update": 0.012023821660004614,
+      "rough_max_training_seconds_12fits": 346.2860638081329,
+      "formal_data_used": false
+    }
+  },
+  "jobs": [
+    {
+      "status": "COMPLETED",
+      "task": "neural",
+      "source_commit": "341ddab306327140d7f8f13077562d16de20b304",
+      "source_freeze_sha256": "4c62c7635622bdfee561bac73ae9d9d234845484ce280d8d8524c878e0e8f7ac",
+      "seconds": 321.1288633610002,
+      "fits": 12,
+      "updates": 22304,
+      "gpu_jobs": 0,
+      "hpc_jobs": 0,
+      "process_peak_rss_kib": 796248,
+      "run_id": "neural-cpu-v1",
+      "raw_directory": "results/relation_followup/neural-cpu-v1",
+      "evidence_directory": "experiments/relation_followup/evidence/neural-cpu-v1",
+      "manifest_sha256": "21b4f7a9812a9c5c2a605b9505da17a05374cc4d1c9f3389912b57af73215bec",
+      "environment": {
+        "python": "3.12.3",
+        "torch": "2.7.1+cu126",
+        "numpy": "2.2.6",
+        "device": "cpu",
+        "cuda_used": false,
+        "threads": 2,
+        "source_commit": "341ddab306327140d7f8f13077562d16de20b304",
+        "source_freeze_sha256": "4c62c7635622bdfee561bac73ae9d9d234845484ce280d8d8524c878e0e8f7ac"
+      },
+      "audit": {
+        "status": "REPLAY_VERIFIED",
+        "task": "neural",
+        "python": "3.12.3",
+        "numpy": "2.2.6",
+        "input_manifest_sha256": "21b4f7a9812a9c5c2a605b9505da17a05374cc4d1c9f3389912b57af73215bec",
+        "output_files_hash_verified": 51,
+        "data_arrays": 18,
+        "score_arrays": 308,
+        "thresholds": 44,
+        "parameter_arrays": 16,
+        "metric_rows": 264,
+        "checkpoint_replays": 12,
+        "summary_rows_verified": 264,
+        "seconds": 12.22605314699831,
+        "new_neural_fits": 0,
+        "gpu_jobs": 0,
+        "hpc_jobs": 0,
+        "qualification": "Same-environment automated replay, independent AP/count arithmetic; not independent human replication."
+      },
+      "paired_seeds": [
+        41111
+      ],
+      "training_adequacy": {
+        "fits_completed": 12,
+        "expected_fits": 12,
+        "plateau_fits": 12,
+        "deferred": [],
+        "interpretation": "Normal validation plateau is an operational criterion, not proof of a global optimum; one paired seed only."
+      },
+      "scope": "Single-seed small-backbone CATCH screen; no multi-seed confirmation or global convergence claim."
+    },
+    {
+      "status": "COMPLETED",
+      "task": "partner",
+      "phase": "development",
+      "source_commit": "f902af8b3258b4a0bf41ad761bf580544c06e0a6",
+      "source_freeze_sha256": "ad4257d502add66a2ef0531def6829399a0c7ac73563b610da8c34a6f9dcd6b8",
+      "seconds": 28.270732433999,
+      "fits": 12,
+      "gate_pass": true,
+      "metric_rows": 588,
+      "neural_fits": 0,
+      "gpu_jobs": 0,
+      "hpc_jobs": 0,
+      "process_peak_rss_kib": 724636,
+      "run_id": "partner-development-v1",
+      "raw_directory": "results/relation_followup/partner-development-v1",
+      "evidence_directory": "experiments/relation_followup/evidence/partner-development-v1",
+      "manifest_sha256": "f00e71e20b37243a787893251aaae18f5099012722d47a9a767720f2be1db05a",
+      "environment": {
+        "python": "3.14.6",
+        "numpy": "2.4.6",
+        "scipy": "1.18.0",
+        "sklearn": "1.9.0",
+        "threads": 2,
+        "device": "cpu",
+        "source_commit": "f902af8b3258b4a0bf41ad761bf580544c06e0a6",
+        "source_freeze_sha256": "ad4257d502add66a2ef0531def6829399a0c7ac73563b610da8c34a6f9dcd6b8",
+        "phase": "development"
+      },
+      "audit": {
+        "status": "REPLAY_VERIFIED",
+        "task": "partner",
+        "python": "3.14.6",
+        "numpy": "2.4.6",
+        "input_manifest_sha256": "f00e71e20b37243a787893251aaae18f5099012722d47a9a767720f2be1db05a",
+        "output_files_hash_verified": 36,
+        "data_arrays": 108,
+        "score_arrays": 672,
+        "thresholds": 84,
+        "parameter_arrays": 648,
+        "metric_rows": 588,
+        "baseline_refits": 12,
+        "scientific_gate_pass": true,
+        "scientific_conditions": 912,
+        "summary_rows_verified": 196,
+        "seconds": 27.519205419001082,
+        "new_neural_fits": 0,
+        "gpu_jobs": 0,
+        "hpc_jobs": 0,
+        "qualification": "Same-environment automated replay, independent AP/count arithmetic; not independent human replication."
+      },
+      "paired_seeds": [
+        61111,
+        62222,
+        63333
+      ],
+      "scope": "12 normal baseline suites across 3 replicates x 2 partner conditions x 2 nuisance counts; no neural training."
+    },
+    {
+      "status": "COMPLETED",
+      "task": "partner",
+      "phase": "confirmation",
+      "source_commit": "f9fdc364713a50171224493f5e41a48b6e0739be",
+      "source_freeze_sha256": "ad4257d502add66a2ef0531def6829399a0c7ac73563b610da8c34a6f9dcd6b8",
+      "seconds": 30.910923487999753,
+      "fits": 12,
+      "gate_pass": true,
+      "metric_rows": 588,
+      "neural_fits": 0,
+      "gpu_jobs": 0,
+      "hpc_jobs": 0,
+      "process_peak_rss_kib": 724308,
+      "run_id": "partner-confirmation-v1",
+      "raw_directory": "results/relation_followup/partner-confirmation-v1",
+      "evidence_directory": "experiments/relation_followup/evidence/partner-confirmation-v1",
+      "manifest_sha256": "22de168bfada6fe7af94505a2287f6d46444ec33c59a82abdd3f0184bfc89fbb",
+      "environment": {
+        "python": "3.14.6",
+        "numpy": "2.4.6",
+        "scipy": "1.18.0",
+        "sklearn": "1.9.0",
+        "threads": 2,
+        "device": "cpu",
+        "source_commit": "f9fdc364713a50171224493f5e41a48b6e0739be",
+        "source_freeze_sha256": "ad4257d502add66a2ef0531def6829399a0c7ac73563b610da8c34a6f9dcd6b8",
+        "phase": "confirmation"
+      },
+      "audit": {
+        "status": "REPLAY_VERIFIED",
+        "task": "partner",
+        "python": "3.14.6",
+        "numpy": "2.4.6",
+        "input_manifest_sha256": "22de168bfada6fe7af94505a2287f6d46444ec33c59a82abdd3f0184bfc89fbb",
+        "output_files_hash_verified": 37,
+        "data_arrays": 108,
+        "score_arrays": 672,
+        "thresholds": 84,
+        "parameter_arrays": 648,
+        "metric_rows": 588,
+        "baseline_refits": 12,
+        "scientific_gate_pass": true,
+        "scientific_conditions": 912,
+        "summary_rows_verified": 196,
+        "seconds": 32.3484139029988,
+        "new_neural_fits": 0,
+        "gpu_jobs": 0,
+        "hpc_jobs": 0,
+        "qualification": "Same-environment automated replay, independent AP/count arithmetic; not independent human replication."
+      },
+      "paired_seeds": [
+        71111,
+        72222,
+        73333
+      ],
+      "scope": "12 normal baseline suites across 3 replicates x 2 partner conditions x 2 nuisance counts; no neural training."
+    }
+  ],
+  "figure_checks": {
+    "figures": [
+      "neural_results",
+      "neural_validation",
+      "partner_results"
+    ],
+    "formats": [
+      "png",
+      "pdf"
+    ],
+    "pdf_rendering": "pdftoppm at 1500 pixels; all three renders visually inspected",
+    "passed": true
+  },
+  "pending_jobs": [],
+  "not_started": [
+    "Multi-seed CATCH confirmation",
+    "CATCH on partner-switching task",
+    "GPU execution adapter and verification"
+  ],
+  "qualifications": [
+    "Normal-validation plateau is not proof of a global optimum.",
+    "Partner advantage holds under equal one-neighbor budgets; a shared two-neighbor graph also succeeds.",
+    "No main-task degradation was observed after adding 16 nuisance channels to dense/shared-two controls.",
+    "Audits are same-environment automated replay; no fresh neural retraining or independent human replication.",
+    "Bulk weights/scores remain ignored; small original evidence is copied without edits."
+  ]
+}
