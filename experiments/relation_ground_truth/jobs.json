@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-09",
+  "scope": "Extension A CPU pilot only; inspect results before any next stage",
+  "status": "COMPLETED_WITH_SCIENTIFIC_STOP",
+  "source_commit": "da5b451b02d5d6c658bfa415bd395e7169d7f177",
+  "source_freeze_sha256": "a8c7f88e3cf7b8566abb90b6cf3969ceb3e17e4a7bb6ef81bf91574b903f9c26",
+  "original_run_directory": "results/relation_ground_truth/cpu-v1",
+  "original_run_manifest_sha256": "88df5c3e15ec6c1e5519275be7aabc3c7fcf2472f3946fbbed751e4083ebac79",
+  "resource_preflight": {
+    "source_commit": "954928f247268cea093bfaf3d0e5d3c032fbd08b",
+    "fixture_seed": 999,
+    "updates": 20,
+    "receipt": "evidence/preflight-v1/profile.json",
+    "amendment": "CPU_RESIZE.md",
+    "formal_test_used": false
+  },
+  "formal_run": {
+    "fits": 18,
+    "optimizer_updates": 1800,
+    "threads": 2,
+    "device": "cpu",
+    "gpu_jobs": 0,
+    "hpc_jobs": 0,
+    "total_seconds": 43.480558627999926,
+    "fit_seconds_sum": 34.516345604997696,
+    "process_peak_rss_kib": 658400,
+    "runtime_interpreter": "/home/wrrr/files/DeeplearningPJ/.venv/bin/python",
+    "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=.cache/extension-a-deps OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 /home/wrrr/files/DeeplearningPJ/.venv/bin/python -u experiments/relation_ground_truth/run.py --out results/relation_ground_truth/cpu-v1"
+  },
+  "checks": {
+    "source_construction_tests": 10,
+    "test_log": "evidence/cpu-v1/checks.log",
+    "replay_receipt": "evidence/cpu-v1/audit.json",
+    "new_fits_for_replay": 0
+  },
+  "scientific_gate": {
+    "passed": false,
+    "passed_conditions": 14,
+    "total_conditions": 18,
+    "failure": "replicate3021 known-relation clean and three benign FPR=24/256=9.375% >8%; same background alarms",
+    "method_promoted": false,
+    "threshold_retuning": false
+  },
+  "pending_gpu_jobs": [],
+  "next_phase_started": false,
+  "git_push_performed": false
+}
