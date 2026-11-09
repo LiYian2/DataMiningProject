@@ -1,0 +1,41 @@
+{
+  "threads": 2,
+  "neural": {
+    "replicates": [41111],
+    "conditions": ["stationary", "opposing"],
+    "arms": ["released", "frequency", "shared", "independent", "all_open", "oracle_mask"],
+    "split_sizes": {"fit": 1024, "validation": 256, "calibration": 2048, "test": 2048},
+    "split_offsets": {"fit": 10000000, "validation": 11000000, "calibration": 12000000, "test": 13000000},
+    "batch_size": 64,
+    "inference_batch_size": 128,
+    "min_epochs": 40,
+    "max_epochs": 150,
+    "plateau_patience": 20,
+    "significant_relative_improvement": 0.005,
+    "learning_rate": 0.001,
+    "mask_learning_rate": 0.0001,
+    "auxi_lambda": 0.005,
+    "dc_lambda": 0.005,
+    "score_lambda": 0.05,
+    "cpu_fit_limit_seconds": 60,
+    "cpu_total_training_limit_seconds": 600,
+    "backbone": {"seq_len": 128, "c_in": 4, "affine": false, "subtract_last": false, "patch_size": 16, "patch_stride": 16, "cf_dim": 16, "e_layers": 1, "n_heads": 2, "d_ff": 32, "head_dim": 8, "dropout": 0.1, "d_model": 8, "individual": false, "head_dropout": 0.1, "regular_lambda": 0.5, "temperature": 0.07}
+  },
+  "partner": {
+    "replicates": {"development": [61111, 62222, 63333], "confirmation": [71111, 72222, 73333]},
+    "split_offsets": {"fit": 20000000, "calibration": 22000000, "test": 24000000},
+    "split_sizes": {"fit": 256, "calibration": 4096, "test": 4096},
+    "conditions": ["fixed", "switching"],
+    "extra_nuisance": [0, 16],
+    "length": 128,
+    "bands": [[4, 12], [20, 28], [36, 44], [52, 60]],
+    "signs": [1, -1, 1, -1],
+    "noise_sd": 0.2,
+    "ridge_penalty": 0.01,
+    "families": ["clean", "flip_A", "flip_B", "common_phase90", "component_flip", "nuisance_flip", "amplitude2"],
+    "benign_families": ["common_phase90", "component_flip", "nuisance_flip"],
+    "methods": ["target_power", "pooled_ridge", "band_top1", "shared_top1", "shared_top2", "band_dense", "known_relation"],
+    "cpu_phase_limit_seconds": 180,
+    "gates": {"fpr_max": 0.08, "new_benign_max": 0.02, "positive_ap_min": 0.95, "positive_recall_min": 0.90, "known_ap_min": 0.99, "known_recall_min": 0.95, "chance_ap_range": [0.40, 0.60], "shared_missed_ap_max": 0.60, "shared_covered_ap_min": 0.95}
+  }
+}
