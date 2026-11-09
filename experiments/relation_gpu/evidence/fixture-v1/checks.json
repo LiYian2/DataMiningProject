@@ -1,0 +1,37 @@
+{
+  "status": "PASSED",
+  "fixture_seed": 999,
+  "formal_data_used": false,
+  "source_freeze_sha256": "407d6e400c81ad281c303ea51026e15d3e4ae3694f3e74fdffca92c48951872f",
+  "checks": [
+    "released: unchanged CPU states and inference",
+    "released: CUDA deterministic inference",
+    "released: finite complete-loss backward",
+    "independent: unchanged CPU states and inference",
+    "independent: CUDA deterministic inference",
+    "independent: fixed-mask CPU/CUDA tolerance and strict blocking",
+    "independent: no cross-channel information path",
+    "independent: finite complete-loss backward",
+    "oracle_mask: unchanged CPU states and inference",
+    "oracle_mask: CUDA deterministic inference",
+    "oracle_mask: fixed-mask CPU/CUDA tolerance and strict blocking",
+    "oracle: declared pair in every patch",
+    "oracle_mask: finite complete-loss backward"
+  ],
+  "environment": {
+    "python": "3.12.3",
+    "torch": "2.7.1+cu126",
+    "numpy": "2.2.6",
+    "device": "cuda:0",
+    "cuda_used": true,
+    "cuda_runtime": "12.6",
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "gpu_memory_bytes": 8184725504,
+    "driver": "580.178.04",
+    "threads": 2,
+    "deterministic_algorithms": true,
+    "tf32": false,
+    "mixed_precision": false,
+    "cublas_workspace_config": ":4096:8"
+  }
+}

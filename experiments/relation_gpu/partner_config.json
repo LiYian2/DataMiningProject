@@ -1,0 +1,37 @@
+{
+  "replicate": 91111,
+  "condition": "switching",
+  "extra_nuisance": 0,
+  "arms": [
+    "oracle_band",
+    "oracle_union",
+    "all_open"
+  ],
+  "split_offsets": {
+    "fit": 40000000,
+    "validation": 41000000,
+    "calibration": 42000000,
+    "test": 43000000
+  },
+  "split_sizes": {
+    "fit": 1024,
+    "validation": 256,
+    "calibration": 2048,
+    "test": 2048
+  },
+  "target": 0,
+  "target_primary_score": "joint",
+  "partner_by_patch": [
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1
+  ],
+  "detectable_ap_min": 0.9,
+  "detectable_recall_min": 0.8,
+  "fpr_max": 0.08
+}

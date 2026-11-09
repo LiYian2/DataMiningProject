@@ -1,0 +1,32 @@
+{
+  "paired_replicates": 3,
+  "pattern_all_pass": true,
+  "completed_fits": 18,
+  "expected_fits": 18,
+  "non_plateau_fits": [],
+  "joint_normal_benign_fpr_max": 0.064453125,
+  "joint_normal_benign_fpr_over_8pct": [],
+  "paired_contrast_summary": {
+    "same_oracle_ap": {
+      "mean": 0.9332848463995327,
+      "sample_sd": 0.02170450085336364
+    },
+    "opposing_oracle_ap": {
+      "mean": 0.501815742772715,
+      "sample_sd": 0.0028991579615780913
+    },
+    "same_oracle_minus_independent": {
+      "mean": 0.4418773856820644,
+      "sample_sd": 0.023288961926308784
+    },
+    "opposing_oracle_minus_independent": {
+      "mean": 0.0003972934179462169,
+      "sample_sd": 0.0005271956968156446
+    },
+    "interaction": {
+      "mean": 0.4414800922641182,
+      "sample_sd": 0.023773044190140594
+    }
+  },
+  "interpretation": "Three fresh paired draws/fits, same generator and GPU; no significance or universal CATCH claim."
+}

@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-09",
+  "status": "CONFIRMATION_COMPLETE_PARTNER_FROZEN",
+  "compute": "Local RTX4060 GPU only; no SSH/HPC",
+  "confirmation_source_commit": "b86bc3fc82ae5e83d5eac323da5d01e5e2866ce0",
+  "confirmation_manifest": {
+    "status": "COMPLETED",
+    "task": "neural",
+    "source_commit": "b86bc3fc82ae5e83d5eac323da5d01e5e2866ce0",
+    "source_freeze_sha256": "407d6e400c81ad281c303ea51026e15d3e4ae3694f3e74fdffca92c48951872f",
+    "seconds": 499.099207768,
+    "fits": 18,
+    "updates": 32560,
+    "gpu_jobs": 1,
+    "hpc_jobs": 0,
+    "process_peak_rss_kib": 1584760
+  },
+  "confirmation_audit": {
+    "status": "REPLAY_VERIFIED",
+    "task": "neural",
+    "python": "3.12.3",
+    "numpy": "2.2.6",
+    "input_manifest_sha256": "43aaff1403a0b785470ee1de43463bde3b80e9c439e6794aa446369c0b105ddc",
+    "output_files_hash_verified": 77,
+    "data_arrays": 54,
+    "score_arrays": 546,
+    "thresholds": 78,
+    "parameter_arrays": 48,
+    "metric_rows": 468,
+    "checkpoint_replays": 18,
+    "summary_rows_verified": 156,
+    "seconds": 15.80908265700009,
+    "new_neural_fits": 0,
+    "gpu_inference_used": true,
+    "hpc_jobs": 0,
+    "qualification": "Same-environment automated replay, independent AP/count arithmetic; not independent human replication."
+  },
+  "partner_status": "FROZEN_NOT_STARTED",
+  "pending_jobs": []
+}
