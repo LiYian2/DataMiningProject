@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-09",
+  "status": "COMPLETED_TASK_VALIDATION_PASSED",
+  "scope": "Signed-cancellation task and CPU baselines only",
+  "source_freeze_commit": "a833646b27cf7c12d77dd5469a9cbb19c999ad9d",
+  "development_decision_commit": "061bc0a5aadcf21de1d4e2e53fe93c4d3f655e2e",
+  "threads": 2,
+  "device": "cpu",
+  "phase_wall_limit_seconds": 180,
+  "phases": [
+    {
+      "phase": "development",
+      "source_commit": "a833646b27cf7c12d77dd5469a9cbb19c999ad9d",
+      "source_freeze_sha256": "e37ced3e733e26d775f7522e3eaeea3d1a254523d8866a5226b6ea7b41345e5a",
+      "run_directory": "results/relation_cancellation/development-v1",
+      "manifest_sha256": "e90ab742b67477c82446409639bfde47a1f5a7c3d0c97b3e45f19330bb916928",
+      "seconds": 7.691798709000068,
+      "baseline_suites": 6,
+      "peak_rss_kib": 346672,
+      "gate_pass": true,
+      "gate_passed": 210,
+      "gate_total": 210,
+      "audit_status": "REPLAY_VERIFIED",
+      "audit_seconds": 7.711214957000266
+    },
+    {
+      "phase": "confirmation",
+      "source_commit": "061bc0a5aadcf21de1d4e2e53fe93c4d3f655e2e",
+      "source_freeze_sha256": "e37ced3e733e26d775f7522e3eaeea3d1a254523d8866a5226b6ea7b41345e5a",
+      "run_directory": "results/relation_cancellation/confirmation-v1",
+      "manifest_sha256": "d0caaa692411620bc3428e4e0dc5446db6f9101bd33ca9dbc1e5eba5734bedc2",
+      "seconds": 7.927933248000045,
+      "baseline_suites": 6,
+      "peak_rss_kib": 347560,
+      "gate_pass": true,
+      "gate_passed": 210,
+      "gate_total": 210,
+      "audit_status": "REPLAY_VERIFIED",
+      "audit_seconds": 8.148241291999511
+    }
+  ],
+  "fixture_tests": 8,
+  "neural_fits": 0,
+  "gpu_jobs": 0,
+  "hpc_jobs": 0,
+  "pending_jobs": [],
+  "partner_switching_started": false,
+  "scientific_source_changed_between_phases": false,
+  "git_push_performed": false,
+  "commands": {
+    "development": "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python3 -u experiments/relation_cancellation/run.py --phase development --out results/relation_cancellation/development-v1",
+    "confirmation": "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python3 -u experiments/relation_cancellation/run.py --phase confirmation --development results/relation_cancellation/development-v1 --out results/relation_cancellation/confirmation-v1",
+    "audit": "PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 python3 experiments/relation_cancellation/audit.py --run results/relation_cancellation/PHASE-v1 --out results/relation_cancellation/PHASE-v1-audit"
+  },
+  "interpretation": "Supports band-conditioned linear prediction in this construction, not CATCH or frequency-varying masks; old A1 STOP preserved."
+}
