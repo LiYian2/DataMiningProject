@@ -1,0 +1,29 @@
+{
+  "status": "PASSED",
+  "fixture_seed": 999,
+  "formal_data_used": false,
+  "checks": [
+    "oracle_band: exact graphs, deterministic inference, strict blocking, finite backward",
+    "oracle_union: exact graphs, deterministic inference, strict blocking, finite backward",
+    "all_open: exact graphs, deterministic inference, strict blocking, finite backward",
+    "positive/negative frequency correspondence and union coverage",
+    "target-only score has zero residual at identity"
+  ],
+  "source_freeze_sha256": "f8f702160081de2aa3b2f320c7eae3cdba959a17d8583883559a3a38322e079f",
+  "environment": {
+    "python": "3.12.3",
+    "torch": "2.7.1+cu126",
+    "numpy": "2.2.6",
+    "device": "cuda:0",
+    "cuda_used": true,
+    "cuda_runtime": "12.6",
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "gpu_memory_bytes": 8184725504,
+    "driver": "580.178.04",
+    "threads": 2,
+    "deterministic_algorithms": true,
+    "tf32": false,
+    "mixed_precision": false,
+    "cublas_workspace_config": ":4096:8"
+  }
+}

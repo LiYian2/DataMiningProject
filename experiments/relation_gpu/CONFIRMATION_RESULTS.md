@@ -42,6 +42,8 @@ FP32、确定性CUDA、关闭TF32和混合精度。CATCH子模块未修改，未
 正常/良性主joint FPR最高6.45%，未超过预设8%诊断线。time/frequency分数、幅度对照、
 逐种子误报与条件Wilson区间全部保留，未根据测试结果选择新的评分或阈值。
 
+![三种子GPU确认](figures/confirmation.png)
+
 ## 判断与下一步
 
 本轮加强了“找对伙伴”与“利用变号关系”需要分开检查的证据。已达到的是预设正常验证
@@ -61,6 +63,8 @@ FP32、确定性CUDA、关闭TF32和混合精度。CATCH子模块未修改，未
 原始数据hash、训练历史、选中权重hash、所有分数/阈值和派生配对判断均保存。
 自动审计重放GPU推理、重建信号与经典基线，并独立重算AP/计数；实际完成状态和计数见
 [审计收据](evidence/confirmation-v1/audit.json)。这不包含再次神经训练或独立人员复现。
+实际已核对77个原始文件hash、54个生成数组、48个经典基线参数数组、546组分数、
+78个阈值、468行指标、156行汇总及18个选中checkpoint的正常验证值，全部通过。
 
 [全部指标](evidence/confirmation-v1/metrics.csv)、
 [配对差异](evidence/confirmation-v1/paired_contrasts.csv)、

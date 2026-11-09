@@ -1,40 +1,303 @@
 {
   "date": "2026-11-09",
-  "status": "CONFIRMATION_COMPLETE_PARTNER_FROZEN",
-  "compute": "Local RTX4060 GPU only; no SSH/HPC",
-  "confirmation_source_commit": "b86bc3fc82ae5e83d5eac323da5d01e5e2866ce0",
-  "confirmation_manifest": {
-    "status": "COMPLETED",
-    "task": "neural",
-    "source_commit": "b86bc3fc82ae5e83d5eac323da5d01e5e2866ce0",
-    "source_freeze_sha256": "407d6e400c81ad281c303ea51026e15d3e4ae3694f3e74fdffca92c48951872f",
-    "seconds": 499.099207768,
-    "fits": 18,
-    "updates": 32560,
-    "gpu_jobs": 1,
-    "hpc_jobs": 0,
-    "process_peak_rss_kib": 1584760
+  "status": "COMPLETED",
+  "authorization": "User enabled local GPU and authorized the proposed follow-ups.",
+  "scope": "Three-seed signed-relation confirmation then one-seed three-graph partner diagnostic; no full learned-mask grid.",
+  "source_freeze_commits": {
+    "confirmation": "b86bc3fc82ae5e83d5eac323da5d01e5e2866ce0",
+    "partner": "74489ebef6e533a00d4aa8e6ef2918cfeaf864a1"
   },
-  "confirmation_audit": {
-    "status": "REPLAY_VERIFIED",
-    "task": "neural",
-    "python": "3.12.3",
-    "numpy": "2.2.6",
-    "input_manifest_sha256": "43aaff1403a0b785470ee1de43463bde3b80e9c439e6794aa446369c0b105ddc",
-    "output_files_hash_verified": 77,
-    "data_arrays": 54,
-    "score_arrays": 546,
-    "thresholds": 78,
-    "parameter_arrays": 48,
-    "metric_rows": 468,
-    "checkpoint_replays": 18,
-    "summary_rows_verified": 156,
-    "seconds": 15.80908265700009,
-    "new_neural_fits": 0,
-    "gpu_inference_used": true,
-    "hpc_jobs": 0,
-    "qualification": "Same-environment automated replay, independent AP/count arithmetic; not independent human replication."
+  "source_freezes": {
+    "FREEZE_neural.json": {
+      "sha256": "407d6e400c81ad281c303ea51026e15d3e4ae3694f3e74fdffca92c48951872f",
+      "files": 32
+    },
+    "FREEZE_partner.json": {
+      "sha256": "f8f702160081de2aa3b2f320c7eae3cdba959a17d8583883559a3a38322e079f",
+      "files": 47
+    }
   },
-  "partner_status": "FROZEN_NOT_STARTED",
-  "pending_jobs": []
+  "formal_fits": 21,
+  "formal_updates": 36816,
+  "formal_seconds": 562.962347117,
+  "formal_gpu_runs": 2,
+  "ssh_hpc_jobs": 0,
+  "dependency_installations": 0,
+  "jobs": [
+    {
+      "run_id": "confirmation-v1",
+      "raw_directory": "results/relation_gpu/confirmation-v1",
+      "evidence_directory": "experiments/relation_gpu/evidence/confirmation-v1",
+      "manifest": {
+        "status": "COMPLETED",
+        "task": "neural",
+        "source_commit": "b86bc3fc82ae5e83d5eac323da5d01e5e2866ce0",
+        "source_freeze_sha256": "407d6e400c81ad281c303ea51026e15d3e4ae3694f3e74fdffca92c48951872f",
+        "seconds": 499.099207768,
+        "fits": 18,
+        "updates": 32560,
+        "gpu_jobs": 1,
+        "hpc_jobs": 0,
+        "process_peak_rss_kib": 1584760
+      },
+      "manifest_sha256": "43aaff1403a0b785470ee1de43463bde3b80e9c439e6794aa446369c0b105ddc",
+      "environment": {
+        "python": "3.12.3",
+        "torch": "2.7.1+cu126",
+        "numpy": "2.2.6",
+        "device": "cuda:0",
+        "cuda_used": true,
+        "cuda_runtime": "12.6",
+        "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "gpu_memory_bytes": 8184725504,
+        "driver": "580.178.04",
+        "threads": 2,
+        "deterministic_algorithms": true,
+        "tf32": false,
+        "mixed_precision": false,
+        "cublas_workspace_config": ":4096:8",
+        "source_commit": "b86bc3fc82ae5e83d5eac323da5d01e5e2866ce0",
+        "source_freeze_sha256": "407d6e400c81ad281c303ea51026e15d3e4ae3694f3e74fdffca92c48951872f"
+      },
+      "audit": {
+        "status": "REPLAY_VERIFIED",
+        "task": "neural",
+        "python": "3.12.3",
+        "numpy": "2.2.6",
+        "input_manifest_sha256": "43aaff1403a0b785470ee1de43463bde3b80e9c439e6794aa446369c0b105ddc",
+        "output_files_hash_verified": 77,
+        "data_arrays": 54,
+        "score_arrays": 546,
+        "thresholds": 78,
+        "parameter_arrays": 48,
+        "metric_rows": 468,
+        "checkpoint_replays": 18,
+        "summary_rows_verified": 156,
+        "seconds": 15.80908265700009,
+        "new_neural_fits": 0,
+        "gpu_inference_used": true,
+        "hpc_jobs": 0,
+        "qualification": "Same-environment automated replay, independent AP/count arithmetic; not independent human replication."
+      },
+      "stop_reasons": {
+        "validation_plateau": 18
+      },
+      "gpu_peak_allocated_bytes_max": 83619840
+    },
+    {
+      "run_id": "partner-v1",
+      "raw_directory": "results/relation_gpu/partner-v1",
+      "evidence_directory": "experiments/relation_gpu/evidence/partner-v1",
+      "manifest": {
+        "status": "COMPLETED",
+        "task": "partner_neural",
+        "source_commit": "74489ebef6e533a00d4aa8e6ef2918cfeaf864a1",
+        "source_freeze_sha256": "f8f702160081de2aa3b2f320c7eae3cdba959a17d8583883559a3a38322e079f",
+        "seconds": 63.863139348999994,
+        "fits": 3,
+        "updates": 4256,
+        "gpu_jobs": 1,
+        "hpc_jobs": 0,
+        "process_peak_rss_kib": 1537076
+      },
+      "manifest_sha256": "2f412be62050347e97ca58d261cc56c557cc9a9dd18ea6ad056bcd16a465d4e4",
+      "environment": {
+        "python": "3.12.3",
+        "torch": "2.7.1+cu126",
+        "numpy": "2.2.6",
+        "device": "cuda:0",
+        "cuda_used": true,
+        "cuda_runtime": "12.6",
+        "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "gpu_memory_bytes": 8184725504,
+        "driver": "580.178.04",
+        "threads": 2,
+        "deterministic_algorithms": true,
+        "tf32": false,
+        "mixed_precision": false,
+        "cublas_workspace_config": ":4096:8",
+        "source_commit": "74489ebef6e533a00d4aa8e6ef2918cfeaf864a1",
+        "source_freeze_sha256": "f8f702160081de2aa3b2f320c7eae3cdba959a17d8583883559a3a38322e079f"
+      },
+      "audit": {
+        "status": "REPLAY_VERIFIED",
+        "input_manifest_sha256": "2f412be62050347e97ca58d261cc56c557cc9a9dd18ea6ad056bcd16a465d4e4",
+        "output_files_hash_verified": 21,
+        "data_arrays": 10,
+        "baseline_parameter_arrays": 54,
+        "score_arrays": 200,
+        "thresholds": 25,
+        "metric_rows": 175,
+        "checkpoint_replays": 3,
+        "seconds": 4.102078329000051,
+        "new_neural_fits": 0,
+        "gpu_inference_used": true,
+        "hpc_jobs": 0,
+        "qualification": "Same-environment automated GPU replay and independent metric arithmetic, not independent human replication."
+      },
+      "stop_reasons": {
+        "validation_plateau": 3
+      },
+      "gpu_peak_allocated_bytes_max": 77906432
+    }
+  ],
+  "fixture_checks": {
+    "fixture-v1": {
+      "status": "PASSED",
+      "fixture_seed": 999,
+      "formal_data_used": false,
+      "source_freeze_sha256": "407d6e400c81ad281c303ea51026e15d3e4ae3694f3e74fdffca92c48951872f",
+      "checks": [
+        "released: unchanged CPU states and inference",
+        "released: CUDA deterministic inference",
+        "released: finite complete-loss backward",
+        "independent: unchanged CPU states and inference",
+        "independent: CUDA deterministic inference",
+        "independent: fixed-mask CPU/CUDA tolerance and strict blocking",
+        "independent: no cross-channel information path",
+        "independent: finite complete-loss backward",
+        "oracle_mask: unchanged CPU states and inference",
+        "oracle_mask: CUDA deterministic inference",
+        "oracle_mask: fixed-mask CPU/CUDA tolerance and strict blocking",
+        "oracle: declared pair in every patch",
+        "oracle_mask: finite complete-loss backward"
+      ],
+      "environment": {
+        "python": "3.12.3",
+        "torch": "2.7.1+cu126",
+        "numpy": "2.2.6",
+        "device": "cuda:0",
+        "cuda_used": true,
+        "cuda_runtime": "12.6",
+        "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "gpu_memory_bytes": 8184725504,
+        "driver": "580.178.04",
+        "threads": 2,
+        "deterministic_algorithms": true,
+        "tf32": false,
+        "mixed_precision": false,
+        "cublas_workspace_config": ":4096:8"
+      }
+    },
+    "partner-fixture-v1": {
+      "status": "PASSED",
+      "fixture_seed": 999,
+      "formal_data_used": false,
+      "checks": [
+        "oracle_band: exact graphs, deterministic inference, strict blocking, finite backward",
+        "oracle_union: exact graphs, deterministic inference, strict blocking, finite backward",
+        "all_open: exact graphs, deterministic inference, strict blocking, finite backward",
+        "positive/negative frequency correspondence and union coverage",
+        "target-only score has zero residual at identity"
+      ],
+      "source_freeze_sha256": "f8f702160081de2aa3b2f320c7eae3cdba959a17d8583883559a3a38322e079f",
+      "environment": {
+        "python": "3.12.3",
+        "torch": "2.7.1+cu126",
+        "numpy": "2.2.6",
+        "device": "cuda:0",
+        "cuda_used": true,
+        "cuda_runtime": "12.6",
+        "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "gpu_memory_bytes": 8184725504,
+        "driver": "580.178.04",
+        "threads": 2,
+        "deterministic_algorithms": true,
+        "tf32": false,
+        "mixed_precision": false,
+        "cublas_workspace_config": ":4096:8"
+      }
+    }
+  },
+  "profile": {
+    "fixture_seed": 999,
+    "warmup_updates": 20,
+    "measured_updates": 50,
+    "seconds": 0.42470739200001617,
+    "seconds_per_update": 0.008494147840000323,
+    "rough_max_training_seconds_18fits": 366.94718668801397,
+    "formal_data_used": false
+  },
+  "confirmation_pattern": {
+    "paired_replicates": 3,
+    "pattern_all_pass": true,
+    "completed_fits": 18,
+    "expected_fits": 18,
+    "non_plateau_fits": [],
+    "joint_normal_benign_fpr_max": 0.064453125,
+    "joint_normal_benign_fpr_over_8pct": [],
+    "paired_contrast_summary": {
+      "same_oracle_ap": {
+        "mean": 0.9332848463995327,
+        "sample_sd": 0.02170450085336364
+      },
+      "opposing_oracle_ap": {
+        "mean": 0.501815742772715,
+        "sample_sd": 0.0028991579615780913
+      },
+      "same_oracle_minus_independent": {
+        "mean": 0.4418773856820644,
+        "sample_sd": 0.023288961926308784
+      },
+      "opposing_oracle_minus_independent": {
+        "mean": 0.0003972934179462169,
+        "sample_sd": 0.0005271956968156446
+      },
+      "interaction": {
+        "mean": 0.4414800922641182,
+        "sample_sd": 0.023773044190140594
+      }
+    },
+    "interpretation": "Three fresh paired draws/fits, same generator and GPU; no significance or universal CATCH claim."
+  },
+  "partner_detectability": [
+    {
+      "arm": "oracle_band",
+      "lower_family_ap": 0.49958935402267135,
+      "lower_family_recall": 0.0400390625,
+      "normal_benign_fpr_max": 0.0419921875,
+      "plateau": true,
+      "detectable": false
+    },
+    {
+      "arm": "oracle_union",
+      "lower_family_ap": 0.4995884770436585,
+      "lower_family_recall": 0.04541015625,
+      "normal_benign_fpr_max": 0.0439453125,
+      "plateau": true,
+      "detectable": false
+    },
+    {
+      "arm": "all_open",
+      "lower_family_ap": 0.49566078902439625,
+      "lower_family_recall": 0.037109375,
+      "normal_benign_fpr_max": 0.04345703125,
+      "plateau": true,
+      "detectable": false
+    }
+  ],
+  "pending_jobs": [],
+  "not_started": [
+    "Full learned-mask/nuisance neural matrix",
+    "Multi-seed partner neural confirmation",
+    "Any architecture/objective mechanism modification"
+  ],
+  "verification": {
+    "png_figures_visually_inspected": [
+      "confirmation.png",
+      "partner.png"
+    ],
+    "vector_formats": [
+      "svg"
+    ],
+    "numerical_audits": "Both completed; no new neural fits for replay."
+  },
+  "qualifications": [
+    "Operational normal-validation plateau is not global convergence.",
+    "Three confirmation seeds and one partner seed come from the same synthetic generators, not external data.",
+    "Correct graph alone did not yield a neural positive control on the signed partner task.",
+    "GPU allocated-memory peaks exclude CUDA context, caches, driver and other processes.",
+    "Original small evidence is unmodified; derived assessment and audit receipts are additional artifacts.",
+    "No SSH/HPC, new method search, remote messages or GitHub push."
+  ]
 }
