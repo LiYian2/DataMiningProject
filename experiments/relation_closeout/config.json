@@ -1,0 +1,106 @@
+{
+  "threads": 2,
+  "neural": {
+    "replicates": [
+      101111,
+      102222,
+      103333
+    ],
+    "conditions": [
+      "positive",
+      "negative",
+      "mixed"
+    ],
+    "arms": [
+      "small",
+      "large"
+    ],
+    "split_sizes": {
+      "fit": 1024,
+      "validation": 256,
+      "calibration": 2048,
+      "test": 2048
+    },
+    "split_offsets": {
+      "fit": 50000000,
+      "validation": 51000000,
+      "calibration": 52000000,
+      "test": 53000000
+    },
+    "batch_size": 64,
+    "inference_batch_size": 128,
+    "min_epochs": 40,
+    "max_epochs": 150,
+    "plateau_patience": 20,
+    "significant_relative_improvement": 0.005,
+    "learning_rate": 0.001,
+    "mask_learning_rate": 0.0001,
+    "auxi_lambda": 0.005,
+    "dc_lambda": 0.005,
+    "score_lambda": 0.05,
+    "fit_limit_seconds": 180,
+    "total_training_limit_seconds": 3000,
+    "backbones": {
+      "small": {
+        "seq_len": 128,
+        "c_in": 4,
+        "affine": false,
+        "subtract_last": false,
+        "patch_size": 16,
+        "patch_stride": 16,
+        "cf_dim": 16,
+        "e_layers": 1,
+        "n_heads": 2,
+        "d_ff": 32,
+        "head_dim": 8,
+        "dropout": 0.1,
+        "d_model": 8,
+        "individual": false,
+        "head_dropout": 0.1,
+        "regular_lambda": 0.5,
+        "temperature": 0.07
+      },
+      "large": {
+        "seq_len": 128,
+        "c_in": 4,
+        "affine": false,
+        "subtract_last": false,
+        "patch_size": 16,
+        "patch_stride": 16,
+        "cf_dim": 64,
+        "e_layers": 2,
+        "n_heads": 4,
+        "d_ff": 128,
+        "head_dim": 16,
+        "dropout": 0.1,
+        "d_model": 32,
+        "individual": false,
+        "head_dropout": 0.1,
+        "regular_lambda": 0.5,
+        "temperature": 0.07
+      }
+    }
+  },
+  "device": "cuda:0",
+  "condition_signs": {
+    "positive": [
+      1,
+      1
+    ],
+    "negative": [
+      -1,
+      -1
+    ],
+    "mixed": [
+      1,
+      -1
+    ]
+  },
+  "assessment": {
+    "high_ap": 0.9,
+    "chance_ap_max": 0.6,
+    "chance_ap_min": 0.4,
+    "fpr_max": 0.08,
+    "capacity_gain_min": 0.1
+  }
+}
