@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-09",
+  "status": "PREFLIGHT_PASSED",
+  "source_freeze_commit": "d8cefae",
+  "environment_spec_hash": "532da155",
+  "fresh_agent_doc_check": "PASSED",
+  "profile": {
+    "fixture_seed": 999,
+    "warmup_updates": 20,
+    "measured_updates": 50,
+    "measurements": [
+      {
+        "arm": "small",
+        "seconds_per_update": 0.007498506900001303,
+        "parameters": 234256,
+        "peak_gpu_allocated_bytes": 76922368
+      },
+      {
+        "arm": "large",
+        "seconds_per_update": 0.00970841819999805,
+        "parameters": 1887392,
+        "peak_gpu_allocated_bytes": 117855744
+      }
+    ],
+    "rough_max_training_seconds_18fits": 371.669582159986,
+    "formal_data_used": false
+  },
+  "formal_fits_started": 0,
+  "pending_jobs": [],
+  "scope": "Exactly18 sign-by-size fits, then close Extension A; no objective modification."
+}
