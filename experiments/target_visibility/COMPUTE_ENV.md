@@ -10,6 +10,8 @@
 bash /home/wrrr/files/DataMiningProject/experiments/target_visibility/check_environment.sh
 ```
 
-只生成fixture999/1000及新路径 `results/target_visibility/doc-witness-v1/checks.json`，末行应为`WITNESS target visibility fixtures PASSED ...`且exit0。脚本拒绝覆盖，不接触正式seed；失败时记录原错误，不自行修复/删除产物。独立新代理负责原样执行，主代理不自证文档可跑。
+只生成fixture999/1000及新路径 `results/target_visibility/doc-witness-v2/checks.json`，末行应为`WITNESS target visibility fixtures PASSED ...`且exit0。脚本拒绝覆盖，不接触正式seed；失败时记录原错误，不自行修复/删除产物。独立新代理负责原样执行，主代理不自证文档可跑。
+
+v1在隐藏目标的CUDA高级索引广播赋值处失败，无成功收据。v2仅将该替换改为显式target mask的torch.where；冻结前失败和旧freeze保留在evidence，科学合同未变。
 
 先前task的doc-witness目录保留。主代理已观察GPU约1137MiB桌面占用，CUDA seeded matmul成功；这不替代本任务文档验收或fixture profile。正式状态见后续ENV_VALIDATION.md/原收据。

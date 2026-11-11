@@ -99,8 +99,8 @@ class TargetVisibilityAdapter(nn.Module):
                 rows = torch.arange(len(x), device=x.device)
                 safe_input = x
                 if owner.arm == 'hidden_fixed':
-                    safe_input = x.clone()
-                    safe_input[rows, :, index] = owner.fit_mean[index, None]
+                    target_mask = torch.arange(x.shape[-1], device=x.device)[None, None, :] == index[:, None, None]
+                    safe_input = torch.where(target_mask, owner.fit_mean[None, None, :], x)
                 # No target-dependent statistic is retained in either fixed arm.
                 layer._get_statistics(safe_input)
                 if owner.normalization_mode == 'fixed':
