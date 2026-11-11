@@ -1,0 +1,52 @@
+{
+  "status": "REPLAY_VERIFIED",
+  "scope": "Same-environment checkpoint inference replay and independent metric arithmetic; no neural retraining or independent human replication.",
+  "run": "/home/wrrr/files/DataMiningProject/results/target_visibility/formal-v1",
+  "new_neural_fits": 0,
+  "gpu_inference_used": true,
+  "array_comparison": "exact dtype/shape/values and hashes",
+  "scalar_comparison": {
+    "rtol": 1e-12,
+    "atol": 1e-14
+  },
+  "does_not_certify_scientific_gate_pass": true,
+  "environment": {
+    "python": "3.12.3",
+    "torch": "2.7.1+cu126",
+    "numpy": "2.2.6",
+    "device": "cuda:0",
+    "cuda_used": true,
+    "cuda_runtime": "12.6",
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "gpu_memory_bytes": 8184725504,
+    "driver": "580.178.04",
+    "threads": 2,
+    "deterministic_algorithms": true,
+    "tf32": false,
+    "mixed_precision": false,
+    "cublas_workspace_config": ":4096:8"
+  },
+  "training_adequacy": {
+    "expected_fits": 18,
+    "fits_completed": 18,
+    "plateau_fits": 18,
+    "deferred": []
+  },
+  "counts": {
+    "checks": 18815,
+    "original_file_hashes": 86,
+    "regenerated_arrays": 81,
+    "classical_parameter_arrays": 72,
+    "checkpoint_validation_replays": 18,
+    "prediction_hashes": 126,
+    "channel_rows": 432,
+    "response_diagnostic_rows": 18,
+    "invariance_rows": 72,
+    "hidden_actual_invariance_replays": 36,
+    "score_arrays": 756,
+    "thresholds": 108,
+    "independent_metric_rows": 648,
+    "independent_summary_rows": 216
+  },
+  "failures": []
+}

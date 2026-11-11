@@ -1,0 +1,63 @@
+{
+  "evidence": "/home/wrrr/files/DataMiningProject/results/target_visibility/formal-v1",
+  "source_csv_sha256": {
+    "training.csv": "62c4a70e25ac975a4fca21852d12186c073bc0559ed26d484658a61b39940da1",
+    "metrics.csv": "f2080c5717411846eb6d91f75b0cfc324da7f54a9fba7758791bb1bf6627f8be",
+    "diagnostics.csv": "340dcd5e4f9ef8ae349032aa7251f094c61c1ed35772cb22cec662c689be548d",
+    "fit-141111-positive-visible_fixed/history.csv": "94e03bfae30252d394e6da22b4cbc9372515ef41c8580d04290806927c7c8590",
+    "fit-142222-positive-visible_fixed/history.csv": "9c050e1c61c20c24c0b4cbebdd992323843ed23e4485f2db05282fbbefe8d291",
+    "fit-143333-positive-visible_fixed/history.csv": "f2097f62c182ee48e41a6b3439b28c4231476ea0b6ea99620ac9bfd0b83c693b",
+    "fit-141111-positive-hidden_fixed/history.csv": "62e2996e4f4296776548dae50b3bda39013b3e875ba6a2c7ba1fc88799c41aba",
+    "fit-142222-positive-hidden_fixed/history.csv": "8172149295d6ca3be49b2423612484c46576c6d0fadadd6194eb5928bce291cf",
+    "fit-143333-positive-hidden_fixed/history.csv": "383698a176c272fbcff3a7b2208866db50f38e79efffc7fc8ef0d7a0404afacf",
+    "fit-141111-negative-visible_fixed/history.csv": "02c60b9117dce75d2753bf03a0a387e00406477d1805e3be524e137cb0cc044e",
+    "fit-142222-negative-visible_fixed/history.csv": "3e950987903e7bff638025311f8df4c10682a6ab83ba04381fe6c09e674edb78",
+    "fit-143333-negative-visible_fixed/history.csv": "34e4faa63830ea7d90c244e58138c4be215b8d21211524c816493fcf7743b32a",
+    "fit-141111-negative-hidden_fixed/history.csv": "393119cc46928d31783ef2b06f154e91ff82f4516279cb0f55e0f0bdbbaf334e",
+    "fit-142222-negative-hidden_fixed/history.csv": "39e770505f12af0b3b6e2a9ccc93b9f00c8fa0843a1a912fa5da66e2dc1af027",
+    "fit-143333-negative-hidden_fixed/history.csv": "c57b1e1bd52eca172b1a74f421809684f3d5146824ce629ec3a9822bebd2af95",
+    "fit-141111-mixed-visible_fixed/history.csv": "326d84ba1f8e7dd4316225734d43aae93abb59e06467879e340c56206f619921",
+    "fit-142222-mixed-visible_fixed/history.csv": "64b5e802d32d789a4b872f2f11336f04b7b0b281b487eb47c2e188d6ef0360bf",
+    "fit-143333-mixed-visible_fixed/history.csv": "c8e9d9d97ea12f50db9f20b81bc3c05de15170aba7a315154dbf9dd0130baf83",
+    "fit-141111-mixed-hidden_fixed/history.csv": "476a7526d9f751612d071ba22939ff1ef752edee4db8fe61191ab5d529ca0127",
+    "fit-142222-mixed-hidden_fixed/history.csv": "f9beca78de19cc27b62894d80bd0e2b227e18f5426294dd4dfe9901cf715d0ce",
+    "fit-143333-mixed-hidden_fixed/history.csv": "b946467f7aff73db2e8e606f08591cfe748e176d875df26338ba4b6b1b839322"
+  },
+  "design": {
+    "conditions": [
+      "positive",
+      "negative",
+      "mixed"
+    ],
+    "arms": [
+      "visible_fixed",
+      "hidden_fixed"
+    ],
+    "paired_seeds": [
+      141111,
+      142222,
+      143333
+    ],
+    "n_per_cell": 3,
+    "fits": 18,
+    "uncertainty": "sample SD, ddof=1",
+    "primary": "all4 joint AP",
+    "secondary": "pair01 joint AP",
+    "anomaly_family": "relation_flip",
+    "validation_epoch": "all4-selected checkpoint"
+  },
+  "python": "3.12.3",
+  "versions": {
+    "matplotlib": "3.10.3",
+    "numpy": "2.2.6"
+  },
+  "artifact_sha256": {
+    "caption.txt": "5195f055dd185a33cb6c6ffdcae912776f554d100bf03b4ab6d4caff19118cd7",
+    "figure_input.csv": "36d15417a58e45e90db43d1a52ccfe18687dc1e7c9cc83099e9a6a1b4bae09f6",
+    "figure_summary.csv": "054964bbc3d8a5ed68cd3aa22015d8b1c2a583540c3da7186232d82afe22e159",
+    "plot_results.py": "ca488e959982f0696227942cab7aa62a7acc4b93d5aaff3478a84e01be450c5c",
+    "target_visibility.pdf": "64e0d8ac5666f15649a0d73f017033acb2d7b47ef5b9524e4db2de9be55845fd",
+    "target_visibility.png": "98de5f2dcc4971ef5d9a3e5a09d360ef5be50d5151f8430c139192d355f02f66"
+  },
+  "editorial_revision": "Caption-only causal-scope clarification after review; plotted arrays and PNG/PDF unchanged."
+}

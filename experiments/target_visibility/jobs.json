@@ -30,11 +30,41 @@
     },
     {
       "id": "formal-v1",
-      "status": "PLANNED"
+      "status": "COMPLETED",
+      "source_commit": "f7ecdbf",
+      "output": "results/target_visibility/formal-v1",
+      "fits": 18,
+      "plateau_fits": 18,
+      "updates": 27248,
+      "run_seconds": 466.46126512400224,
+      "training_seconds": 440.5783267749939
     },
     {
       "id": "audit-v1",
-      "status": "PLANNED"
+      "status": "REPLAY_VERIFIED",
+      "checks": 18815,
+      "failures": 0,
+      "new_neural_fits": 0
+    },
+    {
+      "id": "result-to-claim",
+      "status": "COMPLETED_PROVISIONAL",
+      "claims": {
+        "C1": "yes",
+        "C2": "yes",
+        "C3": "partial",
+        "C4": "yes"
+      },
+      "revised_C3_supported": "yes",
+      "actual_returned_model_identity": null,
+      "review_independence": "same-family",
+      "next_action": "report and close bounded round"
     }
-  ]
+  ],
+  "scientific_status": {
+    "matched_contract_rescue": true,
+    "historical_pattern_bridge": false,
+    "bounded_round": "CLOSED",
+    "further_experiments_started": false
+  }
 }
