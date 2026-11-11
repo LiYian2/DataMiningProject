@@ -168,7 +168,17 @@ def check_training_history(folder, training, audit):
     if training['stop_reason'] == 'dual_validation_plateau':
         audit.check(int(history[-1]['epoch']) >= N['min_epochs'] and
                     min(stale.values()) >= N['plateau_patience'], f'{folder.name}:declared_plateau')
-    audit.scalar(int(history[-1]['updates']), training['updates'], f'{folder.name}:updates')
+    validated_updates = int(history[-1]['updates'])
+    actual_updates = int(training['updates'])
+    if training['stop_reason'] in ('wall_fit_limit', 'wall_total_limit'):
+        # A cooperative wall stop can interrupt the next epoch before validation.
+        maximum_unvalidated = math.ceil(N['split_sizes']['fit'] / N['batch_size'])
+        audit.check(0 <= actual_updates - validated_updates <= maximum_unvalidated,
+                    f'{folder.name}:bounded_unvalidated_updates',
+                    {'validated': validated_updates, 'actual': actual_updates,
+                     'maximum_unvalidated': maximum_unvalidated})
+    else:
+        audit.scalar(validated_updates, actual_updates, f'{folder.name}:updates')
     return selected
 
 
