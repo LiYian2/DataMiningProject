@@ -1,3 +1,21 @@
+# CATCH continuation — experiment archive complete, 2026-11-11
+
+The operating-envelope, known-relation CPU pilot, cancellation development and
+confirmation, CPU neural/partner follow-ups, GPU confirmation/partner diagnostic,
+sign-by-size closeout, and target-visibility diagnostic are complete.
+See [the experiment index](RECENT_EXPERIMENTS.md) for each protocol, reproducibility
+entry point, result, and archive boundary. All positive, negative and mixed
+outcomes remain; no new experiment or compute allocation is started by publication.
+
+The target-visibility diagnostic is the latest completed round. Its paired
+visible-fixed/hidden-fixed result does not uniquely explain every historical
+failure; see target_visibility/RESULTS.md for the native-bridge limitation.
+Source-freeze dependencies and raw numerical receipts remain byte-identical.
+Course-report updates and nonessential workflow artifacts stay local; the one
+report-path experiment plan required by a freeze is explicitly retained.
+
+The records below describe earlier rounds and are historical, not current job state.
+
 # CATCH continuation — paired repetition and inspection round complete, 2026-10-31
 
 The user authorized the highest-value follow-up, GitHub publication, a project

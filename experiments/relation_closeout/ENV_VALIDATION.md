@@ -10,7 +10,7 @@
 - 新代理报告未发现doc-vs-reality差异；没有自行修复、修改代码、安装依赖或访问正式数据。
 - 此验收只证明本环境与小样本调用可用，不是正式科学结果的独立人员复现。
 
-原始收据：[checks.json](evidence/doc-witness-v1/checks.json)。核函数输出：[log](evidence/kernel-witness.log)。
+原始收据：[checks.json](evidence/doc-witness-v1/checks.json)。核函数输出：log（原记录仅保留本地）。
 
 随后主代理完成双规模fixture测速：small234,256参数、7.50ms/update；large1,887,392参数、
 9.71ms/update，约8.06倍参数量。最高PyTorch allocated显存约112.4MiB，不含驱动/上下文/缓存。

@@ -1,0 +1,5 @@
+2026-11-11 independent agent visibility_env_witness executed the documented command verbatim. Exit 1; no success sentinel or receipt. No formal data generated.
+Command: bash /home/wrrr/files/DataMiningProject/experiments/target_visibility/check_environment.sh
+Failure: neural.py controlled_revin, safe_input[rows, :, index] = owner.fit_mean[index, None]
+RuntimeError: linearIndex.numel()*sliceSize*nElemBefore == expandedValue.numel() INTERNAL ASSERT FAILED at /pytorch/aten/src/ATen/native/cuda/Indexing.cu:699, please report a bug to PyTorch. number of flattened indices did not match number of elements in the value tensor: 4096 vs 131072
+Repair: explicit boolean target mask and torch.where; unchanged treatment definition. No environment changes.

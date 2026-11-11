@@ -130,7 +130,7 @@ Code；不等于新 SOTA、创新模型或 A+ 保证。最终报告需要成员�
 - [audit.json](evidence/cpu-v1/audit.json)：19 个冻结源码、94 个产物 hash 验证；
   36 组数据重新生成完全一致，594 组分数和 66 个阈值精确重放。
   594 行指标独立重算 AP/计数，198 行汇总和 30 行配对差异复核通过。
-- [checks.log](evidence/cpu-v1/checks.log)：10 项构造/模型测试通过。
+- checks.log（原记录仅保留本地）：10 项构造/模型测试通过。
   这是同环境自动重放，不是独立学生复现；**执行检查通过不等于科学验收通过**。
 - 小证据和图表已入 Git；约 54 MiB 的数据与 checkpoint 在忽略的
   `results/relation_ground_truth/cpu-v1/`，逐文件 SHA256 见

@@ -61,7 +61,7 @@ Restore verifies every member before writing, rejects unexpected files/links,
 and never overwrites different existing data. The committed tables can be read
 without the archive; reproducing them requires these full saved predictions.
 This is **not a raw-data retraining recipe**. For that scope use
-[`experiments/reproduce/`](../reproduce/README.md) and its data-access contracts.
+`experiments/reproduce/`（原记录仅保留本地） and its data-access contracts.
 No public download endpoint for the private prediction archive is claimed.
 
 ## Outputs and interpretation

@@ -136,6 +136,21 @@ retained with exact-equality flags and numeric maximum differences where defined
 without selecting a tolerance afterward. A completed comparison means the audit
 ran; `comparison.json:all_exact` determines whether it reproduced exactly.
 
-This recipe has been source/syntax checked locally. A real clean training run and
-its comparison must complete before the final report says raw-to-score
-reproduction was demonstrated.
+## Verified history and current local readiness (2026-11-10)
+
+The later [clean-run receipt](../completion/CLEAN_RUN_VERIFICATION.json)
+supersedes the initial source-only status: a fresh normal-data run completed
+1,152 updates and all 314 unique comparison checks were exact. The subsequent
+[raw-attack receipt](../completion/RAW_ATTACK_VERIFICATION.json) records the
+representative CATCH attack replay, with 16 exact comparison checks and four
+byte-exact CSVs. Both used the existing shared environment. They do not establish
+fresh-environment installation, independent member reproduction, new holdout
+performance, or reruns of every exploratory model.
+
+On the current local workspace, the six normal raw CSVs, four attack/label CSVs,
+project `.venv`, and `results/reproduce/` are absent. Some historical comparison
+anchors are also incomplete locally. Source and small receipts are available;
+restore the documented data/environment and, for full exact comparison, the
+required anchors before attempting this workflow. No training or inference was
+rerun during this readiness check. The detailed course-report readiness matrix
+is retained locally and is not part of this experiment-only publication.

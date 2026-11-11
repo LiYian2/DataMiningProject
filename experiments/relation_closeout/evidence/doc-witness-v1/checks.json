@@ -1,0 +1,33 @@
+{
+  "status": "PASSED",
+  "fixture_seed": 999,
+  "formal_data_used": false,
+  "source_freeze_sha256": "509042e0ee9edca1cfa436c4f2134ca18868f7760ab2f2ca09c3696143d32b1d",
+  "checks": [
+    "declared runtime versions verified",
+    "matched signs preserve marginal power and known residual law; old positive/mixed data exact",
+    "negative-sign regression positive control on fixture",
+    "small adapter has exact previous CPU weights and inference",
+    "small: CUDA determinism, exact oracle graph, isolation, CPU tolerance and full-loss backward",
+    "large: CUDA determinism, exact oracle graph, isolation, CPU tolerance and full-loss backward"
+  ],
+  "environment": {
+    "python": "3.12.3",
+    "torch": "2.7.1+cu126",
+    "numpy": "2.2.6",
+    "device": "cuda:0",
+    "cuda_used": true,
+    "cuda_runtime": "12.6",
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "gpu_memory_bytes": 8184725504,
+    "driver": "580.178.04",
+    "threads": 2,
+    "deterministic_algorithms": true,
+    "tf32": false,
+    "mixed_precision": false,
+    "cublas_workspace_config": ":4096:8",
+    "scipy": "1.18.1",
+    "sklearn": "1.6.1",
+    "einops": "0.8.1"
+  }
+}

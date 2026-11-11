@@ -81,8 +81,8 @@
 
 同环境审计通过18,815项检查：86个原文件hash、81个重生数据数组、72个经典参数数组、18个checkpoint验证重放、126个预测hash、756个评分数组、108个阈值、648个独立指标行及216个汇总行；36项训练后实际自身替换检查均精确不变。所有原始score/checkpoint仍在忽略的`results/target_visibility/formal-v1/`，可用 [README](README.md) 中 audit 命令重放到新目录。它共享生成器/预测实现，只独立重算指标算术，不是跨成员、跨环境重新训练复现。
 
-小证据：[完整归档](evidence/formal-v1/manifest.json)、[主结果](evidence/formal-v1/visibility_summary.csv)、[每种子对比](evidence/formal-v1/visibility_contrasts.csv)、[审计](evidence/formal-v1/audit.json)、[报告数字](evidence/report_data.json)。ARIS数值存在预检76/76通过；只证明数字来源，不证明科学主张。新上下文 result-to-claim 语义审阅单独记录在 CLAIMS_FROM_RESULTS.md。
+小证据：[完整归档](evidence/formal-v1/manifest.json)、[主结果](evidence/formal-v1/visibility_summary.csv)、[每种子对比](evidence/formal-v1/visibility_contrasts.csv)、[审计](evidence/formal-v1/audit.json)、报告数字（原记录仅保留本地）。ARIS数值存在预检76/76通过；只证明数字来源，不证明科学主张。新上下文 result-to-claim 语义审阅单独记录在 CLAIMS_FROM_RESULTS.md。
 
 ![全部18个单元的AP、MSE及响应诊断](figures/target_visibility.png)
 
-[矢量PDF](figures/target_visibility.pdf)；图中显示每个配对种子与mean±sample SD，pair01明确为secondary。图源CSV与hash收据在同目录。
+[矢量PDF](figures/target_visibility.png)；图中显示每个配对种子与mean±sample SD，pair01明确为secondary。图源CSV与hash收据在同目录。

@@ -1,0 +1,320 @@
+{
+  "status": "PASSED",
+  "fixture_seeds": [
+    999,
+    1000
+  ],
+  "formal_data_used": false,
+  "source_freeze_sha256": "86399be45043b59a46dea4d13c37d12341efffe8525c727bdc6ed9a885350b79",
+  "checks": [
+    "declared existing environment matches runtime versions",
+    "statistics derive from declared fixture fit input only",
+    "paired arms have identical initial state, fit buffers and parameter counts",
+    "visible_fixed: four-view selection agrees with separate views and graph is exact",
+    "hidden_fixed: four-view selection agrees with separate views and graph is exact",
+    "hidden selected-view output/spectrum/DC are exactly target-independent; visible predictions respond",
+    "every fixed forward-view caches exact fit target statistics and native non-target window statistics",
+    "visible-own four-view fixture matches native CATCH evaluation within predeclared tolerance",
+    "visible_fixed: deterministic inference, graph isolation, channel score decomposition, CPU tolerance and finite full-loss backward",
+    "hidden_fixed: deterministic inference, graph isolation, channel score decomposition, CPU tolerance and finite full-loss backward",
+    "paired training forward/backward consumes identical CPU and CUDA RNG states without optimizer steps"
+  ],
+  "detail": [
+    {
+      "check": "cached_target_and_context_statistics",
+      "arm": "visible_fixed",
+      "target": 0,
+      "target_exact": true,
+      "context_mean_max_abs": 0.0,
+      "context_stdev_max_abs": 0.0
+    },
+    {
+      "check": "cached_target_and_context_statistics",
+      "arm": "visible_fixed",
+      "target": 1,
+      "target_exact": true,
+      "context_mean_max_abs": 0.0,
+      "context_stdev_max_abs": 0.0
+    },
+    {
+      "check": "cached_target_and_context_statistics",
+      "arm": "visible_fixed",
+      "target": 2,
+      "target_exact": true,
+      "context_mean_max_abs": 0.0,
+      "context_stdev_max_abs": 0.0
+    },
+    {
+      "check": "cached_target_and_context_statistics",
+      "arm": "visible_fixed",
+      "target": 3,
+      "target_exact": true,
+      "context_mean_max_abs": 0.0,
+      "context_stdev_max_abs": 0.0
+    },
+    {
+      "check": "four_view_vs_separate",
+      "arm": "visible_fixed",
+      "output_max_abs": 5.960464477539063e-08,
+      "spectrum_max_abs": 1.157312908617314e-06
+    },
+    {
+      "check": "cached_target_and_context_statistics",
+      "arm": "hidden_fixed",
+      "target": 0,
+      "target_exact": true,
+      "context_mean_max_abs": 0.0,
+      "context_stdev_max_abs": 0.0
+    },
+    {
+      "check": "cached_target_and_context_statistics",
+      "arm": "hidden_fixed",
+      "target": 1,
+      "target_exact": true,
+      "context_mean_max_abs": 0.0,
+      "context_stdev_max_abs": 0.0
+    },
+    {
+      "check": "cached_target_and_context_statistics",
+      "arm": "hidden_fixed",
+      "target": 2,
+      "target_exact": true,
+      "context_mean_max_abs": 0.0,
+      "context_stdev_max_abs": 0.0
+    },
+    {
+      "check": "cached_target_and_context_statistics",
+      "arm": "hidden_fixed",
+      "target": 3,
+      "target_exact": true,
+      "context_mean_max_abs": 0.0,
+      "context_stdev_max_abs": 0.0
+    },
+    {
+      "check": "four_view_vs_separate",
+      "arm": "hidden_fixed",
+      "output_max_abs": 7.450580596923828e-09,
+      "spectrum_max_abs": 1.519626238177807e-07
+    },
+    {
+      "check": "cached_target_and_context_statistics",
+      "arm": "visible_fixed",
+      "target": 0,
+      "target_exact": true,
+      "context_mean_max_abs": 0.0,
+      "context_stdev_max_abs": 0.0
+    },
+    {
+      "check": "cached_target_and_context_statistics",
+      "arm": "visible_fixed",
+      "target": 0,
+      "target_exact": true,
+      "context_mean_max_abs": 0.0,
+      "context_stdev_max_abs": 0.0
+    },
+    {
+      "check": "own_target_replacement",
+      "target": 0,
+      "arm": "visible_fixed",
+      "selected_prediction_max_abs_change": 1.019435167312622
+    },
+    {
+      "check": "cached_target_and_context_statistics",
+      "arm": "hidden_fixed",
+      "target": 0,
+      "target_exact": true,
+      "context_mean_max_abs": 0.0,
+      "context_stdev_max_abs": 0.0
+    },
+    {
+      "check": "cached_target_and_context_statistics",
+      "arm": "hidden_fixed",
+      "target": 0,
+      "target_exact": true,
+      "context_mean_max_abs": 0.0,
+      "context_stdev_max_abs": 0.0
+    },
+    {
+      "check": "own_target_replacement",
+      "target": 0,
+      "arm": "hidden_fixed",
+      "selected_prediction_max_abs_change": 0.0
+    },
+    {
+      "check": "cached_target_and_context_statistics",
+      "arm": "visible_fixed",
+      "target": 1,
+      "target_exact": true,
+      "context_mean_max_abs": 0.0,
+      "context_stdev_max_abs": 0.0
+    },
+    {
+      "check": "cached_target_and_context_statistics",
+      "arm": "visible_fixed",
+      "target": 1,
+      "target_exact": true,
+      "context_mean_max_abs": 0.0,
+      "context_stdev_max_abs": 0.0
+    },
+    {
+      "check": "own_target_replacement",
+      "target": 1,
+      "arm": "visible_fixed",
+      "selected_prediction_max_abs_change": 1.0226691961288452
+    },
+    {
+      "check": "cached_target_and_context_statistics",
+      "arm": "hidden_fixed",
+      "target": 1,
+      "target_exact": true,
+      "context_mean_max_abs": 0.0,
+      "context_stdev_max_abs": 0.0
+    },
+    {
+      "check": "cached_target_and_context_statistics",
+      "arm": "hidden_fixed",
+      "target": 1,
+      "target_exact": true,
+      "context_mean_max_abs": 0.0,
+      "context_stdev_max_abs": 0.0
+    },
+    {
+      "check": "own_target_replacement",
+      "target": 1,
+      "arm": "hidden_fixed",
+      "selected_prediction_max_abs_change": 0.0
+    },
+    {
+      "check": "cached_target_and_context_statistics",
+      "arm": "visible_fixed",
+      "target": 2,
+      "target_exact": true,
+      "context_mean_max_abs": 0.0,
+      "context_stdev_max_abs": 0.0
+    },
+    {
+      "check": "cached_target_and_context_statistics",
+      "arm": "visible_fixed",
+      "target": 2,
+      "target_exact": true,
+      "context_mean_max_abs": 0.0,
+      "context_stdev_max_abs": 0.0
+    },
+    {
+      "check": "own_target_replacement",
+      "target": 2,
+      "arm": "visible_fixed",
+      "selected_prediction_max_abs_change": 1.010035753250122
+    },
+    {
+      "check": "cached_target_and_context_statistics",
+      "arm": "hidden_fixed",
+      "target": 2,
+      "target_exact": true,
+      "context_mean_max_abs": 0.0,
+      "context_stdev_max_abs": 0.0
+    },
+    {
+      "check": "cached_target_and_context_statistics",
+      "arm": "hidden_fixed",
+      "target": 2,
+      "target_exact": true,
+      "context_mean_max_abs": 0.0,
+      "context_stdev_max_abs": 0.0
+    },
+    {
+      "check": "own_target_replacement",
+      "target": 2,
+      "arm": "hidden_fixed",
+      "selected_prediction_max_abs_change": 0.0
+    },
+    {
+      "check": "cached_target_and_context_statistics",
+      "arm": "visible_fixed",
+      "target": 3,
+      "target_exact": true,
+      "context_mean_max_abs": 0.0,
+      "context_stdev_max_abs": 0.0
+    },
+    {
+      "check": "cached_target_and_context_statistics",
+      "arm": "visible_fixed",
+      "target": 3,
+      "target_exact": true,
+      "context_mean_max_abs": 0.0,
+      "context_stdev_max_abs": 0.0
+    },
+    {
+      "check": "own_target_replacement",
+      "target": 3,
+      "arm": "visible_fixed",
+      "selected_prediction_max_abs_change": 0.9722307324409485
+    },
+    {
+      "check": "cached_target_and_context_statistics",
+      "arm": "hidden_fixed",
+      "target": 3,
+      "target_exact": true,
+      "context_mean_max_abs": 0.0,
+      "context_stdev_max_abs": 0.0
+    },
+    {
+      "check": "cached_target_and_context_statistics",
+      "arm": "hidden_fixed",
+      "target": 3,
+      "target_exact": true,
+      "context_mean_max_abs": 0.0,
+      "context_stdev_max_abs": 0.0
+    },
+    {
+      "check": "own_target_replacement",
+      "target": 3,
+      "arm": "hidden_fixed",
+      "selected_prediction_max_abs_change": 0.0
+    },
+    {
+      "check": "visible_own_native_bridge",
+      "output_max_abs": 6.705522537231445e-08,
+      "spectrum_max_abs": 1.3486991292666062e-06,
+      "dc_abs": 0.0
+    },
+    {
+      "check": "paired_training_rng_consumption",
+      "device": "cpu",
+      "exact": true,
+      "seed": 999,
+      "state_sha256": "71b18bed50a2f9d97653407ba10efe462f39f802b0caf0b89ed8ea6fa38a2cea"
+    },
+    {
+      "check": "paired_training_rng_consumption",
+      "device": "cuda",
+      "exact": true,
+      "seed": 999,
+      "state_sha256": "ed9a5ded5a3f97bfe80ab3d97cc1823a1da8b2f9401e3fa868752233e17812f1"
+    }
+  ],
+  "cross_batch_device_tolerance": {
+    "atol": 2e-06,
+    "rtol": 2e-05
+  },
+  "exact_invariance_required": true,
+  "environment": {
+    "python": "3.12.3",
+    "torch": "2.7.1+cu126",
+    "numpy": "2.2.6",
+    "device": "cuda:0",
+    "cuda_used": true,
+    "cuda_runtime": "12.6",
+    "gpu_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "gpu_memory_bytes": 8184725504,
+    "driver": "580.178.04",
+    "threads": 2,
+    "deterministic_algorithms": true,
+    "tf32": false,
+    "mixed_precision": false,
+    "cublas_workspace_config": ":4096:8",
+    "scipy": "1.18.1",
+    "sklearn": "1.6.1",
+    "einops": "0.8.1"
+  }
+}

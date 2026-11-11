@@ -19,6 +19,6 @@ verdict: partial
 
 **路由**：native Codex fresh context，requested `gpt-6-astra/ultra`；`actual_returned_model_identity=null`，工具未提供实际返回身份。`review_independence=same-family`、`acceptance_status=provisional`；没有经过独立跨家族或人工成员认证。原审阅JSON中requested_model为null是审阅者未自行观察路由；主调用实际请求保留在route/metadata中，不改写原响应。
 
-完整[原审阅](evidence/review/reviewer_response.md)、[结构化原判](evidence/review/verdict.json)、[调用路由与范围](evidence/review/metadata.json)及请求已归档；本地原trace为`.aris/traces/result-to-claim/20261111_run01/`。
+完整原审阅（原记录仅保留本地）、结构化原判（原记录仅保留本地）、调用路由与范围（原记录仅保留本地）及请求已归档；本地原trace为`.aris/traces/result-to-claim/20261111_run01/`。
 
 **下一步只保留建议**：若需要超出构造恒等式的已训函数依赖证据，可优先考虑固定hidden checkpoint、仅在target0/1 view内置乱其伙伴的预注册推断对照，重新用相应normal calibration按同一q95规则校准。它不训练，但属于新科学干预，本轮未执行；可能是OOD输入，不能证明训练后图必要性或唯一机制。若目标是连接旧原生模型，则另做归一化桥接。当前支持范围内不需要这些新实验即可写报告。

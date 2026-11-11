@@ -20,6 +20,15 @@ cd DataMiningProject
 
 ## 当前科研入口
 
+截至 2026-11-11，报警时钟/预算、已知频率关系、相消、伙伴切换、GPU 确认、
+符号与规模收束、目标自身可见性七组实验均已完成。完整入口和归档边界见
+[已完成实验索引](experiments/RECENT_EXPERIMENTS.md)。各组源码、冻结配置、正负结果、
+逐种子指标、训练曲线和校验记录均保留。最新结果见
+[目标自身可见性诊断](experiments/target_visibility/RESULTS.md)。
+本次只发布实验关键文件；课程报告已有版本保留，新增报告草稿留在本地。
+
+## 此前科研记录
+
 2026-10-31 的[配对三种子重复](experiments/repeatability/RESULTS.md)和
 [固定报警后的变量排查](experiments/inspection_cases/RESULTS.md)已完成。
 C3 的 TIME AP 交互在两个记录上均为两正一负；test1 内部覆盖交互有小幅一致收益，

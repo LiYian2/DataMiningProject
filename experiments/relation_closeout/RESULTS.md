@@ -91,7 +91,7 @@ large预测跟随异常输入变化的投影增益约0.898–0.926，small为0.7
 没有神经重训练；这是同环境自动验证，不是独立人员复现。
 
 本轮“分析所有结果并结束A”的规则已满足。旧失败、共享并集反证和未决机理均保留。
-后续课程证据见[收束记录](../../reports/course/EXTENSION_A_CLOSEOUT_RESULTS.md)。
+后续课程证据见收束记录（原记录仅保留本地）。
 
 [全部指标](evidence/closeout-v1/metrics.csv)、[模式判定](evidence/closeout-v1/patterns.csv)、
 [容量差值](evidence/closeout-v1/capacity_contrasts.csv)、[训练](evidence/closeout-v1/training.csv)、
