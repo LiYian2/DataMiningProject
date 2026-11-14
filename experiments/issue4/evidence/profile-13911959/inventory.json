@@ -1,0 +1,250 @@
+{
+  "user": "aiaa3111_l02_011",
+  "slurm_job": "13911959",
+  "node": "gpu3-9",
+  "source_commit": "798f92a20fb639353637126c27266838cf30ed3e",
+  "normal_source": [
+    {
+      "record": 1,
+      "rows": 280799,
+      "start": "2022-08-04 18:00:01",
+      "end": "2022-08-07 23:59:59",
+      "exact_timestamp_pairing": true
+    },
+    {
+      "record": 2,
+      "rows": 291599,
+      "start": "2022-08-13 07:00:01",
+      "end": "2022-08-16 15:59:59",
+      "exact_timestamp_pairing": true
+    },
+    {
+      "record": 3,
+      "rows": 125999,
+      "start": "2022-08-19 16:00:01",
+      "end": "2022-08-21 02:59:59",
+      "exact_timestamp_pairing": true
+    }
+  ],
+  "test_manifest_only": [
+    {
+      "record": 1,
+      "rows": 53248,
+      "start": "2022-08-12 16:00:01",
+      "end": "2022-08-13 06:47:28",
+      "exact_timestamp_pairing": true,
+      "base29_exact_replay": true,
+      "extra_columns": [
+        "DM-PWIT-03",
+        "DM-HT01-D",
+        "DM-TWIT-04"
+      ],
+      "extra_scaler_refitted": false,
+      "copy_definition": "Current measured columns0:3 copied to29:32; remaining18 slots zero."
+    },
+    {
+      "record": 2,
+      "rows": 229376,
+      "start": "2022-08-17 00:00:01",
+      "end": "2022-08-19 15:42:56",
+      "exact_timestamp_pairing": true,
+      "base29_exact_replay": true,
+      "extra_columns": [
+        "DM-PWIT-03",
+        "DM-HT01-D",
+        "DM-TWIT-04"
+      ],
+      "extra_scaler_refitted": false,
+      "copy_definition": "Current measured columns0:3 copied to29:32; remaining18 slots zero."
+    }
+  ],
+  "schemas": [
+    {
+      "record": "train1",
+      "headers": {
+        "hai": {
+          "file": "hai-train1.csv",
+          "required_present": true
+        },
+        "haiend": {
+          "file": "end-train1.csv",
+          "required_present": true
+        }
+      }
+    },
+    {
+      "record": "train2",
+      "headers": {
+        "hai": {
+          "file": "hai-train2.csv",
+          "required_present": true
+        },
+        "haiend": {
+          "file": "end-train2.csv",
+          "required_present": true
+        }
+      }
+    },
+    {
+      "record": "train3",
+      "headers": {
+        "hai": {
+          "file": "hai-train3.csv",
+          "required_present": true
+        },
+        "haiend": {
+          "file": "end-train3.csv",
+          "required_present": true
+        }
+      }
+    },
+    {
+      "record": "train4",
+      "headers": {
+        "hai": {
+          "file": "hai-train4.csv",
+          "required_present": true
+        },
+        "haiend": {
+          "file": "end-train4.csv",
+          "available_on_account": false
+        }
+      }
+    },
+    {
+      "record": "test1",
+      "headers": {
+        "hai": {
+          "file": "hai-test1.csv",
+          "required_present": true
+        },
+        "haiend": {
+          "file": "end-test1.csv",
+          "required_present": true
+        }
+      }
+    },
+    {
+      "record": "test2",
+      "headers": {
+        "hai": {
+          "file": "hai-test2.csv",
+          "required_present": true
+        },
+        "haiend": {
+          "file": "end-test2.csv",
+          "required_present": true
+        }
+      }
+    }
+  ],
+  "train4": {
+    "raw_rows": 198000,
+    "evaluated_rows": 196608,
+    "excluded_tail": 1392,
+    "start": "2022-08-22 17:00:01",
+    "end": "2022-08-24 23:36:48",
+    "raw_sha256": "56658c83657d42a65db982b864362e0d0ffeb96d1f7b357d5e76e3a5c522d940",
+    "scaler_refit": false,
+    "base_columns": [
+      "P1_FCV01Z",
+      "P1_FCV02Z",
+      "P1_FCV03Z",
+      "P1_FT01Z",
+      "P1_FT02Z",
+      "P1_FT03Z",
+      "P1_LCV01Z",
+      "P1_LIT01",
+      "P1_PCV01Z",
+      "P1_PCV02Z",
+      "P1_PIT01",
+      "P1_PIT02",
+      "P1_TIT01",
+      "P1_TIT02",
+      "P1_TIT03",
+      "x1001_05_SETPOINT_OUT",
+      "x1001_15_ASSIGN_OUT",
+      "x1002_07_SETPOINT_OUT",
+      "x1002_08_SETPOINT_OUT",
+      "x1003_10_SETPOINT_OUT",
+      "x1003_18_SETPOINT_OUT",
+      "x1003_24_SUM_OUT",
+      "P1_FCV01D",
+      "P1_FCV02D",
+      "P1_FCV03D",
+      "P1_LCV01D",
+      "P1_PCV01D",
+      "P1_PCV02D",
+      "P1_PP04SP"
+    ],
+    "extra_slots": "21 zeros",
+    "first_access_purpose": "frozen confirmation"
+  },
+  "historical_fits": 18,
+  "historical_stop_epochs": [
+    83,
+    41,
+    127,
+    64,
+    108,
+    51,
+    129,
+    41,
+    152,
+    73,
+    126,
+    60,
+    143,
+    52,
+    128,
+    87,
+    147,
+    91
+  ],
+  "historical_median_stop": 89.0,
+  "historical_checkpoint_names": [
+    "fit-141111-mixed-hidden_fixed/checkpoint.pt",
+    "fit-141111-mixed-visible_fixed/checkpoint.pt",
+    "fit-141111-negative-hidden_fixed/checkpoint.pt",
+    "fit-141111-negative-visible_fixed/checkpoint.pt",
+    "fit-141111-positive-hidden_fixed/checkpoint.pt",
+    "fit-141111-positive-visible_fixed/checkpoint.pt",
+    "fit-142222-mixed-hidden_fixed/checkpoint.pt",
+    "fit-142222-mixed-visible_fixed/checkpoint.pt",
+    "fit-142222-negative-hidden_fixed/checkpoint.pt",
+    "fit-142222-negative-visible_fixed/checkpoint.pt",
+    "fit-142222-positive-hidden_fixed/checkpoint.pt",
+    "fit-142222-positive-visible_fixed/checkpoint.pt",
+    "fit-143333-mixed-hidden_fixed/checkpoint.pt",
+    "fit-143333-mixed-visible_fixed/checkpoint.pt",
+    "fit-143333-negative-hidden_fixed/checkpoint.pt",
+    "fit-143333-negative-visible_fixed/checkpoint.pt",
+    "fit-143333-positive-hidden_fixed/checkpoint.pt",
+    "fit-143333-positive-visible_fixed/checkpoint.pt"
+  ],
+  "historical_selected_epochs": [
+    63,
+    22,
+    93,
+    52,
+    88,
+    31,
+    109,
+    21,
+    142,
+    62,
+    109,
+    42,
+    132,
+    33,
+    108,
+    77,
+    127,
+    71
+  ],
+  "cuda": "NVIDIA A40",
+  "gpu_bytes": 50899648512,
+  "cuda_version": "12.6",
+  "torch": "2.13.0+cu126",
+  "python": "3.13.16 (main, Oct  9 2026, 15:23:36) [Clang 22.1.3 ]"
+}

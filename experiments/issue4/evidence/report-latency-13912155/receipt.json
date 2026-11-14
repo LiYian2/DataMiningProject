@@ -1,0 +1,25 @@
+{
+  "user": "aiaa3111_l02_011",
+  "slurm_job": "13912155",
+  "node": "gpu3-9",
+  "source_commit": "75184029bf2e6cf7d25f7f743b5ae52feb20933c",
+  "gpu": "NVIDIA A40",
+  "checkpoint_sha256": "95b1788749f0bedad60d0f4d97ad275a21d6917bc85a88a63ea16f054c2a8f7d",
+  "result": {
+    "2048": {
+      "n": 16,
+      "median_ms": 7.641368079930544,
+      "p95_ms": 7.6853655045852065,
+      "raw_score_anchors_reproduced": 16,
+      "releases_per_2048_points": 1
+    },
+    "128": {
+      "n": 16,
+      "median_ms": 7.497133454307914,
+      "p95_ms": 7.52108811866492,
+      "raw_score_anchors_reproduced": 16,
+      "releases_per_2048_points": 16
+    }
+  },
+  "scope": "Normal validation1. Input transfer, forward, release residuals to host and score. Excludes disk I/O, transport and operator time."
+}
