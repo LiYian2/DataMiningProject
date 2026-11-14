@@ -17,5 +17,6 @@ case "$1" in
     synthetic) shift; exec .venv/bin/python -Bu experiments/issue4/synthetic.py "$@" ;;
     industrial) shift; exec .venv/bin/python -Bu experiments/issue4/industrial.py "$@" ;;
     evaluate) shift; exec .venv/bin/python -Bu experiments/issue4/evaluate.py "$@" ;;
+    latency) exec .venv/bin/python -Bu experiments/issue4/report_latency.py ;;
     *) exit 2 ;;
 esac
