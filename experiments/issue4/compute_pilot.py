@@ -1,4 +1,4 @@
-"""P0 normal-only hardware, data and historical-checkpoint inventory."""
+"""P0 normal-only hardware, data and historical-checkpoint inventory on A40."""
 import os
 import time
 import sys
