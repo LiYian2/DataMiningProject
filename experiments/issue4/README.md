@@ -1,5 +1,7 @@
 # Issue 4 · controller observations and target access
 
+[Research results](RESULTS.md) · [Per-cell industrial evidence](evidence/industrial-v1/evaluation/cells.csv) · [HPC replay instructions](RUNBOOK.md)
+
 Base revision `76bc3da`, CATCH submodule `26ca0ae`. Run on the AIAA3111 course account `dm1` in a Slurm compute allocation. This branch leaves the earlier studies intact. All HAI comparisons in this round are exploratory. Positive, null and adverse outcomes have identical reporting requirements.
 
 ## P0 and normal-only resource pilot
