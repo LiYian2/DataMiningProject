@@ -1,0 +1,29 @@
+{
+  "name": "mc-access-copy-hidden",
+  "hostname": "f71de4630dd3",
+  "pid": 1017238,
+  "gpu": "1",
+  "cuda_visible_devices": "1",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.mc_diagnostic",
+    "--checkpoint",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/access-copy-hidden/checkpoint_005600.pt",
+    "--data-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/prepared-v2",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/selection/mc-access-copy-hidden.json",
+    "--threads",
+    "2"
+  ],
+  "threads": 2,
+  "parent_commit": "c1e9c6b3c0220d2f4b0864d11ae5a4ec58ad6ce4",
+  "started_utc": "2026-11-17T19:48:58.068584+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 168.07723372988403,
+  "ended_utc": "2026-11-17T19:51:46.146528+00:00",
+  "child_peak_rss_kib": 1248516
+}

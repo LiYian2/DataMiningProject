@@ -1,0 +1,21 @@
+{
+  "name": "mc-access-controller-hidden",
+  "gpu": 1,
+  "socket": "/tmp/catch-redesign-20261118-gpu1.sock",
+  "tsp_id": 24,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.mc_diagnostic",
+    "--checkpoint",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/access-controller-hidden/checkpoint_005600.pt",
+    "--data-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/prepared-v2",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/selection/mc-access-controller-hidden.json",
+    "--threads",
+    "2"
+  ],
+  "source_commit": "c1e9c6b3c0220d2f4b0864d11ae5a4ec58ad6ce4",
+  "submitted_utc": "2026-11-17T19:45:37.573874+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "mc-main-controller-frequency",
+  "hostname": "f71de4630dd3",
+  "pid": 1015608,
+  "gpu": "0",
+  "cuda_visible_devices": "0",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.mc_diagnostic",
+    "--checkpoint",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-controller-frequency/checkpoint_007800.pt",
+    "--data-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/prepared-v2",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/selection/mc-main-controller-frequency.json",
+    "--threads",
+    "2"
+  ],
+  "threads": 2,
+  "parent_commit": "c1e9c6b3c0220d2f4b0864d11ae5a4ec58ad6ce4",
+  "started_utc": "2026-11-17T19:45:37.559877+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 10.898035598918796,
+  "ended_utc": "2026-11-17T19:45:48.459494+00:00",
+  "child_peak_rss_kib": 1186792
+}

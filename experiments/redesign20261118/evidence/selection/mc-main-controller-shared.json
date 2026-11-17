@@ -1,0 +1,36 @@
+{
+  "status": "COMPLETED",
+  "normal_only": true,
+  "split": "validation",
+  "checkpoint": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-controller-shared/checkpoint_007800.pt",
+  "checkpoint_sha256": "9a1f4c669b4fcaa9f3ae90b25cc85cc3edb1a34b215b91b2c326f77dbb30dee4",
+  "data_manifest_sha256": "f603b177523bb82ee710fe97a395cd6c595a5f7f40265b6c0eab295fb50efe3f",
+  "windows": 432,
+  "scored_target_mean_points": 110592,
+  "draw_groups": [
+    [
+      0,
+      7
+    ],
+    [
+      8,
+      15
+    ]
+  ],
+  "union_draws": 16,
+  "eight_draw_seconds": [
+    3.6129890279844403,
+    3.1396528957411647
+  ],
+  "sixteen_draw_union_seconds": 6.752641923725605,
+  "validation_diagnostic_threshold_q99": 0.014580643918424542,
+  "independent_eight_draw_flip_fraction": 0.00016276041666666666,
+  "max_eight_vs_sixteen_flip_fraction": 0.00010850694444444444,
+  "independent_eight_relative_rms_difference": 0.004221217299710207,
+  "mean_prediction_variance_component": 2.771779779901927e-06,
+  "mean_time_score": 0.0036686255954426587,
+  "recommend_draws": 8,
+  "decision_rule": "All project cells use16 if any ten-cell pilot has disjoint8-draw q99 flips>.005 or score relative RMS difference>.05; otherwise8",
+  "threshold_is_independent_calibration": false,
+  "source_sha256": "c500a9e3d18b1256d67e1701f803dbaa86531de724896ee3b8f016b521afad91"
+}

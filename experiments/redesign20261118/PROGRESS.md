@@ -1,15 +1,24 @@
 # Execution evidence — 2026-11-18
 
 The campaign is in progress. No new HAI attack prediction has been evaluated.
-The selected normal-only window is **L256**, batch32. All ten cells completed4000 updates. At4000, six ordinary-target cells still
-improved18.8–18.9% over the preceding1000 updates; all four access cells improved0%.
-The entire matrix therefore continues to the predeclared8000 maximum.
+The selected normal-only window is **L256**, batch32. All ten continuous pilot
+trajectories completed8000 updates, and the common budget is **U8000**, the
+predeclared maximum. Six ordinary-target cells still improved1.66–2.41% over
+their last1000 updates; all four access cells improved0%. This is a fixed maximum
+budget comparison, not a claim that every method has converged.
+
+At4000, six ordinary-target cells still improved18.8–18.9% over the preceding
+1000 updates; all four access cells improved0%. This triggered the uniform
+extension to8000, preserving the original optimizer trajectories.
 
 At the earlier2000-update checkpoint, Six ordinary-target cells still improved
 14.0–14.2% over the previous1000 updates, so the fixed rule extends every cell
 to4000 on its existing optimizer trajectory. All four access cells were below1%;
-that does not exempt them from the common budget. Final budget and inference
-draw count remain pending. The repeated B/frequency L256 seed9001 run on the
+that does not exempt them from the common budget. All ten Monte Carlo checks
+support **8 inference draws**: the largest disjoint-eight relative RMS score
+difference is0.006553 and the largest union-q99 flip fraction is0.0002984,
+below the frozen0.05 and0.005 cutoffs. Validation continues to use eight draws.
+The repeated B/frequency L256 seed9001 run on the
 other A40 reproduced the initial/final state, sample-order chain and selected
 checkpoint SHA256 exactly.
 
@@ -78,7 +87,7 @@ The authenticated receipts and method table are in `evidence/baseline-cost-debug
 
 ## Remaining required work
 
-Finish ten-cell budget and draw diagnostics, freeze settings, run all formal
+Freeze the completed normal selections and run all formal
 main/access cells, then freeze checkpoints/calibration before attack inference.
 Both original SWaT2021 fits are now ADMITTED: exact source/config/data/cache
 identity, transfer SHA, saved metric arithmetic and repeated normal CPU forwards
