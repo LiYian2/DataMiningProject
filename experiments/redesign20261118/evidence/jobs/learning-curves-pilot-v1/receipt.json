@@ -1,0 +1,25 @@
+{
+  "name": "learning-curves-pilot-v1",
+  "hostname": "f71de4630dd3",
+  "pid": 1023540,
+  "gpu": "cpu",
+  "cuda_visible_devices": "",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.learning_curves",
+    "--pilot-root",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/learning-curves-pilot"
+  ],
+  "threads": 2,
+  "parent_commit": "5c2aa237ad966a158a93939eaefc57a36d1be703",
+  "started_utc": "2026-11-17T19:59:44.719947+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 1.8852299191057682,
+  "ended_utc": "2026-11-17T19:59:46.606262+00:00",
+  "child_peak_rss_kib": 108704
+}

@@ -1,0 +1,3 @@
+At U8000, 6/6 ordinary and 0/4 access cells fail the <1% last-1000 best-MSE rule. The common budget cap does not establish convergence.
+
+Every normal validation checkpoint and seed is retained. Stars mark the original earliest minimum. Validation MSE averages train1/train2 equally using the full fixed windows and eight draws. Ordinary-T15 and selected-target access training differ; access validation evaluates all15 target views. Independent linear axes include zero; an explicitly labeled log axis is used only for a ≥100-fold positive range. The full CSV also retains each normal record's MSE and every original history field. This consumer reads completed normal metadata only and does not select or train another model.

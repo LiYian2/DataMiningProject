@@ -65,6 +65,12 @@ training, validation and prediction retain cap32, with unchanged frozen core
 and no execution wrapper. The audits are diagnostic, not adoption evidence.
 See `evidence/validation-batching-u4000-v1/` for all results, including failures.
 
+The complete400-row pilot learning-curve table and PNG/PDF/SVG are in
+`evidence/learning-curves-pilot/`. They retain every200-update validation point.
+Visible-access validation worsens after its early normal minimum, while ordinary
+validation continues to improve; selected-best and terminal checkpoints remain
+distinct predeclared outputs. The full ten-panel figure was visually checked.
+
 Slurm debug job13989625 completed on an independently allocated A40 (`gpu3-9`).
 The same shared uv environment and frozen L256 B/frequency pilot checkpoint
 were used. With8 draws and one-window requests,50 normal validation windows

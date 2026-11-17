@@ -1,0 +1,17 @@
+{
+  "name": "learning-curves-pilot-v1",
+  "gpu": "cpu",
+  "socket": "/tmp/catch-redesign-20261118-cpu.sock",
+  "tsp_id": 9,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.learning_curves",
+    "--pilot-root",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/learning-curves-pilot"
+  ],
+  "source_commit": "5c2aa237ad966a158a93939eaefc57a36d1be703",
+  "submitted_utc": "2026-11-17T19:59:44.662044+00:00"
+}

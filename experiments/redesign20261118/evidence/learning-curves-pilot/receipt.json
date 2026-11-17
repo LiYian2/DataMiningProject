@@ -1,0 +1,103 @@
+{
+  "status": "COMPLETED",
+  "scope": "normal_learning_curves",
+  "mode": "pilot",
+  "fits": 10,
+  "cells": 10,
+  "rows": 400,
+  "data_origin": "authenticated_normal_fit_metadata",
+  "not_experiment_results": false,
+  "normal_only": true,
+  "attack_arrays_read": false,
+  "models_loaded": false,
+  "new_training": false,
+  "new_selection": false,
+  "data_manifest_sha256": "f603b177523bb82ee710fe97a395cd6c595a5f7f40265b6c0eab295fb50efe3f",
+  "length": 256,
+  "updates": 8000,
+  "validation_draws": 8,
+  "checkpoint_freeze_sha256": null,
+  "authentication": "completed native metadata, cross-file/source checks, captured input hashes",
+  "axis_scales": {
+    "main-B-frequency": "linear_zero_origin",
+    "main-controller-frequency": "linear_zero_origin",
+    "main-copy-frequency": "linear_zero_origin",
+    "access-controller-visible": "linear_zero_origin",
+    "access-copy-visible": "linear_zero_origin",
+    "main-B-shared": "linear_zero_origin",
+    "main-controller-shared": "linear_zero_origin",
+    "main-copy-shared": "linear_zero_origin",
+    "access-controller-hidden": "linear_zero_origin",
+    "access-copy-hidden": "linear_zero_origin"
+  },
+  "conclusion": "At U8000, 6/6 ordinary and 0/4 access cells fail the <1% last-1000 best-MSE rule. The common budget cap does not establish convergence.",
+  "input_sha256": {
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-controller-frequency/fit.json": "8dd5d896775d0bdce2c5c11a7bf69e7779b551a5fa3441e17b2719a65323ef9e",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-controller-frequency/status.json": "812e8f4c04361cc770b6c6c41cbcdafe50da86e33bf48404b42f37770f51ad52",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-controller-frequency/history.json": "6080f38f1b28ed3207724840e115b209cd6b99e5e8ebc47f24a53c41750cc54c",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-controller-frequency/config.json": "80f21f4b527371dc0560ad124c123af1e7db6678737559e33767515721ae2c63",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/redesign20261118/model.py": "781fe8f271e6ead2abf6d3374340ad70e1628a589eec3d35bf84a2c038cc29e7",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/redesign20261118/train.py": "efb7067cf3f68c64739d527afd60c97784309b79d3b27dcd68fd6aaef78bca22",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/redesign20261118/inference.py": "344a0edd7f42b8c6afdbdda43868b497c6c0c3ec9292bc616b4a65925bc0c701",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/redesign20261118/data.py": "b12f86a347293c767dc28c25cc18c29bd229ed24b89b91127a5e56ce5d23392b",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-controller-shared/fit.json": "c4ce96de9029dca1973dd12dc473809bee5d43e6b8465a00d8db4200ec684219",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-controller-shared/status.json": "812e8f4c04361cc770b6c6c41cbcdafe50da86e33bf48404b42f37770f51ad52",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-controller-shared/history.json": "bdb8c5c224edf18bcc25b717fc9edcbee1ddebc1721202a0b622a3112a7be518",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-controller-shared/config.json": "8dcb0565d007bcc175040df0ee9db45c3703bf9f2343eb3bfb739041c612fc38",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-copy-frequency/fit.json": "641c7142beebcbda360ecd6ebdd7454149369356ddf248e0e2b42c80002be64b",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-copy-frequency/status.json": "812e8f4c04361cc770b6c6c41cbcdafe50da86e33bf48404b42f37770f51ad52",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-copy-frequency/history.json": "8b8799cf49fe00af41dad4e88775a48be0dd1c943a113db0ca822f6923271467",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-copy-frequency/config.json": "6337348444d55130fa13707210cbf3eeccf0acd3c07c47e22c9aba37cc096249",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-copy-shared/fit.json": "f5b33933b43651041222d00740973750d3621d2717eb83adc052fd59fa028a21",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-copy-shared/status.json": "812e8f4c04361cc770b6c6c41cbcdafe50da86e33bf48404b42f37770f51ad52",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-copy-shared/history.json": "3931df9901a235701547dea7b71f5ae3fd19e606a00100edbb611c2f22d1a429",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-copy-shared/config.json": "cde9f819b9e49b57f194a49ba278777d1961ea2ed2952af36590b62376ee6add",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-B-frequency/fit.json": "c8d09882903efadf08e2cfce279bde273e0278cd59fc7cc791d5dd51a9ce6511",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-B-frequency/status.json": "812e8f4c04361cc770b6c6c41cbcdafe50da86e33bf48404b42f37770f51ad52",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-B-frequency/history.json": "5cafefa07a758b459163e1230d0d01ca0a1d659a3fc676c41594af0fb0e58cbd",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-B-frequency/config.json": "57f149f5238215ffca7c9e9679531d39baa507159bd3934eed419f9578cc2418",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-B-shared/fit.json": "bca98c141df5bee581c620f7aa8746f3cac43f6d567d8cbe78d9fe7c85d373cd",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-B-shared/status.json": "812e8f4c04361cc770b6c6c41cbcdafe50da86e33bf48404b42f37770f51ad52",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-B-shared/history.json": "e9b8090599d83c4d60cf80365df66fad1b6908ffdb5802a0fdf8fbeeb8c87fc8",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/main-B-shared/config.json": "c36fe62580c187f9f62b954e3b0e5a594a8d9bf7b7cc48a40ba6c80953d774ee",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/access-controller-visible/fit.json": "18ad181bda7d4034a64ab707bfb1e301d4553b2ae63886c05ee44fdc00fdbe72",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/access-controller-visible/status.json": "f5cb62a354457ddd8c37646fdafc3e8b9691ca234e11d388dc57b6e57a7c4177",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/access-controller-visible/history.json": "ea81be696c3be28085cbb757f1e0722c98f3bc6414a0ac80a13c85178b37b898",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/access-controller-visible/config.json": "d21a857adf32c89b42debca9653ea31701c68e111e8b6a332863fbd2b169bebd",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/access-controller-hidden/fit.json": "770c545e90dcc6763ab7d542ec14813effea51479a9d82b26ede35cda2f441c3",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/access-controller-hidden/status.json": "a3adb0a2aa1b8e76d52dd38d47e55843cf96cc5b4daf4c551067d38271952e35",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/access-controller-hidden/history.json": "559833e96850d3f1fb0a3744c3e0f4f1e0b3b07e17854362c1cda89961232d9a",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/access-controller-hidden/config.json": "68801c8b14789600e7a5868d1dc3c117d9632687b2da017ad017d18ca0007672",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/access-copy-visible/fit.json": "47cd46439c30fec5fd0c72df4bf19287b9f491375058ad3be2fc37d6fe8a78ce",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/access-copy-visible/status.json": "f5cb62a354457ddd8c37646fdafc3e8b9691ca234e11d388dc57b6e57a7c4177",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/access-copy-visible/history.json": "b27c52f6b1aab0e9690a6a245d45574b200516b402fd220aac1afaca9473d6ab",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/access-copy-visible/config.json": "86aa23334dfda6d39beef7c3f9683eb5cde262cce8bd835343a9f497afb1f156",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/access-copy-hidden/fit.json": "33458c11d30547f81eac0e4992f64f327be1774b4b47bf783b27cecece50cb28",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/access-copy-hidden/status.json": "a3adb0a2aa1b8e76d52dd38d47e55843cf96cc5b4daf4c551067d38271952e35",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/access-copy-hidden/history.json": "258d0873a64066182b0c64c21ff0ab841959be2200a06b5dbbfb8f6705e50be4",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/access-copy-hidden/config.json": "c482c74a40f5d2b3d8ef4f14db904f5962b27a1a844d5099e430f6203a00da6e"
+  },
+  "source_sha256": "fb3ad252a3192246bc10cf576c47f1aba136073b43a461315cfbfd853498d4be",
+  "artifacts": [
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/learning-curves-pilot/caption.md",
+      "sha256": "a39e195512a1e3869de77cbb86b1f4c1450fa025ad4ba5df9fe4f9770508d103"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/learning-curves-pilot/learning_curves.csv",
+      "sha256": "3aa3ae1b04982643334c49899390faadd2ff1b4ab7459bab3ce2b971665f3d1c"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/learning-curves-pilot/learning_curves.pdf",
+      "sha256": "a8bb2ef8e0d392a4f30a2b825fc31182090eac89ea8162b671cbbd6be35072ef"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/learning-curves-pilot/learning_curves.png",
+      "sha256": "05c0afe24efac00e4632e0ae338dde0d19915e653ec7bf2490e63ee2b8703d56"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/learning-curves-pilot/learning_curves.svg",
+      "sha256": "fa3671eadcb0c482e455a4d25c1ba9ea6b80fdb81c43ab9cd4f20063713b66f8"
+    }
+  ]
+}
