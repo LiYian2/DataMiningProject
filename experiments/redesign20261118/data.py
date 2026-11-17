@@ -262,7 +262,7 @@ def rebuild_events(catalog, record, raw_timestamps, raw_labels, paired_timestamp
         matched.add(event.attack_id)
         named = set(filter(None, event.manual_targets.split(";")))
         direct = named & set(TARGETS)
-        left, right = np.searchsorted(hai_rows, [a, b])
+        left, right = map(int, np.searchsorted(hai_rows, [a, b]))
         row = {"record": record, "record_number": int(record[-1]), "attack_id": event.attack_id,
                "label_run_id": number, "raw_start_index": int(a), "raw_end_exclusive": int(b),
                "start_index": int(left), "end_exclusive": int(right),

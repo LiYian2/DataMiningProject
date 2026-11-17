@@ -242,6 +242,8 @@ def self_test():
     data.require(len(reconstructed) == 52 and sum(row["direct_eligible"] for row in reconstructed) == 13,
                  "Metadata reconstruction changed population")
     data.require(reconstructed[0]["supported_points"] == 0, "Unsupported event discarded or given support")
+    data.require(len(json.loads(json.dumps(reconstructed, allow_nan=False))) == 52,
+                 "Event ledger must serialize as ordinary JSON scalars")
     checks.append("all_raw_events_retained_when_prepared_support_empty")
     with tempfile.TemporaryDirectory() as directory:
         root = Path(directory)
