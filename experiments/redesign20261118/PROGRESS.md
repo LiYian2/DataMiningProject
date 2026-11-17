@@ -116,16 +116,19 @@ main/access fits were submitted at2026-11-17T19:53:44Z (November18 03:53:44
 China time), with distinct identities and no pilot resume. Their ledger is
 `evidence/formal-submissions/`; queued is not completed. Finish all fits, then
 freeze checkpoints/calibration before attack inference.
-At2026-11-17T20:27Z, four controller/copy seed2021 ordinary fits were complete
-with successful job receipts, full40-point normal histories and authenticated
-selected/terminal checkpoints. Their small evidence is in `evidence/fits/`;
-the two natural-B seed2021 fits were running. This timestamp is a progress
-snapshot, not a completion claim for the thirty-fit block.
+By2026-11-17T22:00Z, all six seed2021 ordinary fits and both controller-access
+seed2021 fits were complete, with successful job receipts, full40-point normal
+histories and authenticated selected/terminal checkpoints. Their small evidence
+is in `evidence/fits/`. Both copy-access fits were running while ordinary seed3021
+tasks started in freed slots. This timestamped8/30 snapshot is not a completion
+claim for the thirty-fit block.
 Both original SWaT2021 fits are now ADMITTED: exact source/config/data/cache
 identity, transfer SHA, saved metric arithmetic and repeated normal CPU forwards
 passed. Their new duplicate fits were superseded after about one hour each;
 all partial artifacts and explicit supersession records are preserved. They
 are not completed new fits. All four new3021/4021 fits are running.
+All four have passed their first native normal validation and saved an improved
+checkpoint; these intermediate epoch snapshots are not completed fit receipts.
 No new SWaT test forward occurs before all six checkpoint identities freeze.
 The later A40 replay verdict remains separate from the original archive status.
 
