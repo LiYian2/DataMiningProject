@@ -53,9 +53,11 @@ official throughput by21.2% (score) and18.9% (label), but reduced aggregate
 access throughput by36.0% (visible) and36.9% (hidden), relative to the measured
 S3 mix. Both GPUs were100% busy; a5-second CPU sample used8.34 of16 cores with
 zero quota-throttle increments. Admission was restored toS3 without stopping
-the four existing processes. The subsequent two-official/one-study mix still
-needs its own observation; unlike steps from different workloads are not summed
-as a universal throughput metric.
+the four existing processes. In the subsequent two-official/one-ordinary-study
+mix, the eight complete200-update intervals from600 through2000 took medians
+23.347/24.038seconds on the two cards; validation took3.088/3.138seconds.
+The corresponding access mix still needs its own observation; unlike steps
+from different workloads are not summed as a universal throughput metric.
 
 Four normal validation batching benchmarks and two full U4000 controller
 selection audits completed on Slurm debug. Cap128 passed every selected/terminal
@@ -98,6 +100,11 @@ main/access fits were submitted at2026-11-17T19:53:44Z (November18 03:53:44
 China time), with distinct identities and no pilot resume. Their ledger is
 `evidence/formal-submissions/`; queued is not completed. Finish all fits, then
 freeze checkpoints/calibration before attack inference.
+At2026-11-17T20:27Z, four controller/copy seed2021 ordinary fits were complete
+with successful job receipts, full40-point normal histories and authenticated
+selected/terminal checkpoints. Their small evidence is in `evidence/fits/`;
+the two natural-B seed2021 fits were running. This timestamp is a progress
+snapshot, not a completion claim for the thirty-fit block.
 Both original SWaT2021 fits are now ADMITTED: exact source/config/data/cache
 identity, transfer SHA, saved metric arithmetic and repeated normal CPU forwards
 passed. Their new duplicate fits were superseded after about one hour each;

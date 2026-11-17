@@ -214,9 +214,8 @@ Every200-update point and formal seed is retained, with the original earliest
 normal-selected minimum marked. Ordinary and target-access objectives have
 separate panel groups; no cross-objective MSE claim is implied. The pilot caption
 reports the frozen plateau rule and distinguishes the U8000 cap from convergence.
-No model or attack array is read and no new selection rule is applied. Include
-these receipts and plots through the main-package specification's
-`additional_artifacts` when available.
+No model or attack array is read and no new selection rule is applied. Both
+receipts and their plots are required roles in the main-package specification.
 
 Register cases from event metadata and normal train3 **before** new attack
 evaluation. [CASE_PROTOCOL.md](CASE_PROTOCOL.md) fixes earliest eligible,
@@ -271,6 +270,20 @@ shown above. The [cost contract](BASELINE_COST_PROTOCOL.md) separates cached raw
 input scaling from file loading and retains all13 baseline costs. Pilot timings
 are not formal-model timings. Exact required paths are frozen in
 [main_package_spec.json](main_package_spec.json).
+
+After all ten formal cost measurements finish, create the common cost table:
+
+```sh
+"$PY" -m "$MOD.cost_summary" --spec experiments/redesign20261118/main_package_spec.json --out "$R/cost-summary"
+```
+
+This normal-only consumer verifies all raw fifty-request measurement files and
+preserves ten neural identities plus all thirteen baseline identities. It reports
+median/p95 processing time, peak allocated/reserved GPU memory, hardware and
+request scope; CPU GPU-memory entries remain unavailable. Separately instrumented
+stages are not added to the uninstrumented main total. Baselines keep their native
+contemporary score availability. The CSV/Markdown and receipt are required
+additional artifacts of the main package.
 
 The controller's `package_receipt.json` is an **industrial intermediate**.
 The assembler authenticates all required receipts, best/terminal summaries,
