@@ -1,0 +1,153 @@
+{
+  "scope": "Small CPU source/algebra checks only; no training or attack evaluation",
+  "reviewed_commit": "c3b4d32",
+  "clocks": [
+    {
+      "L": 256,
+      "R": 128,
+      "first_offline_score_available_at": 255,
+      "first_new_replay_report": 382,
+      "extra_start_delay": 127
+    },
+    {
+      "L": 256,
+      "R": 256,
+      "first_offline_score_available_at": 255,
+      "first_new_replay_report": 510,
+      "extra_start_delay": 255
+    },
+    {
+      "L": 512,
+      "R": 128,
+      "first_offline_score_available_at": 511,
+      "first_new_replay_report": 638,
+      "extra_start_delay": 127
+    },
+    {
+      "L": 512,
+      "R": 512,
+      "first_offline_score_available_at": 511,
+      "first_new_replay_report": 1022,
+      "extra_start_delay": 511
+    },
+    {
+      "L": 2048,
+      "R": 128,
+      "first_offline_score_available_at": 2047,
+      "first_new_replay_report": 2174,
+      "extra_start_delay": 127
+    },
+    {
+      "L": 2048,
+      "R": 2048,
+      "first_offline_score_available_at": 2047,
+      "first_new_replay_report": 4094,
+      "extra_start_delay": 2047
+    }
+  ],
+  "calibration_assumption": "Complete contiguous runs with pinned row counts, no gaps; actual manifest must confirm",
+  "normal_record_lengths": [
+    280799,
+    291599
+  ],
+  "calibration_lengths": [
+    54113,
+    56273
+  ],
+  "calibration_report_counts": [
+    {
+      "L": 256,
+      "R": 128,
+      "complete_reports": 857,
+      "partial_reports": 2,
+      "nominal_q99_tail_count_complete_reports": 8.57
+    },
+    {
+      "L": 256,
+      "R": 256,
+      "complete_reports": 428,
+      "partial_reports": 2,
+      "nominal_q99_tail_count_complete_reports": 4.28
+    },
+    {
+      "L": 512,
+      "R": 128,
+      "complete_reports": 853,
+      "partial_reports": 2,
+      "nominal_q99_tail_count_complete_reports": 8.53
+    },
+    {
+      "L": 512,
+      "R": 512,
+      "complete_reports": 212,
+      "partial_reports": 2,
+      "nominal_q99_tail_count_complete_reports": 2.12
+    },
+    {
+      "L": 2048,
+      "R": 128,
+      "complete_reports": 829,
+      "partial_reports": 2,
+      "nominal_q99_tail_count_complete_reports": 8.290000000000001
+    },
+    {
+      "L": 2048,
+      "R": 2048,
+      "complete_reports": 51,
+      "partial_reports": 2,
+      "nominal_q99_tail_count_complete_reports": 0.51
+    }
+  ],
+  "strict_gate_backward_witness": [
+    {
+      "mode": "boolean_masked_fill",
+      "fixed_diagonal_index": 1,
+      "closed_edge_index": 2,
+      "weights": [
+        0.7310585786300049,
+        0.26894142136999516,
+        0.0
+      ],
+      "prediction": 0.26894142136999516,
+      "logit_gradients": [
+        -0.04915298331037047,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "mode": "multiplicative_st_gate",
+      "fixed_diagonal_index": 1,
+      "closed_edge_index": 2,
+      "weights": [
+        0.7310585786300049,
+        0.2689414213699951,
+        0.0
+      ],
+      "prediction": 0.2689414213699951,
+      "logit_gradients": [
+        -0.049152983310370456,
+        0.0,
+        0.8599999635673894
+      ]
+    }
+  ],
+  "constant_boolean_revin_max_difference": 0.0,
+  "synthetic_phase180_vs_sign_flip_max_abs_error_float32_source": 7.152557373046875e-07,
+  "calibration_quantile_witness": {
+    "complete_reports": 51,
+    "assumptions": "All scores distinct; linear sample quantile; strict > threshold",
+    "q99_exceedances": 1,
+    "q995_exceedances": 1,
+    "calibration_exceedance_fraction": 0.0196078431372549
+  },
+  "reviewed_document_sha256": "f374aa73458428b07b7fa4906cc02fd00650f7c69f1405f249faa58e9de5bd75",
+  "calibration_formula": "N_cal=N-floor(0.8*N)-2047; complete_reports=floor((N_cal-(L-1))/R) per run",
+  "gate_witness_formula": "s=[1,0,2]; v=[0,1,2]; hard mask=[1,1,0]; diagonal index=1 fixed; sigmoid logits=0. Boolean version softmax(masked_fill(s*m)); multiplicative version exp(s)*m / sum(exp(s)*m).",
+  "revin_source": "CATCH/ts_benchmark/baselines/catch/layers/RevIN.py",
+  "synthetic_sources": [
+    "experiments/relation_cancellation/data.py",
+    "experiments/relation_cancellation/config.json",
+    "experiments/relation_closeout/data.py"
+  ]
+}
