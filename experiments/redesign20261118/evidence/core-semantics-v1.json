@@ -1,0 +1,222 @@
+{
+  "R3": {
+    "attention_row": [
+      0.7310585786300048,
+      0.2689414213699951,
+      0.0
+    ],
+    "closed_logit_gradient": 0.38244781336932177,
+    "detached_exclusion_closed_gradient": 0.0
+  },
+  "pairing": {
+    "common_initial_tensors_equal": true,
+    "gumbels_equal": true,
+    "dropout_equal": true
+  },
+  "gradients": {
+    "ordinary": {
+      "gradients": {
+        "MSE": {
+          "generator_gradient_norm": 0.0062155346386134624,
+          "finite": true,
+          "open": {
+            "n": 1953,
+            "norm": 0.0002729997504502535,
+            "max_abs": 5.5660602811258286e-05
+          },
+          "closed": {
+            "n": 1767,
+            "norm": 0.0005258467281237245,
+            "max_abs": 0.00013371065142564476
+          },
+          "self": {
+            "n": 744,
+            "norm": 0.0,
+            "max_abs": 0.0
+          }
+        },
+        "DCL": {
+          "generator_gradient_norm": 120326.3671875,
+          "finite": true,
+          "open": {
+            "n": 1953,
+            "norm": 0.007970570586621761,
+            "max_abs": 0.0010998095385730267
+          },
+          "closed": {
+            "n": 1767,
+            "norm": 25757.275390625,
+            "max_abs": 23556.939453125
+          },
+          "self": {
+            "n": 744,
+            "norm": 0.0,
+            "max_abs": 0.0
+          }
+        }
+      },
+      "mask": {
+        "off_diagonal_density": 0.5249999761581421,
+        "row_degree_min": 2.0,
+        "row_degree_mean": 3.625,
+        "row_degree_max": 6.0,
+        "across_patch_mask_std": 0.0,
+        "blocked_attention_max": 0.0,
+        "attention_row_sum_error": 1.1920928955078125e-07
+      }
+    },
+    "visible": {
+      "gradients": {
+        "MSE": {
+          "generator_gradient_norm": 0.01063208281993866,
+          "finite": true,
+          "open": {
+            "n": 1798,
+            "norm": 0.0003470952215138823,
+            "max_abs": 0.00010139074584003538
+          },
+          "closed": {
+            "n": 1922,
+            "norm": 0.0016595401102676988,
+            "max_abs": 0.0005658527370542288
+          },
+          "self": {
+            "n": 744,
+            "norm": 0.0,
+            "max_abs": 0.0
+          }
+        },
+        "DCL": {
+          "generator_gradient_norm": 831779.25,
+          "finite": true,
+          "open": {
+            "n": 1798,
+            "norm": 0.007950088009238243,
+            "max_abs": 0.0017854657489806414
+          },
+          "closed": {
+            "n": 1922,
+            "norm": 101722.5625,
+            "max_abs": 80074.125
+          },
+          "self": {
+            "n": 744,
+            "norm": 0.0,
+            "max_abs": 0.0
+          }
+        }
+      },
+      "mask": {
+        "off_diagonal_density": 0.4833333194255829,
+        "row_degree_min": 1.0,
+        "row_degree_mean": 3.4166667461395264,
+        "row_degree_max": 5.0,
+        "across_patch_mask_std": 0.0,
+        "blocked_attention_max": 0.0,
+        "attention_row_sum_error": 1.1920928955078125e-07
+      }
+    },
+    "hidden": {
+      "gradients": {
+        "MSE": {
+          "generator_gradient_norm": 0.0004953689058311284,
+          "finite": true,
+          "open": {
+            "n": 1798,
+            "norm": 0.00045288514229469,
+            "max_abs": 0.00015230012650135905
+          },
+          "closed": {
+            "n": 1922,
+            "norm": 0.0014658194268122315,
+            "max_abs": 0.0006341654807329178
+          },
+          "self": {
+            "n": 744,
+            "norm": 0.0,
+            "max_abs": 0.0
+          },
+          "hidden_query": {
+            "n": 620,
+            "norm": 0.0015326477587223053,
+            "max_abs": 0.0006341654807329178
+          },
+          "hidden_query_weight_contribution_norm": 0.0
+        },
+        "DCL": {
+          "generator_gradient_norm": 68739.0078125,
+          "finite": true,
+          "open": {
+            "n": 1798,
+            "norm": 0.008003944531083107,
+            "max_abs": 0.0012329635210335255
+          },
+          "closed": {
+            "n": 1922,
+            "norm": 9747.2509765625,
+            "max_abs": 6564.9990234375
+          },
+          "self": {
+            "n": 744,
+            "norm": 0.0,
+            "max_abs": 0.0
+          },
+          "hidden_query": {
+            "n": 620,
+            "norm": 23.623449325561523,
+            "max_abs": 23.43669891357422
+          },
+          "hidden_query_weight_contribution_norm": 0.0
+        },
+        "hidden_query_logit_max_abs": 0.0,
+        "hidden_query_keep_probability_max_error": 0.0
+      },
+      "mask": {
+        "off_diagonal_density": 0.4833333194255829,
+        "row_degree_min": 1.0,
+        "row_degree_mean": 3.4166667461395264,
+        "row_degree_max": 5.0,
+        "across_patch_mask_std": 0.0,
+        "blocked_attention_max": 0.0,
+        "attention_row_sum_error": 1.1920928955078125e-07
+      }
+    }
+  },
+  "graphs": {
+    "shared_graphs_equal": true,
+    "independent_prediction_max_change": 0.0
+  },
+  "access": {
+    "target_views": 15,
+    "hidden_arbitrary_replacement_max_change": 0.0,
+    "selected_statistics_visible_and_hidden": [
+      0,
+      1
+    ]
+  },
+  "inference": {
+    "ordinary": {
+      "reordered_batch_max_numerical_difference": 2.384185791015625e-07,
+      "draws": 8,
+      "decomposition_passed": true
+    },
+    "hidden": {
+      "reordered_batch_max_numerical_difference": 2.384185791015625e-07,
+      "draws": 8,
+      "decomposition_passed": true
+    }
+  },
+  "optimizer": {
+    "steps": 3,
+    "simultaneous_current_gradient_reference_equal": true,
+    "final_state_sha256": "1e5e42e7dfafec6f0d5f5cd533782985535b8a6003c6f507b6d0f62f468752ba"
+  },
+  "released_equivalence": {
+    "prediction_max_abs": 1.4901161193847656e-07,
+    "frequency_max_abs": 2.9490749966498697e-06,
+    "DCL_stable_vs_published_abs": 0.0,
+    "released_commit": "3647c69be5eb56649b072596cf89098e689e20c3"
+  },
+  "status": "PASS",
+  "torch": "2.13.0+cu126"
+}

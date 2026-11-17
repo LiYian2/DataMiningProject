@@ -1,0 +1,38 @@
+{
+  "length": 256,
+  "batch_size": 32,
+  "selection": "minimum best normal validation target MSE; ties shorter L",
+  "seed": 9001,
+  "candidate_updates": 2000,
+  "candidates": [
+    {
+      "length": 256,
+      "validation_mse": 0.008612542515255499,
+      "best_update": 1800,
+      "fit_sha256": "d28214e21215d475cc22285f1514d3528b2ae801cb3c84efbe62a61fe893aae0",
+      "checkpoint_sha256": "4e156719c2252ac9eb5219b259aa6fd5dd83a2590225c30105ec563c17f11a8c",
+      "elapsed_seconds": 143.7500989548862,
+      "peak_gpu_bytes": 472487424
+    },
+    {
+      "length": 512,
+      "validation_mse": 0.014432934240447044,
+      "best_update": 1800,
+      "fit_sha256": "08970068ec7a72481e26774183fb8a5d12f744d33a5b37eb54ffee206396fe5f",
+      "checkpoint_sha256": "ac17f395666e9dc15ae0dbf431cf82901c44277e4c7ed2b9aba29a260ff05bdb",
+      "elapsed_seconds": 132.4501560619101,
+      "peak_gpu_bytes": 496044032
+    },
+    {
+      "length": 2048,
+      "validation_mse": 0.035369031679355366,
+      "best_update": 1800,
+      "fit_sha256": "510c71ab73c3cf0b7a2cbb02681ba6d25ef09ad95f55353711802f502c26df3c",
+      "checkpoint_sha256": "9e4db9b5fbac2dac8242bc030eb770ce112052fa59ed0c652bb92e8cf628912d",
+      "elapsed_seconds": 149.1835307162255,
+      "peak_gpu_bytes": 717981696
+    }
+  ],
+  "data_manifest_sha256": "f603b177523bb82ee710fe97a395cd6c595a5f7f40265b6c0eab295fb50efe3f",
+  "attack_predictions_read": false
+}
