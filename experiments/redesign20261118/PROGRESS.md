@@ -1,7 +1,11 @@
 # Execution evidence — 2026-11-18
 
 The campaign is in progress. No new HAI attack prediction has been evaluated.
-The selected normal-only window is **L256**, batch32. All ten cells completed2000 updates. Six ordinary-target cells still improved
+The selected normal-only window is **L256**, batch32. All ten cells completed4000 updates. At4000, six ordinary-target cells still
+improved18.8–18.9% over the preceding1000 updates; all four access cells improved0%.
+The entire matrix therefore continues to the predeclared8000 maximum.
+
+At the earlier2000-update checkpoint, Six ordinary-target cells still improved
 14.0–14.2% over the previous1000 updates, so the fixed rule extends every cell
 to4000 on its existing optimizer trajectory. All four access cells were below1%;
 that does not exempt them from the common budget. Final budget and inference
