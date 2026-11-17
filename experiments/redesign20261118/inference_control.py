@@ -368,14 +368,48 @@ def completed(task, package):
     result = dict(status="COMPLETED", task_sha256=digest(task), kind=task["kind"],
                   artifacts=artifact_rows(products), verified_native_terminal_receipt=True)
     write(path, result, once=True)
-    return {**products, str(path): sha(path)}
+    return {**task["guards"], **products, str(path): sha(path)}
+
+
+def prepared_input_guards(frozen, kind, expected):
+    """Expected byte hashes for exactly the prepared files read by this stage.
+
+    Labels/events are hashed only for evaluation tasks, after all attack
+    predictions have completed. Hashing never parses or inspects label values.
+    The scaler/splits/target names used by these readers live in manifest.json.
+    """
+    data = Path(frozen["data_dir"]).resolve()
+    require(sha(data / "manifest.json") == frozen["common"]["data_manifest_sha256"], "Prepared manifest changed")
+    inventory = read(data / "manifest.json")["array_sha256"]
+    names = []
+    if kind == "prediction":
+        contract = expected["contract"]
+        names = [f"{contract['record']}/{contract['input']}.npy", f"{contract['record']}/timestamps.npy"]
+    elif kind in ("baseline-fit", "baseline-predict"):
+        records = ("train1", "train2", "train3", "train4") if kind == "baseline-fit" else ("test1", "test2")
+        names = [f"{record}/{view}.npy" for record in records for view in ("B", "controller", "copy")]
+    elif kind in ("evaluation", "baseline-evaluate"):
+        names = ["events.csv", "test1/labels.npy", "test2/labels.npy",
+                 *[f"{record}/timestamps.npy" for record in ("train3", "train4", "test1", "test2")]]
+    elif kind != "calibration":
+        raise ValueError(f"Unknown prepared input contract: {kind}")
+    result = {}
+    for name in names:
+        path = (data / name).resolve()
+        require(path.is_relative_to(data) and name in inventory, f"Prepared input absent from manifest: {name}")
+        value = inventory[name]
+        require(isinstance(value, str) and len(value) == 64 and all(c in "0123456789abcdef" for c in value),
+                f"Invalid prepared SHA: {name}")
+        result[str(path)] = value
+    return result
 
 
 def task_spec(package, frozen, kind, command, expected, gpu="cpu", extra_guards=None, partial_globs=()):
+    prepared = prepared_input_guards(frozen, kind, expected)
     guards = {**frozen["source_sha256"], **hashes([package / "checkpoint_freeze.json", Path(frozen["data_dir"]) / "manifest.json"]),
-              **(extra_guards or {})}
+              **(extra_guards or {}), **prepared}
     task = dict(kind=kind, command=list(map(str, command)), gpu=str(gpu), threads=2, guards=guards,
-                expected=expected, partial_globs=list(map(str, partial_globs)))
+                prepared_input_sha256=prepared, expected=expected, partial_globs=list(map(str, partial_globs)))
     task["name"] = f"inference-{kind}-{digest(task)[:20]}"
     write(package / "tasks" / f"{task['name']}.json", task, once=True)
     return task
@@ -704,9 +738,16 @@ def self_test():
         package = root / "package"; data = root / "data"; package.mkdir(); data.mkdir()
         source_names = ("model.py", "train.py", "data.py", "inference.py", "predict.py", "evaluate.py", "sampling_diagnostics.py")
         sources = hashes([HERE / name for name in source_names])
-        common = dict(length=256, updates=2000, batch_size=16, draws=16, data_manifest_sha256="fixture")
-        write(data / "manifest.json", dict(array_sha256={f"{record}/{name}": "0"*64
-              for record, _ in [*NORMAL, *ATTACK] for name in ("B.npy", "timestamps.npy")}))
+        inventory = {}
+        for record, _ in [*NORMAL, *ATTACK]:
+            for name in ("B.npy", "controller.npy", "copy.npy", "timestamps.npy", *(["labels.npy"] if record.startswith("test") else [])):
+                path = data / record / name; path.parent.mkdir(exist_ok=True)
+                path.write_bytes(f"tagged byte-hash fixture {record}/{name}".encode())
+                inventory[f"{record}/{name}"] = sha(path)
+        (data / "events.csv").write_text("tagged event-byte fixture\n")
+        inventory["events.csv"] = sha(data / "events.csv")
+        write(data / "manifest.json", dict(array_sha256=inventory))
+        common = dict(length=256, updates=2000, batch_size=16, draws=16, data_manifest_sha256=sha(data / "manifest.json"))
         checkpoint = root / "checkpoint_002000.pt"; checkpoint.write_bytes(b"synthetic checkpoint fixture")
         candidate = dict(matrix("main")[2], checkpoint=str(checkpoint), checkpoint_sha256=sha(checkpoint),
                          prediction_dir=str(package / "predictions/B"))
@@ -771,7 +812,7 @@ def self_test():
         fit.update(family="mask", length=256, updates=2000, normal_only=True, attack_arrays_read=False,
             best_update=400, best_validation_mse=2.0, best_checkpoint="checkpoint_000400.pt", final_checkpoint="checkpoint_002000.pt",
             best_checkpoint_sha256=sha(folder / "checkpoint_000400.pt"), final_checkpoint_sha256=sha(folder / "checkpoint_002000.pt"),
-            contract=dict(batch_size=16, validation_every=200, validation_draws=8, data_manifest_sha256="fixture",
+            contract=dict(batch_size=16, validation_every=200, validation_draws=8, data_manifest_sha256=common["data_manifest_sha256"],
                           source_sha256={name:sources[str(HERE / name)] for name in ("model.py", "train.py", "data.py", "inference.py")}))
         for name, value in (("fit.json", fit), ("status.json", dict(status="COMPLETED", updates=2000)),
                             ("history.json", history), ("config.json", {})):
@@ -784,6 +825,23 @@ def self_test():
         fit["best_update"] = 600; write(folder / "fit.json", fit)
         rejects(lambda: completed_fit(folder, cell, common, sources, job))
         checks.append("normal_best_earlier_tie_and_terminal_U_checked")
+        normal_inputs = prepared_input_guards(frozen, "baseline-fit", {})
+        attack_inputs = prepared_input_guards(frozen, "baseline-predict", {})
+        evaluation_inputs = prepared_input_guards(frozen, "evaluation", {})
+        require(len(normal_inputs) == 12 and len(attack_inputs) == 6 and len(evaluation_inputs) == 7, "Prepared stage input matrix incomplete")
+        require(not any("labels" in name or name.endswith("events.csv") for name in [*normal_inputs, *attack_inputs]),
+                "Labels/events crossed the prediction stage barrier")
+        checks.append("stage_specific_prepared_inputs_and_label_barrier")
+        manifest_hash = sha(data / "manifest.json")
+        for relative, guards, label in (("train1/B.npy", normal_inputs, "view"),
+                ("test1/labels.npy", evaluation_inputs, "labels"), ("events.csv", evaluation_inputs, "events")):
+            path = data / relative; original = path.read_bytes()
+            check_hashes(guards)
+            path.write_bytes(b"changed bytes with unchanged prepared manifest")
+            require(sha(data / "manifest.json") == manifest_hash, "Tamper fixture changed its manifest")
+            rejects(lambda: check_hashes(guards))
+            path.write_bytes(original); check_hashes(guards)
+            checks.append(f"changed_{label}_bytes_with_unchanged_manifest_rejected")
     return dict(status="PASSED", data_origin="synthetic_fixture", checks=checks,
                 submissions_made=0, attack_arrays_opened=0)
 
