@@ -408,7 +408,7 @@ def task_spec(package, frozen, kind, command, expected, gpu="cpu", extra_guards=
     prepared = prepared_input_guards(frozen, kind, expected)
     guards = {**frozen["source_sha256"], **hashes([package / "checkpoint_freeze.json", Path(frozen["data_dir"]) / "manifest.json"]),
               **(extra_guards or {}), **prepared}
-    task = dict(kind=kind, command=list(map(str, command)), gpu=str(gpu), threads=2, guards=guards,
+    task = dict(kind=kind, command=list(map(str, command)), gpu=str(gpu), threads=2, scheduler_slots=1, guards=guards,
                 prepared_input_sha256=prepared, expected=expected, partial_globs=list(map(str, partial_globs)))
     task["name"] = f"inference-{kind}-{digest(task)[:20]}"
     write(package / "tasks" / f"{task['name']}.json", task, once=True)
@@ -603,14 +603,17 @@ def submit(task, package, dry_run=False):
         return dict(name=task["name"], status=state.upper(), tsp_id=old["tsp_id"])
     require(not job_path.parent.exists(), "Job directory exists without controller ledger; inspect before recovery")
     require(not partial_outputs(task), "Unfinished outputs exist without a live submission; preserve and inspect them")
-    require(int(tsp(["-S"], task["gpu"])) == 1, "Physical GPU/CPU queue must have exactly one task slot")
+    capacity = int(tsp(["-S"], task["gpu"]))
+    require(capacity > 0, "Configured physical GPU/CPU queue capacity must be positive")
+    require(task["scheduler_slots"] == 1, "Each inference task must request exactly one configured queue slot")
     require(f"[{task['name']}]" not in tsp(["-l"], task["gpu"]), "Queue already contains task; recover its submission intent")
     value = dict(state="INTENT", name=task["name"], task_sha256=digest(task), gpu=task["gpu"],
         socket=socket_for(task["gpu"]), worker_command=worker,
+        configured_queue_capacity=capacity, requested_slots=1,
         source_commit=subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(),
         submitted_utc=datetime.datetime.now(datetime.timezone.utc).isoformat())
     write(path, value, once=True)  # durable before enqueue: an interrupted submission cannot double-run
-    argv = ["-L", task["name"], *python_command("job", "--name", task["name"], "--gpu", task["gpu"], "--threads", 2, "--", *worker)]
+    argv = ["-L", task["name"], "-N", "1", *python_command("job", "--name", task["name"], "--gpu", task["gpu"], "--threads", 2, "--", *worker)]
     identifier = tsp(argv, task["gpu"])
     require(identifier.isdigit(), f"Uncertain tsp response; reconcile intent: {identifier}")
     value.update(state="SUBMITTED", tsp_id=int(identifier)); write(path, value)
@@ -777,12 +780,12 @@ def self_test():
         changed = dict(attack_tasks[0], gpu="cpu")
         rejects(lambda: validate_task(changed)); checks.append("task_mutation_rejected")
         from unittest.mock import patch
-        calls, queued = [], [False]
+        calls, queued, fake_capacity = [], [False], [3]
         queued_task = normal_tasks[0]
         def fake_tsp(arguments, gpu):
             calls.append(arguments)
             if arguments == ["-S"]:
-                return "1"
+                return str(fake_capacity[0])
             if arguments == ["-l"]:
                 return f"19 queued fixture [{queued_task['name']}]" if queued[0] else "ID State Command"
             if arguments[0] == "-L":
@@ -795,6 +798,13 @@ def self_test():
             require(submit(queued_task, package)["status"] == "SUBMITTED", "First fake submission failed")
             require(submit(queued_task, package)["status"] == "QUEUED", "Queued task was not left pending")
             require(sum(row[0] == "-L" for row in calls) == 1, "Idempotent submission duplicated a task")
+            submitted = next(row for row in calls if row[0] == "-L")
+            require(submitted[submitted.index("-N")+1] == "1", "Task did not request exactly one queue slot")
+            fake_capacity[0] = 0
+            rejects(lambda: submit(normal_tasks[1], package))
+            fake_capacity[0] = 3
+            require(sum(row[0] == "-L" for row in calls) == 1, "Zero-capacity queue received a task")
+            checks.append("S3_capacity_accepted_one_slot_per_task_S0_rejected")
             rejects(lambda: require_completed([queued_task], package))
             checks.append("queued_job_not_resubmitted_or_completed")
             ledger = package / "submissions" / f"{queued_task['name']}.json"
