@@ -1,0 +1,25 @@
+{
+  "name": "hai-prepare-v1",
+  "hostname": "f71de4630dd3",
+  "pid": 948043,
+  "gpu": "cpu",
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.data",
+    "--raw-root",
+    "dataset",
+    "--raw-manifest",
+    "dataset/redesign_download_manifest.json",
+    "--out",
+    "results/redesign20261118/prepared"
+  ],
+  "threads": 2,
+  "parent_commit": "ddcadac456b0818a9f1adc51367af76c3f039f91",
+  "started_utc": "2026-11-17T17:34:26.066465+00:00",
+  "status": "FAILED",
+  "exit_code": 1,
+  "seconds": 17.185818349011242,
+  "ended_utc": "2026-11-17T17:34:43.253109+00:00",
+  "child_peak_rss_kib": 655012
+}
