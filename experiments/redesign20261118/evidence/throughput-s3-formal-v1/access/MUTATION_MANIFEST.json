@@ -1,0 +1,52 @@
+{
+  "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/selection/queue-capacity-s4-formal.json",
+  "sha256": "202790371e0f4f06fd44e6900730e40275e7b5821c790f430c6c87f8288fabec",
+  "bytes": 122085,
+  "retrieved_utc": "2026-11-17T21:12:00.579577+00:00",
+  "copy_start_checks": [
+    {
+      "id": "access-copy-visible-2021",
+      "gpu": "0",
+      "started_utc": "2026-11-17T21:10:54.888487+00:00",
+      "status": {
+        "status": "RUNNING",
+        "updates": 0,
+        "target_updates": 8000,
+        "hostname": "f71de4630dd3"
+      },
+      "source_sha256": {
+        "model.py": "781fe8f271e6ead2abf6d3374340ad70e1628a589eec3d35bf84a2c038cc29e7",
+        "train.py": "efb7067cf3f68c64739d527afd60c97784309b79d3b27dcd68fd6aaef78bca22",
+        "inference.py": "344a0edd7f42b8c6afdbdda43868b497c6c0c3ec9292bc616b4a65925bc0c701",
+        "data.py": "b12f86a347293c767dc28c25cc18c29bd229ed24b89b91127a5e56ce5d23392b"
+      },
+      "batch_size": 32,
+      "length": 256,
+      "threads": 2,
+      "validation_draws": 8,
+      "seed": 2021
+    },
+    {
+      "id": "access-copy-hidden-2021",
+      "gpu": "1",
+      "started_utc": "2026-11-17T21:10:54.889179+00:00",
+      "status": {
+        "status": "RUNNING",
+        "updates": 0,
+        "target_updates": 8000,
+        "hostname": "f71de4630dd3"
+      },
+      "source_sha256": {
+        "model.py": "781fe8f271e6ead2abf6d3374340ad70e1628a589eec3d35bf84a2c038cc29e7",
+        "train.py": "efb7067cf3f68c64739d527afd60c97784309b79d3b27dcd68fd6aaef78bca22",
+        "inference.py": "344a0edd7f42b8c6afdbdda43868b497c6c0c3ec9292bc616b4a65925bc0c701",
+        "data.py": "b12f86a347293c767dc28c25cc18c29bd229ed24b89b91127a5e56ce5d23392b"
+      },
+      "batch_size": 32,
+      "length": 256,
+      "threads": 2,
+      "validation_draws": 8,
+      "seed": 2021
+    }
+  ]
+}

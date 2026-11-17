@@ -65,6 +65,16 @@ four slots for the remaining formal access work. Unlike steps from different
 workloads are not summed as a universal throughput metric, and a whole-package
 completion-time improvement remains unmeasured.
 
+The change was applied at2026-11-17T21:10:54.839219Z. A second, entirely formal
+S4 observation retained eight predeclared complete intervals per access worker.
+Study aggregate throughput was3.7105/3.3678 updates/s,76.31%/79.65% above the
+preceding formalS3 windows. A separate21:34:05Z resource sample used8.462 of16
+CPU cores with zero added quota throttling,23,244/34,542MiB GPU memory and100%
+GPU utilization. The official jobs crossed native epoch validation in these
+windows, so a paired official training aggregate is unavailable; no replacement
+window was selected. `evidence/throughput-s4-formal-v1/access/` retains the raw
+snapshots, selection rule, missing measurements and comparison limitations.
+
 Four normal validation batching benchmarks and two full U4000 controller
 selection audits completed on Slurm debug. Cap128 passed every selected/terminal
 numeric, state and ranking check, but isolated speedup was only1.092–1.121×.

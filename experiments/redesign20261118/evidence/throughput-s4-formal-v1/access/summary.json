@@ -1,0 +1,406 @@
+{
+  "kind": "access",
+  "captured_utc": "2026-11-17T21:34:05.045466+00:00",
+  "remote_head": "e47151c0ac1ad2c0d17cb4fc8dd0232594b1bf84",
+  "normal_study_data_only": true,
+  "scientific_configuration_changed": false,
+  "observed_queue_capacity": 4,
+  "root_authorized_capacity_change_utc": "2026-11-17T21:10:54.839219+00:00",
+  "this_capture_changed_queue_or_running_jobs": false,
+  "sampling": "Predeclared before completed windows: copy intervals end at600,800,...,2000 after two warmups; controller uses the first eight complete adjacent200-update intervals whose previous checkpoint mtime is strictly after same-card copy checkpoint400. All selected intervals start after S4 mutation and copy warmup. Each validation uses full fixed normal window list and eight draws.",
+  "training_batch_size": 32,
+  "validation_model_example_batch_size": 32,
+  "physical_window_batch_size": 32,
+  "cpu_threads_per_job": 2,
+  "active_official_jobs_at_capture": [
+    {
+      "name": "official-score-3021-v1",
+      "gpu": "0",
+      "started_utc": "2026-11-17T18:25:06.942939+00:00",
+      "native_iteration": 4500,
+      "native_epoch": 2,
+      "latest_logged_training_seconds_per_iteration": 0.6789,
+      "latest_logged_phase": "training",
+      "latest_native_line": "speed: 0.6789s/iter; left time: 13662.3432s",
+      "stdout_size_bytes": 27459,
+      "stdout_mtime_utc": "2026-11-17T21:33:27.230171+00:00"
+    },
+    {
+      "name": "official-score-4021-v1",
+      "gpu": "0",
+      "started_utc": "2026-11-17T19:10:02.830695+00:00",
+      "native_iteration": 12300,
+      "native_epoch": 1,
+      "latest_logged_training_seconds_per_iteration": 0.7397,
+      "latest_logged_phase": "epoch_training_complete",
+      "latest_native_line": "Epoch: 1 cost time: 8316.993828296661",
+      "stdout_size_bytes": 20017,
+      "stdout_mtime_utc": "2026-11-17T21:28:46.734149+00:00"
+    },
+    {
+      "name": "official-label-3021-v1",
+      "gpu": "1",
+      "started_utc": "2026-11-17T18:25:06.952298+00:00",
+      "native_iteration": 3200,
+      "native_epoch": 2,
+      "latest_logged_training_seconds_per_iteration": 1.3118,
+      "latest_logged_phase": "training",
+      "latest_native_line": "speed: 1.3118s/iter; left time: 28257.6140s",
+      "stdout_size_bytes": 15197,
+      "stdout_mtime_utc": "2026-11-17T21:33:00.757348+00:00"
+    },
+    {
+      "name": "official-label-4021-v1",
+      "gpu": "1",
+      "started_utc": "2026-11-17T19:10:02.173127+00:00",
+      "native_iteration": 200,
+      "native_epoch": 2,
+      "latest_logged_training_seconds_per_iteration": 1.3118,
+      "latest_logged_phase": "training",
+      "latest_native_line": "speed: 1.3118s/iter; left time: 32192.4817s",
+      "stdout_size_bytes": 10372,
+      "stdout_mtime_utc": "2026-11-17T21:32:13.967483+00:00"
+    }
+  ],
+  "rows": [
+    {
+      "id": "access-controller-visible-2021",
+      "gpu": "0",
+      "samples": [
+        {
+          "update": 4800,
+          "validation_seconds": 82.61544538941234,
+          "block_200_updates_seconds": 108.51003773882985,
+          "nonvalidation_including_checkpoint_overhead_seconds": 25.894592349417508,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:15:59.735242+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:17:48.248209+00:00"
+        },
+        {
+          "update": 5000,
+          "validation_seconds": 82.24478534795344,
+          "block_200_updates_seconds": 108.10467549413443,
+          "nonvalidation_including_checkpoint_overhead_seconds": 25.859890146180987,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:17:48.248209+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:19:36.353463+00:00"
+        },
+        {
+          "update": 5200,
+          "validation_seconds": 82.61540358234197,
+          "block_200_updates_seconds": 108.47726790141314,
+          "nonvalidation_including_checkpoint_overhead_seconds": 25.861864319071174,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:19:36.353463+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:21:24.831058+00:00"
+        },
+        {
+          "update": 5400,
+          "validation_seconds": 82.1673497799784,
+          "block_200_updates_seconds": 108.00032141339034,
+          "nonvalidation_including_checkpoint_overhead_seconds": 25.832971633411944,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:21:24.831058+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:23:12.829557+00:00"
+        },
+        {
+          "update": 5600,
+          "validation_seconds": 82.60167021024972,
+          "block_200_updates_seconds": 108.49604709725827,
+          "nonvalidation_including_checkpoint_overhead_seconds": 25.894376887008548,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:23:12.829557+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:25:01.326989+00:00"
+        },
+        {
+          "update": 5800,
+          "validation_seconds": 82.50130444671959,
+          "block_200_updates_seconds": 108.33617838285863,
+          "nonvalidation_including_checkpoint_overhead_seconds": 25.834873936139047,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:25:01.326989+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:26:49.661522+00:00"
+        },
+        {
+          "update": 6000,
+          "validation_seconds": 82.45584066491574,
+          "block_200_updates_seconds": 108.23930818680674,
+          "nonvalidation_including_checkpoint_overhead_seconds": 25.783467521890998,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:26:49.661522+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:28:37.901595+00:00"
+        },
+        {
+          "update": 6200,
+          "validation_seconds": 76.64350813627243,
+          "block_200_updates_seconds": 101.26524226553738,
+          "nonvalidation_including_checkpoint_overhead_seconds": 24.62173412926495,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:28:37.901595+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:30:19.167828+00:00"
+        }
+      ],
+      "copy_warmup_end_utc": "2026-11-17T21:14:35.783015+00:00",
+      "median_validation_seconds": 82.47857255581766,
+      "median_block_200_updates_seconds": 108.28774328483269,
+      "median_nonvalidation_including_checkpoint_overhead_seconds": 25.847382041160017
+    },
+    {
+      "id": "access-controller-hidden-2021",
+      "gpu": "1",
+      "samples": [
+        {
+          "update": 4000,
+          "validation_seconds": 91.21246790234,
+          "block_200_updates_seconds": 118.57202016562223,
+          "nonvalidation_including_checkpoint_overhead_seconds": 27.35955226328224,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:15:59.619988+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:17:58.191639+00:00"
+        },
+        {
+          "update": 4200,
+          "validation_seconds": 91.20813661720604,
+          "block_200_updates_seconds": 118.43737312871963,
+          "nonvalidation_including_checkpoint_overhead_seconds": 27.22923651151359,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:17:58.191639+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:19:56.650390+00:00"
+        },
+        {
+          "update": 4400,
+          "validation_seconds": 91.16969491913915,
+          "block_200_updates_seconds": 118.50586632825434,
+          "nonvalidation_including_checkpoint_overhead_seconds": 27.336171409115195,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:19:56.650390+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:21:55.135631+00:00"
+        },
+        {
+          "update": 4600,
+          "validation_seconds": 91.20207125134766,
+          "block_200_updates_seconds": 118.45643079187721,
+          "nonvalidation_including_checkpoint_overhead_seconds": 27.25435954052955,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:21:55.135631+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:23:53.592669+00:00"
+        },
+        {
+          "update": 4800,
+          "validation_seconds": 91.20503875706345,
+          "block_200_updates_seconds": 118.45215918496251,
+          "nonvalidation_including_checkpoint_overhead_seconds": 27.247120427899063,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:23:53.592669+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:25:52.044600+00:00"
+        },
+        {
+          "update": 5000,
+          "validation_seconds": 91.14628288894892,
+          "block_200_updates_seconds": 118.36899383179843,
+          "nonvalidation_including_checkpoint_overhead_seconds": 27.222710942849517,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:25:52.044600+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:27:50.414349+00:00"
+        },
+        {
+          "update": 5200,
+          "validation_seconds": 92.30177768599242,
+          "block_200_updates_seconds": 119.27047913428396,
+          "nonvalidation_including_checkpoint_overhead_seconds": 26.96870144829154,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:27:50.414349+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:29:49.684191+00:00"
+        },
+        {
+          "update": 5400,
+          "validation_seconds": 92.32935727387667,
+          "block_200_updates_seconds": 119.75306735932827,
+          "nonvalidation_including_checkpoint_overhead_seconds": 27.423710085451603,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:29:49.684191+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:31:49.439561+00:00"
+        }
+      ],
+      "copy_warmup_end_utc": "2026-11-17T21:15:00.032581+00:00",
+      "median_validation_seconds": 91.20658768713474,
+      "median_block_200_updates_seconds": 118.48114856006578,
+      "median_nonvalidation_including_checkpoint_overhead_seconds": 27.250739984214306
+    },
+    {
+      "id": "access-copy-visible-2021",
+      "gpu": "0",
+      "samples": [
+        {
+          "update": 600,
+          "validation_seconds": 82.20111797563732,
+          "block_200_updates_seconds": 107.95101325213909,
+          "nonvalidation_including_checkpoint_overhead_seconds": 25.749895276501775,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:14:35.783015+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:16:23.736239+00:00"
+        },
+        {
+          "update": 800,
+          "validation_seconds": 82.52769802045077,
+          "block_200_updates_seconds": 108.56869805045426,
+          "nonvalidation_including_checkpoint_overhead_seconds": 26.041000030003488,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:16:23.736239+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:18:12.303332+00:00"
+        },
+        {
+          "update": 1000,
+          "validation_seconds": 82.18916021939367,
+          "block_200_updates_seconds": 108.066639685072,
+          "nonvalidation_including_checkpoint_overhead_seconds": 25.877479465678334,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:18:12.303332+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:20:00.386548+00:00"
+        },
+        {
+          "update": 1200,
+          "validation_seconds": 82.5185268400237,
+          "block_200_updates_seconds": 108.67380121164024,
+          "nonvalidation_including_checkpoint_overhead_seconds": 26.155274371616542,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:20:00.386548+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:21:49.042128+00:00"
+        },
+        {
+          "update": 1400,
+          "validation_seconds": 82.21833229623735,
+          "block_200_updates_seconds": 108.0278745945543,
+          "nonvalidation_including_checkpoint_overhead_seconds": 25.809542298316956,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:21:49.042128+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:23:37.068549+00:00"
+        },
+        {
+          "update": 1600,
+          "validation_seconds": 82.55574854929,
+          "block_200_updates_seconds": 108.58876318205148,
+          "nonvalidation_including_checkpoint_overhead_seconds": 26.03301463276148,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:23:37.068549+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:25:25.661402+00:00"
+        },
+        {
+          "update": 1800,
+          "validation_seconds": 82.48135933838785,
+          "block_200_updates_seconds": 108.36523743532598,
+          "nonvalidation_including_checkpoint_overhead_seconds": 25.883878096938133,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:25:25.661402+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:27:14.025112+00:00"
+        },
+        {
+          "update": 2000,
+          "validation_seconds": 81.30601037666202,
+          "block_200_updates_seconds": 107.19961461145431,
+          "nonvalidation_including_checkpoint_overhead_seconds": 25.893604234792292,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:27:14.025112+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:29:01.221863+00:00"
+        }
+      ],
+      "copy_warmup_end_utc": "2026-11-17T21:14:35.783015+00:00",
+      "median_validation_seconds": 82.3498458173126,
+      "median_block_200_updates_seconds": 108.21593856019899,
+      "median_nonvalidation_including_checkpoint_overhead_seconds": 25.888741165865213
+    },
+    {
+      "id": "access-copy-hidden-2021",
+      "gpu": "1",
+      "samples": [
+        {
+          "update": 600,
+          "validation_seconds": 91.78159746620804,
+          "block_200_updates_seconds": 119.3009613128379,
+          "nonvalidation_including_checkpoint_overhead_seconds": 27.519363846629858,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:15:00.032581+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:16:59.336018+00:00"
+        },
+        {
+          "update": 800,
+          "validation_seconds": 91.2394654378295,
+          "block_200_updates_seconds": 118.55982724390924,
+          "nonvalidation_including_checkpoint_overhead_seconds": 27.320361806079745,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:16:59.336018+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:18:57.898530+00:00"
+        },
+        {
+          "update": 1000,
+          "validation_seconds": 91.18001997098327,
+          "block_200_updates_seconds": 118.50555726047605,
+          "nonvalidation_including_checkpoint_overhead_seconds": 27.325537289492786,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:18:57.898530+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:20:56.399256+00:00"
+        },
+        {
+          "update": 1200,
+          "validation_seconds": 91.24022014904767,
+          "block_200_updates_seconds": 118.4885512990877,
+          "nonvalidation_including_checkpoint_overhead_seconds": 27.24833115004003,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:20:56.399256+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:22:54.885653+00:00"
+        },
+        {
+          "update": 1400,
+          "validation_seconds": 91.32817844022065,
+          "block_200_updates_seconds": 118.6021457510069,
+          "nonvalidation_including_checkpoint_overhead_seconds": 27.273967310786247,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:22:54.885653+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:24:53.491142+00:00"
+        },
+        {
+          "update": 1600,
+          "validation_seconds": 91.21775391511619,
+          "block_200_updates_seconds": 118.48025287874043,
+          "nonvalidation_including_checkpoint_overhead_seconds": 27.26249896362424,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:24:53.491142+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:26:51.971269+00:00"
+        },
+        {
+          "update": 1800,
+          "validation_seconds": 91.47322750091553,
+          "block_200_updates_seconds": 118.78185270726681,
+          "nonvalidation_including_checkpoint_overhead_seconds": 27.30862520635128,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:26:51.971269+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:28:50.752325+00:00"
+        },
+        {
+          "update": 2000,
+          "validation_seconds": 92.35001182649285,
+          "block_200_updates_seconds": 119.81512104067951,
+          "nonvalidation_including_checkpoint_overhead_seconds": 27.46510921418667,
+          "previous_checkpoint_mtime_utc": "2026-11-17T21:28:50.752325+00:00",
+          "checkpoint_mtime_utc": "2026-11-17T21:30:50.568217+00:00"
+        }
+      ],
+      "copy_warmup_end_utc": "2026-11-17T21:15:00.032581+00:00",
+      "median_validation_seconds": 91.28419929463416,
+      "median_block_200_updates_seconds": 118.58098649745807,
+      "median_nonvalidation_including_checkpoint_overhead_seconds": 27.314493506215513
+    }
+  ],
+  "resource_sample": {
+    "start": {
+      "utc": "2026-11-17T21:33:59.923704+00:00",
+      "monotonic": 8068926.491877374,
+      "source_root": "/sys/fs/cgroup/cpu",
+      "raw": {
+        "cpu.stat": "nr_periods 1571535\nnr_throttled 437\nthrottled_time 875978977665\n",
+        "cpuacct.usage": "205617599575897\n",
+        "cpu.cfs_quota_us": "1600000\n",
+        "cpu.cfs_period_us": "100000\n"
+      },
+      "cpu": {
+        "nr_periods": 1571535,
+        "nr_throttled": 437,
+        "throttled_time": 875978977665,
+        "usage_ns": 205617599575897
+      }
+    },
+    "end": {
+      "utc": "2026-11-17T21:34:04.924420+00:00",
+      "monotonic": 8068931.492620238,
+      "source_root": "/sys/fs/cgroup/cpu",
+      "raw": {
+        "cpu.stat": "nr_periods 1571585\nnr_throttled 437\nthrottled_time 875978977665\n",
+        "cpuacct.usage": "205659914185276\n",
+        "cpu.cfs_quota_us": "1600000\n",
+        "cpu.cfs_period_us": "100000\n"
+      },
+      "cpu": {
+        "nr_periods": 1571585,
+        "nr_throttled": 437,
+        "throttled_time": 875978977665,
+        "usage_ns": 205659914185276
+      }
+    },
+    "interval_seconds": 5.000742863863707,
+    "cpu_quota_cores": 16.0,
+    "used_cpu_cores": 8.461664702813096,
+    "throttled_periods": 0,
+    "throttled_seconds": 0.0,
+    "scope": "Passive cgroup counters during existing training; no workload or compute probe added. This resource sample has its own explicit time interval."
+  },
+  "interpretation": "Observational co-scheduled timing. Block intervals include training, validation and checkpoint-writing overhead. Checkpoint mtimes provide approximate wallclock boundaries. Resource snapshots have their own timestamps and do not measure the entire preceding history window."
+}
