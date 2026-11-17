@@ -1,0 +1,242 @@
+{
+  "phase": "throughput-s3-formal-v1/ordinary",
+  "remote_root": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118",
+  "summary": {
+    "kind": "ordinary",
+    "captured_utc": "2026-11-17T20:00:39.163647+00:00",
+    "remote_head": "5c2aa237ad966a158a93939eaefc57a36d1be703",
+    "normal_study_data_only": true,
+    "scientific_or_execution_configuration_changed": false,
+    "sampling": "First eight formal validation checkpoints after the first two: updates600,800,...,2000. Each validation uses the full fixed normal window list and eight draws.",
+    "training_batch_size": 32,
+    "validation_model_example_batch_size": 32,
+    "physical_window_batch_size": 32,
+    "cpu_threads_per_job": 2,
+    "active_official_jobs_at_capture": [
+      {
+        "name": "official-score-3021-v1",
+        "gpu": "0",
+        "started_utc": "2026-11-17T18:25:06.942939+00:00"
+      },
+      {
+        "name": "official-score-4021-v1",
+        "gpu": "0",
+        "started_utc": "2026-11-17T19:10:02.830695+00:00"
+      },
+      {
+        "name": "official-label-3021-v1",
+        "gpu": "1",
+        "started_utc": "2026-11-17T18:25:06.952298+00:00"
+      },
+      {
+        "name": "official-label-4021-v1",
+        "gpu": "1",
+        "started_utc": "2026-11-17T19:10:02.173127+00:00"
+      }
+    ],
+    "rows": [
+      {
+        "id": "main-controller-frequency-2021",
+        "gpu": "0",
+        "samples": [
+          {
+            "update": 600,
+            "validation_seconds": 3.076394340954721,
+            "block_200_updates_seconds": 23.367330696433783,
+            "nonvalidation_including_checkpoint_overhead_seconds": 20.29093635547906
+          },
+          {
+            "update": 800,
+            "validation_seconds": 3.0897803138941526,
+            "block_200_updates_seconds": 23.3470505354926,
+            "nonvalidation_including_checkpoint_overhead_seconds": 20.257270221598446
+          },
+          {
+            "update": 1000,
+            "validation_seconds": 3.0738162100315094,
+            "block_200_updates_seconds": 23.315546859055758,
+            "nonvalidation_including_checkpoint_overhead_seconds": 20.241730649024248
+          },
+          {
+            "update": 1200,
+            "validation_seconds": 3.085567199625075,
+            "block_200_updates_seconds": 23.26946860831231,
+            "nonvalidation_including_checkpoint_overhead_seconds": 20.183901408687234
+          },
+          {
+            "update": 1400,
+            "validation_seconds": 3.071739297360182,
+            "block_200_updates_seconds": 23.35027410183102,
+            "nonvalidation_including_checkpoint_overhead_seconds": 20.278534804470837
+          },
+          {
+            "update": 1600,
+            "validation_seconds": 3.0972552997991443,
+            "block_200_updates_seconds": 23.346185765229166,
+            "nonvalidation_including_checkpoint_overhead_seconds": 20.24893046543002
+          },
+          {
+            "update": 1800,
+            "validation_seconds": 3.101374360732734,
+            "block_200_updates_seconds": 23.356639533303678,
+            "nonvalidation_including_checkpoint_overhead_seconds": 20.255265172570944
+          },
+          {
+            "update": 2000,
+            "validation_seconds": 3.092913025058806,
+            "block_200_updates_seconds": 23.335334160365164,
+            "nonvalidation_including_checkpoint_overhead_seconds": 20.24242113530636
+          }
+        ],
+        "median_validation_seconds": 3.0876737567596138,
+        "median_block_200_updates_seconds": 23.346618150360882,
+        "median_nonvalidation_including_checkpoint_overhead_seconds": 20.252097819000483
+      },
+      {
+        "id": "main-controller-shared-2021",
+        "gpu": "1",
+        "samples": [
+          {
+            "update": 600,
+            "validation_seconds": 3.1474854284897447,
+            "block_200_updates_seconds": 24.09137362986803,
+            "nonvalidation_including_checkpoint_overhead_seconds": 20.943888201378286
+          },
+          {
+            "update": 800,
+            "validation_seconds": 3.136110218241811,
+            "block_200_updates_seconds": 24.030122571624815,
+            "nonvalidation_including_checkpoint_overhead_seconds": 20.894012353383005
+          },
+          {
+            "update": 1000,
+            "validation_seconds": 3.1302457423880696,
+            "block_200_updates_seconds": 23.993676184676588,
+            "nonvalidation_including_checkpoint_overhead_seconds": 20.863430442288518
+          },
+          {
+            "update": 1200,
+            "validation_seconds": 3.153501925058663,
+            "block_200_updates_seconds": 24.023797924630344,
+            "nonvalidation_including_checkpoint_overhead_seconds": 20.87029599957168
+          },
+          {
+            "update": 1400,
+            "validation_seconds": 3.1273567397147417,
+            "block_200_updates_seconds": 23.965996474958956,
+            "nonvalidation_including_checkpoint_overhead_seconds": 20.838639735244215
+          },
+          {
+            "update": 1600,
+            "validation_seconds": 3.140230647288263,
+            "block_200_updates_seconds": 24.081073438748717,
+            "nonvalidation_including_checkpoint_overhead_seconds": 20.940842791460454
+          },
+          {
+            "update": 1800,
+            "validation_seconds": 3.14816976711154,
+            "block_200_updates_seconds": 24.04675228893757,
+            "nonvalidation_including_checkpoint_overhead_seconds": 20.89858252182603
+          },
+          {
+            "update": 2000,
+            "validation_seconds": 3.130928977392614,
+            "block_200_updates_seconds": 24.096010615117848,
+            "nonvalidation_including_checkpoint_overhead_seconds": 20.965081637725234
+          }
+        ],
+        "median_validation_seconds": 3.138170432765037,
+        "median_block_200_updates_seconds": 24.038437430281192,
+        "median_nonvalidation_including_checkpoint_overhead_seconds": 20.896297437604517
+      }
+    ],
+    "interpretation": "Observational co-scheduled timing; no causal batching speedup claim. Block intervals include training, validation and checkpoint-writing overhead."
+  },
+  "inventory": {
+    "throughput-s3-formal-v1/ordinary/main-controller-frequency-2021/history.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/fits/main-controller-frequency-2021/history.json",
+      "sha256": "d1a5ee2094cd1a2767b4293acf16c9da8e96be98caade0bd46f3b920331c2ed0",
+      "bytes": 15584
+    },
+    "throughput-s3-formal-v1/ordinary/main-controller-frequency-2021/config.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/fits/main-controller-frequency-2021/config.json",
+      "sha256": "e9c5cf9b32220055c1784dc9c913eb5033d8dd92c99e410ccc96a88d0ae719ad",
+      "bytes": 5371
+    },
+    "throughput-s3-formal-v1/ordinary/main-controller-frequency-2021/status.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/fits/main-controller-frequency-2021/status.json",
+      "sha256": "295684f0c1f446170a94a6fecf0db500123df740b4bb05dc501220ab10ca828f",
+      "bytes": 141
+    },
+    "throughput-s3-formal-v1/ordinary/main-controller-frequency-2021/job_receipt.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/fit-main-controller-frequency-2021/receipt.json",
+      "sha256": "6c9328bb8eae620911ca3aaeb25a091489f5c4b47c8d44fc7a22d615b02974a7",
+      "bytes": 1005
+    },
+    "throughput-s3-formal-v1/ordinary/main-controller-shared-2021/history.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/fits/main-controller-shared-2021/history.json",
+      "sha256": "d9ca7a7119a205229e06a8a510b36b8e124719ee23750f724e2aac20a6f8e3e3",
+      "bytes": 15184
+    },
+    "throughput-s3-formal-v1/ordinary/main-controller-shared-2021/config.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/fits/main-controller-shared-2021/config.json",
+      "sha256": "59a9a42c439fe849010516dd09e71604d3d8691adbea0465bfb830169c0bc5a8",
+      "bytes": 5365
+    },
+    "throughput-s3-formal-v1/ordinary/main-controller-shared-2021/status.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/fits/main-controller-shared-2021/status.json",
+      "sha256": "18b58683a972c7d83471765a3d725d55c758e0995df557858dc1a2ed9e0cc7f9",
+      "bytes": 141
+    },
+    "throughput-s3-formal-v1/ordinary/main-controller-shared-2021/job_receipt.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/fit-main-controller-shared-2021/receipt.json",
+      "sha256": "d55432db0e071f8ee55b0351be3c9fd5cc77fba54fd1d7af5723d865d022a025",
+      "bytes": 996
+    },
+    "throughput-s3-formal-v1/ordinary/official_jobs/official-score-3021-v1.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/official-score-3021-v1/receipt.json",
+      "sha256": "04a43554f525dbaca4a5b4271c6e9abc19fc4bb56dfd0b4924209d3ebab78e35",
+      "bytes": 719
+    },
+    "throughput-s3-formal-v1/ordinary/official_jobs/official-score-4021-v1.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/official-score-4021-v1/receipt.json",
+      "sha256": "b036209abc8cff806774d11483cd8e4be77b9c331a43827a0dcb44356d63e54a",
+      "bytes": 719
+    },
+    "throughput-s3-formal-v1/ordinary/official_jobs/official-label-3021-v1.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/official-label-3021-v1/receipt.json",
+      "sha256": "66195af43688db1c904e95641b1efb4575da61df450d784678d247da83fb69a2",
+      "bytes": 719
+    },
+    "throughput-s3-formal-v1/ordinary/official_jobs/official-label-4021-v1.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/official-label-4021-v1/receipt.json",
+      "sha256": "ec020c5283f3cadd77c99cd863ed7c382a78cdc90873d1aa5c49aef1c5136ad7",
+      "bytes": 719
+    },
+    "throughput-s3-formal-v1/ordinary/gpu.csv": {
+      "source_path": "command: nvidia-smi --query-gpu=index,uuid,name,memory.used,memory.total,utilization.gpu --format=csv,noheader,nounits",
+      "sha256": "d598ceb35bb129df00387810c8ad315d74889fcf379c6cc97570b0b5e01c0a52",
+      "bytes": 150
+    },
+    "throughput-s3-formal-v1/ordinary/compute_apps.csv": {
+      "source_path": "command: nvidia-smi --query-compute-apps=gpu_uuid,pid,used_memory --format=csv,noheader,nounits",
+      "sha256": "1e7d65322442313de982436ad9f46445c9fcd0a3df12a845b1298221f6700896",
+      "bytes": 332
+    },
+    "throughput-s3-formal-v1/ordinary/queue_gpu0.txt": {
+      "source_path": "command: TS_SOCKET=/tmp/catch-redesign-20261118-gpu0.sock tsp -l",
+      "sha256": "7e15420713dcd133c58ffa30090f839752d3131b5212e0f6da5b69bf7853f89e",
+      "bytes": 30332
+    },
+    "throughput-s3-formal-v1/ordinary/queue_gpu1.txt": {
+      "source_path": "command: TS_SOCKET=/tmp/catch-redesign-20261118-gpu1.sock tsp -l",
+      "sha256": "8ec593af293850fcc68e83a4bef4c6863bb996ba6e9bcd7579c65f69d362d8ca",
+      "bytes": 30051
+    },
+    "throughput-s3-formal-v1/ordinary/summary.json": {
+      "source_path": "derived from archived history and current job receipts",
+      "sha256": "6425d089f526a860de3cbf25a8c9a535e329329cd848ffcd073f8d47994aff19",
+      "bytes": 5742
+    }
+  }
+}

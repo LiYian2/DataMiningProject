@@ -1,0 +1,151 @@
+{
+  "kind": "ordinary",
+  "captured_utc": "2026-11-17T20:00:39.163647+00:00",
+  "remote_head": "5c2aa237ad966a158a93939eaefc57a36d1be703",
+  "normal_study_data_only": true,
+  "scientific_or_execution_configuration_changed": false,
+  "sampling": "First eight formal validation checkpoints after the first two: updates600,800,...,2000. Each validation uses the full fixed normal window list and eight draws.",
+  "training_batch_size": 32,
+  "validation_model_example_batch_size": 32,
+  "physical_window_batch_size": 32,
+  "cpu_threads_per_job": 2,
+  "active_official_jobs_at_capture": [
+    {
+      "name": "official-score-3021-v1",
+      "gpu": "0",
+      "started_utc": "2026-11-17T18:25:06.942939+00:00"
+    },
+    {
+      "name": "official-score-4021-v1",
+      "gpu": "0",
+      "started_utc": "2026-11-17T19:10:02.830695+00:00"
+    },
+    {
+      "name": "official-label-3021-v1",
+      "gpu": "1",
+      "started_utc": "2026-11-17T18:25:06.952298+00:00"
+    },
+    {
+      "name": "official-label-4021-v1",
+      "gpu": "1",
+      "started_utc": "2026-11-17T19:10:02.173127+00:00"
+    }
+  ],
+  "rows": [
+    {
+      "id": "main-controller-frequency-2021",
+      "gpu": "0",
+      "samples": [
+        {
+          "update": 600,
+          "validation_seconds": 3.076394340954721,
+          "block_200_updates_seconds": 23.367330696433783,
+          "nonvalidation_including_checkpoint_overhead_seconds": 20.29093635547906
+        },
+        {
+          "update": 800,
+          "validation_seconds": 3.0897803138941526,
+          "block_200_updates_seconds": 23.3470505354926,
+          "nonvalidation_including_checkpoint_overhead_seconds": 20.257270221598446
+        },
+        {
+          "update": 1000,
+          "validation_seconds": 3.0738162100315094,
+          "block_200_updates_seconds": 23.315546859055758,
+          "nonvalidation_including_checkpoint_overhead_seconds": 20.241730649024248
+        },
+        {
+          "update": 1200,
+          "validation_seconds": 3.085567199625075,
+          "block_200_updates_seconds": 23.26946860831231,
+          "nonvalidation_including_checkpoint_overhead_seconds": 20.183901408687234
+        },
+        {
+          "update": 1400,
+          "validation_seconds": 3.071739297360182,
+          "block_200_updates_seconds": 23.35027410183102,
+          "nonvalidation_including_checkpoint_overhead_seconds": 20.278534804470837
+        },
+        {
+          "update": 1600,
+          "validation_seconds": 3.0972552997991443,
+          "block_200_updates_seconds": 23.346185765229166,
+          "nonvalidation_including_checkpoint_overhead_seconds": 20.24893046543002
+        },
+        {
+          "update": 1800,
+          "validation_seconds": 3.101374360732734,
+          "block_200_updates_seconds": 23.356639533303678,
+          "nonvalidation_including_checkpoint_overhead_seconds": 20.255265172570944
+        },
+        {
+          "update": 2000,
+          "validation_seconds": 3.092913025058806,
+          "block_200_updates_seconds": 23.335334160365164,
+          "nonvalidation_including_checkpoint_overhead_seconds": 20.24242113530636
+        }
+      ],
+      "median_validation_seconds": 3.0876737567596138,
+      "median_block_200_updates_seconds": 23.346618150360882,
+      "median_nonvalidation_including_checkpoint_overhead_seconds": 20.252097819000483
+    },
+    {
+      "id": "main-controller-shared-2021",
+      "gpu": "1",
+      "samples": [
+        {
+          "update": 600,
+          "validation_seconds": 3.1474854284897447,
+          "block_200_updates_seconds": 24.09137362986803,
+          "nonvalidation_including_checkpoint_overhead_seconds": 20.943888201378286
+        },
+        {
+          "update": 800,
+          "validation_seconds": 3.136110218241811,
+          "block_200_updates_seconds": 24.030122571624815,
+          "nonvalidation_including_checkpoint_overhead_seconds": 20.894012353383005
+        },
+        {
+          "update": 1000,
+          "validation_seconds": 3.1302457423880696,
+          "block_200_updates_seconds": 23.993676184676588,
+          "nonvalidation_including_checkpoint_overhead_seconds": 20.863430442288518
+        },
+        {
+          "update": 1200,
+          "validation_seconds": 3.153501925058663,
+          "block_200_updates_seconds": 24.023797924630344,
+          "nonvalidation_including_checkpoint_overhead_seconds": 20.87029599957168
+        },
+        {
+          "update": 1400,
+          "validation_seconds": 3.1273567397147417,
+          "block_200_updates_seconds": 23.965996474958956,
+          "nonvalidation_including_checkpoint_overhead_seconds": 20.838639735244215
+        },
+        {
+          "update": 1600,
+          "validation_seconds": 3.140230647288263,
+          "block_200_updates_seconds": 24.081073438748717,
+          "nonvalidation_including_checkpoint_overhead_seconds": 20.940842791460454
+        },
+        {
+          "update": 1800,
+          "validation_seconds": 3.14816976711154,
+          "block_200_updates_seconds": 24.04675228893757,
+          "nonvalidation_including_checkpoint_overhead_seconds": 20.89858252182603
+        },
+        {
+          "update": 2000,
+          "validation_seconds": 3.130928977392614,
+          "block_200_updates_seconds": 24.096010615117848,
+          "nonvalidation_including_checkpoint_overhead_seconds": 20.965081637725234
+        }
+      ],
+      "median_validation_seconds": 3.138170432765037,
+      "median_block_200_updates_seconds": 24.038437430281192,
+      "median_nonvalidation_including_checkpoint_overhead_seconds": 20.896297437604517
+    }
+  ],
+  "interpretation": "Observational co-scheduled timing; no causal batching speedup claim. Block intervals include training, validation and checkpoint-writing overhead."
+}

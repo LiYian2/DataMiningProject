@@ -1,0 +1,26 @@
+{
+  "name": "official-score-4021-v1",
+  "hostname": "f71de4630dd3",
+  "pid": 997752,
+  "gpu": "0",
+  "cuda_visible_devices": "0",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.official_control",
+    "fit-auto",
+    "--profile",
+    "score",
+    "--seed",
+    "4021",
+    "--threads",
+    "2",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/score-4021"
+  ],
+  "threads": 2,
+  "parent_commit": "da582a3e4f6ca18e74e6f68da4c7bbd7d09632bd",
+  "started_utc": "2026-11-17T19:10:02.830695+00:00",
+  "status": "RUNNING"
+}
