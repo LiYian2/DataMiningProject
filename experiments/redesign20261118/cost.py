@@ -241,6 +241,7 @@ def measured_request(model, raw, start, identity, seed, view, scaler, draws,
     energy = result["energy"][0]
     report_score = float(energy[-cadence:].mean(axis=1, dtype=np.float64).max())
     rank_energy = energy[-min(64, model.config.seq_len):].mean(axis=0, dtype=np.float64)
+    rank_order = np.argsort(-rank_energy, kind="stable")
     if not np.isfinite(report_score) or not np.isfinite(rank_energy).all():
         raise FloatingPointError("nonfinite latency readout")
     finish = time.perf_counter()
@@ -257,6 +258,7 @@ def measured_request(model, raw, start, identity, seed, view, scaler, draws,
            "peak_gpu_allocated_bytes": torch.cuda.max_memory_allocated(device) if device.type == "cuda" else None,
            "peak_gpu_reserved_bytes": torch.cuda.max_memory_reserved(device) if device.type == "cuda" else None,
            "report_score": report_score,
+           "rank_order": ";".join(map(str, rank_order)),
            "score_sha256": hashlib.sha256(result["energy"].tobytes()).hexdigest()}
     return row
 

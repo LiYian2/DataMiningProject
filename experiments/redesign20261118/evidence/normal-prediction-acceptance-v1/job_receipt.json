@@ -1,0 +1,31 @@
+{
+  "name": "normal-prediction-acceptance-v1",
+  "hostname": "gpu3-9",
+  "pid": 2646842,
+  "gpu": "slurm",
+  "cuda_visible_devices": "0",
+  "slurm_job_id": "13989730",
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.normal_acceptance",
+    "--data-dir",
+    "results/redesign20261118/prepared-v2",
+    "--checkpoint",
+    "/hpc2hdd/home/wchen330/jhspoolers/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/window-L256/checkpoint_001800.pt",
+    "--out",
+    "/hpc2hdd/home/wchen330/jhspoolers/DataMiningProject-redesign-20261118/results/redesign20261118/normal-prediction-acceptance-v1",
+    "--draws",
+    "8",
+    "--threads",
+    "4"
+  ],
+  "threads": 4,
+  "parent_commit": "5fc66be82fa318928057950e74f6cf7777854b32",
+  "started_utc": "2026-11-17T18:40:14.494451+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 7.186465397942811,
+  "ended_utc": "2026-11-17T18:40:21.682897+00:00",
+  "child_peak_rss_kib": 1330916
+}

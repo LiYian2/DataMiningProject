@@ -1,0 +1,545 @@
+{
+  "schema_version": 1,
+  "status": "ADMITTED",
+  "origin": "historical_already_observed",
+  "profile": "label",
+  "seed": 2021,
+  "mode": "released",
+  "archive": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/catch-label-2021",
+  "transfer": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/catch-label-2021.source_manifest.json",
+    "sha256": "3b81c9537ae3f7f6a7e84fb3857a76aa6bfc740b8dceadc3d4fb0ce30dd54123",
+    "source_host": "mgmt-6",
+    "source_directory": "/hpc2hdd/home/aiaa3111_l02_011/dm/results/swat/full/catch-label-2021",
+    "files": {
+      "calibration_scores.npy": {
+        "bytes": 395648,
+        "sha256": "7391c0ab3b61183048cf1b4457ceadc021255005c3e9d87034ee2e5f6a6d628e"
+      },
+      "checkpoint.pt": {
+        "bytes": 920461045,
+        "sha256": "bb203fc78bff4cd59aa1b03b5501b743721a5336aec038187ded221ed4a49828"
+      },
+      "data_manifest.json": {
+        "bytes": 2262,
+        "sha256": "bdc14c8f8a2de4761cfa348b3888aa273a895c4034ca3129c3a464cb60ac3b1a"
+      },
+      "events.csv": {
+        "bytes": 2321,
+        "sha256": "b2fba6a5ef921dd6d6e23d677acaf425428114a1fa4518391d6a0895d5d73392"
+      },
+      "inference_rng.pt": {
+        "bytes": 6933,
+        "sha256": "3314e7e8eb23fda26ff2586bbdeb986b3b58e678d4c4facdb3499af7db365fcf"
+      },
+      "metadata.json": {
+        "bytes": 2661,
+        "sha256": "d9ae44ab84f1f8ee7d5809791ec9e3d5212269b807eddead55a388147f5bc05d"
+      },
+      "metrics.json": {
+        "bytes": 803,
+        "sha256": "ebc3e62ab10ebfba1ab9f6924a61e6ad55f2f0b6f56b3130ad24c542ad1f7deb"
+      },
+      "published_metrics.json": {
+        "bytes": 137,
+        "sha256": "ca4ba7a324058f5873786c654c58d448be4ac6e25527ce6d9e47cc9ab2f5ad8c"
+      },
+      "published_predictions.npy": {
+        "bytes": 3599480,
+        "sha256": "b6b69f851fc342c74e9984c8351c4aa97369a946b88fe42ed5726e74f6c30176"
+      },
+      "run.py": {
+        "bytes": 19502,
+        "sha256": "387835f88fca427f884d039203adfbb57b0f50461846ec0168e437cca64d636d"
+      },
+      "scaler.pkl": {
+        "bytes": 1649,
+        "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+      },
+      "status.json": {
+        "bytes": 69,
+        "sha256": "3eb1f41013fec1dca3f7fc5d058491cb56c260f34795044fccb46200bc1fc675"
+      },
+      "test_scores.npy": {
+        "bytes": 1799552,
+        "sha256": "18cfc89447cc1e0e1cb5268dd30acaf5cf7fd85531a38a32d5010d87694dc9ce"
+      },
+      "upstream.patch": {
+        "bytes": 5535,
+        "sha256": "4d78503724b9208a07dcf26fba2abbac3fdad38ba05c06bec7ff45af59b55515"
+      },
+      "validation.jsonl": {
+        "bytes": 311,
+        "sha256": "356b14e4ccda8a133e91f074423fbbebb65ade7a2213d40152a88f829465491a"
+      }
+    },
+    "data_cache": {
+      "source_directory": "/hpc2hdd/home/aiaa3111_l02_011/dm/.cache/swat",
+      "manifest": {
+        "source": "/hpc2hdd/home/aiaa3111_l02_010/dm/dataset/anomaly_detect/data/SWAT.csv",
+        "sha256": "a8bad2c5f770dbd04e7ad44f58f565caf1c4fe1a68ab62d2d8625adb4d4cdceb",
+        "source_bytes": 976006181,
+        "shape": [
+          944919,
+          51
+        ],
+        "columns": [
+          "FIT101",
+          "LIT101",
+          " MV101",
+          "P101",
+          "P102",
+          " AIT201",
+          "AIT202",
+          "AIT203",
+          "FIT201",
+          " MV201",
+          " P201",
+          " P202",
+          "P203",
+          " P204",
+          "P205",
+          "P206",
+          "DPIT301",
+          "FIT301",
+          "LIT301",
+          "MV301",
+          "MV302",
+          " MV303",
+          "MV304",
+          "P301",
+          "P302",
+          "AIT401",
+          "AIT402",
+          "FIT401",
+          "LIT401",
+          "P401",
+          "P402",
+          "P403",
+          "P404",
+          "UV401",
+          "AIT501",
+          "AIT502",
+          "AIT503",
+          "AIT504",
+          "FIT501",
+          "FIT502",
+          "FIT503",
+          "FIT504",
+          "P501",
+          "P502",
+          "PIT501",
+          "PIT502",
+          "PIT503",
+          "FIT601",
+          "P601",
+          "P602",
+          "P603"
+        ],
+        "constant_fit_columns": [
+          "P102",
+          " P201",
+          " P202",
+          " P204",
+          "P206",
+          "P401",
+          "P403",
+          "P404",
+          "P502",
+          "P601",
+          "P603"
+        ],
+        "train_positive_points": 0,
+        "test_positive_points": 54621,
+        "test_label_runs": 35,
+        "protocol": {
+          "dataset": "SWAT.csv",
+          "train_end": 495000,
+          "fit_end": 396000,
+          "calibration_end": 494304,
+          "test_evaluation_length": 448512,
+          "validation_false_positive_rate": 0.01,
+          "sample_period_seconds_assumption": 1,
+          "alarm_merge_gap_samples": 0,
+          "seeds": [
+            2021,
+            2022,
+            2023
+          ],
+          "pca": {
+            "n_components": 0.95,
+            "svd_solver": "full"
+          },
+          "isolation_forest": {
+            "n_estimators": 100,
+            "max_samples": 256,
+            "contamination": "auto",
+            "max_features": 1.0,
+            "bootstrap": false
+          },
+          "paper": {
+            "url": "https://arxiv.org/html/2410.12261v5",
+            "table": 2,
+            "catch_score_roc_auc": 0.345,
+            "catch_label_affiliation_f1": 0.755,
+            "note": "Paper PCA uses TODS PCAODetector and IF uses Merlion; our sklearn baselines are independently specified, not exact reproductions of those wrappers."
+          }
+        },
+        "time_note": "CSV date is an integer index, not original wall-clock timestamps. 1 Hz assumed for hourly rates; label runs are not verified attack IDs."
+      },
+      "files": {
+        "manifest.json": {
+          "bytes": 2262,
+          "sha256": "bdc14c8f8a2de4761cfa348b3888aa273a895c4034ca3129c3a464cb60ac3b1a"
+        },
+        "features.npy": {
+          "bytes": 385527080,
+          "sha256": "e032d674daa9c15c76a59e1819b5d342ec4c802b7311bf2491ec311e88bd4475"
+        },
+        "labels.npy": {
+          "bytes": 945047,
+          "sha256": "58473d5d67df6f21649a0a9b182d790503bcface9ad265d6d033cd0a5c357e1e"
+        }
+      }
+    }
+  },
+  "runtime": {
+    "official_sources": {
+      "experiments/redesign20261118/official.py": "aecb38a968f8b81af8ac930a30e9d7a05dab5e2c2278cead8c201642ac8e3ae8",
+      "experiments/swat/stable_mask.py": "b0a15ad8986d08952040258f33822d89540a9c1d1c535d0647b407cf0dafbb6f",
+      "CATCH/ts_benchmark/baselines/catch/CATCH.py": "6e938febed38a821aa49fb7e46c9a6fb0ab248aa02cf71f5da0eed3075f5510a",
+      "CATCH/ts_benchmark/baselines/catch/__init__.py": "bee219246dccdeefb37fc3217100c9c6f42d71d72a4ee1e7a4401690b4b84757",
+      "CATCH/ts_benchmark/baselines/catch/layers/RevIN.py": "254f786f99f37d2e76aecb8329fdfc0c668f5e17a85fe4253b8a3a2340402f7e",
+      "CATCH/ts_benchmark/baselines/catch/layers/channel_mask.py": "db3eaa0fa686d58ad1c4ffcc9e3015648449524ad7d897fa1ed8b6628480388f",
+      "CATCH/ts_benchmark/baselines/catch/layers/cross_channel_Transformer.py": "0defcd85e0300a105ff003767ce24fc38164553c78b80a4783b51af7339b519f",
+      "CATCH/ts_benchmark/baselines/catch/models/CATCH_model.py": "989e33201e822334bb05c4bc9079ac8acd8620ef67666357ca514af3a865fd4f",
+      "CATCH/ts_benchmark/baselines/catch/models/__init__.py": "b563008435c9a3af02df64d72629663061c0d39ffa1c2f201a4b872d74d97081",
+      "CATCH/ts_benchmark/baselines/catch/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "CATCH/ts_benchmark/baselines/catch/utils/ch_discover_loss.py": "370c3a481a7c3c66f687044bd25f4d72b4afb89034ce6f8bd1b9a7a6e3ed3d51",
+      "CATCH/ts_benchmark/baselines/catch/utils/fre_rec_loss.py": "bd8c4e4481e8bc55c828cbc2629c8945038aea95c669b8ed7589f82fea590f61",
+      "CATCH/ts_benchmark/baselines/catch/utils/tools.py": "cc727017a13d59cbc0a93d402d32bfd1e3b7cf4fb62d72980e5490a8fe9ff8a4"
+    },
+    "adapter_sources": {
+      "experiments/redesign20261118/historical_official.py": "19fcde88b78fbee24b38f25cc837e18b8bbf890fed8d4f4b36ea386be1eadf4a",
+      "experiments/redesign20261118/official_control.py": "c524f3629c57b1604dabaf2eb92b1836c9d33148d920dc5fff1e0c029dd0665a",
+      "experiments/swat/run.py": "a8a80347cd913562aabf6ed1da476d0a16bd407d9add91bf254f5b36b8da506f",
+      "experiments/swat/protocol.json": "ba03285f988bb8b36ce2fabc51727f6f17b6ee2f02b512cd5c6a1efe311cd999",
+      "experiments/redesign20261118/HISTORICAL_OFFICIAL_PROTOCOL.md": "83615f101bdaf9666d6cba4eb9171781eaf06e3b63a8b50705c5344ffc9626b4"
+    },
+    "released_commit": "3647c69be5eb56649b072596cf89098e689e20c3",
+    "released_runtime_patch_sha256": "4d78503724b9208a07dcf26fba2abbac3fdad38ba05c06bec7ff45af59b55515"
+  },
+  "cache": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.cache/swat",
+    "sha256": {
+      "manifest.json": "9231d303f4fe61b965900a79c1d99e8a546ae3209a0cf6b77370ff6e844a3317",
+      "features.npy": "e032d674daa9c15c76a59e1819b5d342ec4c802b7311bf2491ec311e88bd4475",
+      "labels.npy": "58473d5d67df6f21649a0a9b182d790503bcface9ad265d6d033cd0a5c357e1e"
+    },
+    "raw_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/dataset/anomaly_detect/data/SWAT.csv",
+    "raw_sha256": "a8bad2c5f770dbd04e7ad44f58f565caf1c4fe1a68ab62d2d8625adb4d4cdceb"
+  },
+  "dataset_semantics": {
+    "sha256": "a8bad2c5f770dbd04e7ad44f58f565caf1c4fe1a68ab62d2d8625adb4d4cdceb",
+    "source_bytes": 976006181,
+    "shape": [
+      944919,
+      51
+    ],
+    "columns": [
+      "FIT101",
+      "LIT101",
+      " MV101",
+      "P101",
+      "P102",
+      " AIT201",
+      "AIT202",
+      "AIT203",
+      "FIT201",
+      " MV201",
+      " P201",
+      " P202",
+      "P203",
+      " P204",
+      "P205",
+      "P206",
+      "DPIT301",
+      "FIT301",
+      "LIT301",
+      "MV301",
+      "MV302",
+      " MV303",
+      "MV304",
+      "P301",
+      "P302",
+      "AIT401",
+      "AIT402",
+      "FIT401",
+      "LIT401",
+      "P401",
+      "P402",
+      "P403",
+      "P404",
+      "UV401",
+      "AIT501",
+      "AIT502",
+      "AIT503",
+      "AIT504",
+      "FIT501",
+      "FIT502",
+      "FIT503",
+      "FIT504",
+      "P501",
+      "P502",
+      "PIT501",
+      "PIT502",
+      "PIT503",
+      "FIT601",
+      "P601",
+      "P602",
+      "P603"
+    ],
+    "constant_fit_columns": [
+      "P102",
+      " P201",
+      " P202",
+      " P204",
+      "P206",
+      "P401",
+      "P403",
+      "P404",
+      "P502",
+      "P601",
+      "P603"
+    ],
+    "train_positive_points": 0,
+    "test_positive_points": 54621,
+    "test_label_runs": 35,
+    "protocol": {
+      "dataset": "SWAT.csv",
+      "train_end": 495000,
+      "fit_end": 396000,
+      "calibration_end": 494304,
+      "test_evaluation_length": 448512,
+      "validation_false_positive_rate": 0.01,
+      "sample_period_seconds_assumption": 1,
+      "alarm_merge_gap_samples": 0,
+      "seeds": [
+        2021,
+        2022,
+        2023
+      ],
+      "pca": {
+        "n_components": 0.95,
+        "svd_solver": "full"
+      },
+      "isolation_forest": {
+        "n_estimators": 100,
+        "max_samples": 256,
+        "contamination": "auto",
+        "max_features": 1.0,
+        "bootstrap": false
+      },
+      "paper": {
+        "url": "https://arxiv.org/html/2410.12261v5",
+        "table": 2,
+        "catch_score_roc_auc": 0.345,
+        "catch_label_affiliation_f1": 0.755,
+        "note": "Paper PCA uses TODS PCAODetector and IF uses Merlion; our sklearn baselines are independently specified, not exact reproductions of those wrappers."
+      }
+    },
+    "time_note": "CSV date is an integer index, not original wall-clock timestamps. 1 Hz assumed for hourly rates; label runs are not verified attack IDs."
+  },
+  "original_metadata": {
+    "model": "catch-label",
+    "seed": 2021,
+    "pilot": false,
+    "dataset_sha256": "a8bad2c5f770dbd04e7ad44f58f565caf1c4fe1a68ab62d2d8625adb4d4cdceb",
+    "protocol": {
+      "dataset": "SWAT.csv",
+      "train_end": 495000,
+      "fit_end": 396000,
+      "calibration_end": 494304,
+      "test_evaluation_length": 448512,
+      "validation_false_positive_rate": 0.01,
+      "sample_period_seconds_assumption": 1,
+      "alarm_merge_gap_samples": 0,
+      "seeds": [
+        2021,
+        2022,
+        2023
+      ],
+      "pca": {
+        "n_components": 0.95,
+        "svd_solver": "full"
+      },
+      "isolation_forest": {
+        "n_estimators": 100,
+        "max_samples": 256,
+        "contamination": "auto",
+        "max_features": 1.0,
+        "bootstrap": false
+      },
+      "paper": {
+        "url": "https://arxiv.org/html/2410.12261v5",
+        "table": 2,
+        "catch_score_roc_auc": 0.345,
+        "catch_label_affiliation_f1": 0.755,
+        "note": "Paper PCA uses TODS PCAODetector and IF uses Merlion; our sklearn baselines are independently specified, not exact reproductions of those wrappers."
+      }
+    },
+    "python": "3.13.16 (main, Oct  9 2026, 15:23:36) [Clang 22.1.3 ]",
+    "job_id": "12991097",
+    "versions": {
+      "torch": "2.13.0+cu126",
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1"
+    },
+    "upstream_commit": "3647c69be5eb56649b072596cf89098e689e20c3",
+    "upstream_script": "CATCH/scripts/multivariate_detection/detect_label/SWAT_script/CATCH.sh",
+    "upstream_script_sha256": "946bf8319f186fbe8f1a8bdafa29ec40ec00b59c8c19471d5b53a72aba77c7bc",
+    "gpu": "NVIDIA A800-SXM4-80GB",
+    "hyperparameters": {
+      "lr": 0.0001,
+      "Mlr": 1e-05,
+      "e_layers": 3,
+      "n_heads": 16,
+      "cf_dim": 64,
+      "d_ff": 128,
+      "d_model": 128,
+      "head_dim": 64,
+      "individual": 0,
+      "dropout": 0.2,
+      "head_dropout": 0.1,
+      "auxi_loss": "MAE",
+      "auxi_type": "complex",
+      "auxi_mode": "fft",
+      "auxi_lambda": 0.005,
+      "score_lambda": 0.05,
+      "regular_lambda": 0.5,
+      "temperature": 0.07,
+      "patch_stride": 8,
+      "patch_size": 8,
+      "inference_patch_stride": 1,
+      "inference_patch_size": 32,
+      "dc_lambda": 0.005,
+      "module_first": true,
+      "mask": false,
+      "pretrained_model": null,
+      "num_epochs": 5,
+      "batch_size": 64,
+      "patience": 3,
+      "anomaly_ratio": 3.0,
+      "seq_len": 192,
+      "pct_start": 0.3,
+      "revin": 1,
+      "affine": 0,
+      "subtract_last": 0,
+      "lradj": "type1",
+      "freq": "s",
+      "enc_in": 51,
+      "dec_in": 51,
+      "c_out": 51,
+      "label_len": 48,
+      "task_name": "anomaly_detection",
+      "c_in": 51
+    },
+    "peak_gpu_allocated_bytes": 14365208576,
+    "peak_host_rss_kib": 22634948
+  },
+  "identity": {
+    "selected_normal_validation_loss": 0.0003548151289578527,
+    "epochs": 5,
+    "source_family": "released",
+    "training_mask_optimizer": "released accumulated-gradient update every100",
+    "stable_mask_patch": false,
+    "current_gradient_synchronous_mask_update": false,
+    "historical_outputs_already_observed": true
+  },
+  "saved_metric_check": {
+    "metrics": {
+      "affiliation_f1": 0.7563309145330859,
+      "f1": 0.08611474384488543,
+      "anomaly_ratio_percent": 3.0,
+      "zero_padded_tail_points": 63
+    },
+    "absolute_differences": {
+      "affiliation_f1": 0.0,
+      "f1": 0.0,
+      "anomaly_ratio_percent": 0.0,
+      "zero_padded_tail_points": 0
+    },
+    "new_model_test_inference": false,
+    "input_kind": "already-observed historical scores and decisions",
+    "test_points": 449919,
+    "native_score_points": 449856,
+    "saved_scores_sha256": "18cfc89447cc1e0e1cb5268dd30acaf5cf7fd85531a38a32d5010d87694dc9ce"
+  },
+  "normal_check": {
+    "strict_state_dict_load": true,
+    "finite_checkpoint": true,
+    "scaler_exact": {
+      "mean_": true,
+      "var_": true,
+      "scale_": true,
+      "n_samples_seen_": true,
+      "n_features_in_": true
+    },
+    "normal_window": [
+      396000,
+      396192
+    ],
+    "selected_saved_pretest_rng": true,
+    "repeated_normal_forward_bitwise_equal": true,
+    "cross_device_parity_claimed": false,
+    "output_tensor_sha256": [
+      "3f6e949ee3b525c94ca0eb95a019e9f25ec435dd0aa3d22c3ba16be1002b042e",
+      "b53641b920d790b48dd71faac040e7eb532f56fd0cdf8847555cb66042ec528f",
+      "772bbe42912cc355198642af6c0fed243adb9f8b2881c294e1bab0296f779a42"
+    ],
+    "output_shapes": [
+      [
+        1,
+        192,
+        51
+      ],
+      [
+        1,
+        192,
+        51
+      ],
+      []
+    ],
+    "input_sha256": "46d66d104c182498a1a4fcbb2a87f7be311eb80b16d243b8c69671078a8da51f",
+    "environment": {
+      "python": "3.13.16 (main, Oct 14 2026, 01:04:01) [Clang 23.1.3 ]",
+      "platform": "Linux-5.4.0-162-generic-x86_64-with-glibc2.35",
+      "host": "f71de4630dd3",
+      "versions": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1"
+      },
+      "device": "cpu",
+      "cuda_runtime": "12.6",
+      "cudnn_deterministic": false,
+      "cudnn_benchmark": false
+    },
+    "new_model_test_inference": false
+  },
+  "replay_tolerance": {
+    "score_rtol": 0.0001,
+    "score_atol": 1e-06,
+    "metric_atol": 1e-06,
+    "label_decision_mismatches_allowed": 0,
+    "bitwise_equality_required": false,
+    "saved_metric_arithmetic_atol": 1e-12
+  },
+  "new_model_test_inference": false,
+  "requires_six_checkpoint_freeze_before_replay": true,
+  "adoption_scope": "eligible original 2021 identity; historical outcomes remain explicitly already observed"
+}

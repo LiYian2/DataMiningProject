@@ -1,0 +1,33 @@
+{
+  "state": "SUBMITTED",
+  "name": "normal-prediction-acceptance-v1",
+  "source_commit": "5fc66be82fa318928057950e74f6cf7777854b32",
+  "command": [
+    "/opt/slurm/bin/sbatch",
+    "--parsable",
+    "--job-name",
+    "normal-prediction-acceptance-v1",
+    "--chdir",
+    "/hpc2hdd/home/wchen330/jhspoolers/DataMiningProject-redesign-20261118",
+    "--output",
+    "/hpc2hdd/home/wchen330/jhspoolers/DataMiningProject-redesign-20261118/results/redesign20261118/slurm/normal-prediction-acceptance-v1-%j.out",
+    "--error",
+    "/hpc2hdd/home/wchen330/jhspoolers/DataMiningProject-redesign-20261118/results/redesign20261118/slurm/normal-prediction-acceptance-v1-%j.err",
+    "experiments/redesign20261118/debug_normal_acceptance.sbatch",
+    "normal-prediction-acceptance-v1",
+    "/hpc2hdd/home/wchen330/jhspoolers/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/window-L256/checkpoint_001800.pt",
+    "/hpc2hdd/home/wchen330/jhspoolers/DataMiningProject-redesign-20261118/results/redesign20261118/normal-prediction-acceptance-v1",
+    "8"
+  ],
+  "checkpoint_sha256": "4e156719c2252ac9eb5219b259aa6fd5dd83a2590225c30105ec563c17f11a8c",
+  "records": [
+    "train1",
+    "train2"
+  ],
+  "split": "validation",
+  "draws": 8,
+  "allow_calibration": false,
+  "allow_attacks": false,
+  "submitted_utc": "2026-11-17T18:40:13.564758+00:00",
+  "slurm_job_id": 13989730
+}

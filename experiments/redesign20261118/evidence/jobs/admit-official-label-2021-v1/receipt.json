@@ -1,0 +1,32 @@
+{
+  "name": "admit-official-label-2021-v1",
+  "hostname": "f71de4630dd3",
+  "pid": 982853,
+  "gpu": "cpu",
+  "cuda_visible_devices": "",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.historical_official",
+    "admit",
+    "--archive",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/catch-label-2021",
+    "--source-manifest",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/catch-label-2021.source_manifest.json",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/label-2021-admission.json",
+    "--device",
+    "cpu",
+    "--threads",
+    "2"
+  ],
+  "threads": 2,
+  "parent_commit": "3439a7bfb632903968447148bfe3ae0ff39b370e",
+  "started_utc": "2026-11-17T18:39:01.451033+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 10.91134775057435,
+  "ended_utc": "2026-11-17T18:39:12.363216+00:00",
+  "child_peak_rss_kib": 2717044
+}

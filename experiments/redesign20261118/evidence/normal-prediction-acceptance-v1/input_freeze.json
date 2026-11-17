@@ -1,0 +1,44 @@
+{
+  "status": "FROZEN",
+  "scope": "normal_validation_acceptance_only",
+  "records": [
+    "train1",
+    "train2"
+  ],
+  "split": "validation",
+  "length": 256,
+  "cadences": [
+    128,
+    256
+  ],
+  "draws": 8,
+  "model_batch_size": 32,
+  "window_batch_size": 32,
+  "pilot_sha256": "4e156719c2252ac9eb5219b259aa6fd5dd83a2590225c30105ec563c17f11a8c",
+  "fit_sha256": "d28214e21215d475cc22285f1514d3528b2ae801cb3c84efbe62a61fe893aae0",
+  "data_manifest_sha256": "f603b177523bb82ee710fe97a395cd6c595a5f7f40265b6c0eab295fb50efe3f",
+  "source_sha256": {
+    "normal_acceptance.py": "035980fe7cab8261d1c0b0d1211a4471e709bb599c103ac7570553e5002960d4",
+    "predict.py": "b47d1b5139eac09bb952c95a976945cd027f7fd52cb9be45a2208ad1feee4630",
+    "inference.py": "344a0edd7f42b8c6afdbdda43868b497c6c0c3ec9292bc616b4a65925bc0c701",
+    "sampling_diagnostics.py": "7ff709debe8eff54e03f2dbf202eefc9b489da0256c83b20ba009cc31e71fddd",
+    "evaluate.py": "4c076e0939fce6e26203ce8b358af54431fa0ef0999e5c56ea81c36000ffcf3a",
+    "model.py": "781fe8f271e6ead2abf6d3374340ad70e1628a589eec3d35bf84a2c038cc29e7",
+    "data.py": "b12f86a347293c767dc28c25cc18c29bd229ed24b89b91127a5e56ce5d23392b"
+  },
+  "normal_input_sha256": {
+    "train1/B.npy": "21f99122c262824f645e4ce91a40c59f8c620046b338b32b8844683abb4dd464",
+    "train1/timestamps.npy": "f2989be853319e0428196aceea9ce1346d2ba99f29ee3a2ed95002026d884055",
+    "train2/B.npy": "2883ad698191331f00d257daec98498a47ea1b5b9a55b413918debdd108d51da",
+    "train2/timestamps.npy": "79d32cdc4e9535789d66901548f6a1d271c1e32e29e6602f53293219f3b83225"
+  },
+  "joint_storage_formula": "float32(TIME + float32(0.05) * FREQ)",
+  "secondary_joint_formula": "float64(TIME) + 0.05 * float64(FREQ), identically in normal calibration and evaluation",
+  "joint_rounding_audit": "record storage-versus-recomputation difference; no score or threshold change",
+  "empirical_thresholds_selected": 0,
+  "calibration_arrays_scored": false,
+  "attack_arrays_read": false,
+  "label_files_read": false,
+  "extra_gpu_forward_passes": 0,
+  "sentinel": "constant +infinity for evaluator arithmetic only"
+}
