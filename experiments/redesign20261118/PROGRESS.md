@@ -50,6 +50,20 @@ for the uninstrumented end-to-end times.
 
 Finish ten-cell budget and draw diagnostics, freeze settings, run all formal
 main/access cells, then freeze checkpoints/calibration before attack inference.
+Both original SWaT2021 fits are now ADMITTED: exact source/config/data/cache
+identity, transfer SHA, saved metric arithmetic and repeated normal CPU forwards
+passed. Their new duplicate fits were superseded after about one hour each;
+all partial artifacts and explicit supersession records are preserved. They
+are not completed new fits. New3021 fits are running;4021 still needs scheduling.
+No new SWaT test forward occurs before all six checkpoint identities freeze.
+The later A40 replay verdict remains separate from the original archive status.
+
+Slurm normal-prediction acceptance13989730 also passed:861 validation windows,
+all six saved score components, actual availability/timestamps and float64
+aggregates agreed under the correctedR=L replay contract. Bulk arrays remain
+remote; the small acceptance evidence is committed. No new HAI attack output
+has been inspected.
+
 Complete or independently verify all six official SWaT profile/seed identities.
 Produce baseline, fixed-alarm localization, timing, terminal-checkpoint and
 scoring-sensitivity tables and figures. The declared physics, local phase and
