@@ -323,6 +323,12 @@ secondary work. The final enhancement receipt joins all three complete modules
 and their successful job wrappers to the exact main package. No tertiary
 experiment or extra SWaT calibration fits are implicit.
 
+After both final packages, [RESOURCE_LEDGER_PROTOCOL.md](RESOURCE_LEDGER_PROTOCOL.md)
+describes the execution inventory. It keeps native wrapper durations, failed and
+superseded attempts, continuous pilot segments, and same-container GPU interval
+coverage separate. Summed concurrent worker hours are not exclusive GPU time.
+Missing measurements and the ledger's own live wrapper remain explicit.
+
 ## Human replay and AIGC record
 
 Keep actual authorship, data-access responsibility, code review, independent
