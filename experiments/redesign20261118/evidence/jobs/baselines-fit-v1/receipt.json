@@ -1,0 +1,28 @@
+{
+  "name": "baselines-fit-v1",
+  "hostname": "f71de4630dd3",
+  "pid": 965099,
+  "gpu": "cpu",
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.evaluate",
+    "baselines-fit",
+    "--data-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/prepared-v2",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/baselines-v1",
+    "--length",
+    "256",
+    "--threads",
+    "2"
+  ],
+  "threads": 2,
+  "parent_commit": "879d08092f596cced31d8b215d7d4400b44aea8d",
+  "started_utc": "2026-11-17T18:09:48.048789+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 53.06171566154808,
+  "ended_utc": "2026-11-17T18:10:41.111221+00:00",
+  "child_peak_rss_kib": 437716
+}

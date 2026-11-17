@@ -1,0 +1,31 @@
+{
+  "name": "cost-pilot-debug-v1",
+  "hostname": "gpu3-9",
+  "pid": 2642019,
+  "gpu": "slurm",
+  "cuda_visible_devices": "0",
+  "slurm_job_id": "13989625",
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.cost",
+    "--data-dir",
+    "results/redesign20261118/prepared-v2",
+    "--checkpoint",
+    "results/redesign20261118/pilots/window-L256/checkpoint_001800.pt",
+    "--out",
+    "results/redesign20261118/cost-pilot-debug-v1",
+    "--draws",
+    "8",
+    "--threads",
+    "4"
+  ],
+  "threads": 4,
+  "parent_commit": "09ea57c6f1eaed09eb74be4ab5c3586b01990db2",
+  "started_utc": "2026-11-17T18:13:24.354257+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 23.33981152717024,
+  "ended_utc": "2026-11-17T18:13:47.695977+00:00",
+  "child_peak_rss_kib": 1353568
+}

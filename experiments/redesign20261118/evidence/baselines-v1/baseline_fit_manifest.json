@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "length": 256,
+  "data_manifest_sha256": "f603b177523bb82ee710fe97a395cd6c595a5f7f40265b6c0eab295fb50efe3f",
+  "attack_performance_read": false,
+  "candidates": [
+    {
+      "id": "pca-B-0",
+      "kind": "pca",
+      "input": "B",
+      "seed": 0,
+      "model_sha256": "b98c713ed570c9795756dc8bc843343f043cb791a80d0ca14115359b49428c48",
+      "fit_sha256": "4753fa19135f0d5aca036e3b4fe22042f06add06fe86a731268b9480f295a7b7"
+    },
+    {
+      "id": "iforest-B-2021",
+      "kind": "iforest",
+      "input": "B",
+      "seed": 2021,
+      "model_sha256": "331093c2745a266ab14c7c8a40bbfa62dedfc2c237a5e880e0e12493bb93572e",
+      "fit_sha256": "bce75237ee8fa63046530e4e42d9076333f97c0f110971168fcaef99e880ca36"
+    },
+    {
+      "id": "iforest-B-3021",
+      "kind": "iforest",
+      "input": "B",
+      "seed": 3021,
+      "model_sha256": "cadea7494565a5d5bffb7c4e338431386611f6fcb0021e53a55bf58b12b7b649",
+      "fit_sha256": "ffcd2141531f4a20f585297053b3938e736765debd6f5e49e1d4c2a29fe8abc0"
+    },
+    {
+      "id": "iforest-B-4021",
+      "kind": "iforest",
+      "input": "B",
+      "seed": 4021,
+      "model_sha256": "17cfb4119df8b0acb1878ef303fbccfd1f2d5f1530fa79e81b368bc40a4467c9",
+      "fit_sha256": "a1c3f971df55802eb39a2d9b60e43863c91a6abbe7519fd0eee792cd2e55ae65"
+    },
+    {
+      "id": "pca-controller-0",
+      "kind": "pca",
+      "input": "controller",
+      "seed": 0,
+      "model_sha256": "36830594c5e7c8dd952bcead4bd44897ec05e33f6adf2ee4103c1231dede8fc1",
+      "fit_sha256": "3d2a1e0f8733acb79911967e639f9b00c67d54187fedd7ba4361e9968eb15144"
+    },
+    {
+      "id": "iforest-controller-2021",
+      "kind": "iforest",
+      "input": "controller",
+      "seed": 2021,
+      "model_sha256": "561661c9cfedd85b462750e2e811362cbfcef5d4f0d98ceccd33364916fa5bba",
+      "fit_sha256": "dcd6739ca1f2d8004764f9c0cc1d75c62f0d8141aafd3ca336822cd1e7a94fd8"
+    },
+    {
+      "id": "iforest-controller-3021",
+      "kind": "iforest",
+      "input": "controller",
+      "seed": 3021,
+      "model_sha256": "44e5e8bfff11609fef8fc4401a4bdc767940fe4842991ba17fcd9a8c51f04ea6",
+      "fit_sha256": "a22cd8f543e9fe9588c2e6aa52940f98fd99e7b0e932bc466d269a4cb368f5f1"
+    },
+    {
+      "id": "iforest-controller-4021",
+      "kind": "iforest",
+      "input": "controller",
+      "seed": 4021,
+      "model_sha256": "d9a03a2b36ef2a3fba4daf7f2576cbcc819dc2ca06825910cc8b7eb8b5d34c74",
+      "fit_sha256": "f8fee89436c784c07324b9f764d9fe2094944fb021cbfc58596db72e23be5f32"
+    },
+    {
+      "id": "pca-copy-0",
+      "kind": "pca",
+      "input": "copy",
+      "seed": 0,
+      "model_sha256": "02103116caa9f3ce267d2480744b046d7b0d0d9929168076b27bf4bc9aea8d98",
+      "fit_sha256": "4553a479c9e8cf600a70582d49a5a3bd56873144190acfdcd5c7d47f5268a14e"
+    },
+    {
+      "id": "iforest-copy-2021",
+      "kind": "iforest",
+      "input": "copy",
+      "seed": 2021,
+      "model_sha256": "36d0d22708ebee49fcdfb6fae9c79a8ac2c8e16192af12a4cddb0690a63f51b2",
+      "fit_sha256": "67cf3869c9c09ff4ab1405d602d19911064e2ca2e3a00fe2cd1b5bc35939efd7"
+    },
+    {
+      "id": "iforest-copy-3021",
+      "kind": "iforest",
+      "input": "copy",
+      "seed": 3021,
+      "model_sha256": "60def4de00521e1b2c11719bb20f0b98e149b1870a3f07a9ccc7d460d403474a",
+      "fit_sha256": "1e30347a9ef018aa2d057240eead5a4a0525ffb64afd559dde1372f69666bcf5"
+    },
+    {
+      "id": "iforest-copy-4021",
+      "kind": "iforest",
+      "input": "copy",
+      "seed": 4021,
+      "model_sha256": "c6a4b85dc82e156829bb2b3bb210d78b70c8a631c709e5f7440b80f81bda9cf4",
+      "fit_sha256": "9f96f16cc6305715ad7fd3335d872f0bcb2492a49a5ff17f186cf2a867fbdfc8"
+    },
+    {
+      "id": "loo-B-0",
+      "kind": "loo",
+      "input": "B",
+      "seed": 0,
+      "model_sha256": "892242483e9be8824cf42fd1cb7bff2753bd2a506495d1815dc638d37d5f5f00",
+      "fit_sha256": "cc628056dccaa271169f35a5eeae9838f6df04a6d0e02ff93f606028516692ee"
+    }
+  ]
+}
