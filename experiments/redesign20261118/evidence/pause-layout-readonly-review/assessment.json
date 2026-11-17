@@ -1,0 +1,178 @@
+{
+  "scope": "read-only scheduling assessment; no pause/resume implementation or experiment",
+  "observed_utc": "2026-11-17T20:04:23.911366+00:00",
+  "remote_root": "/hpc2hdd/home/wchen330/jhspoolers/DataMiningProject-redesign-20261118",
+  "actions": {
+    "signals_sent": false,
+    "queue_capacity_changed": false,
+    "jobs_submitted": false,
+    "models_or_attack_arrays_loaded": false
+  },
+  "process_groups": [
+    {
+      "job": "official-score-4021-v1",
+      "pgid": 997752,
+      "sid": 997752,
+      "members": [
+        {
+          "pid": 997752,
+          "ppid": 995158,
+          "role": "job wrapper"
+        },
+        {
+          "pid": 997759,
+          "ppid": 997752,
+          "role": "official controller"
+        },
+        {
+          "pid": 997762,
+          "ppid": 997759,
+          "role": "fit",
+          "ps_nlwp": 8,
+          "configured_torch_cpu_threads": 2,
+          "thread_count_note": "ps NLWP counts all lightweight processes, including CUDA/runtime helper threads; it is not the configured PyTorch CPU compute-thread count."
+        }
+      ],
+      "tsp_parent": {
+        "pid": 995158,
+        "pgid": 995158,
+        "sid": 995158
+      }
+    },
+    {
+      "job": "official-label-4021-v1",
+      "pgid": 997744,
+      "sid": 997744,
+      "members": [
+        {
+          "pid": 997744,
+          "ppid": 995166,
+          "role": "job wrapper"
+        },
+        {
+          "pid": 997746,
+          "ppid": 997744,
+          "role": "official controller"
+        },
+        {
+          "pid": 997747,
+          "ppid": 997746,
+          "role": "fit",
+          "ps_nlwp": 8,
+          "configured_torch_cpu_threads": 2,
+          "thread_count_note": "ps NLWP counts all lightweight processes, including CUDA/runtime helper threads; it is not the configured PyTorch CPU compute-thread count."
+        }
+      ],
+      "tsp_parent": {
+        "pid": 995166,
+        "pgid": 995166,
+        "sid": 995166
+      }
+    }
+  ],
+  "process_observation_sources": [
+    "ps -eo pid,ppid,pgid,sid,nlwp,stat,comm",
+    "/proc/{pid}/status",
+    "nvidia-smi --query-compute-apps=pid,used_memory,gpu_uuid --format=csv,noheader"
+  ],
+  "process_observation_limits": [
+    "No group signal was tested. PID membership is a timestamped snapshot, not a reusable authorization or guarantee against later PID reuse.",
+    "Independent PGID boundaries do not verify CUDA stop/resume reliability.",
+    "Existing wrappers use subprocess.run without a timeout; paused wall time would enter current elapsed-time receipts/logging.",
+    "A watcher reacting after3021 exits can race with S4 admitting another study; lowering capacity does not stop a task already admitted."
+  ],
+  "progress": {
+    "epoch": 1,
+    "last_complete_logged_update": {
+      "score3021": 10100,
+      "score4021": 4700,
+      "label3021": 5500,
+      "label4021": 2600
+    },
+    "max_total_updates": {
+      "score": 36936,
+      "label": 30925
+    },
+    "remaining_at_max_budget": {
+      "score3021": 26836,
+      "score4021": 32236,
+      "label3021": 25425,
+      "label4021": 28325
+    },
+    "scope": "normal training progress; in-flight updates and future early stopping not credited"
+  },
+  "unique_prediction_windows": {
+    "length": 256,
+    "cadences": [
+      128,
+      256
+    ],
+    "draws": 8,
+    "record_split_points": {
+      "train1_calibration": 54113,
+      "train2_calibration": 56273,
+      "train3_evaluation": 125999,
+      "train4_evaluation": 197999,
+      "test1_evaluation": 53999,
+      "test2_evaluation": 230399
+    },
+    "union_windows": {
+      "train1_calibration": 422,
+      "train2_calibration": 439,
+      "train3_evaluation": 984,
+      "train4_evaluation": 1546,
+      "test1_evaluation": 421,
+      "test2_evaluation": 1799
+    },
+    "total": 5611,
+    "normal_validation_windows": 432,
+    "validation_equivalents_per_checkpoint": 12.988425925925926,
+    "maximum_distinct_access_checkpoints": 24,
+    "maximum_access_validation_equivalents": 311.72222222222223,
+    "scope": "Counts derived from manifest segment lengths and schedule source only; no arrays loaded. Offline/R128/R256 reuse unique window forwards; best=terminal hashes also share predictions."
+  },
+  "illustrative_arithmetic": {
+    "ordinary_total_throughput_ratio": [
+      2.6176,
+      2.6515
+    ],
+    "official_total_throughput_loss_percent_approx": [
+      32.2,
+      31.2
+    ],
+    "remaining_training_hours_with_permanent_one_official_two_access": {
+      "score": 7.3833,
+      "label": 11.6433
+    },
+    "remaining_training_hours_with_two_official_one_ordinary_then_one_official_two_access": {
+      "score": 5.7455,
+      "label": 9.2748
+    },
+    "access_inference_core_worker_hours_using_53_to_59_second_validation": [
+      4.5892,
+      5.1088
+    ],
+    "assumptions": [
+      "Illustrative constant co-load rates only; neither model is an ETA nor a measured campaign makespan.",
+      "Official epoch validation/checkpoint work and changes in study load are omitted.",
+      "Two-official-plus-one-access timing has not yet been measured.",
+      "Prediction estimate excludes extra FREQ computation, assembly, I/O, hashing, CPU calibration/evaluation and barrier idle time.",
+      "If study work clears sooner, remaining official workers accelerate; treating both competing workloads as permanently active double-counts shared resources."
+    ]
+  },
+  "decision": {
+    "keep_current_layout": true,
+    "pause4021": false,
+    "change_capacity": false,
+    "new_probe": false,
+    "net_campaign_benefit": "not established",
+    "next_observation": "Existing queued access fits will naturally provide2official+1access timings; parent/model_training will review if necessary."
+  },
+  "local_source_sha256": {
+    "experiments/redesign20261118/predict.py": "b47d1b5139eac09bb952c95a976945cd027f7fd52cb9be45a2208ad1feee4630",
+    "experiments/redesign20261118/evaluate.py": "4c076e0939fce6e26203ce8b358af54431fa0ef0999e5c56ea81c36000ffcf3a",
+    "experiments/redesign20261118/job.py": "735c8831ba1b39c46e1c5a1bdcd62cfd4733ba7251f62f757176afce7877fd81",
+    "experiments/redesign20261118/official_control.py": "c524f3629c57b1604dabaf2eb92b1836c9d33148d920dc5fff1e0c029dd0665a",
+    "experiments/redesign20261118/evidence/throughput-s3-formal-v1/ordinary/summary.json": "6425d089f526a860de3cbf25a8c9a535e329329cd848ffcd073f8d47994aff19"
+  }
+}

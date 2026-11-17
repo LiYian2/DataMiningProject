@@ -1,0 +1,26 @@
+{
+  "name": "official-label-3021-v1",
+  "hostname": "f71de4630dd3",
+  "pid": 975737,
+  "gpu": "1",
+  "cuda_visible_devices": "1",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.official_control",
+    "fit-auto",
+    "--profile",
+    "label",
+    "--seed",
+    "3021",
+    "--threads",
+    "2",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-3021"
+  ],
+  "threads": 2,
+  "parent_commit": "dfb81555f0e71c02851c3f6db5225c8db3e120ac",
+  "started_utc": "2026-11-17T18:25:06.952298+00:00",
+  "status": "RUNNING"
+}

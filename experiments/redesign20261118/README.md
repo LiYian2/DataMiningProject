@@ -305,20 +305,23 @@ MAIN="$R/main-package-receipt.json"
 ```
 
 Only after this final main gate, the [physical block](PHYSICAL_PROTOCOL.md) adds exactly
-nine fits, reusing the three B/frequency references: `secondary_control`
-stages are `physical-submit --main-package-receipt "$MAIN"`, `physical-select`,
-`generic-submit`, `freeze`, `formal-submit`, `formal-audit`. Wait for each required
-pilot/fit completion. [SECONDARY_INFERENCE.md](SECONDARY_INFERENCE.md) gives exact
-best/terminal normal → calibrate → freeze-attacks → attack → evaluate → summarize
-commands for all twelve candidates and retains adverse/null contrasts and all812
-edge diagnostics. No causal graph-recovery claim follows from those matrices.
+nine fits, reusing the three B/frequency references. Use the strict adapter and
+exact commands in [ENHANCEMENT_RUNBOOK.md](ENHANCEMENT_RUNBOOK.md) to freeze,
+schedule and authenticate all three predeclared enhancement modules. It requires
+`final_main_package=true`; the intermediate industrial or pre-case receipts do
+not authorize these stages. The unchanged producer stages and scientific rules
+remain documented in [SECONDARY_INFERENCE.md](SECONDARY_INFERENCE.md). Both
+checkpoint choices, adverse/null contrasts and all812 edge diagnostics are
+retained. No causal graph-recovery claim follows from those matrices.
 
-[E-only IF](E_ONLY_IF_PROTOCOL.md) has `fit-normal --data-dir "$PREP" --out E_FITS`
-and gated `attack --data-dir "$PREP" --fit-dir E_FITS --main-package-receipt "$MAIN" --out E_RESULTS`.
+[E-only IF](E_ONLY_IF_PROTOCOL.md) adds three CPU fits and its native point and
+separate report-clock evaluation through the same final-main adapter.
 [SYNTHETIC_REPLAY.md](SYNTHETIC_REPLAY.md) gives archive audit/full GPU replay and
 the later `--include-local-phase` sensitivity commands; CPU audit alone cannot
 replace neural replay. These and fixed-model score sensitivities are predeclared
-secondary work. No tertiary experiment or extra SWaT calibration fits are implicit.
+secondary work. The final enhancement receipt joins all three complete modules
+and their successful job wrappers to the exact main package. No tertiary
+experiment or extra SWaT calibration fits are implicit.
 
 ## Human replay and AIGC record
 
