@@ -1,8 +1,13 @@
 # Execution evidence — 2026-11-18
 
 The campaign is in progress. No new HAI attack prediction has been evaluated.
-The selected normal-only window is **L256**, batch32. Budget and inference
-draw count remain pending the complete ten-cell pilot matrix.
+The selected normal-only window is **L256**, batch32. All ten cells completed2000 updates. Six ordinary-target cells still improved
+14.0–14.2% over the previous1000 updates, so the fixed rule extends every cell
+to4000 on its existing optimizer trajectory. All four access cells were below1%;
+that does not exempt them from the common budget. Final budget and inference
+draw count remain pending. The repeated B/frequency L256 seed9001 run on the
+other A40 reproduced the initial/final state, sample-order chain and selected
+checkpoint SHA256 exactly.
 
 ## Completed acceptance
 

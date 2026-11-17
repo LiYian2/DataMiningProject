@@ -1,0 +1,33 @@
+{
+  "name": "budget-access-controller-hidden-u2000",
+  "gpu": 1,
+  "socket": "/tmp/catch-redesign-20261118-gpu1.sock",
+  "tsp_id": 7,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.train",
+    "--data-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/prepared-v2",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/pilots/budget/access-controller-hidden",
+    "--input",
+    "controller",
+    "--mask",
+    "frequency",
+    "--access",
+    "hidden",
+    "--length",
+    "256",
+    "--updates",
+    "2000",
+    "--seed",
+    "9001",
+    "--batch-size",
+    "32",
+    "--threads",
+    "2"
+  ],
+  "source_commit": "879d08092f596cced31d8b215d7d4400b44aea8d",
+  "submitted_utc": "2026-11-17T18:09:01.370803+00:00"
+}
