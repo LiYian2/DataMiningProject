@@ -1,0 +1,32 @@
+{
+  "name": "batch-selection-audit-access-controller-hidden-b128-v1",
+  "hostname": "gpu3-9",
+  "pid": 2652424,
+  "gpu": "slurm",
+  "cuda_visible_devices": "0",
+  "slurm_job_id": "13989866",
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.validation_batch_benchmark",
+    "audit-selection",
+    "--data-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/prepared-v2",
+    "--fit",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/audit-snapshots/u4000/access-controller-hidden",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/batch-selection-audit-access-controller-hidden-b128-v1",
+    "--batch-size",
+    "128",
+    "--threads",
+    "2"
+  ],
+  "threads": 2,
+  "parent_commit": "da582a3e4f6ca18e74e6f68da4c7bbd7d09632bd",
+  "started_utc": "2026-11-17T19:12:08.147346+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 265.74732922390103,
+  "ended_utc": "2026-11-17T19:16:33.895713+00:00",
+  "child_peak_rss_kib": 1313952
+}

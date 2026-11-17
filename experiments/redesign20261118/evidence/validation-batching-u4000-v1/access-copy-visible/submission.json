@@ -1,0 +1,33 @@
+{
+  "status": "COMPLETED",
+  "kind": "normal_validation_batch_debug",
+  "name": "batch-benchmark-access-copy-visible-v1",
+  "gpu": "slurm",
+  "threads": 2,
+  "source_commit": "da582a3e4f6ca18e74e6f68da4c7bbd7d09632bd",
+  "benchmark_source_commit": "da582a3",
+  "sbatch_command": [
+    "/opt/slurm/bin/sbatch",
+    "--parsable",
+    "--nodelist=gpu3-9",
+    "--job-name=batch-benchmark-access-copy-visible-v1",
+    "--output=/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/slurm/batch-benchmark-access-copy-visible-v1-%j.out",
+    "--error=/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/slurm/batch-benchmark-access-copy-visible-v1-%j.err",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/redesign20261118/debug_validation_batch.sbatch",
+    "batch-benchmark-access-copy-visible-v1",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/audit-snapshots/u4000/access-copy-visible",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/batch-benchmark-access-copy-visible-v1",
+    "--scopes",
+    "validation",
+    "prediction"
+  ],
+  "snapshot_sha256": "cbf4052eedc46508bc0bf9a9f28d7cc0a6bb0081dd7675eef820f4256823025f",
+  "benchmark_output": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/batch-benchmark-access-copy-visible-v1",
+  "submitted_utc": "2026-11-17T19:07:49.006317+00:00",
+  "returncode": 0,
+  "stdout": "13989833",
+  "stderr": "",
+  "slurm_job_id": 13989833,
+  "job_receipt_sha256": "ac4c889579c7c2e24551214305a4cb7cf73a5f6e24cde4e7f96152f97d7fd128",
+  "benchmark_receipt_sha256": "801bb8d47b3e18b30324c3ab6989cff9d70f636c6f186b9cecfcac9743ebd956"
+}

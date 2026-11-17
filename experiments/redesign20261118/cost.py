@@ -338,6 +338,9 @@ def run(args):
     others = {(row["gpu_uuid"], row["pid"], row["process_name"])
               for snapshot in snapshots for row in snapshot["other_compute_processes"]}
     result = {"normal_only": True, "split": "validation", "records": ["train1", "train2"],
+              "cpu_threads": args.threads, "torch_cpu_threads": torch.get_num_threads(),
+              "output_sha256": {name: sha256(out / name) for name in
+                                ("measurements.csv", "stage_measurements.csv")},
               "window_selection": f"{args.measurements} equally spaced indices of frozen full validation list",
               "full_validation_window_count": len(windows), "measured_windows": len(selected),
               "warmups": args.warmups, "physical_window_batch_size": 1,

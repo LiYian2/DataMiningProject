@@ -1,0 +1,68 @@
+{
+  "status": "COMPLETED",
+  "decision": "KEEP_CAP32",
+  "training_example_batch": 32,
+  "validation_actual_example_cap": 32,
+  "prediction_actual_example_cap": 32,
+  "core_or_execution_contract_changed": false,
+  "benchmark_source_commit": "da582a3e4f6ca18e74e6f68da4c7bbd7d09632bd",
+  "benchmark_cells": 4,
+  "checkpoints_per_cell": 2,
+  "scopes": [
+    "validation",
+    "prediction"
+  ],
+  "normal_windows": 432,
+  "draws": 8,
+  "cap128_all_numeric_and_discrete_checks_pass": true,
+  "cap128_speedup_range": [
+    1.0917796366783967,
+    1.1210783476172832
+  ],
+  "cap512_failed_cells": [
+    "access-controller-visible"
+  ],
+  "full_history_audits_requested": [
+    "access-controller-visible",
+    "access-controller-hidden"
+  ],
+  "copy_history_audits_submitted": false,
+  "u8000_audits_submitted": false,
+  "gumbel_cache_work_started": false,
+  "root_decision": "Retain original cap32; approximately 10 percent isolated gain does not justify new formal execution contracts and further current-budget acceptance audits.",
+  "completed_history_audits": [
+    {
+      "cell": "access-controller-visible",
+      "budget": 4000,
+      "actual_model_example_cap": 128,
+      "checkpoints": 20,
+      "original_best_update": 400,
+      "candidate_best_update": 400,
+      "original_plateau": true,
+      "candidate_plateau": true,
+      "selection_unchanged": true,
+      "all_mse_within_tolerance": true,
+      "all_states_unchanged": true,
+      "total_seconds": 260.70077525032684
+    },
+    {
+      "cell": "access-controller-hidden",
+      "budget": 4000,
+      "actual_model_example_cap": 128,
+      "checkpoints": 20,
+      "original_best_update": 1600,
+      "candidate_best_update": 1600,
+      "original_plateau": true,
+      "candidate_plateau": true,
+      "selection_unchanged": true,
+      "all_mse_within_tolerance": true,
+      "all_states_unchanged": true,
+      "total_seconds": 262.7582765943371
+    }
+  ],
+  "history_audit_coverage": "controller visible and hidden only; U4000;20checkpoints each",
+  "all_four_cell_history_proof": false,
+  "u8000_history_proof": false,
+  "validation_gpu_job_seconds_saved_estimate_at_cap128": 582.8363337367773,
+  "optimization_adopted": false
+}

@@ -32,11 +32,29 @@ checkpoint SHA256 exactly.
 
 ## Resource and timing checks
 
-The dedicated tsp queues currently trial3 tasks per GPU: one official SWaT fit
-plus two study-model pilots. The first four main pilots each completed2000
+The dedicated tsp queues admit3 tasks per GPU after a measured4-task trial.
+Initially this was one official SWaT fit plus two study-model pilots.
+The first four main pilots each completed2000
 updates in179–182seconds; measured aggregate card allocations were about11.7
 and16.9GB. Access validation evaluates15 target views and costs more; the
 complete matrix, not these four early cells, decides the shared budget.
+
+With two official fits and two access pilots per card, S4 increased aggregate
+official throughput by21.2% (score) and18.9% (label), but reduced aggregate
+access throughput by36.0% (visible) and36.9% (hidden), relative to the measured
+S3 mix. Both GPUs were100% busy; a5-second CPU sample used8.34 of16 cores with
+zero quota-throttle increments. Admission was restored toS3 without stopping
+the four existing processes. The subsequent two-official/one-study mix still
+needs its own observation; unlike steps from different workloads are not summed
+as a universal throughput metric.
+
+Four normal validation batching benchmarks and two full U4000 controller
+selection audits completed on Slurm debug. Cap128 passed every selected/terminal
+numeric, state and ranking check, but isolated speedup was only1.092–1.121×.
+Cap512 failed the predeclared numeric gate in controller-visible. Formal
+training, validation and prediction retain cap32, with unchanged frozen core
+and no execution wrapper. The audits are diagnostic, not adoption evidence.
+See `evidence/validation-batching-u4000-v1/` for all results, including failures.
 
 Slurm debug job13989625 completed on an independently allocated A40 (`gpu3-9`).
 The same shared uv environment and frozen L256 B/frequency pilot checkpoint
@@ -50,6 +68,14 @@ recorded in the receipt. CSV loading/checkpoint loading/operator delay are
 excluded, and the separate instrumented stage measurements are not substituted
 for the uninstrumented end-to-end times.
 
+All13 baseline methods were separately timed on the same debug host with two
+CPU threads and50 fixed normal validation windows after5 warmups. Median
+processing latency was0.132ms for LOO,0.352–0.378ms for PCA, and21.744–22.159ms
+for IF. LOO's additional fit-RMS ordering is separately timed. This is a
+one-window processing comparison; native baseline scores are contemporary.
+The original LOO fit duration was unavailable and is not reconstructed.
+The authenticated receipts and method table are in `evidence/baseline-cost-debug-v1/`.
+
 ## Remaining required work
 
 Finish ten-cell budget and draw diagnostics, freeze settings, run all formal
@@ -58,7 +84,7 @@ Both original SWaT2021 fits are now ADMITTED: exact source/config/data/cache
 identity, transfer SHA, saved metric arithmetic and repeated normal CPU forwards
 passed. Their new duplicate fits were superseded after about one hour each;
 all partial artifacts and explicit supersession records are preserved. They
-are not completed new fits. New3021 fits are running;4021 still needs scheduling.
+are not completed new fits. All four new3021/4021 fits are running.
 No new SWaT test forward occurs before all six checkpoint identities freeze.
 The later A40 replay verdict remains separate from the original archive status.
 

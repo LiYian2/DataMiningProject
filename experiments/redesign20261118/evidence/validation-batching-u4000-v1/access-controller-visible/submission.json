@@ -1,0 +1,32 @@
+{
+  "status": "COMPLETED",
+  "kind": "normal_validation_batch_debug",
+  "name": "batch-benchmark-access-controller-visible-v1",
+  "gpu": "slurm",
+  "threads": 2,
+  "source_commit": "da582a3e4f6ca18e74e6f68da4c7bbd7d09632bd",
+  "sbatch_command": [
+    "/opt/slurm/bin/sbatch",
+    "--parsable",
+    "--nodelist=gpu3-9",
+    "--job-name=batch-benchmark-access-controller-visible-v1",
+    "--output=/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/slurm/batch-benchmark-access-controller-visible-v1-%j.out",
+    "--error=/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/slurm/batch-benchmark-access-controller-visible-v1-%j.err",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/redesign20261118/debug_validation_batch.sbatch",
+    "batch-benchmark-access-controller-visible-v1",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/audit-snapshots/u4000/access-controller-visible",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/batch-benchmark-access-controller-visible-v1",
+    "--scopes",
+    "validation",
+    "prediction"
+  ],
+  "snapshot_sha256": "a85cbf7f04925b6e71cd2fe526175cb562e65470d86f5b244089b3432b89c3ea",
+  "benchmark_output": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/batch-benchmark-access-controller-visible-v1",
+  "submitted_utc": "2026-11-17T19:03:54.943798+00:00",
+  "returncode": 0,
+  "stdout": "13989810",
+  "stderr": "",
+  "slurm_job_id": 13989810,
+  "job_receipt_sha256": "db7c6455a4e11c7051611d4b36dc55d81e3b7c87209167346a53617d02745693",
+  "benchmark_receipt_sha256": "90a47f6f7ab2aad25de70f05e7c5f18c93caa07c2f1ee925b2e0b7cd28992464"
+}

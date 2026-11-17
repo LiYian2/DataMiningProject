@@ -21,14 +21,19 @@ through `CUDA_VISIBLE_DEVICES`, and each process uses logical CUDA device 0.
 Dedicated tsp sockets (unrelated queues are not changed):
 
 * `/tmp/catch-redesign-20261118-cpu.sock`: 2 slots.
-* `/tmp/catch-redesign-20261118-gpu0.sock`: initially 2 slots, now trialing 3.
-* `/tmp/catch-redesign-20261118-gpu1.sock`: initially 2 slots, now trialing 3.
+* `/tmp/catch-redesign-20261118-gpu0.sock`: 3 admission slots after a measured4-slot trial.
+* `/tmp/catch-redesign-20261118-gpu1.sock`: 3 admission slots after a measured4-slot trial.
 
 Every compute command runs through `python -m experiments.redesign20261118.job`,
 which saves command, commit, device, thread count, timestamps, exit code and logs
 under `results/redesign20261118/jobs/`. GPU concurrency is adjusted only after
 measured normal-only memory and throughput checks. The existing synthetic idle
 load monitors automatically stop their workers when another CUDA process starts.
+With two threads per worker, six GPU workers plus two CPU workers have a maximum
+of16 configured CPU threads. Reducing tsp capacity does not interrupt existing
+workers; the initial four tasks per GPU finish naturally. The S4 trial showed
+GPU saturation and slower access progress despite spare CPU/memory; the measured
+tradeoff and subsequent capacity change are retained in the selection ledger.
 
 The acquisition downloader pins official HAI revision
 `2a814cebc9a66b06c9e5cd545e2d72e65d383737` and verifies SHA256 and size from its
