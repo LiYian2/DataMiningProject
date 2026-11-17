@@ -82,6 +82,7 @@ native `status=COMPLETED` and successful job receipts before dependent stages.
 "$PY" -m "$MOD.comparison_checks"
 "$PY" -m "$MOD.implementation_checks"
 "$PY" -m "$MOD.diagnostics_checks"
+"$PY" -m "$MOD.learning_curve_checks"
 # Allocated GPU: largest-shape acceptance, before choosing the common batch.
 "$PY" -m "$MOD.model_checks" --preflight --device cuda:0 --length 2048 --batch-size 32 --out "$R/preflight.json"
 ```
@@ -197,6 +198,25 @@ Native label thresholds use train+test scores and native tails remain padded;
 these are descriptive published-profile results, not independent normal calibration.
 
 ## Tables, figures, cases and extensions
+
+Normal learning curves need only completed metadata. Use the complete remote
+U8000 pilot directories, including each `config.json`, or the complete formal30
+checkpoint freeze; an archived subset is insufficient. Both commands require a
+fresh output directory and produce the full history CSV, ten-panel PNG/PDF/SVG,
+caption and SHA receipt:
+
+```sh
+"$PY" -m "$MOD.learning_curves" --pilot-root "$R/pilots/budget" --out "$R/learning-curves-pilot"
+"$PY" -m "$MOD.learning_curves" --checkpoint-freeze "$PKG/checkpoint_freeze.json" --out "$R/learning-curves-formal"
+```
+
+Every200-update point and formal seed is retained, with the original earliest
+normal-selected minimum marked. Ordinary and target-access objectives have
+separate panel groups; no cross-objective MSE claim is implied. The pilot caption
+reports the frozen plateau rule and distinguishes the U8000 cap from convergence.
+No model or attack array is read and no new selection rule is applied. Include
+these receipts and plots through the main-package specification's
+`additional_artifacts` when available.
 
 Register cases from event metadata and normal train3 **before** new attack
 evaluation. [CASE_PROTOCOL.md](CASE_PROTOCOL.md) fixes earliest eligible,

@@ -15,7 +15,8 @@ from .inference_control import sha  # Per-invocation inode/size/mtime/ctime cach
 ROOT = Path(__file__).resolve().parents[2]
 ROLES = ("inference", "official_suite", "official_summary", "implementation",
          "comparison", "diagnostics", "summary", "terminal_summary", "figures",
-         "figure1", "events_best", "events_terminal", "baseline_cost", "case_registry")
+         "figure1", "events_best", "events_terminal", "baseline_cost", "case_registry",
+         "learning_pilot", "learning_formal")
 
 
 def require(ok, message):
@@ -95,6 +96,19 @@ def linked(values, spec, artifacts, inference_path, freeze_path):
             "Official summary belongs to another suite")
     require(values["implementation"]["input_sha256"].get(str(freeze_path)) == sha(freeze_path),
             "A7 belongs to another checkpoint freeze")
+    frozen = read(freeze_path)
+    for mode, count in (("pilot", 10), ("formal", 30)):
+        learning = values[f"learning_{mode}"]
+        require(learning.get("scope") == "normal_learning_curves" and learning.get("mode") == mode and
+                learning.get("fits") == count and learning.get("normal_only") is True and
+                learning.get("attack_arrays_read") is False and learning.get("new_selection") is False and
+                learning.get("length") == frozen["common"]["length"] and
+                learning.get("updates") == frozen["common"]["updates"] and
+                learning.get("rows") == count * (frozen["common"]["updates"] // 200) and
+                learning.get("data_manifest_sha256") == frozen["common"]["data_manifest_sha256"],
+                f"Incomplete or different normal learning curves: {mode}")
+        if mode == "formal":
+            require(learning["checkpoint_freeze_sha256"] == sha(freeze_path), "Formal curves use another checkpoint freeze")
     require(resolved(spec["receipts"]["summary"]) != resolved(spec["receipts"]["terminal_summary"]),
             "Best and terminal summaries must be distinct products")
     for choice, role in (("best", "summary"), ("terminal", "terminal_summary")):

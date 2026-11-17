@@ -1,0 +1,642 @@
+{
+  "phase": "formal-submissions",
+  "retrieved_utc": "2026-11-17T19:55:48.471522+00:00",
+  "remote_root": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118",
+  "remote_head": "cc2a793ee7bc8920227477a6cffd3e012b81eaca",
+  "checks": {
+    "expected_source_commit": "cc2a793ee7bc8920227477a6cffd3e012b81eaca",
+    "cells": 30,
+    "seeds": [
+      2021,
+      3021,
+      4021
+    ],
+    "length": 256,
+    "updates": 8000,
+    "training_batch_size": 32,
+    "validation_model_example_batch_size": 32,
+    "prediction_model_example_batch_size": 32,
+    "validation_draws": 8,
+    "inference_draws": 8,
+    "cpu_threads": 2,
+    "queue_ids_each_gpu": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "resume": false,
+    "identities": [
+      {
+        "id": "main-controller-frequency-2021",
+        "family": "main",
+        "input": "controller",
+        "mask": "frequency",
+        "access": "ordinary",
+        "seed": 2021,
+        "gpu": 0,
+        "tsp_id": 26,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "main-controller-shared-2021",
+        "family": "main",
+        "input": "controller",
+        "mask": "shared",
+        "access": "ordinary",
+        "seed": 2021,
+        "gpu": 1,
+        "tsp_id": 26,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "main-copy-frequency-2021",
+        "family": "main",
+        "input": "copy",
+        "mask": "frequency",
+        "access": "ordinary",
+        "seed": 2021,
+        "gpu": 0,
+        "tsp_id": 27,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "main-copy-shared-2021",
+        "family": "main",
+        "input": "copy",
+        "mask": "shared",
+        "access": "ordinary",
+        "seed": 2021,
+        "gpu": 1,
+        "tsp_id": 27,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "main-B-frequency-2021",
+        "family": "main",
+        "input": "B",
+        "mask": "frequency",
+        "access": "ordinary",
+        "seed": 2021,
+        "gpu": 0,
+        "tsp_id": 28,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "main-B-shared-2021",
+        "family": "main",
+        "input": "B",
+        "mask": "shared",
+        "access": "ordinary",
+        "seed": 2021,
+        "gpu": 1,
+        "tsp_id": 28,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "access-controller-visible-2021",
+        "family": "access",
+        "input": "controller",
+        "mask": "frequency",
+        "access": "visible",
+        "seed": 2021,
+        "gpu": 0,
+        "tsp_id": 29,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "access-controller-hidden-2021",
+        "family": "access",
+        "input": "controller",
+        "mask": "frequency",
+        "access": "hidden",
+        "seed": 2021,
+        "gpu": 1,
+        "tsp_id": 29,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "access-copy-visible-2021",
+        "family": "access",
+        "input": "copy",
+        "mask": "frequency",
+        "access": "visible",
+        "seed": 2021,
+        "gpu": 0,
+        "tsp_id": 30,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "access-copy-hidden-2021",
+        "family": "access",
+        "input": "copy",
+        "mask": "frequency",
+        "access": "hidden",
+        "seed": 2021,
+        "gpu": 1,
+        "tsp_id": 30,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "main-controller-frequency-3021",
+        "family": "main",
+        "input": "controller",
+        "mask": "frequency",
+        "access": "ordinary",
+        "seed": 3021,
+        "gpu": 1,
+        "tsp_id": 31,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "main-controller-shared-3021",
+        "family": "main",
+        "input": "controller",
+        "mask": "shared",
+        "access": "ordinary",
+        "seed": 3021,
+        "gpu": 0,
+        "tsp_id": 31,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "main-copy-frequency-3021",
+        "family": "main",
+        "input": "copy",
+        "mask": "frequency",
+        "access": "ordinary",
+        "seed": 3021,
+        "gpu": 1,
+        "tsp_id": 32,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "main-copy-shared-3021",
+        "family": "main",
+        "input": "copy",
+        "mask": "shared",
+        "access": "ordinary",
+        "seed": 3021,
+        "gpu": 0,
+        "tsp_id": 32,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "main-B-frequency-3021",
+        "family": "main",
+        "input": "B",
+        "mask": "frequency",
+        "access": "ordinary",
+        "seed": 3021,
+        "gpu": 1,
+        "tsp_id": 33,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "main-B-shared-3021",
+        "family": "main",
+        "input": "B",
+        "mask": "shared",
+        "access": "ordinary",
+        "seed": 3021,
+        "gpu": 0,
+        "tsp_id": 33,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "access-controller-visible-3021",
+        "family": "access",
+        "input": "controller",
+        "mask": "frequency",
+        "access": "visible",
+        "seed": 3021,
+        "gpu": 1,
+        "tsp_id": 34,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "access-controller-hidden-3021",
+        "family": "access",
+        "input": "controller",
+        "mask": "frequency",
+        "access": "hidden",
+        "seed": 3021,
+        "gpu": 0,
+        "tsp_id": 34,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "access-copy-visible-3021",
+        "family": "access",
+        "input": "copy",
+        "mask": "frequency",
+        "access": "visible",
+        "seed": 3021,
+        "gpu": 1,
+        "tsp_id": 35,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "access-copy-hidden-3021",
+        "family": "access",
+        "input": "copy",
+        "mask": "frequency",
+        "access": "hidden",
+        "seed": 3021,
+        "gpu": 0,
+        "tsp_id": 35,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "main-controller-frequency-4021",
+        "family": "main",
+        "input": "controller",
+        "mask": "frequency",
+        "access": "ordinary",
+        "seed": 4021,
+        "gpu": 0,
+        "tsp_id": 36,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "main-controller-shared-4021",
+        "family": "main",
+        "input": "controller",
+        "mask": "shared",
+        "access": "ordinary",
+        "seed": 4021,
+        "gpu": 1,
+        "tsp_id": 36,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "main-copy-frequency-4021",
+        "family": "main",
+        "input": "copy",
+        "mask": "frequency",
+        "access": "ordinary",
+        "seed": 4021,
+        "gpu": 0,
+        "tsp_id": 37,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "main-copy-shared-4021",
+        "family": "main",
+        "input": "copy",
+        "mask": "shared",
+        "access": "ordinary",
+        "seed": 4021,
+        "gpu": 1,
+        "tsp_id": 37,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "main-B-frequency-4021",
+        "family": "main",
+        "input": "B",
+        "mask": "frequency",
+        "access": "ordinary",
+        "seed": 4021,
+        "gpu": 0,
+        "tsp_id": 38,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "main-B-shared-4021",
+        "family": "main",
+        "input": "B",
+        "mask": "shared",
+        "access": "ordinary",
+        "seed": 4021,
+        "gpu": 1,
+        "tsp_id": 38,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "access-controller-visible-4021",
+        "family": "access",
+        "input": "controller",
+        "mask": "frequency",
+        "access": "visible",
+        "seed": 4021,
+        "gpu": 0,
+        "tsp_id": 39,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "access-controller-hidden-4021",
+        "family": "access",
+        "input": "controller",
+        "mask": "frequency",
+        "access": "hidden",
+        "seed": 4021,
+        "gpu": 1,
+        "tsp_id": 39,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "access-copy-visible-4021",
+        "family": "access",
+        "input": "copy",
+        "mask": "frequency",
+        "access": "visible",
+        "seed": 4021,
+        "gpu": 0,
+        "tsp_id": 40,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      },
+      {
+        "id": "access-copy-hidden-4021",
+        "family": "access",
+        "input": "copy",
+        "mask": "frequency",
+        "access": "hidden",
+        "seed": 4021,
+        "gpu": 1,
+        "tsp_id": 40,
+        "updates": 8000,
+        "length": 256,
+        "batch_size": 32,
+        "threads": 2
+      }
+    ],
+    "healthy_started_fits": [
+      {
+        "id": "main-controller-frequency-2021",
+        "updates": 1000,
+        "history_rows": 5,
+        "latest_validation_mse": 0.011325499840081243,
+        "latest_validation_seconds": 3.0738162100315094,
+        "source_contract_verified": true,
+        "finite_loss_and_validation": true,
+        "blocked_attention_max": 0
+      },
+      {
+        "id": "main-controller-shared-2021",
+        "updates": 800,
+        "history_rows": 4,
+        "latest_validation_mse": 0.011866139614276051,
+        "latest_validation_seconds": 3.136110218241811,
+        "source_contract_verified": true,
+        "finite_loss_and_validation": true,
+        "blocked_attention_max": 0
+      }
+    ]
+  },
+  "inventory": {
+    "selection/formal-submissions.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/selection/formal-submissions.json",
+      "sha256": "9cb024a17a238cce7c2ff7d6e6eeee4fa75f3653d0d2e1b9fe1d40095b9b78b7",
+      "bytes": 29514
+    },
+    "submissions/fit-main-controller-frequency-2021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-main-controller-frequency-2021.json",
+      "sha256": "f1121965b71fdf93ee927465ffe6e175270843c38753e3cb9fe31aff2d89912e",
+      "bytes": 933
+    },
+    "submissions/fit-main-controller-shared-2021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-main-controller-shared-2021.json",
+      "sha256": "0d1aa018ccaab6546a7d35bf0b6a609ac10312b243d4fa38fa62a987d9eb701b",
+      "bytes": 924
+    },
+    "submissions/fit-main-copy-frequency-2021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-main-copy-frequency-2021.json",
+      "sha256": "f8e0cbcf32be04422bdeef9abefd13c011f4edd0e2d85f749c137dcddc65a88f",
+      "bytes": 915
+    },
+    "submissions/fit-main-copy-shared-2021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-main-copy-shared-2021.json",
+      "sha256": "9b5bca95f48234e14f158aa9493f7c0e948bce2bd893298b182405fa4c65acc8",
+      "bytes": 906
+    },
+    "submissions/fit-main-B-frequency-2021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-main-B-frequency-2021.json",
+      "sha256": "5e62e578b290ab121435db9bbd279a1cedc53fb93448b402fb3437ee99551ad3",
+      "bytes": 906
+    },
+    "submissions/fit-main-B-shared-2021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-main-B-shared-2021.json",
+      "sha256": "c31cdd5c770e2b9695cc2e69b2bc9a38f6c3a644c9c38097c8d8a4785465560b",
+      "bytes": 897
+    },
+    "submissions/fit-access-controller-visible-2021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-access-controller-visible-2021.json",
+      "sha256": "715603e01b5e9c6dbcceff6c914321d65870ed06a7fafc694f7645926c60ef68",
+      "bytes": 932
+    },
+    "submissions/fit-access-controller-hidden-2021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-access-controller-hidden-2021.json",
+      "sha256": "ca531462bdf32792c809584f3bd4888abdd788e439ea179869aa2ab6fea09da2",
+      "bytes": 929
+    },
+    "submissions/fit-access-copy-visible-2021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-access-copy-visible-2021.json",
+      "sha256": "bd2bc70df4692379f01697bad7e21623cf306be39fc862a19f284e9d231c69b3",
+      "bytes": 914
+    },
+    "submissions/fit-access-copy-hidden-2021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-access-copy-hidden-2021.json",
+      "sha256": "b30decd3b1aca0683799360870053190dc9a8b6c439145b0832dd6b643da0b2c",
+      "bytes": 911
+    },
+    "submissions/fit-main-controller-frequency-3021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-main-controller-frequency-3021.json",
+      "sha256": "14e573bb27a689fbf4bca43503363d2cbc6623513e6012f02fd7b0df9801aec3",
+      "bytes": 933
+    },
+    "submissions/fit-main-controller-shared-3021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-main-controller-shared-3021.json",
+      "sha256": "7e12690b44dc37296eb56be28ffba1b7ed3f40c744bb753c09b345cfadafb393",
+      "bytes": 924
+    },
+    "submissions/fit-main-copy-frequency-3021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-main-copy-frequency-3021.json",
+      "sha256": "6d0dc32ab5e786e9e831fb5bfa7f4924cf0d28658be35960b78685a6e5f84114",
+      "bytes": 915
+    },
+    "submissions/fit-main-copy-shared-3021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-main-copy-shared-3021.json",
+      "sha256": "2778451d469fc008b4e74ee8e17ab1cab95018215b5ab0d956666719cca79cb8",
+      "bytes": 906
+    },
+    "submissions/fit-main-B-frequency-3021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-main-B-frequency-3021.json",
+      "sha256": "55187b5157f05a6637e276efd2a71fe79208d847f751965cc0e42c2a88fc5bd5",
+      "bytes": 906
+    },
+    "submissions/fit-main-B-shared-3021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-main-B-shared-3021.json",
+      "sha256": "0d429630b7c8fd85382c61d5f2d3ed4cca70ecbe9ad94af5a19f11c387b7a8ed",
+      "bytes": 897
+    },
+    "submissions/fit-access-controller-visible-3021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-access-controller-visible-3021.json",
+      "sha256": "b38cc22c305050a32fe7975aafe6e845ad14fc7e4f2072272db0c02382683220",
+      "bytes": 932
+    },
+    "submissions/fit-access-controller-hidden-3021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-access-controller-hidden-3021.json",
+      "sha256": "e6a50013449c699fb51b217cb2d8ad144ee23d8f10dc88893743cde3b1097a4b",
+      "bytes": 929
+    },
+    "submissions/fit-access-copy-visible-3021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-access-copy-visible-3021.json",
+      "sha256": "d634f3329dbaa2ed47bc57f36270071ccaa0048bc09e170fcf2ebcde2c71bcd5",
+      "bytes": 914
+    },
+    "submissions/fit-access-copy-hidden-3021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-access-copy-hidden-3021.json",
+      "sha256": "5f71e311574daaa89a6c945abd5035e8f872a379458cf564bccf313bc98bbc21",
+      "bytes": 911
+    },
+    "submissions/fit-main-controller-frequency-4021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-main-controller-frequency-4021.json",
+      "sha256": "8ebc8d95245c8934471a90e47d7d0f27cbdea53a8756efeb3fcb3d9e7a90cb46",
+      "bytes": 933
+    },
+    "submissions/fit-main-controller-shared-4021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-main-controller-shared-4021.json",
+      "sha256": "64ea705795a596b8e7c5dd6c26b8d56aa7cb1f096a0275995a3506e8186715f8",
+      "bytes": 924
+    },
+    "submissions/fit-main-copy-frequency-4021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-main-copy-frequency-4021.json",
+      "sha256": "2eb0a1d25cdf36c761f732fb8401e0e7c0aca7d59f2504b2079f03c5973f5381",
+      "bytes": 915
+    },
+    "submissions/fit-main-copy-shared-4021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-main-copy-shared-4021.json",
+      "sha256": "8db294a8cbd02d06b164ffa28d96042acb99477f345d9a619a5a0fa8447b1a3f",
+      "bytes": 906
+    },
+    "submissions/fit-main-B-frequency-4021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-main-B-frequency-4021.json",
+      "sha256": "9608b606a5e530fe1ceb9de28748a12dc61152b90242ce6533ec2c77dc23349a",
+      "bytes": 906
+    },
+    "submissions/fit-main-B-shared-4021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-main-B-shared-4021.json",
+      "sha256": "3a199e8a33cc9137ae0584b54ebb4a049d128fce75116cc73c1e85ab5f8d36d3",
+      "bytes": 897
+    },
+    "submissions/fit-access-controller-visible-4021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-access-controller-visible-4021.json",
+      "sha256": "f9aec30ee70b21e5e8c1389f6060961a7c374371f6df210c12d5d07b950953d9",
+      "bytes": 932
+    },
+    "submissions/fit-access-controller-hidden-4021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-access-controller-hidden-4021.json",
+      "sha256": "e6591639c965115a76aba9b4694a403f5b42156b93eca5f3f81beb2222fd43db",
+      "bytes": 929
+    },
+    "submissions/fit-access-copy-visible-4021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-access-copy-visible-4021.json",
+      "sha256": "63caba1701240ee62c8999b18b91e534fb87e273ecf29007908b193dedec4af7",
+      "bytes": 914
+    },
+    "submissions/fit-access-copy-hidden-4021.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/fit-access-copy-hidden-4021.json",
+      "sha256": "c0891af9462529c39c88dc7b9e7180be90e25597ee948be462fa5a0671520df9",
+      "bytes": 911
+    }
+  }
+}

@@ -87,8 +87,11 @@ The authenticated receipts and method table are in `evidence/baseline-cost-debug
 
 ## Remaining required work
 
-Freeze the completed normal selections and run all formal
-main/access cells, then freeze checkpoints/calibration before attack inference.
+The completed normal selections were committed as `cc2a793`. All30 formal
+main/access fits were submitted at2026-11-17T19:53:44Z (November18 03:53:44
+China time), with distinct identities and no pilot resume. Their ledger is
+`evidence/formal-submissions/`; queued is not completed. Finish all fits, then
+freeze checkpoints/calibration before attack inference.
 Both original SWaT2021 fits are now ADMITTED: exact source/config/data/cache
 identity, transfer SHA, saved metric arithmetic and repeated normal CPU forwards
 passed. Their new duplicate fits were superseded after about one hour each;

@@ -1,0 +1,33 @@
+{
+  "name": "fit-main-B-frequency-3021",
+  "gpu": 1,
+  "socket": "/tmp/catch-redesign-20261118-gpu1.sock",
+  "tsp_id": 33,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.train",
+    "--data-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/prepared-v2",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/fits/main-B-frequency-3021",
+    "--input",
+    "B",
+    "--mask",
+    "frequency",
+    "--access",
+    "ordinary",
+    "--length",
+    "256",
+    "--updates",
+    "8000",
+    "--seed",
+    "3021",
+    "--batch-size",
+    "32",
+    "--threads",
+    "2"
+  ],
+  "source_commit": "cc2a793ee7bc8920227477a6cffd3e012b81eaca",
+  "submitted_utc": "2026-11-17T19:53:44.447378+00:00"
+}
