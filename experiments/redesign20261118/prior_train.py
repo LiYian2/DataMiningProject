@@ -22,7 +22,11 @@ def main():
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
     prior = dict(variant=args.variant, strength=args.strength, design=specification)
-    base.write_json(out / "prior.json", prior)
+    if (out / "prior.json").exists():
+        if json.loads((out / "prior.json").read_text()) != prior:
+            raise ValueError("existing prior specification differs; preserve its receipt")
+    else:
+        base.write_json(out / "prior.json", prior)
     original_sources = base.source_hashes
     def sources():
         files = original_sources()

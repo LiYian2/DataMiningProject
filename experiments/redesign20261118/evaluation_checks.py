@@ -6,6 +6,7 @@ import numpy as np
 from evaluate import (average_precision, calibration_diagnostics, choose_primary_quantile,
                       evaluate_offline, evaluate_reports, frequency_energy, offline_schedule,
                       paired_interactions, report_burden, report_schedule, stable_order)
+from evaluate import scoring_view, fixed_offline_scoring_readouts
 
 
 def fixture(schedule, targets=3):
@@ -137,6 +138,29 @@ class EvaluationChecks(unittest.TestCase):
                     rows.append(dict(family="main", seed=2021, record=record, mask=mask, input=inp, ap=ap+shift))
         contrast, _ = paired_interactions(rows)
         self.assertAlmostEqual(contrast[-1]["interaction"], .2)
+
+    def test_scoring_sensitivity_keeps_time_and_uses_rms_units(self):
+        saved = fixture(offline_schedule([(0, 19)], 8))
+        original = saved["energy"].copy()
+        saved["frequency_energy"] = np.full_like(saved["energy"], 4.)
+        saved["rank_frequency_energy"] = np.full_like(saved["rank_energy"], 4.)
+        raw = scoring_view(saved, "TIME", "raw", np.array([4., 4., 4.]))
+        np.testing.assert_array_equal(raw["energy"], original)
+        norm = scoring_view(saved, "FREQ", "calibration_rms", np.array([4., 4., 4.]))
+        np.testing.assert_array_equal(norm["energy"], 2.)
+        joint = scoring_view(saved, "JOINT", "calibration_rms", np.array([4., 4., 4.]))
+        np.testing.assert_allclose(joint["energy"], original/4 + .1)
+        np.testing.assert_array_equal(saved["energy"], original)
+
+    def test_alternate_scoring_readouts_do_not_retry_time_alarm(self):
+        saved = fixture(offline_schedule([(0, 19)], 8))
+        event = dict(record="test1", attack_id="fixed", start_index=0, end_exclusive=19,
+                     direct_scored_targets="A", first_positive=1, first_report=7, timely=True)
+        saved["rank_energy"][:] = [1, 3, 2]
+        saved["rank_energy"][1:] = [9, 1, 2]
+        rows = fixed_offline_scoring_readouts(saved, [event], ["A", "B", "C"], [(0, 19)], 19)
+        self.assertEqual({row["first_report"] for row in rows}, {7})
+        self.assertFalse(next(row for row in rows if row["clock"] == "available_q")["hit_at_1"])
 
 
 if __name__ == "__main__":

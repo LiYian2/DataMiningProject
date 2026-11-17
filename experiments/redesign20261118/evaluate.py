@@ -666,11 +666,12 @@ def calibrate_catalog(data_dir, catalog_path, output):
     cadences = sorted({128, length})
     entries, counts = {}, []
     for candidate in catalog["candidates"]:
-        points, hashes = [], {}
+        points, hashes, normal_components = [], {}, []
         for record in ("train1", "train2"):
             path = _prediction_path(candidate, record, "calibration", "offline")
             values = load_npz(path)
             points.extend(np.asarray(values["energy"], dtype=np.float64).mean(1).tolist())
+            normal_components.append(values)
             hashes[str(path)] = sha256(path)
         reports = {}
         for cadence in cadences:
@@ -682,8 +683,20 @@ def calibrate_catalog(data_dir, catalog_path, output):
                                                          for record in normal})
             counts.append(diagnostic["complete_reports"])
             reports[str(cadence)] = diagnostic
+        sensitivity = {}
+        if all("frequency_energy" in value for value in normal_components):
+            time_energy = np.concatenate([value["energy"] for value in normal_components]).astype(np.float64)
+            freq_energy = np.concatenate([value["frequency_energy"] for value in normal_components]).astype(np.float64)
+            scale2 = np.maximum(time_energy.mean(0), 1e-12)
+            sensitivity["calibration_rms2"] = scale2.tolist()
+            sensitivity["thresholds"] = {}
+            for coordinate in ("raw", "calibration_rms"):
+                time_value = time_energy if coordinate == "raw" else time_energy / scale2
+                freq_value = freq_energy if coordinate == "raw" else freq_energy / np.sqrt(scale2)
+                for form, energy in (("TIME", time_value), ("FREQ", freq_value), ("JOINT", time_value+.05*freq_value)):
+                    sensitivity["thresholds"][f"{coordinate}/{form}"] = quantile(energy.mean(1), .99)
         entries[candidate["id"]] = dict(point_threshold=quantile(points, .99), calibration_points=len(points),
-                                         reports=reports, input_sha256=hashes)
+                                         reports=reports, input_sha256=hashes, score_sensitivity=sensitivity)
     write_json(output, dict(schema_version=1, data_manifest_sha256=sha256(Path(data_dir)/"manifest.json"),
         catalog_sha256=sha256(catalog_path), length=length, primary=choose_primary_quantile(counts),
         candidates=entries, attack_performance_read=False))
@@ -699,6 +712,47 @@ def _baseline_loo(data_dir, baseline_dir, record, n):
     energy[saved["row_index"]] = saved["energy"]
     fit = json.loads((folder/"fit.json").read_text())
     return energy, np.asarray(fit["fit_rms2"])
+
+
+def scoring_view(prediction, form, coordinate, scale2):
+    """Readout-only variants; changing this view never changes a TIME alarm."""
+    output = dict(prediction)
+    time_value = np.asarray(prediction["energy"], dtype=np.float64)
+    time_rank = np.asarray(prediction["rank_energy"], dtype=np.float64)
+    freq_value = np.asarray(prediction["frequency_energy"], dtype=np.float64)
+    freq_rank = np.asarray(prediction["rank_frequency_energy"], dtype=np.float64)
+    if coordinate == "calibration_rms":
+        time_value = time_value / scale2; time_rank = time_rank / scale2
+        freq_value = freq_value / np.sqrt(scale2); freq_rank = freq_rank / np.sqrt(scale2)
+    elif coordinate != "raw":
+        raise ValueError("unknown scoring coordinate")
+    if form == "TIME":
+        output["energy"], output["rank_energy"] = time_value, time_rank
+    elif form == "FREQ":
+        output["energy"], output["rank_energy"] = freq_value, freq_rank
+    elif form == "JOINT":
+        output["energy"], output["rank_energy"] = time_value + .05*freq_value, time_rank + .05*freq_rank
+    else:
+        raise ValueError("unknown score form")
+    return output
+
+
+def fixed_offline_scoring_readouts(prediction, detector_events, targets, segments, n):
+    """Evaluate alternate rankings at unchanged first TIME t/q triggers."""
+    _, energy, _ = expanded_points(prediction, n)
+    rank_at_q = {int(q): value for q, value in zip(prediction["q"], prediction["rank_energy"])}
+    rows = []
+    for event in detector_events:
+        support = target_support(event, targets)
+        if not support:
+            continue
+        for clock, when in (("sample_t", event["first_positive"]), ("available_q", event["first_report"])):
+            value = None if when is None else (trailing_energy(energy, when, segments) if clock == "sample_t" else rank_at_q.get(when))
+            order = stable_order(value) if value is not None else None
+            rows.append(dict(**event, clock=clock,
+                ranked_targets=";".join(targets[j] for j in order) if order is not None else "",
+                **retrieval(order, support, event["timely"])))
+    return rows
 
 
 def localization_summary(rows):
@@ -776,6 +830,7 @@ def evaluate_catalog(data_dir, catalog_path, calibration_path, freeze_path, outp
     targets = manifest["targets"]
     point_rows, offline_events, offline_readouts = [], [], []
     report_rows, report_events, report_readouts = [], [], []
+    sensitivity_metrics, sensitivity_fixed = [], []
     for candidate in catalog["candidates"]:
         metadata = {key:candidate.get(key) for key in ("id", "family", "input", "mask", "access", "seed")}
         thresholds = calibrated["candidates"][candidate["id"]]
@@ -793,6 +848,17 @@ def evaluate_catalog(data_dir, catalog_path, calibration_path, freeze_path, outp
                 detected=sum(row["detected"] for row in result["events"]), timely=sum(row["timely"] for row in result["events"])))
             offline_events.extend(dict(**metadata, **row) for row in result["events"])
             offline_readouts.extend(dict(**metadata, **row) for row in result["readouts"])
+            sensitivity = thresholds.get("score_sensitivity", {})
+            for label, limit in sensitivity.get("thresholds", {}).items():
+                coordinate, form = label.split("/")
+                variant = scoring_view(saved, form, coordinate, np.asarray(sensitivity["calibration_rms2"]))
+                identity = dict(**metadata, coordinate=coordinate, score_form=form)
+                own = evaluate_offline(variant, truth, selected, targets, limit, segments)
+                sensitivity_metrics.append(dict(**identity, record=record, **own["point"],
+                    events=len(selected), detected=sum(row["detected"] for row in own["events"]),
+                    timely=sum(row["timely"] for row in own["events"])))
+                sensitivity_fixed.extend(dict(**identity, **row) for row in
+                    fixed_offline_scoring_readouts(variant, result["events"], targets, segments, n))
             for cadence, diagnostic in thresholds["reports"].items():
                 saved = load_npz(_prediction_path(candidate, record, "evaluation", f"R{cadence}"))
                 operating_points = [("point_q99", None, thresholds["point_threshold"])] + [
@@ -814,6 +880,8 @@ def evaluate_catalog(data_dir, catalog_path, calibration_path, freeze_path, outp
                   report_localization_summary=localization_summary(report_readouts),
                   offline_ranking_jaccard=ranking_jaccard(offline_readouts),
                   report_ranking_jaccard=ranking_jaccard(report_readouts))
+    tables.update(score_sensitivity_metrics=sensitivity_metrics,
+                  score_sensitivity_fixed_time_localization=sensitivity_fixed)
     for name, rows in tables.items():
         write_csv(output/f"{name}.csv", rows)
     write_json(output/"evaluation_receipt.json", dict(**expected, freeze_sha256=sha256(freeze_path),
