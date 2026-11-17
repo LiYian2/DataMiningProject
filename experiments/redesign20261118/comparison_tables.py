@@ -16,6 +16,9 @@ from .results_summary import verify_evaluations, validate_point_matrix
 
 SEEDS = {2021, 3021, 4021}
 TESTS = ("test1", "test2")
+RECORDS = ("train3", "train4", *TESTS)
+IDENTITY = ("id", "family", "input", "mask", "access", "seed")
+BASELINE_IDENTITY = ("id", "kind", "input", "seed")
 POINT_METRICS = ("ap", "f1", "precision", "recall", "normal_fpr", "detected", "timely")
 REPORT_METRICS = ("timely_events", "clock_possible_events", "positive_report_fraction",
                   "complete_positive_fraction", "new_episodes_during_normal",
@@ -26,6 +29,17 @@ REPORT_METRICS = ("timely_events", "clock_possible_events", "positive_report_fra
 def require(ok, message):
     if not ok:
         raise ValueError(message)
+
+
+def validate_matrix(rows, expected, keys, label):
+    """Missing whole groups must fail, even when every surviving seed is present."""
+    frame, wanted = pd.DataFrame(rows), pd.DataFrame(expected)
+    require(set(keys) <= set(frame), f"{label} missing identity columns")
+    def identities(table):
+        return [tuple(None if pd.isna(value) else value for value in row)
+                for row in table[list(keys)].itertuples(index=False, name=None)]
+    actual, target = identities(frame), identities(wanted)
+    require(len(actual) == len(target) and set(actual) == set(target), f"Incomplete or unexpected {label}")
 
 
 def paired(best, terminal, keys, metrics):
@@ -47,6 +61,8 @@ def paired(best, terminal, keys, metrics):
 def summarize_methods(rows):
     frame = rows.copy()
     attack = frame[frame.record.isin(TESTS)]
+    for identity, group in attack.groupby(["method", "input", "seed"], dropna=False):
+        require(len(group) == 2 and set(group.record) == set(TESTS), f"Both attack records required: {identity}")
     equal = attack.groupby(["method", "input", "seed"], dropna=False, as_index=False).ap.mean()
     equal["record"] = "equal_record_mean"
     ap = pd.concat([attack[["method", "input", "seed", "record", "ap"]], equal], ignore_index=True)
@@ -86,7 +102,13 @@ def run(args):
     receipt_path = package / "package_receipt.json"
     receipt = control.read(receipt_path)
     require(receipt.get("status") == "COMPLETED", "Inference package is not complete")
-    authenticated = {str(Path(row["path"]).resolve()): row["sha256"] for row in receipt["artifacts"]}
+    authenticated = {}
+    for row in receipt["artifacts"]:
+        path = Path(row["path"])
+        path = str((path if path.is_absolute() else control.ROOT / path).resolve())
+        require(path not in authenticated, f"Duplicate package artifact: {path}")
+        authenticated[path] = row["sha256"]
+    require(bool(authenticated), "Completed package has no authenticated artifacts")
     control.check_hashes(authenticated)
     authenticated[str(receipt_path)] = control.sha(receipt_path)
     def checked(path):
@@ -96,20 +118,68 @@ def run(args):
         return path
     frozen = control.read(checked(package / "checkpoint_freeze.json"))
     require(frozen["block"] == "all", "Comparison table requires the complete30-fit package")
+    cells = control.matrix()
+    validate_matrix(frozen["fits"], cells, IDENTITY, "Frozen fits")
     root = Path(frozen["data_dir"])
     manifest = control.read(checked(root / "manifest.json"))
+    data_sha = control.sha(root / "manifest.json")
+    require(frozen["common"]["data_manifest_sha256"] == data_sha, "Frozen data identity differs")
+    length = frozen["common"]["length"]
     labels = {}
     for record in TESTS:
         path = checked(root / record / "labels.npy")
         require(control.sha(path) == manifest["array_sha256"][f"{record}/labels.npy"], "Prepared labels changed")
-        labels[record] = np.load(path, allow_pickle=False).astype(bool)
-    tables = {}
+        values = np.load(path, allow_pickle=False)
+        require(values.ndim == 1 and np.isin(values, (0, 1)).all(), "Prepared labels must be a binary vector")
+        labels[record] = values.astype(bool)
+    tables, catalogs = {}, {}
     for choice in ("best", "terminal"):
-        values, _, _ = verify_evaluations([package / f"evaluation-{choice}"])
+        catalog_path = checked(package / f"catalog-{choice}.json")
+        catalog = control.read(catalog_path)
+        require(catalog["checkpoint_choice"] == choice and catalog["length"] == length, "Catalog choice/length differs")
+        validate_matrix(catalog["candidates"], cells, IDENTITY, f"{choice} catalog")
+        require(all(row["checkpoint_choice"] == choice for row in catalog["candidates"]), "Catalog candidate choice differs")
+        catalogs[choice] = catalog
+        calibration = checked(package / f"calibration-{choice}.json")
+        barrier = checked(package / f"evaluation-freeze-{choice}.json")
+        evaluation = package / f"evaluation-{choice}"
+        native = control.read(checked(evaluation / "evaluation_receipt.json"))
+        expected = dict(data_manifest_sha256=data_sha, catalog_sha256=control.sha(catalog_path),
+                        calibration_sha256=control.sha(calibration), freeze_sha256=control.sha(barrier))
+        require(all(native.get(key) == value for key, value in expected.items()), f"Evaluation identity differs: {choice}")
+        require(set(control.TABLES) <= set(native["table_sha256"]), "Evaluation tables incomplete")
+        for name in native["table_sha256"]:
+            require(Path(name).name == name, "Invalid evaluation table name")
+            checked(evaluation / f"{name}.csv")
+        values, _, _ = verify_evaluations([evaluation])
         validate_point_matrix(values["point_metrics"])
+        validate_matrix(values["point_metrics"], [dict(cell, record=record) for cell in cells for record in RECORDS],
+                        (*IDENTITY, "record"), f"{choice} point metrics")
+        operations = [("point_q99", None), *[("report", q) for q in (.9, .95, .975, .99, .995)]]
+        expected_reports = [dict(cell, record=record, cadence=cadence, threshold_kind=kind, quantile=q)
+                            for cell in cells for record in RECORDS for cadence in sorted({128, length}) for kind, q in operations]
+        validate_matrix(values["report_metrics"], expected_reports,
+                        (*IDENTITY, "record", "cadence", "threshold_kind", "quantile"), f"{choice} report metrics")
+        validate_matrix(values["paired_contrasts"], [dict(family=family, seed=seed, record=record)
+                        for family in ("main", "access") for seed in SEEDS for record in (*TESTS, "equal_record_mean")],
+                        ("family", "seed", "record"), f"{choice} paired contrasts")
         tables[choice] = values
     baseline = Path(frozen["baseline_dir"])
+    baseline_fit = control.read(checked(baseline / "baseline_fit_manifest.json"))
+    expected_baselines = [dict(id=f"{kind}-{view}-{seed}", kind=kind, input=view, seed=seed)
+                         for view in ("B", "controller", "copy")
+                         for kind, seed in [("pca", 0), *[("iforest", seed) for seed in sorted(SEEDS)]]]
+    expected_baselines.append(dict(id="loo-B-0", kind="loo", input="B", seed=0))
+    validate_matrix(baseline_fit["candidates"], expected_baselines, BASELINE_IDENTITY, "baseline fits")
+    require(baseline_fit["data_manifest_sha256"] == data_sha and baseline_fit["length"] == length
+            and baseline_fit["attack_performance_read"] is False, "Baseline normal fit identity differs")
+    baseline_predictions = checked(baseline / "baseline_prediction_manifest.json")
+    baseline_receipt = control.read(checked(package / "evaluation-baselines/receipt.json"))
+    require(baseline_receipt["complete_before_label_load"] is True and baseline_receipt["expected_events"] == 52
+            and baseline_receipt["prediction_manifest_sha256"] == control.sha(baseline_predictions), "Baseline evaluation identity differs")
     baseline_metrics = pd.read_csv(checked(package / "evaluation-baselines/baseline_metrics.csv"))
+    validate_matrix(baseline_metrics, [dict(cell, record=record) for cell in expected_baselines for record in RECORDS],
+                    (*BASELINE_IDENTITY, "record"), "baseline point metrics")
     baseline_metrics["method"] = baseline_metrics["kind"]
     baseline_metrics["timely"] = baseline_metrics["detected"]  # Native point availability equals observation time.
     neural = tables["best"]["point_metrics"].copy()
@@ -146,27 +216,49 @@ def run(args):
                 validation_mse_train1=row["validation_by_record"]["train1"],
                 validation_mse_train2=row["validation_by_record"]["train2"], parameters=info["parameters"],
                 fit_seconds=info["elapsed_seconds"], training_peak_gpu_bytes=info["peak_gpu_bytes"]))
+    supports = {}
+    def scores_and_truth(path, neural, candidate, record, metrics):
+        with np.load(checked(path), allow_pickle=False) as values:
+            index = values["row_index"]
+            require(index.ndim == 1 and np.issubdtype(index.dtype, np.integer) and len(index) > 0
+                    and index[0] >= 0 and index[-1] < len(labels[record]) and np.all(np.diff(index) > 0),
+                    f"Invalid saved-score row indices: {candidate['id']}/{record}")
+            if neural:
+                energy = values["energy"]
+                require(energy.shape == (len(index), 15) and np.isfinite(energy).all(), "Invalid saved target energies")
+                score = energy.mean(axis=1, dtype=np.float64)
+            else:
+                score = np.asarray(values["score"], dtype=np.float64)
+            require(score.shape == index.shape and np.isfinite(score).all(), "Invalid saved point scores")
+        if record in supports:
+            require(np.array_equal(index, supports[record]), f"Paired offline point support differs: {candidate['id']}/{record}")
+        else:
+            supports[record] = index.copy()
+        truth = labels[record][index]
+        row, = metrics[(metrics.id == candidate["id"]) & (metrics.record == record)].to_dict("records")
+        require(row["points"] == len(index) and row["positive_points"] == int(truth.sum()), "Saved-score population differs from metric table")
+        require(np.isclose(row["ap"], average_precision(truth, score), rtol=0, atol=1e-12),
+                f"Saved-score AP differs from metric table: {candidate['id']}/{record}")
+        return score, truth
     for choice in ("best", "terminal"):
-        catalog = control.read(checked(package / f"catalog-{choice}.json"))
+        catalog = catalogs[choice]
         for candidate in catalog["candidates"]:
             scores, truth, identities = [], [], []
             for record in TESTS:
-                path = checked(Path(candidate["prediction_dir"]) / f"{record}_evaluation_offline.npz")
-                with np.load(path, allow_pickle=False) as values:
-                    score = values["energy"].mean(axis=1, dtype=np.float64)
-                    y = labels[record][values["row_index"]]
+                path = Path(candidate["prediction_dir"]) / f"{record}_evaluation_offline.npz"
+                score, y = scores_and_truth(path, True, candidate, record, tables[choice]["point_metrics"])
                 scores.append(score); truth.append(y)
                 identities.append(dict(record=record, points=len(y), positive_points=int(y.sum())))
             y, score = np.concatenate(truth), np.concatenate(scores)
             pooled.append({key: candidate[key] for key in ("id", "family", "input", "mask", "access", "seed")} |
                           dict(checkpoint_choice=choice, points=len(y), positive_points=int(y.sum()),
                                prevalence=float(y.mean()), pooled_ap=average_precision(y, score), support=json.dumps(identities)))
-    baseline_fit = control.read(checked(baseline / "baseline_fit_manifest.json"))
     for candidate in baseline_fit["candidates"]:
         scores, truth = [], []
         for record in TESTS:
-            with np.load(checked(baseline / candidate["id"] / f"{record}_evaluation_offline.npz"), allow_pickle=False) as values:
-                scores.append(values["score"]); truth.append(labels[record][values["row_index"]])
+            score, y = scores_and_truth(baseline / candidate["id"] / f"{record}_evaluation_offline.npz",
+                                        False, candidate, record, baseline_metrics)
+            scores.append(score); truth.append(y)
         y, score = np.concatenate(truth), np.concatenate(scores)
         pooled.append(dict(id=candidate["id"], family="baseline", input=candidate["input"], kind=candidate["kind"],
                            seed=candidate["seed"], checkpoint_choice="native", points=len(y), positive_points=int(y.sum()),
