@@ -1,5 +1,7 @@
 """Small analytic clock/calibration/retrieval checks; no project data or GPU."""
 import unittest
+from types import SimpleNamespace
+from unittest.mock import patch
 
 import numpy as np
 
@@ -161,6 +163,32 @@ class EvaluationChecks(unittest.TestCase):
         rows = fixed_offline_scoring_readouts(saved, [event], ["A", "B", "C"], [(0, 19)], 19)
         self.assertEqual({row["first_report"] for row in rows}, {7})
         self.assertFalse(next(row for row in rows if row["clock"] == "available_q")["hit_at_1"])
+
+    def test_report_aggregates_preserve_strict_threshold_and_near_tie_rank(self):
+        import predict
+        model = SimpleNamespace(config=SimpleNamespace(seq_len=32, target_count=15, access="ordinary"))
+        array = np.zeros((64, 29), dtype=np.float32)
+        timestamps = np.arange(64).astype("datetime64[s]")
+        schedules = {"offline":offline_schedule([(0, 64)], 32), "R32":report_schedule([(0, 64)], 32, 32)}
+        def sampled(_, windows, *args, **kwargs):
+            energy = np.ones((len(windows), 32, 15), dtype=np.float32)
+            energy[:, -1, -1] = np.nextafter(np.float32(1), np.float32(np.inf))
+            return dict(energy=energy, mean_prediction=np.zeros_like(energy), mean_error_energy=energy.copy(),
+                        prediction_variance=np.zeros_like(energy), frequency_energy=energy.copy(),
+                        joint_energy=energy*np.float32(1.05))
+        with patch.object(predict, "predict_with_diagnostics", sampled):
+            outputs, _ = predict.predict_schedules(model, array, timestamps, "fixture", schedules, 2021)
+        report = outputs["R32"]
+        score = report["energy"][0].mean(dtype=np.float64)
+        threshold = (float(np.float32(score)) + score)/2
+        self.assertGreater(score, threshold)
+        self.assertEqual(report["score"][0], score)
+        self.assertTrue(report["score"][0] > threshold)
+        self.assertFalse(np.float32(score) > threshold)  # Regression's old behavior.
+        self.assertEqual(stable_order(report["rank_energy"][0])[0], 14)
+        self.assertEqual(stable_order(report["rank_energy"][0].astype(np.float32))[0], 0)
+        for key in ("score", "rank_energy", "frequency_score", "joint_score", "rank_frequency_energy", "rank_joint_energy"):
+            self.assertEqual(report[key].dtype, np.dtype(np.float64))
 
 
 if __name__ == "__main__":

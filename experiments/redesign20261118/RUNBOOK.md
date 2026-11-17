@@ -1,7 +1,10 @@
 # November 18 redesign execution
 
 Authorized target: `ssh docker-16c2a40`; allocated container has 16 CPU cores and
-two NVIDIA A40 48 GiB devices. No Slurm jobs or training on login nodes.
+two NVIDIA A40 48 GiB devices. Formal experiments use this container's tsp
+queues. The user additionally authorized Slurm debug jobs submitted through
+the hpc2 login node for testing when these GPUs are busy. Both hosts share
+the worktree and uv environment. Never run training on a login node.
 
 Remote isolated checkout:
 `/hpc2hdd/home/wchen330/jhspoolers/DataMiningProject-redesign-20261118`, branch
@@ -18,8 +21,8 @@ through `CUDA_VISIBLE_DEVICES`, and each process uses logical CUDA device 0.
 Dedicated tsp sockets (unrelated queues are not changed):
 
 * `/tmp/catch-redesign-20261118-cpu.sock`: 2 slots.
-* `/tmp/catch-redesign-20261118-gpu0.sock`: initially 2 slots.
-* `/tmp/catch-redesign-20261118-gpu1.sock`: initially 2 slots.
+* `/tmp/catch-redesign-20261118-gpu0.sock`: initially 2 slots, now trialing 3.
+* `/tmp/catch-redesign-20261118-gpu1.sock`: initially 2 slots, now trialing 3.
 
 Every compute command runs through `python -m experiments.redesign20261118.job`,
 which saves command, commit, device, thread count, timestamps, exit code and logs

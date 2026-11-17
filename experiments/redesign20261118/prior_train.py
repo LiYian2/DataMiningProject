@@ -2,6 +2,7 @@
 import hashlib
 import json
 from pathlib import Path
+import traceback
 
 import numpy as np
 import torch
@@ -28,13 +29,14 @@ def main():
     else:
         base.write_json(out / "prior.json", prior)
     original_sources = base.source_hashes
+    original_step = base.synchronous_step
+    original_writer = base.write_json
     def sources():
         files = original_sources()
         for name in ("physical.py", "prior_train.py"):
             files[name] = base.sha256(Path(__file__).parent / name)
         files["prior_specification"] = hashlib.sha256(json.dumps(prior, sort_keys=True).encode()).hexdigest()
         return files
-    base.source_hashes = sources
     selected = torch.as_tensor(matrices[args.variant], device=args.device)
     def step(model, optimizer, batch, targets, noise, dropout_seed, *, audit=False):
         model.train()
@@ -60,13 +62,42 @@ def main():
             metrics[group["name"] + "_gradient_norm"] = float(norm)
         optimizer.step()
         return metrics, diagnostic
+    def training_writer(path, value):
+        if Path(path).resolve() == (out / "status.json").resolve() and value.get("status") == "COMPLETED":
+            value = {**value, "status": "TRAINED_AWAITING_DENSITY", "stage": "validation_density"}
+        original_writer(path, value)
+
+    base.source_hashes = sources
     base.synchronous_step = step
-    fit = base.train(args)
-    model, _ = load_model(out / fit["best_checkpoint"], device=args.device)
-    density = validation_density(model, args.data_dir)
-    fit.update(family="physical", prior=prior, validation_density=density)
-    base.write_json(out / "fit.json", fit)
-    base.write_json(out / "density.json", density)
+    base.write_json = training_writer
+    stage, fit = "training", None
+    try:
+        # The frozen base trainer owns training failures and resume safeguards.
+        # Its completion is provisional until this wrapper writes both receipts.
+        fit = base.train(args)
+        stage = "load_selected_checkpoint"
+        model, _ = load_model(out / fit["best_checkpoint"], device=args.device)
+        stage = "validation_density"
+        density = validation_density(model, args.data_dir)
+        fit.update(family="physical", prior=prior, validation_density=density)
+        stage = "write_density_receipt"
+        original_writer(out / "density.json", density)
+        stage = "write_augmented_fit"
+        original_writer(out / "fit.json", fit)
+        original_writer(out / "status.json", dict(status="COMPLETED", stage="complete",
+            updates=fit["updates"], best_update=fit["best_update"],
+            density_sha256=base.sha256(out / "density.json"),
+            fit_sha256=base.sha256(out / "fit.json")))
+    except BaseException:
+        if stage != "training":
+            original_writer(out / "status.json", dict(status="FAILED", stage=stage,
+                updates=fit["updates"], best_update=fit["best_update"],
+                traceback=traceback.format_exc()))
+        raise
+    finally:
+        base.source_hashes = original_sources
+        base.synchronous_step = original_step
+        base.write_json = original_writer
 
 
 if __name__ == "__main__":

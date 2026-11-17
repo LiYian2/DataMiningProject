@@ -48,9 +48,12 @@ def main():
             elapsed[group] += time.perf_counter()-tick
             estimates.append(result)
         a, b = estimates
-        score_a.extend(a["energy"].mean(-1).ravel().astype(float))
-        score_b.extend(b["energy"].mean(-1).ravel().astype(float))
-        variance.extend(((a["prediction_variance"]+b["prediction_variance"])/2).mean(-1).ravel().astype(float))
+        score_a.extend(a["energy"].mean(-1, dtype=np.float64).ravel())
+        score_b.extend(b["energy"].mean(-1, dtype=np.float64).ravel())
+        mean_difference = a["mean_prediction"].astype(np.float64) - b["mean_prediction"].astype(np.float64)
+        union_variance = (a["prediction_variance"].astype(np.float64) +
+                          b["prediction_variance"].astype(np.float64)) / 2 + mean_difference ** 2 / 4
+        variance.extend(union_variance.mean(-1).ravel())
     inference.paired_gumbels = original_sampler
     a, b, var = map(np.asarray, (score_a, score_b, variance))
     union = (a+b)/2

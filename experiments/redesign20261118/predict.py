@@ -67,12 +67,14 @@ def allocate_schedule(schedule, timestamps, targets):
     result.update(row_index=np.empty(point_count, dtype=np.int64),
                   time_ns=np.empty(point_count, dtype=np.int64),
                   available_at=np.empty(point_count, dtype=np.int64),
-                  score=np.empty(len(schedule), dtype=np.float32),
-                  rank_energy=np.empty((len(schedule), targets), dtype=np.float32),
-                  frequency_score=np.empty(len(schedule), dtype=np.float32),
-                  joint_score=np.empty(len(schedule), dtype=np.float32),
-                  rank_frequency_energy=np.empty((len(schedule), targets), dtype=np.float32),
-                  rank_joint_energy=np.empty((len(schedule), targets), dtype=np.float32))
+                  # Aggregate the saved float32 point energies in float64 and
+                  # retain that precision through strict thresholds and ranks.
+                  score=np.empty(len(schedule), dtype=np.float64),
+                  rank_energy=np.empty((len(schedule), targets), dtype=np.float64),
+                  frequency_score=np.empty(len(schedule), dtype=np.float64),
+                  joint_score=np.empty(len(schedule), dtype=np.float64),
+                  rank_frequency_energy=np.empty((len(schedule), targets), dtype=np.float64),
+                  rank_joint_energy=np.empty((len(schedule), targets), dtype=np.float64))
     for key in ("segment_id", "window_start", "window_end_exclusive", "emit_start", "emit_end_exclusive"):
         result[key] = np.array([row[key] for row in schedule], dtype=np.int64)
     result["q"] = np.array([row["available_at"] for row in schedule], dtype=np.int64)
