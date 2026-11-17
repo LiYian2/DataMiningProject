@@ -1,0 +1,22 @@
+[
+  {
+    "file": "gpu.csv",
+    "command": [
+      "nvidia-smi",
+      "--query-gpu=index,uuid,name,memory.used,memory.total,utilization.gpu,power.draw,power.limit,clocks.sm,temperature.gpu",
+      "--format=csv,noheader,nounits"
+    ],
+    "started_utc": "2026-11-17T21:01:42.453780+00:00",
+    "ended_utc": "2026-11-17T21:01:42.520915+00:00"
+  },
+  {
+    "file": "compute_apps.csv",
+    "command": [
+      "nvidia-smi",
+      "--query-compute-apps=gpu_uuid,pid,used_memory",
+      "--format=csv,noheader,nounits"
+    ],
+    "started_utc": "2026-11-17T21:01:42.520981+00:00",
+    "ended_utc": "2026-11-17T21:01:42.565393+00:00"
+  }
+]

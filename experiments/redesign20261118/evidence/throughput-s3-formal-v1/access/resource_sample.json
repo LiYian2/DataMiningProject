@@ -1,0 +1,42 @@
+{
+  "start": {
+    "utc": "2026-11-17T21:01:37.452725+00:00",
+    "monotonic": 8066984.020898342,
+    "source_root": "/sys/fs/cgroup/cpu",
+    "raw": {
+      "cpu.stat": "nr_periods 1552111\nnr_throttled 437\nthrottled_time 875978977665\n",
+      "cpuacct.usage": "190421009896290\n",
+      "cpu.cfs_quota_us": "1600000\n",
+      "cpu.cfs_period_us": "100000\n"
+    },
+    "cpu": {
+      "nr_periods": 1552111,
+      "nr_throttled": 437,
+      "throttled_time": 875978977665,
+      "usage_ns": 190421009896290
+    }
+  },
+  "end": {
+    "utc": "2026-11-17T21:01:42.453466+00:00",
+    "monotonic": 8066989.02166785,
+    "source_root": "/sys/fs/cgroup/cpu",
+    "raw": {
+      "cpu.stat": "nr_periods 1552161\nnr_throttled 437\nthrottled_time 875978977665\n",
+      "cpuacct.usage": "190452729765113\n",
+      "cpu.cfs_quota_us": "1600000\n",
+      "cpu.cfs_period_us": "100000\n"
+    },
+    "cpu": {
+      "nr_periods": 1552161,
+      "nr_throttled": 437,
+      "throttled_time": 875978977665,
+      "usage_ns": 190452729765113
+    }
+  },
+  "interval_seconds": 5.000769508071244,
+  "cpu_quota_cores": 16.0,
+  "used_cpu_cores": 6.342997567035257,
+  "throttled_periods": 0,
+  "throttled_seconds": 0.0,
+  "scope": "Passive cgroup counters during existing training; no workload or compute probe added. This resource sample has its own explicit time interval."
+}

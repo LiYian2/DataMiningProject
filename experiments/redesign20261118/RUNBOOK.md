@@ -21,19 +21,32 @@ through `CUDA_VISIBLE_DEVICES`, and each process uses logical CUDA device 0.
 Dedicated tsp sockets (unrelated queues are not changed):
 
 * `/tmp/catch-redesign-20261118-cpu.sock`: 2 slots.
-* `/tmp/catch-redesign-20261118-gpu0.sock`: 3 admission slots after a measured4-slot trial.
-* `/tmp/catch-redesign-20261118-gpu1.sock`: 3 admission slots after a measured4-slot trial.
+* `/tmp/catch-redesign-20261118-gpu0.sock`: 4 admission slots for the remaining formal access workload.
+* `/tmp/catch-redesign-20261118-gpu1.sock`: 4 admission slots for the remaining formal access workload.
 
 Every compute command runs through `python -m experiments.redesign20261118.job`,
 which saves command, commit, device, thread count, timestamps, exit code and logs
 under `results/redesign20261118/jobs/`. GPU concurrency is adjusted only after
 measured normal-only memory and throughput checks. The existing synthetic idle
 load monitors automatically stop their workers when another CUDA process starts.
-With two threads per worker, six GPU workers plus two CPU workers have a maximum
-of16 configured CPU threads. Reducing tsp capacity does not interrupt existing
-workers; the initial four tasks per GPU finish naturally. The S4 trial showed
-GPU saturation and slower access progress despite spare CPU/memory; the measured
-tradeoff and subsequent capacity change are retained in the selection ledger.
+Each worker has two configured CPU threads. Reducing tsp capacity does not
+interrupt existing workers. An initial S4 trial was slower for access than the
+then-current one-official/two-study S3 mix, so admission returned toS3. Once two
+official fits occupied each card, a fresh natural-access observation gave a
+different comparison: two-official/two-access S4 had71.8%/74.6% higher aggregate
+study throughput than two-official/one-access S3, with11.9%/10.5% lower aggregate
+official throughput. S4 is selected for the substantial remaining access work;
+this does not establish a shorter whole-package makespan. The eight-interval
+S3 evidence, historical S4 samples and decision are in
+`evidence/throughput-s3-formal-v1/access/`.
+
+The respective passive CPU samples used6.343 and8.345 of16 cores with no added
+quota throttling. Memory samples came from different epoch/checkpoint states,
+so their differences are not attributed to concurrency. Eight GPU workers have
+16 configured threads; any overlapping CPU jobs require observed CPU headroom,
+not an assumption that configured threads equal active cores. Reassess actual
+throughput, quota throttling and memory as the mix changes. Keep published and
+study training budgets unchanged, and preserve every existing process.
 
 The acquisition downloader pins official HAI revision
 `2a814cebc9a66b06c9e5cd545e2d72e65d383737` and verifies SHA256 and size from its

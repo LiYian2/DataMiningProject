@@ -41,7 +41,7 @@ checkpoint SHA256 exactly.
 
 ## Resource and timing checks
 
-The dedicated tsp queues admit3 tasks per GPU after a measured4-task trial.
+The dedicated tsp queues initially returned to3 tasks per GPU after a measured4-task trial.
 Initially this was one official SWaT fit plus two study-model pilots.
 The first four main pilots each completed2000
 updates in179–182seconds; measured aggregate card allocations were about11.7
@@ -56,8 +56,14 @@ zero quota-throttle increments. Admission was restored toS3 without stopping
 the four existing processes. In the subsequent two-official/one-ordinary-study
 mix, the eight complete200-update intervals from600 through2000 took medians
 23.347/24.038seconds on the two cards; validation took3.088/3.138seconds.
-The corresponding access mix still needs its own observation; unlike steps
-from different workloads are not summed as a universal throughput metric.
+The corresponding access mix was then observed through eight complete intervals
+from600 through2000: median200-update/validation times were95.045/72.246seconds
+onG0 and106.705/82.150seconds onG1. Comparing the same two-official load to the
+earlierS4 access run gives71.8%/74.6% higher aggregate study throughput atS4,
+with11.9%/10.5% lower official aggregate throughput. This new comparison supports
+four slots for the remaining formal access work. Unlike steps from different
+workloads are not summed as a universal throughput metric, and a whole-package
+completion-time improvement remains unmeasured.
 
 Four normal validation batching benchmarks and two full U4000 controller
 selection audits completed on Slurm debug. Cap128 passed every selected/terminal
