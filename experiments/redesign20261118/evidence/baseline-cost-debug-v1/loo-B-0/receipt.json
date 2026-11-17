@@ -1,0 +1,58 @@
+{
+  "id": "loo-B-0",
+  "kind": "loo",
+  "input": "B",
+  "seed": 0,
+  "normal_only": true,
+  "training_performed": false,
+  "historical_training_cost": {
+    "seconds": null,
+    "available": false,
+    "source": "original fit receipt",
+    "note": "Original LOO fit/normal-alpha-selection timing was not recorded; unavailable, not estimated"
+  },
+  "model_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/baselines-v1/loo-B-0/model.joblib",
+  "model_sha256": "892242483e9be8824cf42fd1cb7bff2753bd2a506495d1815dc638d37d5f5f00",
+  "fit_receipt_sha256": "cc628056dccaa271169f35a5eeae9838f6df04a6d0e02ff93f606028516692ee",
+  "model_bytes": 4122,
+  "model_load_seconds": 0.0003271237947046757,
+  "fitted_model_n_jobs": null,
+  "retained_rank": null,
+  "ridge_alpha": 0.01,
+  "point_score_semantics": "mean squared reconstruction/prediction residual over the fixed fifteen targets",
+  "target_ranking_available": true,
+  "target_readouts": [
+    "target squared residual",
+    "target fit-RMS normalized residual"
+  ],
+  "target_rank_orders_per_request": 2,
+  "extra_loo_fit_rms_readout_in_total": true,
+  "main_uninstrumented": {
+    "preprocessing_ms": {
+      "median": 0.04020426422357559,
+      "p95": 0.042129610665142536,
+      "maximum": 0.06320513784885406
+    },
+    "inference_including_transfer_and_scoring_ms": {
+      "median": 0.04976033233106136,
+      "p95": 0.05179494619369507,
+      "maximum": 0.0544288195669651
+    },
+    "report_readout_ms": {
+      "median": 0.042184023186564445,
+      "p95": 0.045423000119626515,
+      "maximum": 0.05360599607229233
+    },
+    "total_ms": {
+      "median": 0.13208063319325447,
+      "p95": 0.13798130676150322,
+      "maximum": 0.17089396715164185
+    },
+    "loo_fit_rms_additional_readout_ms": {
+      "median": 0.01564156264066696,
+      "p95": 0.01634990330785513,
+      "maximum": 0.02195732668042183
+    }
+  },
+  "measurements_sha256": "4e66bbeda25d9c6d991132f83e16ec452af76aabaa4d77c08958261efdf918f3"
+}

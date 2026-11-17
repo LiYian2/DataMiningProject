@@ -1,0 +1,52 @@
+{
+  "id": "pca-controller-0",
+  "kind": "pca",
+  "input": "controller",
+  "seed": 0,
+  "normal_only": true,
+  "training_performed": false,
+  "historical_training_cost": {
+    "seconds": 0.22511049825698137,
+    "available": true,
+    "source": "original fit receipt",
+    "note": "Original estimator construction/fit duration only; excludes fit-data assembly, normal scoring and calibration; not re-timed"
+  },
+  "model_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/baselines-v1/pca-controller-0/model.joblib",
+  "model_sha256": "36830594c5e7c8dd952bcead4bd44897ec05e33f6adf2ee4103c1231dede8fc1",
+  "fit_receipt_sha256": "3d2a1e0f8733acb79911967e639f9b00c67d54187fedd7ba4361e9968eb15144",
+  "model_bytes": 2791,
+  "model_load_seconds": 0.0003376477397978306,
+  "fitted_model_n_jobs": null,
+  "retained_rank": 12,
+  "ridge_alpha": null,
+  "point_score_semantics": "mean squared reconstruction/prediction residual over the fixed fifteen targets",
+  "target_ranking_available": true,
+  "target_readouts": [
+    "target squared residual"
+  ],
+  "target_rank_orders_per_request": 1,
+  "extra_loo_fit_rms_readout_in_total": false,
+  "main_uninstrumented": {
+    "preprocessing_ms": {
+      "median": 0.03644311800599098,
+      "p95": 0.0375478295609355,
+      "maximum": 0.03771623596549034
+    },
+    "inference_including_transfer_and_scoring_ms": {
+      "median": 0.2864445559680462,
+      "p95": 0.3051209729164839,
+      "maximum": 0.3174250014126301
+    },
+    "report_readout_ms": {
+      "median": 0.029311981052160263,
+      "p95": 0.033021788112819195,
+      "maximum": 0.04134606570005417
+    },
+    "total_ms": {
+      "median": 0.35202736034989357,
+      "p95": 0.37258805241435766,
+      "maximum": 0.39016222581267357
+    }
+  },
+  "measurements_sha256": "6908ccf1de41dbdc44dd364b985f45419282a011287545710f86b0e957d8d228"
+}

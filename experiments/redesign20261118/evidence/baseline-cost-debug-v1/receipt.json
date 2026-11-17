@@ -1,0 +1,1426 @@
+{
+  "status": "COMPLETED",
+  "data_origin": "official_hai",
+  "normal_only": true,
+  "label_arrays_read": false,
+  "training_performed": false,
+  "length": 256,
+  "cadence": 256,
+  "physical_window_batch_size": 1,
+  "point_rows_scored_per_request": 256,
+  "targets": [
+    "P1_FCV01Z",
+    "P1_FCV02Z",
+    "P1_FCV03Z",
+    "P1_FT01Z",
+    "P1_FT02Z",
+    "P1_FT03Z",
+    "P1_LCV01Z",
+    "P1_LIT01",
+    "P1_PCV01Z",
+    "P1_PCV02Z",
+    "P1_PIT01",
+    "P1_PIT02",
+    "P1_TIT01",
+    "P1_TIT02",
+    "P1_TIT03"
+  ],
+  "target_rank_trailing_points": 64,
+  "input_stage": "raw",
+  "device": "cpu",
+  "measured_windows": 50,
+  "warmups": 5,
+  "full_validation_window_count": 432,
+  "window_selection": "50 equally spaced indices of cost.py's fixed full validation list",
+  "selected_windows": [
+    {
+      "record": "train1",
+      "start": 170526,
+      "start_timestamp_ns": 1659806527000000000,
+      "physical_window_sha256": "74586151b81eb3adda207b1eb96c4c8da6d05994eea33c58ea5b5e5e221c4e4e",
+      "prepared_window_sha256": {
+        "B": "f6d1ff75cfc5ed0632e6b9163d907111c26194c8f8170f0306ad49ada419877f",
+        "controller": "46e78356e202bd869a4cc1ead4cfc8e79f519f44f519323286dfe2881df5128c",
+        "copy": "61495e18c629327eccb2d8304a849133e94bfb8858d49094b7ce96d883384d5f"
+      }
+    },
+    {
+      "record": "train1",
+      "start": 172574,
+      "start_timestamp_ns": 1659808575000000000,
+      "physical_window_sha256": "41316e5a7a0beed9dac9e0069f1921948de068631b93e4f19dc5db0ceb27e10d",
+      "prepared_window_sha256": {
+        "B": "14dc7a0ff37882bb9baab5062b38bcc52610b3cbaf961c873755220cefe2eb1c",
+        "controller": "7144482f82a98cf991d47f45e8326c48e34d86b091b20ddfaaede1a80bb4d19c",
+        "copy": "1cf39f37357207686d6f5cb36538a4d7f97bd22f64f0bee93d4959e5deee73d3"
+      }
+    },
+    {
+      "record": "train1",
+      "start": 174878,
+      "start_timestamp_ns": 1659810879000000000,
+      "physical_window_sha256": "2da076a058bf3f27e71f655e44077f15b06c7cd31dc57a72ae6daf0f5c0640ee",
+      "prepared_window_sha256": {
+        "B": "ab3ffa69025eb436695ef30af254f2dfa6de2788647c14e0e14a19cd0b979073",
+        "controller": "ad70a962aaede5db1e48647ad0d9987e18664c87bf9d020a7c23dd3361dce4ac",
+        "copy": "29b222c1a264b66e1a9a1d13211d29dce3d16616ca7343137fca714b02f5e4c1"
+      }
+    },
+    {
+      "record": "train1",
+      "start": 177182,
+      "start_timestamp_ns": 1659813183000000000,
+      "physical_window_sha256": "0ee54e909edad6ad27c03854caa6908891abffd82f9f93407d8192657f7d92db",
+      "prepared_window_sha256": {
+        "B": "dcc116c18c8d83032c3fa4d041a5cad0c19142c5cf58ef1f26721717b670dea5",
+        "controller": "11559da8c288539d9d042ad4319f55bdca47dc37faf28511a05353d81f76b84d",
+        "copy": "56ab6034e2ddcf7ce421bfd8a7d7da0f17e70559d5404a776bed727ce5957002"
+      }
+    },
+    {
+      "record": "train1",
+      "start": 179486,
+      "start_timestamp_ns": 1659815487000000000,
+      "physical_window_sha256": "9c915589779b3713d9c7311c1654b0f2c114bcb8fafa8cd7d18afa2c87742f64",
+      "prepared_window_sha256": {
+        "B": "06419989c5ced3df5c12aed558ba40ac24d31e5f769a5a6cc015644309dd8a5d",
+        "controller": "42050983299b829d055baaaaaa5b0615c763e66c4525d24658f8727ea4f7284b",
+        "copy": "c54a00e7aad78a6320ae2992e0480f4a54221882bb84667ea87522a5679dcf71"
+      }
+    },
+    {
+      "record": "train1",
+      "start": 181534,
+      "start_timestamp_ns": 1659817535000000000,
+      "physical_window_sha256": "dcc6de2255f09a00804bfd7bc7929c120616367d2be8284d5d29f1ef8c5eef8e",
+      "prepared_window_sha256": {
+        "B": "eb4cbdde6735c6b2a585175e9fa8290e3af61304c522cc8927d5952c884ffc4b",
+        "controller": "9c61274ccbc566e6cc14f71d72eb1b0d4027d309773b1b974f3d070b4f5e4ee4",
+        "copy": "10ad030bf276abd7cb1ca2987b4933af8359a84db8b0d0879fc6caf8659c7024"
+      }
+    },
+    {
+      "record": "train1",
+      "start": 183838,
+      "start_timestamp_ns": 1659819839000000000,
+      "physical_window_sha256": "d8f2f80bc981b9bde7f4314aa30e8d32ec96e4900a5a8c9313e30e837952f096",
+      "prepared_window_sha256": {
+        "B": "5c073c6d6942c784f89831548af66903fe4afe5fbda4a7e015f198822fb4d167",
+        "controller": "c2d342ed63f9980b64a7103231d3504adef821dca5bee85ef6461cdd4a06af3f",
+        "copy": "1f596887a289ab2bf326e819574bfc538587cb5c0c640591d2d7e26ecddbccb7"
+      }
+    },
+    {
+      "record": "train1",
+      "start": 186142,
+      "start_timestamp_ns": 1659822143000000000,
+      "physical_window_sha256": "171fbfec82f2cd15a770c0a6f81a9e5dc9796f43a787f71546e7114754256dc8",
+      "prepared_window_sha256": {
+        "B": "8ff549997b1c8c616687590bf8e210c0f4316992ffcb1249bfa303518b7cd3d2",
+        "controller": "ee6794053ca2b15f05f1e631efbceba9add4ba221efac27103bd47ab41e367f0",
+        "copy": "44e8511c55149b46a4397dd4f7d187d173013648ad1d73a83174809e9431354b"
+      }
+    },
+    {
+      "record": "train1",
+      "start": 188446,
+      "start_timestamp_ns": 1659824447000000000,
+      "physical_window_sha256": "4cb13971f75eadee9aeda4fb09350269fe06d441add91e4ea296c944b2b0ebb7",
+      "prepared_window_sha256": {
+        "B": "431a719d6761a4a18734e681677121c532f0a102b80c3baf5d3b4019d367d1d8",
+        "controller": "4717810da22c1e3fbd383da1f9e5305e824348c0866e2841c96a825d42e767a3",
+        "copy": "beffb89f3cfdc189fc1b8754700107c63ce4a994024145b1fb9f917737dd3d0b"
+      }
+    },
+    {
+      "record": "train1",
+      "start": 190750,
+      "start_timestamp_ns": 1659826751000000000,
+      "physical_window_sha256": "fa7800f0947f3f80cdc5926c6fdc06406407f5833b52efbf1e4faaf046f5c45c",
+      "prepared_window_sha256": {
+        "B": "e462308178bc049e935dbd93a3436c6dc5580cbe68fb31efb2025d008ac643f8",
+        "controller": "afb1aa2e3ea389050c14732b7a36370b418b7aea57f179b42932baaf8ecd7857",
+        "copy": "514b7763a836dfdfab2ff0857867de614651e9805a8b2910f62ae7d3dccf4b1f"
+      }
+    },
+    {
+      "record": "train1",
+      "start": 192798,
+      "start_timestamp_ns": 1659828799000000000,
+      "physical_window_sha256": "df0dc5a29ea5dede45d768ae7abf72e9186eda4935c777e3078d4aa4d59c7422",
+      "prepared_window_sha256": {
+        "B": "e0a2ecaec563ffca7e1cbc71d5845b28e00707fb4cfcf1f5dadad3b1372c640a",
+        "controller": "3c9c724d18296f473234f18cb48cf881eef8deb184b14a519f313b711e467d6a",
+        "copy": "5b226b4a4814f0de00fcfcbfb62854eb6170ee72548c56db86e93bf9578a804b"
+      }
+    },
+    {
+      "record": "train1",
+      "start": 195102,
+      "start_timestamp_ns": 1659831103000000000,
+      "physical_window_sha256": "dc72d3d2e67f92b584991603c592b62e68dce3842040e12587740792aa5bcba0",
+      "prepared_window_sha256": {
+        "B": "6c48f7ccf0cf435ca81dcb6c581feae7f05391aefb9b5821f94161a55a06b430",
+        "controller": "ebdeb6b16f93e823bd71c6610df4cdfac30907eb9add99357dc92b05f7c74aa8",
+        "copy": "0e868a11827da8b3a79b26f7d79b26273990d35cbede7f4949bc93cfd42c8399"
+      }
+    },
+    {
+      "record": "train1",
+      "start": 197406,
+      "start_timestamp_ns": 1659833407000000000,
+      "physical_window_sha256": "41f8981abe7f0e3b80209eb0ca7597f713e24d1163b4f18fc3d678358654d369",
+      "prepared_window_sha256": {
+        "B": "57a8283410504ea502d024ec00eb2b095946b9c80ba18652e7c6b6b7f49c7632",
+        "controller": "df0ca170e3df6d9c3818c2c16f6e6b9ebcae6042f1c848bd1d438e9a12f53e34",
+        "copy": "0b060b122afbc5c701f972b8cbe0945a3fc0a8eebb6cd11aacf47e84897193ea"
+      }
+    },
+    {
+      "record": "train1",
+      "start": 199710,
+      "start_timestamp_ns": 1659835711000000000,
+      "physical_window_sha256": "ad45f0244d7c4109fdd2c3757d9bc5063749143d846829e9e9801c15338534b4",
+      "prepared_window_sha256": {
+        "B": "eb66cdf758e8f1ce436c59f6d0492a49a5c792adc3d5802780315a7ded3fb9a6",
+        "controller": "965ac8fa25da39bb0c3b95ad33dccf994293d5850480c7a5729ab536c715e20f",
+        "copy": "15fcf3d56ff99b145644c44fd777855e923e6a1e0bd79439492968661666411f"
+      }
+    },
+    {
+      "record": "train1",
+      "start": 202014,
+      "start_timestamp_ns": 1659838015000000000,
+      "physical_window_sha256": "780baa9d711f359eb31b6ed97420bece7568fdb7faaec02e8702e6033c24fef3",
+      "prepared_window_sha256": {
+        "B": "7504a1ea77ffcaa599c211761c3a36952a5ea4c14e0135993095cd5b64360583",
+        "controller": "b5a4ea3cf1b067e89611ec1fccef7ce9067c3278ced8f0957af724559183ff99",
+        "copy": "66579050c284bb82624fb238af7f14636bc9a8e2587da723e76833c0481aa183"
+      }
+    },
+    {
+      "record": "train1",
+      "start": 204062,
+      "start_timestamp_ns": 1659840063000000000,
+      "physical_window_sha256": "ba5c230c9498eab9b7f768dc052ef2ac49dd4ef134068f9469a77cb29c57625d",
+      "prepared_window_sha256": {
+        "B": "3b814b447274d7cd3a327a1374f04964d486874c1800dd44a6b4a12ea7c98f31",
+        "controller": "2b26f8c979860b5de07f6fc6e0d074f427c6c842494cf3c87a9605586fd3a60b",
+        "copy": "48d86d94e319caf98dc15fa5ea267b00d5f095c215d49483cefa7fc885cf1314"
+      }
+    },
+    {
+      "record": "train1",
+      "start": 206366,
+      "start_timestamp_ns": 1659842367000000000,
+      "physical_window_sha256": "7f6bc6015a01042344e75f8eb99417b0c2fbc993f0ed179d9bf340c5cbbc189b",
+      "prepared_window_sha256": {
+        "B": "7d71b95d00728b162fb17d6f846c1b95d76d4953052f1a895d3ee5376a9c6706",
+        "controller": "ada1464bf223a3424d153e2acce7417185bb27c1c25c77d1140451a0178717a6",
+        "copy": "0dab1dccdd729c97b7e1c1528a25f80f72b6d5c043285b54b5830ede62a6f2a4"
+      }
+    },
+    {
+      "record": "train1",
+      "start": 208670,
+      "start_timestamp_ns": 1659844671000000000,
+      "physical_window_sha256": "80ed33f03adc52aeab57e818fb5b47a9ce755958f42df49e52d8d3c5188db794",
+      "prepared_window_sha256": {
+        "B": "eddb7ae33953199bb90c96a6138b134453c41f4ae5c216786b7355a337ff3b9a",
+        "controller": "4f33a2644d593ceab14fd134354b49de5a47f6d06dacf428166ef1a112af0aa1",
+        "copy": "da4bf4d5243495aa250aece2349eb1142d0addf12797404c2752aefc17a5ca72"
+      }
+    },
+    {
+      "record": "train1",
+      "start": 210974,
+      "start_timestamp_ns": 1659846975000000000,
+      "physical_window_sha256": "f6c1a5c75219d11b479ea474f128ead04ba4cad464a8d0fc774e165bc815ecd7",
+      "prepared_window_sha256": {
+        "B": "c34972be70606fd9adab33ca67fa667a78ef60b22d142186e85c03b33e6a16fe",
+        "controller": "c86d06e2d07cc151f431d185e95ab2dcaeefedbc505ed205262ad15a3c8b6801",
+        "copy": "8ae7e5e13fbc50c83908405b45db496110a059565730e762fae1088e370adae5"
+      }
+    },
+    {
+      "record": "train1",
+      "start": 213278,
+      "start_timestamp_ns": 1659849279000000000,
+      "physical_window_sha256": "0d7e1aeed4a1515125765f1bfbebb41d3cb341653f2b8232588b68fdbf7171dd",
+      "prepared_window_sha256": {
+        "B": "64c2e477ff237c6810228ed020e3b6ade8a94107f798a7a3d7e388064732f6ec",
+        "controller": "fbb3a305728b6a933b587bbfa6a5ad2eff0c7fb3e42ca32518e4b49466395a19",
+        "copy": "720c57adb11ebda4cdef3ceb6bd9f54c7b2b19d75a988a7eb1dec6f5a1fc641f"
+      }
+    },
+    {
+      "record": "train1",
+      "start": 215326,
+      "start_timestamp_ns": 1659851327000000000,
+      "physical_window_sha256": "8acbd5c85d0a99da72ae439381a7f05808175290a9cf623793192512f451a46e",
+      "prepared_window_sha256": {
+        "B": "8fd61904a88902c45472a1301f1d2bf4e10757623bec80b7b8b8aa35cddeb068",
+        "controller": "555a9aeb0ef02a01e0c9126a57eca46528ab8a7f6781d2cd25a5aec00ab46268",
+        "copy": "361c990dc0c0b0802f76ad7f5ecab33284f10c6706cc39e0a67fc7a93db209b3"
+      }
+    },
+    {
+      "record": "train1",
+      "start": 217630,
+      "start_timestamp_ns": 1659853631000000000,
+      "physical_window_sha256": "9423f38e622e3440d0f379a9cfd60e5d9d703196ccefcfde3deaf92942530696",
+      "prepared_window_sha256": {
+        "B": "9bac65343332187c54866af2457657088efb3f3bcfa8d48dafdaedf8db287089",
+        "controller": "1742687c8b60b912ac109564f6951614ea4c5c84a2129bed4f113130ded3b35f",
+        "copy": "68f5586513ece96e9ab29b8f087ec1a852f8fe168fa678f18a132dd6669bdab2"
+      }
+    },
+    {
+      "record": "train1",
+      "start": 219934,
+      "start_timestamp_ns": 1659855935000000000,
+      "physical_window_sha256": "b4e307e60ef121c1565ce297a7bc406d799a25eecd4de0d30ed667afe634810b",
+      "prepared_window_sha256": {
+        "B": "a92a5a6e6bacb96be9cc9fa0e41e145b1ee9fcfb7c8bc0639cd7365af570b9b2",
+        "controller": "665f6e5c9ef821a358d288b60a4388b623820a342fbb0c4cc6be8bd0a42dd8c2",
+        "copy": "f6597543554dfe1ad8882ec716ebc075c601e8c6986359456b62341a48f1e512"
+      }
+    },
+    {
+      "record": "train1",
+      "start": 222238,
+      "start_timestamp_ns": 1659858239000000000,
+      "physical_window_sha256": "f3078aa4234d0f61b0a3bb3de2e674923752d5d9734f60128134c6658a34b8f1",
+      "prepared_window_sha256": {
+        "B": "ec81914fa3c84c62d040f4824fd37befedc4aa743fefe853abdcce43739e784e",
+        "controller": "8445d3e734a11d4fffa4a0df04e16e0ee91b38b8c4bc708a39f71f95c34e3dcf",
+        "copy": "d6628e3ae394e741aae4fc217672df957ce5999c9a3841537822e87a69ade3dd"
+      }
+    },
+    {
+      "record": "train1",
+      "start": 224383,
+      "start_timestamp_ns": 1659860384000000000,
+      "physical_window_sha256": "60002a23250c303aa50f5f23119c6f464b01166b4986d40cb37fde5fb4842cc2",
+      "prepared_window_sha256": {
+        "B": "6ab0b48c4fb421e11fc2c7d394b74ad9ea0e16a3daff51b7572a46a778cd3eb1",
+        "controller": "dc40f5c67ec9065d6d3ec3aa5c17bbfd10c872af09fa03fcd81cc81f634be022",
+        "copy": "ed4abf6a89b264a44980ed6bb9a6b54d668c797183c449deda9156cd8e586263"
+      }
+    },
+    {
+      "record": "train2",
+      "start": 178798,
+      "start_timestamp_ns": 1660552799000000000,
+      "physical_window_sha256": "8765546da97a3b9c907c764077bae9c543e92e913ec098a325a6285f0ade4925",
+      "prepared_window_sha256": {
+        "B": "9ca951ef60ec8d595198c913c4a9562bb27032640b6a7206eb506a6af67393de",
+        "controller": "2b252e86811fa6440a1dfa019099818ad820354f24b23bb8348c4a61cdc588b5",
+        "copy": "e7b3c2f498e095b09f02665ad1456182bb69138b95aaf33dbaee7a10e87cfe79"
+      }
+    },
+    {
+      "record": "train2",
+      "start": 181102,
+      "start_timestamp_ns": 1660555103000000000,
+      "physical_window_sha256": "5f57e0f4aed32b9dd2bb4bd2bdbd46dbe676be20cb3507d5e2fc46b263745419",
+      "prepared_window_sha256": {
+        "B": "6bb1aaac263ae25ca1d2a4bf2c75110dc878f0e4493a0ee638fadc6478bae8c3",
+        "controller": "1c61158086f9c8db4c694f8ca7016de59945529fc1f17800d9623b1ea54d3461",
+        "copy": "54360e28dc275c39eb5dde6dbf23667e1fff862541a7f65b8d3c38e0e69f604d"
+      }
+    },
+    {
+      "record": "train2",
+      "start": 183406,
+      "start_timestamp_ns": 1660557407000000000,
+      "physical_window_sha256": "3e8b9fb35cceebaa9358ba3b7087203a77d584f5efbbb42af8d6f1aefe3f3396",
+      "prepared_window_sha256": {
+        "B": "beb4ca23a5372af4733dfec47f144cd17c8c20d6bfb157e41676b28ca8bf1d28",
+        "controller": "7ef9bf6c1d454e370728162ce56eb6c5b9b4a1a82e0e5b8c82467f8253320273",
+        "copy": "e4851d2f132b6b01c6549196ebe624a42c85250d0ca3b9fee85bde5fe4bdbad2"
+      }
+    },
+    {
+      "record": "train2",
+      "start": 185710,
+      "start_timestamp_ns": 1660559711000000000,
+      "physical_window_sha256": "92e0aa1f352cce8dbf19f0f10f0923d4986b4af52c7e14f9f47e200a3001357e",
+      "prepared_window_sha256": {
+        "B": "b0f397d221e9402551bb8994bff749af7bac8a10532e39dfecfa61405c881be1",
+        "controller": "b2c4f70aade7476a684bf2d0c4b2c6871192ee51fa912d881f1f3879ff6be80c",
+        "copy": "180c01e2a4dfc7bdb6cd8e35c5756449a3a955cf4d295b070227d4fcc335693a"
+      }
+    },
+    {
+      "record": "train2",
+      "start": 188014,
+      "start_timestamp_ns": 1660562015000000000,
+      "physical_window_sha256": "268e630c02df53cedde6f714c669df3c1d977b1650661f3854d28d290ef92738",
+      "prepared_window_sha256": {
+        "B": "eb78e02b52cc3b978731758d5d9b3174371aa4373e7861ce6a6d99bbeaa16193",
+        "controller": "15a397cf1b10d7a16aa119a6f2a9d2bb3bd135b3ad0f5d9ee469efa5fde0b6cf",
+        "copy": "e14dcb2a1b80cac6e1e13b1f74276adec5e9f85475e09ff50de63daccbcbd858"
+      }
+    },
+    {
+      "record": "train2",
+      "start": 190062,
+      "start_timestamp_ns": 1660564063000000000,
+      "physical_window_sha256": "7a06be466e78454e938d74ba65a63ebf4d78fc8c4ec9e49cd752b5755642a2fa",
+      "prepared_window_sha256": {
+        "B": "f3fd8603b00923d16bbe8837c3af5deb0fd6f3ae06120621b5b6b296a7b4be10",
+        "controller": "61ba472cf1dad0a0937416d0fdf876341f7e5b24b4c956c058cb8c6fffcb4228",
+        "copy": "422fadcb20489095dda277f14655b28ea6518a69da5f88403e8f5602b2a53a09"
+      }
+    },
+    {
+      "record": "train2",
+      "start": 192366,
+      "start_timestamp_ns": 1660566367000000000,
+      "physical_window_sha256": "94944be52554d65a0ee5bb03dbc3d68553895b9be9224bc6184289344a4f3e4d",
+      "prepared_window_sha256": {
+        "B": "f0b080712aad3aa08d522cfefe94a52f4695c193e18af29615d49cbf479f79e7",
+        "controller": "892b3b9669c90aaf5910cc7563c3c7bea6f09faed30a2c7c92cf3a557a768a23",
+        "copy": "35437579f7c002a9cc1e5ea02563e413a7e183d2f6848c00e920f95a61bd5b38"
+      }
+    },
+    {
+      "record": "train2",
+      "start": 194670,
+      "start_timestamp_ns": 1660568671000000000,
+      "physical_window_sha256": "6a841eed6f8f861ffb210c51a0a4943f66b763ab8907266cc1e1032d3afdacbc",
+      "prepared_window_sha256": {
+        "B": "7d398665980ee1f2251b24bb772173af4c8c7da1d1c0ef81ef37a92ab3974ffb",
+        "controller": "0eba655476a2433781c965591a9ac3b473ef41d84b34f6c65cc2a04aef41043a",
+        "copy": "cf736d4d1ae23c5acfd1135c402dd23fbab9af85a5ee228eb5c24c622a40b845"
+      }
+    },
+    {
+      "record": "train2",
+      "start": 196974,
+      "start_timestamp_ns": 1660570975000000000,
+      "physical_window_sha256": "c951bbd37bbdb364873412c0801d2fc4f5b0d132388a7a60166ca0bf29e07bc4",
+      "prepared_window_sha256": {
+        "B": "11c80753cfcd1f6f17351087a2b0ae67c5c150d9d5461f5bd4c654a0330ebfa3",
+        "controller": "6559adf8e07630ef02a35df49ea93174db5b10a90144fc6d4092c0d86530b561",
+        "copy": "f26a0b4a901b5e1d0847ebf6ee1dd6e4a93d242a7154ba3ad8d196a55baa7adf"
+      }
+    },
+    {
+      "record": "train2",
+      "start": 199278,
+      "start_timestamp_ns": 1660573279000000000,
+      "physical_window_sha256": "144ca2f914769b68ae3c1650bf7bd18efef2e841940144c6a72a7d3b425df149",
+      "prepared_window_sha256": {
+        "B": "ae4903280ebad65c6dbd5b3b767e2b71102fd5f0fbb4059df38e5d1973587dc8",
+        "controller": "f0db8852a11af66f490d48c5af2495e3e4b53fbf7d9526b2084cceb74424ae78",
+        "copy": "602fbd408a8bac05646524c64e09ffcf73e48108229537b7d8e52d67bc1ac015"
+      }
+    },
+    {
+      "record": "train2",
+      "start": 201326,
+      "start_timestamp_ns": 1660575327000000000,
+      "physical_window_sha256": "c86a940a34042eb94224521c6f3dee12b4c5ed4305a9d9c2b0eb05bfcf4713fe",
+      "prepared_window_sha256": {
+        "B": "52f03f10ccb8d7faf674f2b1e8c780adc7ed151eb1079f17784721fb7695d23c",
+        "controller": "55c275bee7b2592900764c4e0380558aa14b338d847012e17ffcf072a209c77d",
+        "copy": "28a500bb4289ca7d802210438111f3d5f738deac3e76d74c6684bfb04f831b6d"
+      }
+    },
+    {
+      "record": "train2",
+      "start": 203630,
+      "start_timestamp_ns": 1660577631000000000,
+      "physical_window_sha256": "6452b93bb0194334d18b38f004343ad7d9bcfa31a615eeac92a38128306a8663",
+      "prepared_window_sha256": {
+        "B": "d0b061a84780596bc4c405bed058514e086628a9d62abe3476187a1f09b109ef",
+        "controller": "afd6895a0df074aab2d5a4b2d2a82e80020a8799ebd983e7ab7516f14acd31bd",
+        "copy": "1935e96d75a0f520275f6add3a8b4213f21302f5e15fee308611628a4156fa32"
+      }
+    },
+    {
+      "record": "train2",
+      "start": 205934,
+      "start_timestamp_ns": 1660579935000000000,
+      "physical_window_sha256": "3f9b5db77e9e955905e09356198e1c3894e924c292aa5647271bedd747c3b566",
+      "prepared_window_sha256": {
+        "B": "402003887e72678bbe7186d781d6cca17b23f8aef23af00e57c52ef5152183b0",
+        "controller": "428b3cd89c99258c6f00403c719cfdfab808d4cd0acf3c87a44de47c51ddc91b",
+        "copy": "d0b58170a65b47c58670eb630a3219d18eadc9a54b244eef40cf8905609e2e91"
+      }
+    },
+    {
+      "record": "train2",
+      "start": 208238,
+      "start_timestamp_ns": 1660582239000000000,
+      "physical_window_sha256": "b2550ae176148541e8496c58f7bbf1884a76c20656ebf004758a74e271796b4c",
+      "prepared_window_sha256": {
+        "B": "8a417956abcc3fe1db71b7355cc11d63cf64db7db7968f21e1755173e68bf60c",
+        "controller": "6cfdd9aa8d547997acd1cbf1843d2d8a331cb4a4e928edd765ea6f30d234b727",
+        "copy": "b9437c8b09a3bd56261a35393c9fbb6ac41687fe307bca6c856a8663a1461cb8"
+      }
+    },
+    {
+      "record": "train2",
+      "start": 210542,
+      "start_timestamp_ns": 1660584543000000000,
+      "physical_window_sha256": "81ec63bfc077b19cfcabacabe644765b103f15c9fdf45a62088774a7274c1f7e",
+      "prepared_window_sha256": {
+        "B": "d29ab367582b5edb7e474aca03effe1a8b07f7f31cf4a4d129b01fca8fe24a29",
+        "controller": "2046004ea69bbd85b4b0f2a19b0c0c836b56309034bf942f5f46d2475f6181c8",
+        "copy": "b7eb44728b36f1dfdefc0d81bc9687146a7e2026952a0ed4866cb2e9939c22de"
+      }
+    },
+    {
+      "record": "train2",
+      "start": 212590,
+      "start_timestamp_ns": 1660586591000000000,
+      "physical_window_sha256": "81036d0590aedb581d75753f786316ebb081d606bfc144b3650268aa3bede6c9",
+      "prepared_window_sha256": {
+        "B": "5e516392a3fd531cec83b0bf9358c3b38f413513bafca9b72cbd9082a8acb230",
+        "controller": "7019af0d3b1a70f5099007e3f69c4dcfd5f707a91c3d60738c956e3df0fc57f9",
+        "copy": "f1d6bfef73d0a269fc5341d6b74d8ffe0d0076cfe3fbccb1e9891fcdc3141d3f"
+      }
+    },
+    {
+      "record": "train2",
+      "start": 214894,
+      "start_timestamp_ns": 1660588895000000000,
+      "physical_window_sha256": "36941ad089ce91d80cc59802064c9babc303a82cdf7f3532016bc5f198bd5bbd",
+      "prepared_window_sha256": {
+        "B": "db442283f86e10d62bce2a424cb3046197e58f923faa3dc52cc2097ac4dd47d0",
+        "controller": "65120b2ff7d7b50559a7ca362bc4452d2986678d86de83f6bd9399f8849619d0",
+        "copy": "cf752d6242c3eb8ba0dd2d800c66df191bc1bc65480915362692733945a6bcba"
+      }
+    },
+    {
+      "record": "train2",
+      "start": 217198,
+      "start_timestamp_ns": 1660591199000000000,
+      "physical_window_sha256": "b940ccae60bab2db45c40b20f2cf1dcc27a2ead89c41aaf6e175d3e4f5f28941",
+      "prepared_window_sha256": {
+        "B": "1cb3d6dffabd3590f6f495ec64126d6be1d5acaa91bbcfbddf80c53a4b21e82d",
+        "controller": "23f539924a7c4a0f4e5efeb38b51db317b8abe33d3921a662e74ba9b4f6a6905",
+        "copy": "4795d7369bf80a1f5afd0eec8acd4c584d5203b5d88d1a2385125012c0144bcf"
+      }
+    },
+    {
+      "record": "train2",
+      "start": 219502,
+      "start_timestamp_ns": 1660593503000000000,
+      "physical_window_sha256": "634ad72bd621fd3d5bb3f5987f5badd97980f1d756b0bc81fc8e996c35cb5ad5",
+      "prepared_window_sha256": {
+        "B": "f638aed313a983f5501e0b69bb795f1e2eb7c5ac28c97f25683be9dae116a3d8",
+        "controller": "be67d2908a22187254e6883349874b01c1e9e14aae3852f22102dad51f54e285",
+        "copy": "27615373ee93cadbaec8191df2423ff6b3406be4de0643ebba12c1950c8de89e"
+      }
+    },
+    {
+      "record": "train2",
+      "start": 221806,
+      "start_timestamp_ns": 1660595807000000000,
+      "physical_window_sha256": "7a3f55722096149f4e02d48a070a03125093ade7b4d05680fe4072765e5d1a30",
+      "prepared_window_sha256": {
+        "B": "069ff01c6d76d04f8343026684e6133cad614671efac641e084b63fdde8ebaf2",
+        "controller": "bd46b14ca8a4910c6ed9d013d951cf535d749c6b3bcf69d9e44f1f3753657c8c",
+        "copy": "40d3a9c333e25dc17a55e0c8fd037e8bb885763dd4ab45362f1e2ea4ec18004e"
+      }
+    },
+    {
+      "record": "train2",
+      "start": 223854,
+      "start_timestamp_ns": 1660597855000000000,
+      "physical_window_sha256": "3364ae26aa7213b256f411c9b9d4d48647f44c3503095e57a672aabbae2b7c54",
+      "prepared_window_sha256": {
+        "B": "64baef7b5a4992cd4a9ddb316153df40dffd100d28626e06af8705a66c3786f9",
+        "controller": "42ea926cf9c20024e9a82f9b1b63f6123f34a08c5102227746698bc37a68776a",
+        "copy": "cc3d58b640eb4c749e790648d5d71504d1fc0a81b6ba2a9c0ba7917038b1d416"
+      }
+    },
+    {
+      "record": "train2",
+      "start": 226158,
+      "start_timestamp_ns": 1660600159000000000,
+      "physical_window_sha256": "1caecc3b075161187e208170de7464afccc1fd9bce4bce7534ece304fe3fb963",
+      "prepared_window_sha256": {
+        "B": "88302403198536ea084e5ea9fb63e9f1270bb0371d11d3bf41d36260b41dddd4",
+        "controller": "4914e4231bf86e33c40456cee843cd3c5f60238a790c69799cc2f2110c286082",
+        "copy": "520913ccb532040a206b206a06f9e9e34b9c849aeb86bf726e92a21f53686069"
+      }
+    },
+    {
+      "record": "train2",
+      "start": 228462,
+      "start_timestamp_ns": 1660602463000000000,
+      "physical_window_sha256": "00619a76de8b5fae7959c11846da37828993daeb3a9f0c8da5d77e2582bf4a59",
+      "prepared_window_sha256": {
+        "B": "21a3d24ffdbdb0b5c500f02afc797298e6e43e8d24c817382480ebb8c269ef55",
+        "controller": "15ed517fe9405be42594bdc645b03ffcb11bc54431698e8a503f57fc2d956e1b",
+        "copy": "95193eb90168e1fe5aa1635a3f0951d472819ce4b6c624576c3ace4292bb06bf"
+      }
+    },
+    {
+      "record": "train2",
+      "start": 230766,
+      "start_timestamp_ns": 1660604767000000000,
+      "physical_window_sha256": "6ffaf6e4dcec62cbbbb1396a5dbe87c31a91612c9d63f241f063c979acbf3341",
+      "prepared_window_sha256": {
+        "B": "a60f7d1e481749d144eb87ba01f0328f5ab44f90dc8cff8bfe0d0c45afc58fd4",
+        "controller": "26481f8e6580178d02c006cfa7e85a08a49b19ea6071fdf15edc92b836cde25b",
+        "copy": "1bd09071d5c44d9d2d30a954085deb9be7366967ff8aaf626601e636acb1394b"
+      }
+    },
+    {
+      "record": "train2",
+      "start": 233023,
+      "start_timestamp_ns": 1660607024000000000,
+      "physical_window_sha256": "2668adf4f8028f4d513491c1ff02a36e2825c0e9f716d7ec8988eb63b1ac205c",
+      "prepared_window_sha256": {
+        "B": "3d02c84020f6ac8a0646876626f055be53e406234f9401fdb6d20786c81a0d9c",
+        "controller": "b67aa8839acce38a607ddd23751bd60ac9c07d175faed5bedf2ec536c2361dee",
+        "copy": "ce4795ad2c9099923cf07984037a5d44981ff47f2c97c35659296d86b6c9cc1a"
+      }
+    }
+  ],
+  "records": [
+    "train1",
+    "train2"
+  ],
+  "split": "validation",
+  "scope": "cached physical-unit window -> original fitted scaling/view -> native point scores -> max(lastR) and available trailing64 target ranks",
+  "baseline_native_score_availability": "contemporaneous: a score at t uses only the input row at t",
+  "window_batch_is_model_history_requirement": false,
+  "window_batch_note": "L-point batching is imposed only for the method-cost reporting comparison; it adds no baseline history need or delay to native evaluation",
+  "isolation_forest_target_ranking": "unavailable; no target-residual attribution invented",
+  "return_to_host_ms": null,
+  "return_to_host_note": "not applicable: preprocessing, inference and outputs already reside on CPU",
+  "comparison_to_neural": "same fixed raw validation window, scaler/view boundary, lastR max, trailing64 target energy and stable raw ordering; formal neural scope additionally includes sampled draws/access views, device transfer and reconstruction",
+  "readout_scope_difference": "LOO total also includes fit-RMS normalization and a second stable ordering; this additional stage is timed separately; IF has neither target ordering",
+  "excluded_setup": [
+    "CSV disk read",
+    "timestamp join",
+    "model loading",
+    "source/data hashing",
+    "artifact writes",
+    "network/operator delay",
+    "Python module imports"
+  ],
+  "setup": {
+    "total_seconds": 9.280265702400357,
+    "receipt_and_model_hash_authentication_seconds": 0.18188384594395757,
+    "raw_csv_cache_join_scaler_load_and_input_equivalence_seconds": 7.964139161165804,
+    "fitted_model_deserialization_seconds": 1.1342426952905953,
+    "model_load_seconds": {
+      "iforest-B-2021": 0.5918951369822025,
+      "iforest-B-3021": 0.06880983710289001,
+      "iforest-B-4021": 0.06697573699057102,
+      "iforest-controller-2021": 0.06647993111982942,
+      "iforest-controller-3021": 0.0661822441034019,
+      "iforest-controller-4021": 0.0677737551741302,
+      "iforest-copy-2021": 0.06884329440072179,
+      "iforest-copy-3021": 0.0683447690680623,
+      "iforest-copy-4021": 0.067568922881037,
+      "loo-B-0": 0.0003271237947046757,
+      "pca-B-0": 0.0003674877807497978,
+      "pca-controller-0": 0.0003376477397978306,
+      "pca-copy-0": 0.000324103981256485
+    },
+    "scope": "run-entry after Python module imports through authenticated raw-input cache and loaded fitted models",
+    "training_performed": false
+  },
+  "baseline_fit_manifest": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/baselines-v1/baseline_fit_manifest.json",
+    "sha256": "ff0ec62940f08ad6e9e75822ddcad4f6ca8077a15d5fc3b681bb1b795b958a9c"
+  },
+  "data_manifest_sha256": "f603b177523bb82ee710fe97a395cd6c595a5f7f40265b6c0eab295fb50efe3f",
+  "input_sha256": {
+    "train1/B.npy": "21f99122c262824f645e4ce91a40c59f8c620046b338b32b8844683abb4dd464",
+    "train1/timestamps.npy": "f2989be853319e0428196aceea9ce1346d2ba99f29ee3a2ed95002026d884055",
+    "train2/B.npy": "2883ad698191331f00d257daec98498a47ea1b5b9a55b413918debdd108d51da",
+    "train2/timestamps.npy": "79d32cdc4e9535789d66901548f6a1d271c1e32e29e6602f53293219f3b83225",
+    "hai-23.05/hai-train1.csv": "53007b0ba604fbf338e7ac2e08cd81d874b5d1388f3aecb213ddcba5bf2bec4a",
+    "haiend-23.05/end-train1.csv": "112ab5a553e53b14f48e6fc7c8b81a844ee82c2bf3284cc422345e129b3af476",
+    "hai-23.05/hai-train2.csv": "0e520e82bf78a661ab19ce4967f3c766bd809820f457a9c90c365102d4534c56",
+    "haiend-23.05/end-train2.csv": "7f2367efabbb2fa5a65ef1e95c06b687c47836577f7b2e7fbee6238e00e41855",
+    "scaler_state.npz": "19ba4a84b482370fd9ef9b65f2a8739ae65693e60164bdb99da1770a2d28fa48",
+    "train1/controller.npy": "d83df00474ecd1896f646d439aa9acff9d3d75723d6fb4dce3e80d4b30bf5bfa",
+    "train1/copy.npy": "299a727464a6bb7408b8ad5b87204a986351c9ca1664b31139b54da8738a58fe",
+    "train2/controller.npy": "43fc483110833f5cedef03b652dfe9942d8bd8d79d8a1672287529b0adf7ff3a",
+    "train2/copy.npy": "c58ea6df3b4413456e46e448f599196b0645bf665a8a6154eb3e325337a03789"
+  },
+  "scaler_sha256": "19ba4a84b482370fd9ef9b65f2a8739ae65693e60164bdb99da1770a2d28fa48",
+  "source_sha256": {
+    "baseline_cost.py": "15cc70b5c6c70050a1b431b09b8914c240b71a6f9ec68484ee3109d5c84ac1f1",
+    "BASELINE_COST_PROTOCOL.md": "9374cfb3742b4944d2f61420d5659e8b140c9cd0c6b570969d7ead7544c49f52",
+    "cost.py": "2796d94f2e1d47e783fdf53c0cc17a6b4a3f19373051ada5ed49354d1892d014",
+    "evaluate.py": "4c076e0939fce6e26203ce8b358af54431fa0ef0999e5c56ea81c36000ffcf3a",
+    "data.py": "b12f86a347293c767dc28c25cc18c29bd229ed24b89b91127a5e56ce5d23392b"
+  },
+  "cpu_threads": 2,
+  "torch_cpu_threads": 2,
+  "numerical_threadpools": [
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 2,
+      "prefix": "libgomp",
+      "filepath": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject/.venv/lib/python3.13/site-packages/torch/lib/libgomp.so.1",
+      "version": null
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 2,
+      "prefix": "libgomp",
+      "filepath": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject/.venv/lib/python3.13/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 2,
+      "prefix": "libscipy_openblas",
+      "filepath": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject/.venv/lib/python3.13/site-packages/scipy.libs/libscipy_openblas-5f890258.so",
+      "version": "0.3.31.dev",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 2,
+      "prefix": "libscipy_openblas",
+      "filepath": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject/.venv/lib/python3.13/site-packages/numpy.libs/libscipy_openblas64_-f48b354e.so",
+      "version": "0.3.34.106.0",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    }
+  ],
+  "joblib_scoring_backend": {
+    "name": "LokyBackend",
+    "configured_n_jobs": null,
+    "effective_default_n_jobs": 1,
+    "override_applied": false
+  },
+  "hardware": {
+    "hostname": "gpu3-9",
+    "cpu": "Intel(R) Xeon(R) Platinum 8358P CPU @ 2.60GHz",
+    "device": "cpu",
+    "os": "Linux-5.4.0-162-generic-x86_64-with-glibc2.31",
+    "logical_cpus": 64,
+    "cpu_affinity": [
+      10,
+      11
+    ],
+    "slurm": {
+      "SLURM_JOB_ID": "13989780",
+      "SLURM_JOB_NODELIST": "gpu3-9",
+      "SLURM_CPUS_PER_TASK": "2"
+    },
+    "cuda_visible_devices": "0"
+  },
+  "software": {
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.7.0",
+    "torch": "2.13.0+cu126",
+    "python": "3.13.16"
+  },
+  "cpu_load_average_before": [
+    3.88,
+    3.56,
+    3.0
+  ],
+  "cpu_load_average_after": [
+    4.29,
+    3.66,
+    3.04
+  ],
+  "process_peak_rss_kib_including_raw_setup": 879336,
+  "candidates": [
+    {
+      "id": "iforest-B-2021",
+      "kind": "iforest",
+      "input": "B",
+      "seed": 2021,
+      "normal_only": true,
+      "training_performed": false,
+      "historical_training_cost": {
+        "seconds": 2.2175090638920665,
+        "available": true,
+        "source": "original fit receipt",
+        "note": "Original estimator construction/fit duration only; excludes fit-data assembly, normal scoring and calibration; not re-timed"
+      },
+      "model_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/baselines-v1/iforest-B-2021/model.joblib",
+      "model_sha256": "331093c2745a266ab14c7c8a40bbfa62dedfc2c237a5e880e0e12493bb93572e",
+      "fit_receipt_sha256": "bce75237ee8fa63046530e4e42d9076333f97c0f110971168fcaef99e880ca36",
+      "model_bytes": 4752141,
+      "model_load_seconds": 0.5918951369822025,
+      "fitted_model_n_jobs": 2,
+      "retained_rank": null,
+      "ridge_alpha": null,
+      "point_score_semantics": "negative whole-input score_samples",
+      "target_ranking_available": false,
+      "target_readouts": [],
+      "target_rank_orders_per_request": 0,
+      "extra_loo_fit_rms_readout_in_total": false,
+      "main_uninstrumented": {
+        "preprocessing_ms": {
+          "median": 0.04597799852490425,
+          "p95": 0.04834742285311222,
+          "maximum": 0.09105214849114418
+        },
+        "inference_including_transfer_and_scoring_ms": {
+          "median": 21.685162093490362,
+          "p95": 22.05703982617706,
+          "maximum": 24.481530766934156
+        },
+        "report_readout_ms": {
+          "median": 0.01145550049841404,
+          "p95": 0.011808169074356556,
+          "maximum": 0.014731194823980331
+        },
+        "total_ms": {
+          "median": 21.743618417531252,
+          "p95": 22.13538100477308,
+          "maximum": 24.541757069528103
+        }
+      },
+      "measurements_sha256": "1fc6bea12a494cc9d7aaab434db4c958a8fcaf3ca0a39cc56beee21dca5782b7",
+      "receipt_sha256": "bf3b13a64c3b2d3e0084adc468de98327a6de33feb590edc4bfae0aeb47da8a8"
+    },
+    {
+      "id": "iforest-B-3021",
+      "kind": "iforest",
+      "input": "B",
+      "seed": 3021,
+      "normal_only": true,
+      "training_performed": false,
+      "historical_training_cost": {
+        "seconds": 2.258088206872344,
+        "available": true,
+        "source": "original fit receipt",
+        "note": "Original estimator construction/fit duration only; excludes fit-data assembly, normal scoring and calibration; not re-timed"
+      },
+      "model_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/baselines-v1/iforest-B-3021/model.joblib",
+      "model_sha256": "cadea7494565a5d5bffb7c4e338431386611f6fcb0021e53a55bf58b12b7b649",
+      "fit_receipt_sha256": "ffcd2141531f4a20f585297053b3938e736765debd6f5e49e1d4c2a29fe8abc0",
+      "model_bytes": 4600957,
+      "model_load_seconds": 0.06880983710289001,
+      "fitted_model_n_jobs": 2,
+      "retained_rank": null,
+      "ridge_alpha": null,
+      "point_score_semantics": "negative whole-input score_samples",
+      "target_ranking_available": false,
+      "target_readouts": [],
+      "target_rank_orders_per_request": 0,
+      "extra_loo_fit_rms_readout_in_total": false,
+      "main_uninstrumented": {
+        "preprocessing_ms": {
+          "median": 0.04489254206418991,
+          "p95": 0.05252745468169451,
+          "maximum": 0.05414709448814392
+        },
+        "inference_including_transfer_and_scoring_ms": {
+          "median": 21.80431946180761,
+          "p95": 22.09047928918153,
+          "maximum": 22.207502741366625
+        },
+        "report_readout_ms": {
+          "median": 0.011577969416975975,
+          "p95": 0.015119626186788082,
+          "maximum": 0.01557404175400734
+        },
+        "total_ms": {
+          "median": 21.86221396550536,
+          "p95": 22.156362584792078,
+          "maximum": 22.26458303630352
+        }
+      },
+      "measurements_sha256": "60a80b8491859bbb24fbc5fd97c10be2533a2373a6dd902a161d9e664dbedca4",
+      "receipt_sha256": "59eb3034babc593a8eefa547c0f971aa36c307b8972e954493e0bb21063a9e61"
+    },
+    {
+      "id": "iforest-B-4021",
+      "kind": "iforest",
+      "input": "B",
+      "seed": 4021,
+      "normal_only": true,
+      "training_performed": false,
+      "historical_training_cost": {
+        "seconds": 2.214242317713797,
+        "available": true,
+        "source": "original fit receipt",
+        "note": "Original estimator construction/fit duration only; excludes fit-data assembly, normal scoring and calibration; not re-timed"
+      },
+      "model_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/baselines-v1/iforest-B-4021/model.joblib",
+      "model_sha256": "17cfb4119df8b0acb1878ef303fbccfd1f2d5f1530fa79e81b368bc40a4467c9",
+      "fit_receipt_sha256": "a1c3f971df55802eb39a2d9b60e43863c91a6abbe7519fd0eee792cd2e55ae65",
+      "model_bytes": 4588109,
+      "model_load_seconds": 0.06697573699057102,
+      "fitted_model_n_jobs": 2,
+      "retained_rank": null,
+      "ridge_alpha": null,
+      "point_score_semantics": "negative whole-input score_samples",
+      "target_ranking_available": false,
+      "target_readouts": [],
+      "target_rank_orders_per_request": 0,
+      "extra_loo_fit_rms_readout_in_total": false,
+      "main_uninstrumented": {
+        "preprocessing_ms": {
+          "median": 0.05190982483327389,
+          "p95": 0.06116032600402832,
+          "maximum": 0.06207311525940895
+        },
+        "inference_including_transfer_and_scoring_ms": {
+          "median": 21.873579127714038,
+          "p95": 22.17552347574383,
+          "maximum": 22.68963772803545
+        },
+        "report_readout_ms": {
+          "median": 0.014081131666898727,
+          "p95": 0.019198632799088955,
+          "maximum": 0.023325905203819275
+        },
+        "total_ms": {
+          "median": 21.935866912826896,
+          "p95": 22.250135941430926,
+          "maximum": 22.753199096769094
+        }
+      },
+      "measurements_sha256": "6e2c8d017876cd5ed833263549d57412ab878764403abf63314da5f2d427c17c",
+      "receipt_sha256": "f91c213820e07c219181fd134f8917ecfae04f1448a107e6e2c82af2466c649e"
+    },
+    {
+      "id": "iforest-controller-2021",
+      "kind": "iforest",
+      "input": "controller",
+      "seed": 2021,
+      "normal_only": true,
+      "training_performed": false,
+      "historical_training_cost": {
+        "seconds": 2.213208155706525,
+        "available": true,
+        "source": "original fit receipt",
+        "note": "Original estimator construction/fit duration only; excludes fit-data assembly, normal scoring and calibration; not re-timed"
+      },
+      "model_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/baselines-v1/iforest-controller-2021/model.joblib",
+      "model_sha256": "561661c9cfedd85b462750e2e811362cbfcef5d4f0d98ceccd33364916fa5bba",
+      "fit_receipt_sha256": "dcd6739ca1f2d8004764f9c0cc1d75c62f0d8141aafd3ca336822cd1e7a94fd8",
+      "model_bytes": 4646237,
+      "model_load_seconds": 0.06647993111982942,
+      "fitted_model_n_jobs": 2,
+      "retained_rank": null,
+      "ridge_alpha": null,
+      "point_score_semantics": "negative whole-input score_samples",
+      "target_ranking_available": false,
+      "target_readouts": [],
+      "target_rank_orders_per_request": 0,
+      "extra_loo_fit_rms_readout_in_total": false,
+      "main_uninstrumented": {
+        "preprocessing_ms": {
+          "median": 0.04377495497465134,
+          "p95": 0.0573471887037158,
+          "maximum": 0.05931872874498367
+        },
+        "inference_including_transfer_and_scoring_ms": {
+          "median": 21.854708436876535,
+          "p95": 22.258803760632873,
+          "maximum": 23.233380168676376
+        },
+        "report_readout_ms": {
+          "median": 0.012183794751763344,
+          "p95": 0.020422064699232575,
+          "maximum": 0.02315174788236618
+        },
+        "total_ms": {
+          "median": 21.907340036705136,
+          "p95": 22.333328309468925,
+          "maximum": 23.310209158807993
+        }
+      },
+      "measurements_sha256": "80075dc6f7aa0f18399171e322ef50039ddc4565275209e5a55ff95ee1a56445",
+      "receipt_sha256": "aefdeb3e5e3de27a7518b06a37f51cde9ed784195e8321e299bc98901a61a12f"
+    },
+    {
+      "id": "iforest-controller-3021",
+      "kind": "iforest",
+      "input": "controller",
+      "seed": 3021,
+      "normal_only": true,
+      "training_performed": false,
+      "historical_training_cost": {
+        "seconds": 2.255873533897102,
+        "available": true,
+        "source": "original fit receipt",
+        "note": "Original estimator construction/fit duration only; excludes fit-data assembly, normal scoring and calibration; not re-timed"
+      },
+      "model_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/baselines-v1/iforest-controller-3021/model.joblib",
+      "model_sha256": "44e5e8bfff11609fef8fc4401a4bdc767940fe4842991ba17fcd9a8c51f04ea6",
+      "fit_receipt_sha256": "a22cd8f543e9fe9588c2e6aa52940f98fd99e7b0e932bc466d269a4cb368f5f1",
+      "model_bytes": 4501037,
+      "model_load_seconds": 0.0661822441034019,
+      "fitted_model_n_jobs": 2,
+      "retained_rank": null,
+      "ridge_alpha": null,
+      "point_score_semantics": "negative whole-input score_samples",
+      "target_ranking_available": false,
+      "target_readouts": [],
+      "target_rank_orders_per_request": 0,
+      "extra_loo_fit_rms_readout_in_total": false,
+      "main_uninstrumented": {
+        "preprocessing_ms": {
+          "median": 0.04164897836744785,
+          "p95": 0.05787883419543503,
+          "maximum": 0.08632941171526909
+        },
+        "inference_including_transfer_and_scoring_ms": {
+          "median": 21.809235448017716,
+          "p95": 22.11275768931955,
+          "maximum": 24.052978958934546
+        },
+        "report_readout_ms": {
+          "median": 0.011409632861614227,
+          "p95": 0.0186174176633358,
+          "maximum": 0.0194646418094635
+        },
+        "total_ms": {
+          "median": 21.865243557840586,
+          "p95": 22.188808023929596,
+          "maximum": 24.108395911753178
+        }
+      },
+      "measurements_sha256": "9e207171ac5dfdcb2310038f60f8347d9a7aac07ba047b83583ee0db935f9d7b",
+      "receipt_sha256": "4c475c8de608456d5ec51688268d3d2ac5603752df7035a1fc35fe587c5c87b2"
+    },
+    {
+      "id": "iforest-controller-4021",
+      "kind": "iforest",
+      "input": "controller",
+      "seed": 4021,
+      "normal_only": true,
+      "training_performed": false,
+      "historical_training_cost": {
+        "seconds": 2.2350587137043476,
+        "available": true,
+        "source": "original fit receipt",
+        "note": "Original estimator construction/fit duration only; excludes fit-data assembly, normal scoring and calibration; not re-timed"
+      },
+      "model_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/baselines-v1/iforest-controller-4021/model.joblib",
+      "model_sha256": "d9a03a2b36ef2a3fba4daf7f2576cbcc819dc2ca06825910cc8b7eb8b5d34c74",
+      "fit_receipt_sha256": "f8fee89436c784c07324b9f764d9fe2094944fb021cbfc58596db72e23be5f32",
+      "model_bytes": 4473933,
+      "model_load_seconds": 0.0677737551741302,
+      "fitted_model_n_jobs": 2,
+      "retained_rank": null,
+      "ridge_alpha": null,
+      "point_score_semantics": "negative whole-input score_samples",
+      "target_ranking_available": false,
+      "target_readouts": [],
+      "target_rank_orders_per_request": 0,
+      "extra_loo_fit_rms_readout_in_total": false,
+      "main_uninstrumented": {
+        "preprocessing_ms": {
+          "median": 0.04028133116662502,
+          "p95": 0.04138487856835127,
+          "maximum": 0.04199473187327385
+        },
+        "inference_including_transfer_and_scoring_ms": {
+          "median": 21.72900503501296,
+          "p95": 21.853955718688667,
+          "maximum": 22.499642334878445
+        },
+        "report_readout_ms": {
+          "median": 0.011321157217025757,
+          "p95": 0.011574942618608475,
+          "maximum": 0.01164991408586502
+        },
+        "total_ms": {
+          "median": 21.780747221782804,
+          "p95": 21.905491477809846,
+          "maximum": 22.551399655640125
+        }
+      },
+      "measurements_sha256": "b1ae30e593db6b665dd0f9cc4e47a41e29bf9322dce55716913abea52c452bb3",
+      "receipt_sha256": "6431d50ca58e44f0def30ea4b9e1b50d6c7feb1de9706db1cf365bec15f78c19"
+    },
+    {
+      "id": "iforest-copy-2021",
+      "kind": "iforest",
+      "input": "copy",
+      "seed": 2021,
+      "normal_only": true,
+      "training_performed": false,
+      "historical_training_cost": {
+        "seconds": 2.2583426227793097,
+        "available": true,
+        "source": "original fit receipt",
+        "note": "Original estimator construction/fit duration only; excludes fit-data assembly, normal scoring and calibration; not re-timed"
+      },
+      "model_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/baselines-v1/iforest-copy-2021/model.joblib",
+      "model_sha256": "36d0d22708ebee49fcdfb6fae9c79a8ac2c8e16192af12a4cddb0690a63f51b2",
+      "fit_receipt_sha256": "67cf3869c9c09ff4ab1405d602d19911064e2ca2e3a00fe2cd1b5bc35939efd7",
+      "model_bytes": 4756589,
+      "model_load_seconds": 0.06884329440072179,
+      "fitted_model_n_jobs": 2,
+      "retained_rank": null,
+      "ridge_alpha": null,
+      "point_score_semantics": "negative whole-input score_samples",
+      "target_ranking_available": false,
+      "target_readouts": [],
+      "target_rank_orders_per_request": 0,
+      "extra_loo_fit_rms_readout_in_total": false,
+      "main_uninstrumented": {
+        "preprocessing_ms": {
+          "median": 0.06187707185745239,
+          "p95": 0.07574127521365881,
+          "maximum": 0.098484568297863
+        },
+        "inference_including_transfer_and_scoring_ms": {
+          "median": 21.781576331704855,
+          "p95": 22.296455409377813,
+          "maximum": 24.007561150938272
+        },
+        "report_readout_ms": {
+          "median": 0.011391937732696533,
+          "p95": 0.016774935647845268,
+          "maximum": 0.0431290827691555
+        },
+        "total_ms": {
+          "median": 21.856054896488786,
+          "p95": 22.383656236343086,
+          "maximum": 24.12724308669567
+        }
+      },
+      "measurements_sha256": "0a441cfffe5a0cb583e61892b892e1126e7cebb0d740843b0a944575380c9a9e",
+      "receipt_sha256": "39d02b5d80811f3023a11d5772e47b99dbb7f7ae7510dbf08f3fd71f47335d7b"
+    },
+    {
+      "id": "iforest-copy-3021",
+      "kind": "iforest",
+      "input": "copy",
+      "seed": 3021,
+      "normal_only": true,
+      "training_performed": false,
+      "historical_training_cost": {
+        "seconds": 2.215207331813872,
+        "available": true,
+        "source": "original fit receipt",
+        "note": "Original estimator construction/fit duration only; excludes fit-data assembly, normal scoring and calibration; not re-timed"
+      },
+      "model_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/baselines-v1/iforest-copy-3021/model.joblib",
+      "model_sha256": "60def4de00521e1b2c11719bb20f0b98e149b1870a3f07a9ccc7d460d403474a",
+      "fit_receipt_sha256": "1e30347a9ef018aa2d057240eead5a4a0525ffb64afd559dde1372f69666bcf5",
+      "model_bytes": 4619837,
+      "model_load_seconds": 0.0683447690680623,
+      "fitted_model_n_jobs": 2,
+      "retained_rank": null,
+      "ridge_alpha": null,
+      "point_score_semantics": "negative whole-input score_samples",
+      "target_ranking_available": false,
+      "target_readouts": [],
+      "target_rank_orders_per_request": 0,
+      "extra_loo_fit_rms_readout_in_total": false,
+      "main_uninstrumented": {
+        "preprocessing_ms": {
+          "median": 0.07536541670560837,
+          "p95": 0.08673134725540876,
+          "maximum": 0.09096413850784302
+        },
+        "inference_including_transfer_and_scoring_ms": {
+          "median": 22.060434333980083,
+          "p95": 22.289781202562153,
+          "maximum": 22.402840666472912
+        },
+        "report_readout_ms": {
+          "median": 0.01704273745417595,
+          "p95": 0.020482041873037815,
+          "maximum": 0.022180844098329544
+        },
+        "total_ms": {
+          "median": 22.15938619337976,
+          "p95": 22.381535754539073,
+          "maximum": 22.493992932140827
+        }
+      },
+      "measurements_sha256": "ca319d1be3e9b3e312a82be3dcb62de993b5913b47e45750b7fde2d2b4ea734a",
+      "receipt_sha256": "ba5f841c8f63a1af00fcd2294f484fb5d866df187a9d76d8f55afa10b5a91ea0"
+    },
+    {
+      "id": "iforest-copy-4021",
+      "kind": "iforest",
+      "input": "copy",
+      "seed": 4021,
+      "normal_only": true,
+      "training_performed": false,
+      "historical_training_cost": {
+        "seconds": 2.2666188469156623,
+        "available": true,
+        "source": "original fit receipt",
+        "note": "Original estimator construction/fit duration only; excludes fit-data assembly, normal scoring and calibration; not re-timed"
+      },
+      "model_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/baselines-v1/iforest-copy-4021/model.joblib",
+      "model_sha256": "c6a4b85dc82e156829bb2b3bb210d78b70c8a631c709e5f7440b80f81bda9cf4",
+      "fit_receipt_sha256": "9f96f16cc6305715ad7fd3335d872f0bcb2492a49a5ff17f186cf2a867fbdfc8",
+      "model_bytes": 4636557,
+      "model_load_seconds": 0.067568922881037,
+      "fitted_model_n_jobs": 2,
+      "retained_rank": null,
+      "ridge_alpha": null,
+      "point_score_semantics": "negative whole-input score_samples",
+      "target_ranking_available": false,
+      "target_readouts": [],
+      "target_rank_orders_per_request": 0,
+      "extra_loo_fit_rms_readout_in_total": false,
+      "main_uninstrumented": {
+        "preprocessing_ms": {
+          "median": 0.06638071499764919,
+          "p95": 0.08951781783252954,
+          "maximum": 0.0974857248365879
+        },
+        "inference_including_transfer_and_scoring_ms": {
+          "median": 21.85417409054935,
+          "p95": 22.246399032883346,
+          "maximum": 22.46707072481513
+        },
+        "report_readout_ms": {
+          "median": 0.01219986006617546,
+          "p95": 0.021264120005071163,
+          "maximum": 0.023250002413988113
+        },
+        "total_ms": {
+          "median": 21.940408507362008,
+          "p95": 22.35946459695697,
+          "maximum": 22.574923932552338
+        }
+      },
+      "measurements_sha256": "2bc841019d1ef378d1cd27af1bd997bfc279b44c4ef52f217617c96a044dbf9d",
+      "receipt_sha256": "58666870e4cd88eaf3e250620f3941c7c46fc683483de296ecd4ef2a2fa147b5"
+    },
+    {
+      "id": "loo-B-0",
+      "kind": "loo",
+      "input": "B",
+      "seed": 0,
+      "normal_only": true,
+      "training_performed": false,
+      "historical_training_cost": {
+        "seconds": null,
+        "available": false,
+        "source": "original fit receipt",
+        "note": "Original LOO fit/normal-alpha-selection timing was not recorded; unavailable, not estimated"
+      },
+      "model_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/baselines-v1/loo-B-0/model.joblib",
+      "model_sha256": "892242483e9be8824cf42fd1cb7bff2753bd2a506495d1815dc638d37d5f5f00",
+      "fit_receipt_sha256": "cc628056dccaa271169f35a5eeae9838f6df04a6d0e02ff93f606028516692ee",
+      "model_bytes": 4122,
+      "model_load_seconds": 0.0003271237947046757,
+      "fitted_model_n_jobs": null,
+      "retained_rank": null,
+      "ridge_alpha": 0.01,
+      "point_score_semantics": "mean squared reconstruction/prediction residual over the fixed fifteen targets",
+      "target_ranking_available": true,
+      "target_readouts": [
+        "target squared residual",
+        "target fit-RMS normalized residual"
+      ],
+      "target_rank_orders_per_request": 2,
+      "extra_loo_fit_rms_readout_in_total": true,
+      "main_uninstrumented": {
+        "preprocessing_ms": {
+          "median": 0.04020426422357559,
+          "p95": 0.042129610665142536,
+          "maximum": 0.06320513784885406
+        },
+        "inference_including_transfer_and_scoring_ms": {
+          "median": 0.04976033233106136,
+          "p95": 0.05179494619369507,
+          "maximum": 0.0544288195669651
+        },
+        "report_readout_ms": {
+          "median": 0.042184023186564445,
+          "p95": 0.045423000119626515,
+          "maximum": 0.05360599607229233
+        },
+        "total_ms": {
+          "median": 0.13208063319325447,
+          "p95": 0.13798130676150322,
+          "maximum": 0.17089396715164185
+        },
+        "loo_fit_rms_additional_readout_ms": {
+          "median": 0.01564156264066696,
+          "p95": 0.01634990330785513,
+          "maximum": 0.02195732668042183
+        }
+      },
+      "measurements_sha256": "4e66bbeda25d9c6d991132f83e16ec452af76aabaa4d77c08958261efdf918f3",
+      "receipt_sha256": "04c9e6fdc7823828eec19c4cbdd5bbcbf0274cdb5133292f7b2213ae8f9a64e1"
+    },
+    {
+      "id": "pca-B-0",
+      "kind": "pca",
+      "input": "B",
+      "seed": 0,
+      "normal_only": true,
+      "training_performed": false,
+      "historical_training_cost": {
+        "seconds": 0.2206707401201129,
+        "available": true,
+        "source": "original fit receipt",
+        "note": "Original estimator construction/fit duration only; excludes fit-data assembly, normal scoring and calibration; not re-timed"
+      },
+      "model_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/baselines-v1/pca-B-0/model.joblib",
+      "model_sha256": "b98c713ed570c9795756dc8bc843343f043cb791a80d0ca14115359b49428c48",
+      "fit_receipt_sha256": "4753fa19135f0d5aca036e3b4fe22042f06add06fe86a731268b9480f295a7b7",
+      "model_bytes": 2483,
+      "model_load_seconds": 0.0003674877807497978,
+      "fitted_model_n_jobs": null,
+      "retained_rank": 11,
+      "ridge_alpha": null,
+      "point_score_semantics": "mean squared reconstruction/prediction residual over the fixed fifteen targets",
+      "target_ranking_available": true,
+      "target_readouts": [
+        "target squared residual"
+      ],
+      "target_rank_orders_per_request": 1,
+      "extra_loo_fit_rms_readout_in_total": false,
+      "main_uninstrumented": {
+        "preprocessing_ms": {
+          "median": 0.041310908272862434,
+          "p95": 0.043802219443023205,
+          "maximum": 0.047960784286260605
+        },
+        "inference_including_transfer_and_scoring_ms": {
+          "median": 0.289540970697999,
+          "p95": 0.30371490865945816,
+          "maximum": 0.3335680812597275
+        },
+        "report_readout_ms": {
+          "median": 0.029309885576367378,
+          "p95": 0.031463080085814,
+          "maximum": 0.036753248423337936
+        },
+        "total_ms": {
+          "median": 0.3605419769883156,
+          "p95": 0.3776905592530966,
+          "maximum": 0.418282113969326
+        }
+      },
+      "measurements_sha256": "e13ab972641a53a4197d0585519bc75dbd5695e699f42879ad927152b0e9352d",
+      "receipt_sha256": "a7bd20e9714084352d7ac28a2531855d1133aa19471fa2b160aeaa987fd4c00b"
+    },
+    {
+      "id": "pca-controller-0",
+      "kind": "pca",
+      "input": "controller",
+      "seed": 0,
+      "normal_only": true,
+      "training_performed": false,
+      "historical_training_cost": {
+        "seconds": 0.22511049825698137,
+        "available": true,
+        "source": "original fit receipt",
+        "note": "Original estimator construction/fit duration only; excludes fit-data assembly, normal scoring and calibration; not re-timed"
+      },
+      "model_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/baselines-v1/pca-controller-0/model.joblib",
+      "model_sha256": "36830594c5e7c8dd952bcead4bd44897ec05e33f6adf2ee4103c1231dede8fc1",
+      "fit_receipt_sha256": "3d2a1e0f8733acb79911967e639f9b00c67d54187fedd7ba4361e9968eb15144",
+      "model_bytes": 2791,
+      "model_load_seconds": 0.0003376477397978306,
+      "fitted_model_n_jobs": null,
+      "retained_rank": 12,
+      "ridge_alpha": null,
+      "point_score_semantics": "mean squared reconstruction/prediction residual over the fixed fifteen targets",
+      "target_ranking_available": true,
+      "target_readouts": [
+        "target squared residual"
+      ],
+      "target_rank_orders_per_request": 1,
+      "extra_loo_fit_rms_readout_in_total": false,
+      "main_uninstrumented": {
+        "preprocessing_ms": {
+          "median": 0.03644311800599098,
+          "p95": 0.0375478295609355,
+          "maximum": 0.03771623596549034
+        },
+        "inference_including_transfer_and_scoring_ms": {
+          "median": 0.2864445559680462,
+          "p95": 0.3051209729164839,
+          "maximum": 0.3174250014126301
+        },
+        "report_readout_ms": {
+          "median": 0.029311981052160263,
+          "p95": 0.033021788112819195,
+          "maximum": 0.04134606570005417
+        },
+        "total_ms": {
+          "median": 0.35202736034989357,
+          "p95": 0.37258805241435766,
+          "maximum": 0.39016222581267357
+        }
+      },
+      "measurements_sha256": "6908ccf1de41dbdc44dd364b985f45419282a011287545710f86b0e957d8d228",
+      "receipt_sha256": "3d8fc320c33d129bb21dcefbc768297539481c089f3a67a7f60436274a56850d"
+    },
+    {
+      "id": "pca-copy-0",
+      "kind": "pca",
+      "input": "copy",
+      "seed": 0,
+      "normal_only": true,
+      "training_performed": false,
+      "historical_training_cost": {
+        "seconds": 0.23610497079789639,
+        "available": true,
+        "source": "original fit receipt",
+        "note": "Original estimator construction/fit duration only; excludes fit-data assembly, normal scoring and calibration; not re-timed"
+      },
+      "model_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/baselines-v1/pca-copy-0/model.joblib",
+      "model_sha256": "02103116caa9f3ce267d2480744b046d7b0d0d9929168076b27bf4bc9aea8d98",
+      "fit_receipt_sha256": "4553a479c9e8cf600a70582d49a5a3bd56873144190acfdcd5c7d47f5268a14e",
+      "model_bytes": 2643,
+      "model_load_seconds": 0.000324103981256485,
+      "fitted_model_n_jobs": null,
+      "retained_rank": 11,
+      "ridge_alpha": null,
+      "point_score_semantics": "mean squared reconstruction/prediction residual over the fixed fifteen targets",
+      "target_ranking_available": true,
+      "target_readouts": [
+        "target squared residual"
+      ],
+      "target_rank_orders_per_request": 1,
+      "extra_loo_fit_rms_readout_in_total": false,
+      "main_uninstrumented": {
+        "preprocessing_ms": {
+          "median": 0.05624699406325817,
+          "p95": 0.05831806920468807,
+          "maximum": 0.05887588486075401
+        },
+        "inference_including_transfer_and_scoring_ms": {
+          "median": 0.29221479780972004,
+          "p95": 0.3063957206904888,
+          "maximum": 0.3207218833267689
+        },
+        "report_readout_ms": {
+          "median": 0.02984912134706974,
+          "p95": 0.03165157977491617,
+          "maximum": 0.03429083153605461
+        },
+        "total_ms": {
+          "median": 0.3777937963604927,
+          "p95": 0.39455071091651917,
+          "maximum": 0.410682987421751
+        }
+      },
+      "measurements_sha256": "ba2b6cb47df546a4a9339c474b1517e463fe914af408ae13f21241537819aa22",
+      "receipt_sha256": "74e9c7d2f838dcf60a009e50d0600dda1ca348c2f755202bad2774cfd657d071"
+    }
+  ],
+  "method_cost_table_sha256": "c707767890747cf4543b178bc511775ec8d651e609c1243522542d816a0e378a",
+  "wall_clock_end_ns": 1794941796418014195
+}

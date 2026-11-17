@@ -1,0 +1,27 @@
+{
+  "name": "baseline-cost-debug-v1",
+  "hostname": "gpu3-9",
+  "pid": 2649176,
+  "gpu": "slurm",
+  "cuda_visible_devices": "0",
+  "slurm_job_id": "13989780",
+  "command": [
+    ".venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.baseline_cost",
+    "--data-dir",
+    "/hpc2hdd/home/wchen330/jhspoolers/DataMiningProject-redesign-20261118/results/redesign20261118/prepared-v2",
+    "--baseline-dir",
+    "/hpc2hdd/home/wchen330/jhspoolers/DataMiningProject-redesign-20261118/results/redesign20261118/baselines-v1",
+    "--out",
+    "/hpc2hdd/home/wchen330/jhspoolers/DataMiningProject-redesign-20261118/results/redesign20261118/baseline-cost-debug-v1"
+  ],
+  "threads": 2,
+  "parent_commit": "3264ad4a8cf760a2f6f9757e04ff7fc2fac16160",
+  "started_utc": "2026-11-17T18:56:13.423270+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 23.51675143139437,
+  "ended_utc": "2026-11-17T18:56:36.941361+00:00",
+  "child_peak_rss_kib": 879336
+}

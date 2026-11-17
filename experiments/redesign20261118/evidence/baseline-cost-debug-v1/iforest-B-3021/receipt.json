@@ -1,0 +1,50 @@
+{
+  "id": "iforest-B-3021",
+  "kind": "iforest",
+  "input": "B",
+  "seed": 3021,
+  "normal_only": true,
+  "training_performed": false,
+  "historical_training_cost": {
+    "seconds": 2.258088206872344,
+    "available": true,
+    "source": "original fit receipt",
+    "note": "Original estimator construction/fit duration only; excludes fit-data assembly, normal scoring and calibration; not re-timed"
+  },
+  "model_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/baselines-v1/iforest-B-3021/model.joblib",
+  "model_sha256": "cadea7494565a5d5bffb7c4e338431386611f6fcb0021e53a55bf58b12b7b649",
+  "fit_receipt_sha256": "ffcd2141531f4a20f585297053b3938e736765debd6f5e49e1d4c2a29fe8abc0",
+  "model_bytes": 4600957,
+  "model_load_seconds": 0.06880983710289001,
+  "fitted_model_n_jobs": 2,
+  "retained_rank": null,
+  "ridge_alpha": null,
+  "point_score_semantics": "negative whole-input score_samples",
+  "target_ranking_available": false,
+  "target_readouts": [],
+  "target_rank_orders_per_request": 0,
+  "extra_loo_fit_rms_readout_in_total": false,
+  "main_uninstrumented": {
+    "preprocessing_ms": {
+      "median": 0.04489254206418991,
+      "p95": 0.05252745468169451,
+      "maximum": 0.05414709448814392
+    },
+    "inference_including_transfer_and_scoring_ms": {
+      "median": 21.80431946180761,
+      "p95": 22.09047928918153,
+      "maximum": 22.207502741366625
+    },
+    "report_readout_ms": {
+      "median": 0.011577969416975975,
+      "p95": 0.015119626186788082,
+      "maximum": 0.01557404175400734
+    },
+    "total_ms": {
+      "median": 21.86221396550536,
+      "p95": 22.156362584792078,
+      "maximum": 22.26458303630352
+    }
+  },
+  "measurements_sha256": "60a80b8491859bbb24fbc5fd97c10be2533a2373a6dd902a161d9e664dbedca4"
+}
