@@ -1,0 +1,7 @@
+# Calibration archive selection checks
+
+Three focused software fixtures pass. They exercise the actual package-member selection used by `calibration_archive.py`: a pickled scaler and full `scaler_parameters.json` remain on shared storage with the completed package SHA, size and remote path; ordinary small metadata remains copyable; an unbound retained file or symlink is rejected. The selector does not read or deserialize the omitted bytes. A final archive writer guard also rejects serialized state arriving through another archive scope.
+
+This is an archival consumer correction to follow RUNBOOK.md, not a training, calibration, scoring, evaluation or selection change. All 1079 frozen producer source hashes and all five post-controller contract hashes were checked unchanged. No existing tracked calibration evidence contains `.pkl` or `.pickle`; historical original files were not changed. No actual data, model or GPU was used by the fixtures, and the real final package archive has not run yet.
+
+`verification.json` binds the exact two changed/added consumer sources and `checks.log` preserves the raw local test output. The archive will continue to authenticate final native/outer/controller completion before copying original small files. Full scaler parameter payloads are omitted along with serialized scalers, arrays, weights and RNG state; their authoritative identities remain in the final package and archive inventory.

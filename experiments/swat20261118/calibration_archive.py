@@ -1,7 +1,7 @@
 """Read-only byte-authenticated small-original archive after final three-level acceptance.
 
 Writes a gzip tar stream to stdout. It never reads score/weight values, changes
-results or submits jobs. Bulk .npy/.pt files remain remote with SHA descriptors.
+results or submits jobs. Arrays, checkpoints, RNG states and serialized scalers remain remote with SHA descriptors.
 """
 from __future__ import annotations
 import argparse
@@ -14,7 +14,29 @@ import tarfile
 
 from . import calibration_common as c
 
-SMALL_SUFFIXES={'.json','.jsonl','.csv','.md','.png','.pdf','.log','.pkl'}
+SMALL_SUFFIXES={'.json','.jsonl','.csv','.md','.png','.pdf','.log'}
+SERIALIZED_SUFFIXES={'.pkl','.pickle'}
+SERIALIZED_NAMES={'scaler_parameters.json'}
+
+
+def serialized_state(path):
+    return path.suffix in SERIALIZED_SUFFIXES or path.name in SERIALIZED_NAMES
+
+
+def package_members(package,expected):
+    """Select original small files; serialized scalers are remote metadata only."""
+    files={};omitted=[]
+    for path in sorted(package.rglob('*')):
+        c.require(not path.is_symlink(),'Scientific package must not contain symlinks')
+        if not path.is_file():continue
+        relative='package/'+path.relative_to(package).as_posix()
+        if path.suffix in SMALL_SUFFIXES and not serialized_state(path):files[relative]=path
+        else:
+            c.require(str(path) in expected,'Retained remote file lacks final package identity')
+            kind='Serialized scaler/state' if serialized_state(path) else 'Bulk array/checkpoint/RNG'
+            omitted.append(dict(relative=relative,remote_path=str(path),bytes=path.stat().st_size,
+                sha256=expected[str(path)],reason=kind+' retained remote; identity verified at controller completion'))
+    return files,omitted
 
 
 def archive(args):
@@ -34,16 +56,7 @@ def archive(args):
     expected={str(c.absolute(row['path'])):row['sha256'] for row in final['artifacts']}
     c.require(len(expected)==len(final['artifacts']),'Duplicate final artifact identity')
     envelopes={str(receipt_path):args.expected_package_sha,str(accepted_path):c.sha(accepted_path)}
-    files={};omitted=[]
-    for path in sorted(package.rglob('*')):
-        c.require(not path.is_symlink(),'Scientific package must not contain symlinks')
-        if not path.is_file():continue
-        relative='package/'+path.relative_to(package).as_posix()
-        if path.suffix in SMALL_SUFFIXES:files[relative]=path
-        else:
-            c.require(str(path) in expected,'Bulk file lacks final package identity')
-            omitted.append(dict(relative=relative,remote_path=str(path),bytes=path.stat().st_size,
-                sha256=expected[str(path)],reason='Bulk array/checkpoint retained remote; identity verified at controller completion'))
+    files,omitted=package_members(package,expected)
     for path in sorted(control.rglob('*')):
         c.require(not path.is_symlink(),'Controller evidence must not contain symlinks')
         if path.is_file() and path.name!='controller.lock':files['control/'+path.relative_to(control).as_posix()]=path
@@ -66,6 +79,7 @@ def archive(args):
     rows=[]
     with tarfile.open(fileobj=sys.stdout.buffer,mode='w|gz') as tar:
         for relative,path in sorted(files.items()):
+            c.require(not serialized_state(path),'Serialized scaler/state must remain remote')
             before=path.stat();data=path.read_bytes();after=path.stat()
             c.require((before.st_size,before.st_mtime_ns,before.st_ctime_ns)==
                 (after.st_size,after.st_mtime_ns,after.st_ctime_ns),'Evidence changed during capture')
@@ -81,7 +95,7 @@ def archive(args):
             original_file_count=len(rows),original_bytes=sum(x['bytes'] for x in rows),files=rows,
             excluded_bulk_files=omitted,completed_pipeline_jobs=24,preserved_failed_jobs=len(failed_jobs),
             archive_source=dict(path=str(Path(__file__).resolve()),sha256=c.sha(__file__)),
-            limits='Small original bytes rehashed while copying. Bulk data/weights remain remote and are not re-read here; their recorded final identities were verified at controller completion. No added experiment or measurement.')
+            limits='Small original bytes rehashed while copying. Bulk data/weights/RNG and serialized scalers remain remote and are not re-read here; their recorded final identities were verified at controller completion. No added experiment or measurement.')
         data=(json.dumps(inventory,indent=2,allow_nan=False)+'\n').encode()
         info=tarfile.TarInfo('archive_inventory.json');info.size=len(data);info.mode=0o644
         tar.addfile(info,io.BytesIO(data))
