@@ -1,0 +1,32 @@
+{
+  "status": "RUNNING",
+  "stage": "waiting_for_producer",
+  "pid": 1524403,
+  "started_utc": "2026-11-18T13:18:18.357695+00:00",
+  "package": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2",
+  "job_name": "swat-bridge-independent-audit-v2",
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.swat20261118.audit",
+    "bridge",
+    "--package-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/independent-audit",
+    "--job-name",
+    "swat-bridge-independent-audit-v2",
+    "--threads",
+    "2"
+  ],
+  "auditor_commit": "d53c43b360369da10c1de020b86328df67512e62",
+  "auditor_source_sha256": {
+    "experiments/swat20261118/audit.py": "f083f4f334f7a1d75535df6e738d7842a9bf560ed52bacec135f1f3f594d7b07",
+    "experiments/swat20261118/audit_checks.py": "30db63321bc8fabf8c09d400dcacde9251599bf0d1df15f738a3b541cb65f2c6",
+    "experiments/swat20261118/audit_PROTOCOL.md": "9e8a5fbf4c920dfa52c0638d8ef4d555d14d8de0e9d26afb3bb332d3a0bc4ed4"
+  },
+  "controller_sha256": "c3ee1754827903a4350b87b0906be09bd3bb8e1f7f0cc371a06ed9d8b94fbfe2",
+  "new_fit_or_inference": false,
+  "queue_capacity_mutations": false,
+  "observed_utc": "2026-11-18T13:18:18.357797+00:00"
+}
