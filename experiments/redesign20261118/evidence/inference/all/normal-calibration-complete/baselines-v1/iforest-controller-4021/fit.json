@@ -1,0 +1,43 @@
+{
+  "id": "iforest-controller-4021",
+  "family": "baseline",
+  "kind": "iforest",
+  "input": "controller",
+  "seed": 4021,
+  "length": 256,
+  "threshold": 0.5875070051004069,
+  "threshold_quantile": 0.99,
+  "threshold_comparison": "strict >",
+  "calibration_points": 110386,
+  "normal_artifacts": [
+    {
+      "record": "train1",
+      "split": "calibration",
+      "path": "train1_calibration_offline.npz",
+      "sha256": "ab90b6a7db7515a88ae3cd2022f56ecca311e20c3bb7ce6048e00c7994fc98e8"
+    },
+    {
+      "record": "train2",
+      "split": "calibration",
+      "path": "train2_calibration_offline.npz",
+      "sha256": "946ff5409e4fa7c997166226a31c0654ccfb60918a08dfe948a7cfdf42204a41"
+    },
+    {
+      "record": "train3",
+      "split": "evaluation",
+      "path": "train3_evaluation_offline.npz",
+      "sha256": "cf6d58d4d96f2896d3489a3a21c4e1468e51cab71b420c50a78cf461dc8a7f3c"
+    },
+    {
+      "record": "train4",
+      "split": "evaluation",
+      "path": "train4_evaluation_offline.npz",
+      "sha256": "91ee80a6334ec6e10dfa15677ece517dd981ade71e433eeb6eecd22c0e0bc725"
+    }
+  ],
+  "model_sha256": "d9a03a2b36ef2a3fba4daf7f2576cbcc819dc2ca06825910cc8b7eb8b5d34c74",
+  "fit_rows": 343438,
+  "fit_seconds": 2.2350587137043476,
+  "retained_rank": null,
+  "score_semantics": "negative whole-input score_samples"
+}

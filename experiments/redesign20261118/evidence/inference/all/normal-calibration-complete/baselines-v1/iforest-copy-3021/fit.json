@@ -1,0 +1,43 @@
+{
+  "id": "iforest-copy-3021",
+  "family": "baseline",
+  "kind": "iforest",
+  "input": "copy",
+  "seed": 3021,
+  "length": 256,
+  "threshold": 0.5942536320373064,
+  "threshold_quantile": 0.99,
+  "threshold_comparison": "strict >",
+  "calibration_points": 110386,
+  "normal_artifacts": [
+    {
+      "record": "train1",
+      "split": "calibration",
+      "path": "train1_calibration_offline.npz",
+      "sha256": "59a3f1fbc23c015da9d0bb9f82ffdfef293e20ca3e7ab913c1f3c1fadada7d32"
+    },
+    {
+      "record": "train2",
+      "split": "calibration",
+      "path": "train2_calibration_offline.npz",
+      "sha256": "bfe5f342cc8a2416b08b04d18fc98e6324491480f0eb3a92e4161f009334865c"
+    },
+    {
+      "record": "train3",
+      "split": "evaluation",
+      "path": "train3_evaluation_offline.npz",
+      "sha256": "8f5b79287a59f20b4ad29f905c2c95ead18e6bf274f0b2bd2a75205ca86c22ab"
+    },
+    {
+      "record": "train4",
+      "split": "evaluation",
+      "path": "train4_evaluation_offline.npz",
+      "sha256": "aed30068359a5d2dca0632bbba096384528177a291525663f30b779219d7b11a"
+    }
+  ],
+  "model_sha256": "60def4de00521e1b2c11719bb20f0b98e149b1870a3f07a9ccc7d460d403474a",
+  "fit_rows": 343438,
+  "fit_seconds": 2.215207331813872,
+  "retained_rank": null,
+  "score_semantics": "negative whole-input score_samples"
+}

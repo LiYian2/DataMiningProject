@@ -1,0 +1,43 @@
+{
+  "id": "pca-controller-0",
+  "family": "baseline",
+  "kind": "pca",
+  "input": "controller",
+  "seed": 0,
+  "length": 256,
+  "threshold": 0.2713737105966054,
+  "threshold_quantile": 0.99,
+  "threshold_comparison": "strict >",
+  "calibration_points": 110386,
+  "normal_artifacts": [
+    {
+      "record": "train1",
+      "split": "calibration",
+      "path": "train1_calibration_offline.npz",
+      "sha256": "70e2dd3be787ce62df4d08f9b669adc313ef978c730c323d5807c1611d7ac390"
+    },
+    {
+      "record": "train2",
+      "split": "calibration",
+      "path": "train2_calibration_offline.npz",
+      "sha256": "c1ef71249ff383a371abc19aed705c25c2e1e4ad9a23dce8dcbcf33605ef0312"
+    },
+    {
+      "record": "train3",
+      "split": "evaluation",
+      "path": "train3_evaluation_offline.npz",
+      "sha256": "e12d12293a637160bb826da180ac8e90d2a4bbbe98d4a98b530f7acd1dd10cf6"
+    },
+    {
+      "record": "train4",
+      "split": "evaluation",
+      "path": "train4_evaluation_offline.npz",
+      "sha256": "1bcaa04df447fada44b937c4bd9e0d0e17700b7fb8a75e5c63c6fd4591332368"
+    }
+  ],
+  "model_sha256": "36830594c5e7c8dd952bcead4bd44897ec05e33f6adf2ee4103c1231dede8fc1",
+  "fit_rows": 343438,
+  "fit_seconds": 0.22511049825698137,
+  "retained_rank": 12,
+  "score_semantics": "T reconstruction MSE"
+}
