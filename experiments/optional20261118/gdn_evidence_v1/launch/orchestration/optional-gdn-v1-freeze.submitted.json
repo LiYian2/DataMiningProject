@@ -1,0 +1,27 @@
+{
+  "ledger": {
+    "name": "optional-gdn-v1-freeze",
+    "gpu": "cpu",
+    "socket": "/tmp/catch-redesign-20261118-cpu.sock",
+    "tsp_id": 52,
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.optional20261118.gdn_control",
+      "freeze",
+      "--package",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/gdn-v1",
+      "--data-dir",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/prepared-v2",
+      "--main-receipt",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/main-package-receipt.json",
+      "--main-inference-dir",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all"
+    ],
+    "source_commit": "56ff84fd79991412086cc680ad3e0d0f1748b231",
+    "submitted_utc": "2026-11-18T10:17:10.141921+00:00"
+  },
+  "intent_sha256": "fc8fccadec8011af1d2570cba3b5e3aa027b17ae7920b0db6ab37a6543e87e02",
+  "ledger_sha256": "0eca29e21091fd4cc2a22a6df3d2cace7f9aa4ef1bd5640ee75498bc52a1af79"
+}

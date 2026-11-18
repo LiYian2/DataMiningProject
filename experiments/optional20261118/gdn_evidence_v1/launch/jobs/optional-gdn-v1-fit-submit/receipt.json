@@ -1,0 +1,25 @@
+{
+  "name": "optional-gdn-v1-fit-submit",
+  "hostname": "f71de4630dd3",
+  "pid": 1384052,
+  "gpu": "cpu",
+  "cuda_visible_devices": "",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.optional20261118.gdn_control",
+    "fit-submit",
+    "--package",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/gdn-v1"
+  ],
+  "threads": 2,
+  "parent_commit": "56ff84fd79991412086cc680ad3e0d0f1748b231",
+  "started_utc": "2026-11-18T10:18:10.219421+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 1.445658071897924,
+  "ended_utc": "2026-11-18T10:18:11.665817+00:00",
+  "child_peak_rss_kib": 125380
+}
