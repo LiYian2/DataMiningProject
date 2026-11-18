@@ -1,0 +1,131 @@
+{
+  "status": "PASSED",
+  "fixture": true,
+  "normal_synthetic_only": true,
+  "real_swat_values_read": false,
+  "models": "tiny CPU Linear/Dropout fixture; original CATCH EarlyStopping and actual v1 adapter",
+  "native_validation_scalar": "float32",
+  "cases": [
+    {
+      "dtype": "float",
+      "case": "improvement",
+      "original_error": null,
+      "original_complete_json_lines": 3,
+      "repaired_complete_json_lines": 3,
+      "repaired_best_epoch": 3,
+      "weights_optimizer_cpu_rng_and_selection_exact": true
+    },
+    {
+      "dtype": "float",
+      "case": "tie",
+      "original_error": null,
+      "original_complete_json_lines": 3,
+      "repaired_complete_json_lines": 3,
+      "repaired_best_epoch": 3,
+      "weights_optimizer_cpu_rng_and_selection_exact": true
+    },
+    {
+      "dtype": "float",
+      "case": "worse_to_stop",
+      "original_error": null,
+      "original_complete_json_lines": 3,
+      "repaired_complete_json_lines": 3,
+      "repaired_best_epoch": 1,
+      "weights_optimizer_cpu_rng_and_selection_exact": true
+    },
+    {
+      "dtype": "float32",
+      "case": "improvement",
+      "original_error": {
+        "epoch": 2,
+        "type": "TypeError",
+        "message": "Object of type bool is not JSON serializable"
+      },
+      "original_complete_json_lines": 1,
+      "repaired_complete_json_lines": 3,
+      "repaired_best_epoch": 3,
+      "weights_optimizer_cpu_rng_and_selection_exact": true
+    },
+    {
+      "dtype": "float32",
+      "case": "tie",
+      "original_error": {
+        "epoch": 2,
+        "type": "TypeError",
+        "message": "Object of type bool is not JSON serializable"
+      },
+      "original_complete_json_lines": 1,
+      "repaired_complete_json_lines": 3,
+      "repaired_best_epoch": 3,
+      "weights_optimizer_cpu_rng_and_selection_exact": true
+    },
+    {
+      "dtype": "float32",
+      "case": "worse_to_stop",
+      "original_error": {
+        "epoch": 2,
+        "type": "TypeError",
+        "message": "Object of type bool is not JSON serializable"
+      },
+      "original_complete_json_lines": 1,
+      "repaired_complete_json_lines": 3,
+      "repaired_best_epoch": 1,
+      "weights_optimizer_cpu_rng_and_selection_exact": true
+    },
+    {
+      "dtype": "float64",
+      "case": "improvement",
+      "original_error": {
+        "epoch": 2,
+        "type": "TypeError",
+        "message": "Object of type bool is not JSON serializable"
+      },
+      "original_complete_json_lines": 1,
+      "repaired_complete_json_lines": 3,
+      "repaired_best_epoch": 3,
+      "weights_optimizer_cpu_rng_and_selection_exact": true
+    },
+    {
+      "dtype": "float64",
+      "case": "tie",
+      "original_error": {
+        "epoch": 2,
+        "type": "TypeError",
+        "message": "Object of type bool is not JSON serializable"
+      },
+      "original_complete_json_lines": 1,
+      "repaired_complete_json_lines": 3,
+      "repaired_best_epoch": 3,
+      "weights_optimizer_cpu_rng_and_selection_exact": true
+    },
+    {
+      "dtype": "float64",
+      "case": "worse_to_stop",
+      "original_error": {
+        "epoch": 2,
+        "type": "TypeError",
+        "message": "Object of type bool is not JSON serializable"
+      },
+      "original_complete_json_lines": 1,
+      "repaired_complete_json_lines": 3,
+      "repaired_best_epoch": 1,
+      "weights_optimizer_cpu_rng_and_selection_exact": true
+    }
+  ],
+  "production_v2": {
+    "sha256": "81c8d132a6cbbf471d11fb4a74f794a11d90c220329c87f4a24b62f497c6a672",
+    "exact_ast_delta": "selected = bool(original expression)",
+    "five_epoch_tie_patience_weights_optimizer_rng_exact": true
+  },
+  "limits": "CPU fixture proves recorder equivalence, not cross-device training determinism or successful recovery of any failed fit.",
+  "source_sha256": {
+    "experiments/swat20261118/audit_recorder_checks.py": "f437f3621e0308d87c4f2369fdc9a34b550313c4f9a2b9c3a025a9fab6ad93ab",
+    "experiments/swat20261118/calibration_run.py": "8557a60f3b139ddd8cc236eadaed971571438f37ede8ed247202a2b618066b58",
+    "CATCH/ts_benchmark/baselines/catch/utils/tools.py": "cc727017a13d59cbc0a93d402d32bfd1e3b7cf4fb62d72980e5490a8fe9ff8a4",
+    "CATCH/ts_benchmark/baselines/catch/CATCH.py": "6e938febed38a821aa49fb7e46c9a6fb0ab248aa02cf71f5da0eed3075f5510a"
+  },
+  "versions": {
+    "numpy": "2.5.1",
+    "torch": "2.12.0+rocm7.14.0"
+  }
+}

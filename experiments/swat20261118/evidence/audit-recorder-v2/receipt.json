@@ -1,0 +1,163 @@
+{
+  "status": "PASSED",
+  "scope": "independent_swat_recorder_repair_and_recovery_metadata_review",
+  "recorded_utc": "2026-11-18T17:30:07.191199+00:00",
+  "real_new_score_or_attack_array_reads": false,
+  "model_training_submitted": false,
+  "queue_mutations": false,
+  "source_sha256": {
+    "experiments/swat20261118/audit_calibration_v2.py": "b28f96ec62e6a89688c1c2672b53da5ca22fb74ef29b424573618f4e434f2d35",
+    "experiments/swat20261118/audit_calibration_v2_checks.py": "22d33befd7a162fd36c53eb8235273542372e46de8e0813d2ac357cd1ab38cc7",
+    "experiments/swat20261118/audit_calibration_v2_PROTOCOL.md": "eb6d0661ba9b0035cfa71684f74a44aed1c11d4a39a8f261b69e661054ba3b54",
+    "experiments/swat20261118/audit_recorder_checks.py": "f437f3621e0308d87c4f2369fdc9a34b550313c4f9a2b9c3a025a9fab6ad93ab",
+    "experiments/swat20261118/execution.py": "2080c22914e00f5505198c6cffdfebdc6fc52c4488f2500ae587c51aff764a8e",
+    "experiments/swat20261118/execution_checks.py": "bf5ddadb24245fff6d35fb13cc74acc07666c2e61427a7bd07fee1697302a14b",
+    "experiments/swat20261118/execution_REVIEW.md": "1e4afa9c4ee2a5a8de66de8f299ed8343c68036f7335b3b63f347977ed7aad37"
+  },
+  "frozen_producer": {
+    "path": "experiments/swat20261118/calibration_v2.py",
+    "sha256": "81c8d132a6cbbf471d11fb4a74f794a11d90c220329c87f4a24b62f497c6a672"
+  },
+  "checks": {
+    "recorder_dtype_cases": 9,
+    "actual_v2_five_epoch_comparisons": 2,
+    "admission_unittests": 4,
+    "execution_unittests": 11
+  },
+  "actual_failed_label_observations": [
+    {
+      "seed": 2021,
+      "native_status": "FAILED",
+      "outer_status": "FAILED",
+      "exit_code": 1,
+      "error": "TypeError('Object of type bool is not JSON serializable')",
+      "complete_jsonl_rows": 1,
+      "last_printed_validation": [
+        "Epoch: 1, Steps: 4638 | Train Loss: 0.0435124 Vali Loss: 0.0350372",
+        "Validation loss decreased (inf --> 0.035037).  Saving model ...",
+        "Epoch: 2, Steps: 4638 | Train Loss: 0.0129059 Vali Loss: 0.0027239",
+        "Validation loss decreased (0.035037 --> 0.002724).  Saving model ..."
+      ],
+      "retained_output_names": [
+        "best.pt",
+        "validation.jsonl"
+      ],
+      "bulk_checkpoint_bytes_read": false
+    },
+    {
+      "seed": 3021,
+      "native_status": "FAILED",
+      "outer_status": "FAILED",
+      "exit_code": 1,
+      "error": "TypeError('Object of type bool is not JSON serializable')",
+      "complete_jsonl_rows": 1,
+      "last_printed_validation": [
+        "Epoch: 1, Steps: 4638 | Train Loss: 0.0438424 Vali Loss: 0.0211390",
+        "Validation loss decreased (inf --> 0.021139).  Saving model ...",
+        "Epoch: 2, Steps: 4638 | Train Loss: 0.0128503 Vali Loss: 0.0021555",
+        "Validation loss decreased (0.021139 --> 0.002156).  Saving model ..."
+      ],
+      "retained_output_names": [
+        "best.pt",
+        "validation.jsonl"
+      ],
+      "bulk_checkpoint_bytes_read": false
+    }
+  ],
+  "inputs": [
+    {
+      "path": "experiments/swat20261118/evidence/calibration-recording-failures-v1/evidence_manifest.json",
+      "sha256": "cc591b7287ea55bdd2793178edb54ae48292ae2b0b27504ec519cd8312f7db7d"
+    },
+    {
+      "path": "experiments/swat20261118/evidence/calibration-recording-failures-v1/label-2021/failed-native/receipt.json",
+      "sha256": "2e655c51a729b473922f0393ee11527e9d02eb3ad1529c91e6b0e879ecbd4f49"
+    },
+    {
+      "path": "experiments/swat20261118/evidence/calibration-recording-failures-v1/label-2021/failed-native/validation.jsonl",
+      "sha256": "80cb386d407a890e897360e5424048829c0362b86a14fe4e4a71190332f21117"
+    },
+    {
+      "path": "experiments/swat20261118/evidence/calibration-recording-failures-v1/label-2021/job/receipt.json",
+      "sha256": "a9d6c9a56e2d0e33e84cff961939e5a747eabffb23c59924e70c380ff5582899"
+    },
+    {
+      "path": "experiments/swat20261118/evidence/calibration-recording-failures-v1/label-2021/job/stdout.log",
+      "sha256": "0ef942b6085f9fdda5ba98b3e8568d3c3b38cac8c5a71c9bfdbe61a7f35854c6"
+    },
+    {
+      "path": "experiments/swat20261118/evidence/calibration-recording-failures-v1/label-2021/job/stderr.log",
+      "sha256": "2d31b3127d318ac72135b9ddcc38cd00fd60da528bc1f80d100b8661acab7d53"
+    },
+    {
+      "path": "experiments/swat20261118/evidence/calibration-recording-failures-v1/label-3021/failed-native/receipt.json",
+      "sha256": "9665431f2e906e5db19e6ff1959bef241958b96d09adb31466e15d13663678ed"
+    },
+    {
+      "path": "experiments/swat20261118/evidence/calibration-recording-failures-v1/label-3021/failed-native/validation.jsonl",
+      "sha256": "a79d35a8f26ab4ad54bb8a6ac0ebb42640167f086ddaa0c69bfb15b1e528e619"
+    },
+    {
+      "path": "experiments/swat20261118/evidence/calibration-recording-failures-v1/label-3021/job/receipt.json",
+      "sha256": "e429cc30847e936201bc4ef08c1778abeda7db0eda2aabb718277431d40ee488"
+    },
+    {
+      "path": "experiments/swat20261118/evidence/calibration-recording-failures-v1/label-3021/job/stdout.log",
+      "sha256": "6331f732eb0aaf3cf8a2a714961603df2d9e25d9b5455783cedd98d420ff3713"
+    },
+    {
+      "path": "experiments/swat20261118/evidence/calibration-recording-failures-v1/label-3021/job/stderr.log",
+      "sha256": "2d31b3127d318ac72135b9ddcc38cd00fd60da528bc1f80d100b8661acab7d53"
+    },
+    {
+      "path": "experiments/swat20261118/evidence/calibration-v1-recorder-retirement/cancelled-before-start.json",
+      "sha256": "35bdc70631f947e20106d80c0952c4c21e3c9401a9e40a4221e8276c4f04c2f6"
+    },
+    {
+      "path": "experiments/swat20261118/evidence/calibration-v1-recorder-retirement/submissions/swat-calibration-label-4021-fit-v1.json",
+      "sha256": "b81ed652494f80cd030dbe28c3d89b1791ec96f3aa8de38ea85580cd19f50b88"
+    }
+  ],
+  "administrative_remote_crosscheck": {
+    "status": "MATCHED",
+    "method": "one read-only SSH sha256sum of the two named metadata files",
+    "remote_alias": "docker-16c2a40",
+    "sha256": {
+      "administrative": "35bdc70631f947e20106d80c0952c4c21e3c9401a9e40a4221e8276c4f04c2f6",
+      "submission": "b81ed652494f80cd030dbe28c3d89b1791ec96f3aa8de38ea85580cd19f50b88"
+    }
+  },
+  "source_boundary": "v1 producers and original audit.py/checks/protocol unchanged; v2 producer reviewed read-only; only independent audit and execution metadata consumer edited",
+  "limitations": [
+    "CPU scalar/selection regression is not a successful formal fit, cross-device determinism proof, or human clean-checkout replay.",
+    "The bulk residual best.pt files were not copied/read for this bounded archive review; the later recovery gate authenticates their recorded hashes.",
+    "Actual new six-fit result arithmetic remains pending."
+  ],
+  "artifacts": [
+    {
+      "path": "REVIEW.md",
+      "sha256": "b081af29acc41bca661fb024c0239954c92091dfaad988c9e5329c55b72a4628"
+    },
+    {
+      "path": "admission_checks.log",
+      "sha256": "62ff19c82f39ddabaea679639e5cf44c7e1ca9d9fcf45b85076c33e5e3c004de"
+    },
+    {
+      "path": "execution_checks.log",
+      "sha256": "f417745da3d353c091db02e6e1c54085335b4663dcdffa059d893082df3520b3"
+    },
+    {
+      "path": "recorder_checks.json",
+      "sha256": "f402902cd4ea5eebcdd08d364b5b84a1ab5f19ba171405bfab3264372c51e55b"
+    },
+    {
+      "path": "recorder_checks.log",
+      "sha256": "2a6e56ea0e4c99225c2b718e177b41cc0a7bd5f4f0fc62a445e73424e4e298f7"
+    },
+    {
+      "path": "remote_administrative_sha256.txt",
+      "sha256": "4d8f95dea3e78ea0ceab53267efcbee2f2aa5cbea345522de5e2318c8078d825"
+    }
+  ],
+  "original_bridge_auditor_unchanged_from_commit": "d53c43b360369da10c1de020b86328df67512e62"
+}

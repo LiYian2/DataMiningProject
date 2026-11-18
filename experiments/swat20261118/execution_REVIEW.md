@@ -4,17 +4,18 @@ The ledger is metadata-only and runs directly in the container after both scient
 
 The four actual producer/audit endpoints are:
 
-- `results/swat20261118/calibration-v1/package_receipt.json` — `complete_swat_independent_calibration_package`, six fits; require its `complete_job` outer completion.
-- `results/swat20261118/calibration-v1/independent-audit/receipt.json` — calibration audit, linked to that package's freeze and summary.
+- `results/swat20261118/calibration-v2/package_receipt.json` — `complete_swat_independent_calibration_package`, six fits; require its `complete_job` outer completion.
+- `results/swat20261118/calibration-v2/independent-audit/receipt.json` — calibration audit, linked to that package's freeze and summary.
 - `results/swat20261118/bridge-v2/summary/receipt.json` — `swat_label_implementation_bridge`, 9 new + 3 original identities; this is the bridge producer receipt, not a nonexistent bridge `package_receipt.json`.
 - `results/swat20261118/bridge-v2/independent-audit/receipt.json` — bridge audit, linked to that exact checkpoint freeze and summary.
 
 ```bash
 .venv/bin/python -B -m experiments.swat20261118.execution \
-  --completed-receipt results/swat20261118/calibration-v1/package_receipt.json \
-  --completed-receipt results/swat20261118/calibration-v1/independent-audit/receipt.json \
+  --completed-receipt results/swat20261118/calibration-v2/package_receipt.json \
+  --completed-receipt results/swat20261118/calibration-v2/independent-audit/receipt.json \
   --completed-receipt results/swat20261118/bridge-v2/summary/receipt.json \
-  --completed-receipt results/swat20261118/bridge-v2/independent-audit/receipt.json
+  --completed-receipt results/swat20261118/bridge-v2/independent-audit/receipt.json \
+  --cancelled-before-start results/swat20261118/calibration-v1-recorder-retirement/cancelled-before-start.json
 ```
 
 The original closure accepted any four completed receipts without checking their roles or mutual SHA identities, and could not recover after writing the CSV but before writing the completion JSON. The revised metadata consumer verifies these links, the small summary/audit outputs and critical outer receipts. It binds the scientific manifests without needlessly rehashing all weights again. Each campaign submission is joined to its exact wrapper, dedicated socket and tsp task ID. Both the retained listing and `tsp -s ID` must report `finished`. The original signed E-Level is retained, and both E-Level and wrapper exit are compared modulo 256. Actual A40 records retain `-15`; unsigned 241 is accepted as the equivalent representation. This does not assert that tsp must display 241. Failures and superseded wrappers remain visible and charged. A bridge sampler restart within one wrapper is already included in that wrapper's elapsed time; its native attempt receipts remain in the scientific package and their durations are not added a second time.
@@ -34,3 +35,11 @@ This is a short, workload-specific observation before full validation/checkpoint
 Seven synthetic checks cover the actual four-receipt schemas, failed-to-stable discovery, mixed GPU field types, signal exit normalization, task-level tsp mismatches, full snapshots with unrelated queued work, interval boundaries, interrupted publication/retry, altered outputs and altered prepared resource totals. All files are temporary fixtures; no real completion ledger was generated.
 
 A separate narrow check authenticates the two archived early bridge wrapper receipts against their captured live tsp metadata and runs the parser on those exact original lines. See [signed exit evidence](evidence/audit-execution-v1/signed_exit_check.json). The probe only ran `tsp -l/-s/-i` and read these two receipts/submission descriptors; it performed no queue/process mutation or model/array read.
+
+## Recorder-repair version and pre-start cancellation
+
+The final calibration producer is now `calibration-v2`; its exact summary/complete wrapper module is `calibration_v2_summary`, and its independent audit is `audit_calibration_v2` (no positional subcommand). Closure requires the audit's successful recovery verification, the same previous freeze and selected-mode map, three preserved released score numerical failures, two label recorder failures, and six fresh fits. Existing v1 wrappers and the new v2 wrappers are all discovered from the immutable submissions at closure, so changing the selected scientific package does not discard failed or superseded work. The original bridge auditor remains unchanged.
+
+The sole non-wrapper exception is the authenticated administrative receipt SHA `35bdc70631f947e20106d80c0952c4c21e3c9401a9e40a4221e8276c4f04c2f6` for GPU1 task 391, `swat-calibration-label-4021-fit-v1`. Its original queued row and successful removal, submission SHA, missing wrapper/logs, and confirmed unaddressable ID are required. Closure rechecks the ID is absent and that `tsp -s 391` still reports the expected missing-job error. The ledger records `CANCELLED_BEFORE_START`, zero charged seconds, and no fabricated start/end/host/exit. Other missing wrappers remain errors; failed or terminated workers retain their actual wrapper elapsed time. This exception requires explicit `--cancelled-before-start`, and cannot authorize further cancellations.
+
+The eleven execution checks now include this exact archived administrative receipt, rejection of changed receipt/submission bytes, a wrapper appearing after supposed cancellation, a reappearing queue ID, and v2 summary/audit/fresh-fit command identities. Independent metadata recovery tests exercise the five original failure admissions and six fresh fits without reading result arrays.

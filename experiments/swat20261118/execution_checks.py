@@ -192,4 +192,78 @@ class Checks(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError,'Prepared resource summary'):e.finish(paths,out)
 
 
+    def test_pinned_real_administrative_cancellation_is_zero_and_not_a_failed_worker(self):
+        archive=e.ROOT/'experiments/swat20261118/evidence/calibration-v1-recorder-retirement'
+        administrative=archive/'cancelled-before-start.json'
+        with tempfile.TemporaryDirectory(prefix='swat-execution-cancel-fixture-') as temp:
+            paths,wrappers,out,run,jobs=fixture(temp)
+            submission=wrappers/'submissions'/f'{e.CANCELLED_NAME}.json'
+            submission.write_bytes((archive/'submissions'/submission.name).read_bytes())
+            def queue(command,env,**kw):
+                if command[1:]==['-s','391']:
+                    raise e.subprocess.CalledProcessError(255,command,output='',stderr='Error in the request: The job 391 cannot be stated.\n')
+                return run(command,env,**kw)
+            with patch.object(e,'ROOT',Path(temp)),patch.object(e,'WRAPPERS',wrappers),patch.object(e.subprocess,'check_output',side_effect=queue):
+                with self.assertRaisesRegex(ValueError,'Missing wrapper'):e.job_rows()
+                rows=e.job_rows([administrative]);cancelled=next(row for row in rows if row['name']==e.CANCELLED_NAME)
+                self.assertEqual(cancelled['status'],'CANCELLED_BEFORE_START');self.assertIsNone(cancelled['start'])
+                self.assertIsNone(cancelled['receipt_path']);self.assertEqual(cancelled['seconds'],0)
+                e.terminal_queues(rows);self.assertEqual(cancelled['tsp_state'],'removed_before_start')
+                self.assertEqual(e.intervals([cancelled]),dict(peak_concurrent_workers=0,interval_union_hours=0.,summed_worker_hours=0.))
+                result=e.finish(paths,out,[administrative]);self.assertEqual(result['status_counts']['CANCELLED_BEFORE_START'],1)
+                self.assertEqual(result['cancelled_before_start'],[e.CANCELLED_NAME])
+                self.assertNotIn(e.CANCELLED_NAME,result['failed'])
+                receipt=wrappers/'jobs'/e.CANCELLED_NAME/'receipt.json';write(receipt,{'status':'FAILED'})
+                with self.assertRaisesRegex(ValueError,'execution artifacts'):e.job_rows([administrative])
+
+    def test_admin_tampering_and_reappearing_queue_id_rejected(self):
+        archive=e.ROOT/'experiments/swat20261118/evidence/calibration-v1-recorder-retirement'
+        administrative=archive/'cancelled-before-start.json'
+        with tempfile.TemporaryDirectory(prefix='swat-execution-cancel-fixture-') as temp:
+            paths,wrappers,out,run,jobs=fixture(temp)
+            submission=wrappers/'submissions'/f'{e.CANCELLED_NAME}.json';submission.write_bytes((archive/'submissions'/submission.name).read_bytes())
+            changed=Path(temp)/'forged-admin.json';body=read_json(administrative);body['charged_worker_seconds']=1;write(changed,body)
+            with patch.object(e,'WRAPPERS',wrappers):
+                with self.assertRaisesRegex(ValueError,'Unreviewed'):e.job_rows([changed])
+                rows=e.job_rows([administrative])
+                def exists(command,env,**kw):
+                    value=run(command,env,**kw)
+                    return value+'391 queued (file) [foreign]must-not-be-reused\n' if command[1]=='-l' and env['TS_SOCKET']==e.SOCKETS['gpu1'] else value
+                with patch.object(e.subprocess,'check_output',side_effect=exists):
+                    with self.assertRaisesRegex(ValueError,'unexpectedly remains'):e.terminal_queues(rows)
+                submission.write_text(submission.read_text()+' ')
+                with self.assertRaisesRegex(ValueError,'Cancelled submission differs'):e.job_rows([administrative])
+
+    def test_v2_summary_audit_wrappers_and_recovery_binding(self):
+        with tempfile.TemporaryDirectory(prefix='swat-execution-v2-fixture-') as temp:
+            paths,wrappers,out,run,jobs=fixture(temp)
+            cal=read_json(paths[0]);freeze=Path(cal['producer_freeze']['path']);frozen=read_json(freeze)
+            modes={f'calibration-{p}-{seed}':'stable' if p=='score' else 'released' for p in ('score','label') for seed in (2021,3021,4021)}
+            frozen.update(version=2,amendment=dict(previous_freeze={'sha256':'1'*64},selected_modes=modes));write(freeze,frozen)
+            for name,old,new in [('cal-complete','calibration_summary','calibration_v2_summary'),('cal-summary','calibration_summary','calibration_v2_summary'),('cal-audit','audit','audit_calibration_v2')]:
+                rp=wrappers/'jobs'/name/'receipt.json';row=read_json(rp)
+                row['command']=[arg.replace('experiments.swat20261118.'+old,'experiments.swat20261118.'+new) for arg in row['command']]
+                if name=='cal-audit':row['command'].remove('calibration')
+                write(rp,row);sp=wrappers/'submissions'/f'{name}.json';sub=read_json(sp);sub['command']=row['command'];write(sp,sub)
+            summary=Path(cal['summary_receipt']['path']);body=read_json(summary);body['producer_freeze_sha256']=e.sha(freeze);write(summary,body)
+            audit=read_json(paths[2]);audit.update(version=2,producer_freeze_sha256=e.sha(freeze),summary_receipt_sha256=e.sha(summary),
+                recovery_verification=dict(status='PASSED',version=2,previous_freeze_sha256='1'*64,score_numerical_failures=3,
+                    label_recording_failures=2,fresh_fits=6,previous_attempts_reused=False,checked_before_result_arrays=True,selected_modes=modes));write(paths[2],audit)
+            cal.update(producer_freeze=e.descriptor(freeze),summary_receipt=e.descriptor(summary),independent_audit=e.descriptor(paths[2]));write(paths[0],cal)
+            old_name='cal-score-stable-late';new_name='swat-calibration-score-2021-fit-stable-v2'
+            late=read_json(wrappers/'jobs'/old_name/'receipt.json');late['name']=new_name
+            late['command']=['python','-m','experiments.swat20261118.calibration_v2','fit','--id','calibration-score-2021','--mode','stable']
+            write(wrappers/'jobs'/new_name/'receipt.json',late)
+            sub=read_json(wrappers/'submissions'/f'{old_name}.json');sub.update(name=new_name,tsp_id=101,command=late['command'])
+            write(wrappers/'submissions'/f'{new_name}.json',sub)
+            with patch.object(e,'ROOT',Path(temp)),patch.object(e,'WRAPPERS',wrappers):
+                roles,required=e.completed_packages(paths);self.assertEqual(len(roles),4);self.assertEqual(len(required),5)
+                rows=e.job_rows();self.assertEqual(len(rows),9)
+                self.assertIn(new_name,{row['name'] for row in rows})
+                self.assertIn('cal-score-released-failed',{row['name'] for row in rows if row['status']=='FAILED'})
+                audit['recovery_verification']['fresh_fits']=5;write(paths[2],audit)
+                cal['independent_audit']=e.descriptor(paths[2]);write(paths[0],cal)
+                with self.assertRaisesRegex(ValueError,'V2 recovery'):e.completed_packages(paths)
+
+
 if __name__=='__main__':unittest.main(verbosity=2)
