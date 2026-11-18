@@ -1,0 +1,16 @@
+# Calibration v2: bounded native training smoke
+
+This checks the actual repaired `calibration_v2.install()` → `calibration_run.train_model()` → released `CATCH.detect_fit()` → native early-stopper path for **three complete epochs**. It reads no SWaT data and performs no anomaly inference. Each profile runs in its own process: score uses the already admitted stable sampler; label uses the released sampler.
+
+The GPU commands retain the exact published architecture, batch size, sequence length and 51 channels (score B32/L2048; label B64/L192). Only the epoch budget becomes three for label (published maximum five), and the normal input is small deterministic synthetic data. Each epoch has **10 real, full training batches and one real, full validation batch**. Native loaders, `__len__`, native training code, native learning rates and early stopping are not replaced. The native period is therefore **K=1**, compared with **K=100** for the formal fits. This is a software-path and shape check, not a full-run numerical stability or model-quality claim.
+
+Nonrandom observation subclasses record actual train/validation forward shapes, per-epoch parameter finiteness and Adam step counts, native NumPy validation/best-score scalar types, actual early-stopper calls and native checkpoint-save calls. The test requires all three native JSON rows to finish, `selected` to be a Python/JSON boolean, exact last-minimum best selection, finite best/terminal tensors matching the actual live states, and a saved CPU/CUDA RNG equal to the post-training state. The first released mask `step()` has no gradient; 30 calls produce 29 nonempty mask Adam steps. No additional model weight files are written beyond `train_model`'s `best.pt` and `terminal.pt`; those and other bulk outputs stay in ignored `results/`.
+
+Root submits each command as the direct child of the existing two-thread `job.py` wrapper, one assigned GPU per command. The smoke requires its own source and the calibration dependency source to be committed; the native receipt binds those hashes and the outer job identity. Use new output directories for every attempt. Failure retains every existing artifact and a failed receipt; no retries or source changes occur automatically.
+
+```sh
+.venv/bin/python -B -m experiments.swat20261118.calibration_v2_gpu_smoke --profile score --out results/swat20261118/calibration-v2-gpu-smoke-score-v1 --job-name swat-calibration-v2-gpu-smoke-score-v1 --threads 2
+.venv/bin/python -B -m experiments.swat20261118.calibration_v2_gpu_smoke --profile label --out results/swat20261118/calibration-v2-gpu-smoke-label-v1 --job-name swat-calibration-v2-gpu-smoke-label-v1 --threads 2
+```
+
+Before GPU scheduling, the same CLI with `--cpu-fixture` and a fresh `/tmp/` output exercises the observation/assertion/receipt plumbing with B2/L16/C3 and compact weights. It is explicitly identified as tiny geometry and cannot replace either formal-shape GPU acceptance. Native rows are in `validation.jsonl`/`history.json`; `observations.json` contains the independent runtime observations; `receipt.json` binds all outputs with SHA256. Acceptance requires both this native receipt and its enclosing job to finish successfully.
