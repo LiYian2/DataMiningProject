@@ -1,0 +1,62 @@
+{
+  "utc": "2026-11-18T15:59:27.379244+00:00",
+  "stage": "wait_all_nine_fits",
+  "status": "RUNNING",
+  "normal_validation": [
+    {
+      "id": "label-strict-current-2021",
+      "sampler": "released",
+      "count": 1,
+      "first": {
+        "epoch": 1,
+        "validation": 0.033179108053445816,
+        "model_updates": 6185,
+        "mask_updates": 62,
+        "epoch_model_updates": 6185,
+        "epoch_mask_updates": 62,
+        "input_order_sha256": "9497d8a053c0efe37a4afd25ec7cb04884cedf560d75726ed20473ed86bf6554",
+        "batches": 6185,
+        "main_learning_rate": 4.000000000000002e-06,
+        "mask_learning_rate": 3.9999999999999956e-07,
+        "validation_seconds": 701.5569099523127,
+        "epoch_seconds": 10523.612358333543
+      },
+      "latest": {
+        "epoch": 1,
+        "validation": 0.033179108053445816,
+        "model_updates": 6185,
+        "mask_updates": 62,
+        "epoch_model_updates": 6185,
+        "epoch_mask_updates": 62,
+        "input_order_sha256": "9497d8a053c0efe37a4afd25ec7cb04884cedf560d75726ed20473ed86bf6554",
+        "batches": 6185,
+        "main_learning_rate": 4.000000000000002e-06,
+        "mask_learning_rate": 3.9999999999999956e-07,
+        "validation_seconds": 701.5569099523127,
+        "epoch_seconds": 10523.612358333543
+      }
+    }
+  ],
+  "files": [
+    {
+      "name": "fits/label-strict-current-2021/released/history.jsonl",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-2021/released/history.jsonl",
+      "bytes": 423,
+      "sha256": "852cc806b1119d795568af4e7819346926779957275678ad8584865239ef1120"
+    },
+    {
+      "name": "fits/label-strict-current-2021/released/validation.jsonl",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-2021/released/validation.jsonl",
+      "bytes": 61,
+      "sha256": "11a4804e5ae1d2157fb794b3d962f6c55e9b7d85524c1e283fe144edc95bbea6"
+    },
+    {
+      "name": "fits/label-strict-current-2021/released/status.json",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-2021/released/status.json",
+      "bytes": 5693,
+      "sha256": "75b42e00d18c7e2d5fc9f31776dff2a3a592dff0836aaedb5061ebed0902b7cc"
+    }
+  ],
+  "scope": "first finite normal validation snapshot; training remains RUNNING; no new test inference",
+  "snapshot_not_terminal": true
+}
