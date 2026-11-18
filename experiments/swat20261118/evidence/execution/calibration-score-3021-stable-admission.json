@@ -1,0 +1,177 @@
+{
+  "utc": "2026-11-18T15:57:04.756975+00:00",
+  "id": "calibration-score-3021",
+  "submission": {
+    "name": "swat-calibration-score-3021-fit-stable-v1",
+    "gpu": 1,
+    "socket": "/tmp/catch-redesign-20261118-gpu1.sock",
+    "tsp_id": 396,
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.swat20261118.calibration_run",
+      "fit",
+      "--package-dir",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1",
+      "--id",
+      "calibration-score-3021",
+      "--mode",
+      "stable",
+      "--job-name",
+      "swat-calibration-score-3021-fit-stable-v1",
+      "--threads",
+      "2"
+    ],
+    "source_commit": "b2e877100e574f5c0ee1821d8f80c987d19ea75f",
+    "submitted_utc": "2026-11-18T15:57:04.453028+00:00"
+  },
+  "original_error": "FloatingPointError('Nonfinite published forward; preserve failed attempt')",
+  "initial_free_mib": 20538,
+  "admitted_third": true,
+  "prior_running": [
+    "389",
+    "390"
+  ],
+  "active_state": "running",
+  "current_slots": "2",
+  "before": {
+    "utc": "2026-11-18T15:57:04.340493+00:00",
+    "counts": {
+      "COMPLETED": 5,
+      "QUEUED": 9,
+      "FAILED": 4,
+      "RUNNING": 5
+    },
+    "in_progress": {
+      "swat-bridge-label-released-current-2021-v2": {
+        "gpu": 0,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-released-current-3021-v1": {
+        "gpu": 1,
+        "state": "FAILED"
+      },
+      "swat-bridge-label-released-current-3021-v2": {
+        "gpu": 1,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-released-current-4021-v2": {
+        "gpu": 1,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-strict-current-2021-v1": {
+        "gpu": 0,
+        "state": "FAILED"
+      },
+      "swat-bridge-label-strict-current-2021-v2": {
+        "gpu": 0,
+        "state": "RUNNING",
+        "last_iter": 6100,
+        "epoch": 1,
+        "seconds_per_iter": 1.5948
+      },
+      "swat-bridge-label-strict-current-3021-v2": {
+        "gpu": 0,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-strict-current-4021-v2": {
+        "gpu": 1,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-strict-released-2021-v2": {
+        "gpu": 0,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-strict-released-3021-v2": {
+        "gpu": 1,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-strict-released-4021-v2": {
+        "gpu": 0,
+        "state": "QUEUED"
+      },
+      "swat-calibration-label-2021-fit-v1": {
+        "gpu": 0,
+        "state": "RUNNING",
+        "last_iter": 2200,
+        "epoch": 2,
+        "seconds_per_iter": 0.968
+      },
+      "swat-calibration-label-3021-fit-v1": {
+        "gpu": 1,
+        "state": "RUNNING",
+        "last_iter": 2200,
+        "epoch": 2,
+        "seconds_per_iter": 1.17
+      },
+      "swat-calibration-label-4021-fit-v1": {
+        "gpu": 1,
+        "state": "QUEUED"
+      },
+      "swat-calibration-score-2021-fit-stable-v1": {
+        "gpu": 0,
+        "state": "RUNNING",
+        "last_iter": 100,
+        "epoch": 1,
+        "seconds_per_iter": 0.8273
+      },
+      "swat-calibration-score-2021-fit-v1": {
+        "gpu": 0,
+        "state": "FAILED"
+      },
+      "swat-calibration-score-3021-fit-v1": {
+        "gpu": 1,
+        "state": "FAILED"
+      },
+      "swat-calibration-score-4021-fit-v1": {
+        "gpu": 1,
+        "state": "RUNNING",
+        "last_iter": 2000,
+        "epoch": 2,
+        "seconds_per_iter": 0.7028
+      }
+    },
+    "gpu": [
+      [
+        "0",
+        "42734",
+        "100",
+        "286.11"
+      ],
+      [
+        "1",
+        "28013",
+        "100",
+        "290.51"
+      ]
+    ],
+    "processes": [
+      [
+        "GPU-a9d66a06-acb4-f3a5-2f1a-d09810527397",
+        "1506738",
+        "16512"
+      ],
+      [
+        "GPU-a9d66a06-acb4-f3a5-2f1a-d09810527397",
+        "1511109",
+        "16338"
+      ],
+      [
+        "GPU-a9d66a06-acb4-f3a5-2f1a-d09810527397",
+        "1610997",
+        "9870"
+      ],
+      [
+        "GPU-bd399654-226a-ec8e-2c25-eec348c019ec",
+        "1506742",
+        "16512"
+      ],
+      [
+        "GPU-bd399654-226a-ec8e-2c25-eec348c019ec",
+        "1511114",
+        "11490"
+      ]
+    ]
+  }
+}
