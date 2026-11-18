@@ -1,0 +1,8 @@
+{
+  "status": "FAILED",
+  "phase": "WAIT_FITS",
+  "observed_utc": "2026-11-18T15:50:44.338108+00:00",
+  "error": "RuntimeError('Preserve failed job; no automatic retry: /hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-score-2021-fit-v1/receipt.json')",
+  "traceback": "Traceback (most recent call last):\n  File \"/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/calibration_post.py\", line 243, in main\n    controller=Controller(args);controller.run()\n                                ~~~~~~~~~~~~~~^^\n  File \"/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/calibration_post.py\", line 202, in run\n    self.wait_fits()\n    ~~~~~~~~~~~~~~^^\n  File \"/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/calibration_post.py\", line 134, in wait_fits\n    state=outer_state(c.ROOT/'results/redesign20261118/jobs'/task['job_name']/'receipt.json')\n  File \"/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/calibration_post.py\", line 64, in outer_state\n    raise RuntimeError(f'Preserve failed job; no automatic retry: {path}')\nRuntimeError: Preserve failed job; no automatic retry: /hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-score-2021-fit-v1/receipt.json\n",
+  "preserve_all_outputs": true
+}

@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/calibration_post.py", line 252, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/calibration_post.py", line 243, in main
+    controller=Controller(args);controller.run()
+                                ~~~~~~~~~~~~~~^^
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/calibration_post.py", line 202, in run
+    self.wait_fits()
+    ~~~~~~~~~~~~~~^^
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/calibration_post.py", line 134, in wait_fits
+    state=outer_state(c.ROOT/'results/redesign20261118/jobs'/task['job_name']/'receipt.json')
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/calibration_post.py", line 64, in outer_state
+    raise RuntimeError(f'Preserve failed job; no automatic retry: {path}')
+RuntimeError: Preserve failed job; no automatic retry: /hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-score-2021-fit-v1/receipt.json
