@@ -1,0 +1,25 @@
+{
+  "name": "official-table2-v1",
+  "hostname": "f71de4630dd3",
+  "pid": 1297834,
+  "gpu": "cpu",
+  "cuda_visible_devices": "",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.official_summary",
+    "--suite",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official-suite.json",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/table2"
+  ],
+  "threads": 2,
+  "parent_commit": "327375bf430d5e0476e29f7f60af843792f1208d",
+  "started_utc": "2026-11-18T07:37:46.054252+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 0.0981681328266859,
+  "ended_utc": "2026-11-18T07:37:46.153141+00:00",
+  "child_peak_rss_kib": 19560
+}

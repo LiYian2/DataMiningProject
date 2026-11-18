@@ -1,0 +1,22 @@
+{
+  "name": "official-suite-v1",
+  "gpu": "cpu",
+  "socket": "/tmp/catch-redesign-20261118-cpu.sock",
+  "tsp_id": 27,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.historical_official",
+    "suite",
+    "--freeze",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official-freeze.json",
+    "--replay",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/replay-score2021",
+    "--replay",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/replay-label2021",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official-suite.json"
+  ],
+  "source_commit": "327375bf430d5e0476e29f7f60af843792f1208d",
+  "submitted_utc": "2026-11-18T07:37:16.506863+00:00"
+}

@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "kind": "historical_swat_source_manifest",
+  "source_host": "mgmt-6",
+  "source_directory": "/hpc2hdd/home/aiaa3111_l02_011/dm/results/swat/full/catch-score-2021",
+  "files": {
+    "calibration_scores.npy": {
+      "bytes": 393344,
+      "sha256": "789077306c5461990c36bcb476589f1a864a055644eff1e409bac3e65f80d13a"
+    },
+    "checkpoint.pt": {
+      "bytes": 1546942773,
+      "sha256": "b70723304b0c7290b72f3ec442dac54c1c94e6895f300f1df0840c4911de789a"
+    },
+    "data_manifest.json": {
+      "bytes": 2262,
+      "sha256": "bdc14c8f8a2de4761cfa348b3888aa273a895c4034ca3129c3a464cb60ac3b1a"
+    },
+    "events.csv": {
+      "bytes": 2231,
+      "sha256": "b2a057932233bd142f1050ed40f0def152ec4306879666fbd5700ec63b20e4fb"
+    },
+    "inference_rng.pt": {
+      "bytes": 6933,
+      "sha256": "56b4cbab0bbdd8cd8c79d0d43f2b7545cd546ff240f9f42f9ed8806698524544"
+    },
+    "metadata.json": {
+      "bytes": 2766,
+      "sha256": "85f399df48e169464004e3c82224517945e7a1d775ee2634a1053fc29ef19567"
+    },
+    "metrics.json": {
+      "bytes": 792,
+      "sha256": "d702613cd11b1fad7567c69e200ffa951cf84fda63b72942c136b756e996ce5e"
+    },
+    "published_metrics.json": {
+      "bytes": 116,
+      "sha256": "745e5a7e5d07ada80f4d0ecca5243dc1ef036d335d183c62a27612427fdf5487"
+    },
+    "run.py": {
+      "bytes": 19502,
+      "sha256": "387835f88fca427f884d039203adfbb57b0f50461846ec0168e437cca64d636d"
+    },
+    "scaler.pkl": {
+      "bytes": 1649,
+      "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+    },
+    "status.json": {
+      "bytes": 69,
+      "sha256": "b0235c904d62ed56931b300cbd71e0cbb0ca4756747da21ef8551e2c540f75ec"
+    },
+    "test_scores.npy": {
+      "bytes": 1794176,
+      "sha256": "4352ba788cb197243f9d71c7123f7f5277794b940a9dd0df154cf9beb45269e3"
+    },
+    "upstream.patch": {
+      "bytes": 5535,
+      "sha256": "4d78503724b9208a07dcf26fba2abbac3fdad38ba05c06bec7ff45af59b55515"
+    },
+    "validation.jsonl": {
+      "bytes": 177,
+      "sha256": "3200b8adb5b7a43312fb40160ea0f9ceeb11ed8784462c18edb2dd5ea1908a67"
+    }
+  },
+  "historical_outputs_already_observed": true,
+  "data_cache": {
+    "source_directory": "/hpc2hdd/home/aiaa3111_l02_011/dm/.cache/swat",
+    "manifest": {
+      "source": "/hpc2hdd/home/aiaa3111_l02_010/dm/dataset/anomaly_detect/data/SWAT.csv",
+      "sha256": "a8bad2c5f770dbd04e7ad44f58f565caf1c4fe1a68ab62d2d8625adb4d4cdceb",
+      "source_bytes": 976006181,
+      "shape": [
+        944919,
+        51
+      ],
+      "columns": [
+        "FIT101",
+        "LIT101",
+        " MV101",
+        "P101",
+        "P102",
+        " AIT201",
+        "AIT202",
+        "AIT203",
+        "FIT201",
+        " MV201",
+        " P201",
+        " P202",
+        "P203",
+        " P204",
+        "P205",
+        "P206",
+        "DPIT301",
+        "FIT301",
+        "LIT301",
+        "MV301",
+        "MV302",
+        " MV303",
+        "MV304",
+        "P301",
+        "P302",
+        "AIT401",
+        "AIT402",
+        "FIT401",
+        "LIT401",
+        "P401",
+        "P402",
+        "P403",
+        "P404",
+        "UV401",
+        "AIT501",
+        "AIT502",
+        "AIT503",
+        "AIT504",
+        "FIT501",
+        "FIT502",
+        "FIT503",
+        "FIT504",
+        "P501",
+        "P502",
+        "PIT501",
+        "PIT502",
+        "PIT503",
+        "FIT601",
+        "P601",
+        "P602",
+        "P603"
+      ],
+      "constant_fit_columns": [
+        "P102",
+        " P201",
+        " P202",
+        " P204",
+        "P206",
+        "P401",
+        "P403",
+        "P404",
+        "P502",
+        "P601",
+        "P603"
+      ],
+      "train_positive_points": 0,
+      "test_positive_points": 54621,
+      "test_label_runs": 35,
+      "protocol": {
+        "dataset": "SWAT.csv",
+        "train_end": 495000,
+        "fit_end": 396000,
+        "calibration_end": 494304,
+        "test_evaluation_length": 448512,
+        "validation_false_positive_rate": 0.01,
+        "sample_period_seconds_assumption": 1,
+        "alarm_merge_gap_samples": 0,
+        "seeds": [
+          2021,
+          2022,
+          2023
+        ],
+        "pca": {
+          "n_components": 0.95,
+          "svd_solver": "full"
+        },
+        "isolation_forest": {
+          "n_estimators": 100,
+          "max_samples": 256,
+          "contamination": "auto",
+          "max_features": 1.0,
+          "bootstrap": false
+        },
+        "paper": {
+          "url": "https://arxiv.org/html/2410.12261v5",
+          "table": 2,
+          "catch_score_roc_auc": 0.345,
+          "catch_label_affiliation_f1": 0.755,
+          "note": "Paper PCA uses TODS PCAODetector and IF uses Merlion; our sklearn baselines are independently specified, not exact reproductions of those wrappers."
+        }
+      },
+      "time_note": "CSV date is an integer index, not original wall-clock timestamps. 1 Hz assumed for hourly rates; label runs are not verified attack IDs."
+    },
+    "files": {
+      "manifest.json": {
+        "bytes": 2262,
+        "sha256": "bdc14c8f8a2de4761cfa348b3888aa273a895c4034ca3129c3a464cb60ac3b1a"
+      },
+      "features.npy": {
+        "bytes": 385527080,
+        "sha256": "e032d674daa9c15c76a59e1819b5d342ec4c802b7311bf2491ec311e88bd4475"
+      },
+      "labels.npy": {
+        "bytes": 945047,
+        "sha256": "58473d5d67df6f21649a0a9b182d790503bcface9ad265d6d033cd0a5c357e1e"
+      }
+    }
+  }
+}

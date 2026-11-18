@@ -1,0 +1,17 @@
+{
+  "name": "official-table2-v1",
+  "gpu": "cpu",
+  "socket": "/tmp/catch-redesign-20261118-cpu.sock",
+  "tsp_id": 28,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.official_summary",
+    "--suite",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official-suite.json",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/table2"
+  ],
+  "source_commit": "327375bf430d5e0476e29f7f60af843792f1208d",
+  "submitted_utc": "2026-11-18T07:37:45.997992+00:00"
+}

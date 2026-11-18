@@ -1,0 +1,42 @@
+{
+  "status": "COMPLETED",
+  "evaluation_watcher": {
+    "tool_session_id": 21595,
+    "process_exit_code": 0,
+    "completion_event": {
+      "type": "ALL_SIX_COMPLETED_REVERIFY_NATIVE_ARTIFACTS",
+      "utc": "2026-11-18T07:36:41.010547+00:00"
+    },
+    "journal": "evaluation-watcher.jsonl",
+    "journal_sha256": "8a871236889d7905e8c6f60dd4ef4a6d3262276be1acb631ed4427a1a0ca36c6",
+    "script_sha256": "168947396d8cac0d5db40940136ece4689fca69eae676dfa69b06b981e0d5a63"
+  },
+  "old_training_observers": [
+    {
+      "pid": 1022078,
+      "alive": false
+    },
+    {
+      "pid": 1163594,
+      "alive": false
+    }
+  ],
+  "cleanup_action": "None: all identified observers exited naturally",
+  "scientific_payloads_signaled": false,
+  "other_project_processes_signaled": false,
+  "old_training_terminal_journals": [
+    {
+      "source": "/tmp/catch-formal-watch-20261118.jsonl",
+      "archive_path": "training-status-watcher.log",
+      "sha256": "5d13b3f346653a53a6611802cb245d3f87a0037b29d6dae33f39ae8e5d1aa602",
+      "final_marker": "ALL_30_FORMAL_AND_4_OFFICIAL_COMPLETED"
+    },
+    {
+      "source": "/tmp/catch-official-native-watch-20261118.jsonl",
+      "archive_path": "training-native-watcher.log",
+      "sha256": "0d09d48f030520115c33b560d2d88837339f284ea385a0f6d84fb9406b8d149b",
+      "final_marker": "ALL_FOUR_OFFICIAL_NATIVE_LOGS_TERMINAL"
+    }
+  ],
+  "old_training_observer_exit_codes": "Not captured by this agent; terminal markers and absent known remote PIDs were verified"
+}

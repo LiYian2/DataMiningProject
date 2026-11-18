@@ -1,0 +1,332 @@
+{
+  "schema_version": 1,
+  "status": "COMPLETED",
+  "scope": "six_official_published_metrics",
+  "fits": [
+    {
+      "profile": "label",
+      "seed": 2021,
+      "mode": "released",
+      "origin": "historical_already_observed",
+      "checkpoint_sha256": "bb203fc78bff4cd59aa1b03b5501b743721a5336aec038187ded221ed4a49828",
+      "metrics": {
+        "affiliation_f1": 0.7563309145330859,
+        "f1": 0.08611474384488543,
+        "anomaly_ratio_percent": 3.0,
+        "zero_padded_tail_points": 63
+      },
+      "metrics_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/catch-label-2021/published_metrics.json",
+      "metrics_sha256": "ca4ba7a324058f5873786c654c58d448be4ac6e25527ce6d9e47cc9ab2f5ad8c",
+      "evaluation_receipt_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/replay-label2021/replay_receipt.json",
+      "evaluation_receipt_sha256": "90691125c4f22a687af1c7ca864e9042b49e2f2049ae1a340f1364b0fbfedbad",
+      "replay_tolerance": {
+        "score_rtol": 0.0001,
+        "score_atol": 1e-06,
+        "metric_atol": 1e-06,
+        "label_decision_mismatches_allowed": 0,
+        "bitwise_equality_required": false,
+        "saved_metric_arithmetic_atol": 1e-12
+      },
+      "archive_status": "ADMITTED",
+      "replay_status": "DISCREPANCY",
+      "training_gpu": "NVIDIA A800-SXM4-80GB",
+      "training_torch": "2.13.0+cu126",
+      "training_python": "3.13.16 (main, Oct  9 2026, 15:23:36) [Clang 22.1.3 ]",
+      "replay_gpu": "NVIDIA A40",
+      "replay_comparison": {
+        "score_bitwise_equal": false,
+        "score_within_tolerance": false,
+        "score_dtype": "float32",
+        "original_score_dtype": "float32",
+        "score_max_abs_difference": 0.1089634895324707,
+        "score_rms_difference": 0.0006509969853544241,
+        "score_points_outside_tolerance": 297035,
+        "metric_absolute_differences": {
+          "affiliation_f1": 0.0019174614192148942,
+          "f1": 0.0006229244759586305,
+          "anomaly_ratio_percent": 0.0,
+          "zero_padded_tail_points": 0
+        },
+        "metrics_within_tolerance": false,
+        "label_decision_mismatches": 1237,
+        "label_decisions_bitwise_equal": false,
+        "verified": false
+      },
+      "original_historical_metrics_used": true
+    },
+    {
+      "profile": "label",
+      "seed": 3021,
+      "mode": "released",
+      "origin": "fresh_current_campaign",
+      "checkpoint_sha256": "4a1fe9bfb98a7640a7b965505932aaa574501da488f91b4af29c6c1db8e7f6b3",
+      "metrics": {
+        "affiliation_f1": 0.7439694113015983,
+        "f1": 0.08463784630724307,
+        "anomaly_ratio_percent": 3.0,
+        "profile": "label",
+        "seed": 3021,
+        "mode": "released",
+        "zero_padded_tail_points": 63,
+        "seconds": 5049.117003667168,
+        "freeze_sha256": "199ae2d06e8aa67b2c62ece928c38b667fde6781bd612ec99fcd7b62f84d5254",
+        "score_sha256": "cb8c0e2e939efcbc6d04d9c75e82ad4a805dee88910fd37986b4f91502909b39",
+        "protocol": "Published profile, native tail padding and native evaluator; no independent normal calibration"
+      },
+      "metrics_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-3021/released/published_metrics.json",
+      "metrics_sha256": "d770e2c5f0562c373aeb58f7b874cb404c66a463a1d57d8f07952856a10181c7",
+      "evaluation_receipt_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-3021/released/mixed_evaluation_receipt.json",
+      "evaluation_receipt_sha256": "91ca0b739b7a6651f52473649ce5081dfbcc0cb01ba87f9a0fa2cee4afcf6062",
+      "replay_tolerance": {
+        "score_rtol": 0.0001,
+        "score_atol": 1e-06,
+        "metric_atol": 1e-06,
+        "label_decision_mismatches_allowed": 0,
+        "bitwise_equality_required": false,
+        "saved_metric_arithmetic_atol": 1e-12
+      },
+      "archive_status": "not_applicable",
+      "replay_status": "not_applicable",
+      "training_gpu": "NVIDIA A40",
+      "training_torch": "2.13.0+cu126",
+      "training_python": "3.13.16 (main, Oct 14 2026, 01:04:01) [Clang 23.1.3 ]",
+      "replay_gpu": null,
+      "replay_comparison": null,
+      "original_historical_metrics_used": false
+    },
+    {
+      "profile": "label",
+      "seed": 4021,
+      "mode": "released",
+      "origin": "fresh_current_campaign",
+      "checkpoint_sha256": "746a7c6a9b5346b41db5f5c4ea3b604cfae523725a3b5c642d78a1cdeca373d6",
+      "metrics": {
+        "affiliation_f1": 0.743525757762657,
+        "f1": 0.09048260222521437,
+        "anomaly_ratio_percent": 3.0,
+        "profile": "label",
+        "seed": 4021,
+        "mode": "released",
+        "zero_padded_tail_points": 63,
+        "seconds": 5161.298728547059,
+        "freeze_sha256": "199ae2d06e8aa67b2c62ece928c38b667fde6781bd612ec99fcd7b62f84d5254",
+        "score_sha256": "ecf99855662807f8a1cc3e57554c9592c757d7c1c0e9dee9b62aac1b4403a886",
+        "protocol": "Published profile, native tail padding and native evaluator; no independent normal calibration"
+      },
+      "metrics_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-4021/released/published_metrics.json",
+      "metrics_sha256": "aa2d4e4ac3a02af8407b352554645ba584c2083dae2685d6ff6d2d47156bc1ed",
+      "evaluation_receipt_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-4021/released/mixed_evaluation_receipt.json",
+      "evaluation_receipt_sha256": "df27076a63302b688a9f845bb4fa35a03014624f674e3c8992fe466a594d9af1",
+      "replay_tolerance": {
+        "score_rtol": 0.0001,
+        "score_atol": 1e-06,
+        "metric_atol": 1e-06,
+        "label_decision_mismatches_allowed": 0,
+        "bitwise_equality_required": false,
+        "saved_metric_arithmetic_atol": 1e-12
+      },
+      "archive_status": "not_applicable",
+      "replay_status": "not_applicable",
+      "training_gpu": "NVIDIA A40",
+      "training_torch": "2.13.0+cu126",
+      "training_python": "3.13.16 (main, Oct 14 2026, 01:04:01) [Clang 23.1.3 ]",
+      "replay_gpu": null,
+      "replay_comparison": null,
+      "original_historical_metrics_used": false
+    },
+    {
+      "profile": "score",
+      "seed": 2021,
+      "mode": "released",
+      "origin": "historical_already_observed",
+      "checkpoint_sha256": "b70723304b0c7290b72f3ec442dac54c1c94e6895f300f1df0840c4911de789a",
+      "metrics": {
+        "roc_auc": 0.34557022927542874,
+        "average_precision": 0.16311376523149815,
+        "zero_padded_tail_points": 1407
+      },
+      "metrics_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/catch-score-2021/published_metrics.json",
+      "metrics_sha256": "745e5a7e5d07ada80f4d0ecca5243dc1ef036d335d183c62a27612427fdf5487",
+      "evaluation_receipt_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/replay-score2021/replay_receipt.json",
+      "evaluation_receipt_sha256": "5b3579a91b4bb2653b811c634dfdb28192d5b1399dbdeb7374a14db3b63f94ef",
+      "replay_tolerance": {
+        "score_rtol": 0.0001,
+        "score_atol": 1e-06,
+        "metric_atol": 1e-06,
+        "label_decision_mismatches_allowed": 0,
+        "bitwise_equality_required": false,
+        "saved_metric_arithmetic_atol": 1e-12
+      },
+      "archive_status": "ADMITTED",
+      "replay_status": "DISCREPANCY",
+      "training_gpu": "NVIDIA A800-SXM4-80GB",
+      "training_torch": "2.13.0+cu126",
+      "training_python": "3.13.16 (main, Oct  9 2026, 15:23:36) [Clang 22.1.3 ]",
+      "replay_gpu": "NVIDIA A40",
+      "replay_comparison": {
+        "score_bitwise_equal": false,
+        "score_within_tolerance": false,
+        "score_dtype": "float32",
+        "original_score_dtype": "float32",
+        "score_max_abs_difference": 0.04261350631713867,
+        "score_rms_difference": 0.0002785236188541076,
+        "score_points_outside_tolerance": 398435,
+        "metric_absolute_differences": {
+          "roc_auc": 5.683796421601661e-05,
+          "average_precision": 0.0002911310793969335,
+          "zero_padded_tail_points": 0
+        },
+        "metrics_within_tolerance": false,
+        "label_decision_mismatches": null,
+        "label_decisions_bitwise_equal": null,
+        "verified": false
+      },
+      "original_historical_metrics_used": true
+    },
+    {
+      "profile": "score",
+      "seed": 3021,
+      "mode": "released",
+      "origin": "fresh_current_campaign",
+      "checkpoint_sha256": "0481506a1ae43e10d1d475781a6420fb85acb5a471ba2e15f4d9b0d60ffd7ee5",
+      "metrics": {
+        "roc_auc": 0.34155477161134096,
+        "average_precision": 0.14952996997327522,
+        "profile": "score",
+        "seed": 3021,
+        "mode": "released",
+        "zero_padded_tail_points": 1407,
+        "seconds": 4.33101571071893,
+        "freeze_sha256": "199ae2d06e8aa67b2c62ece928c38b667fde6781bd612ec99fcd7b62f84d5254",
+        "score_sha256": "c07c6df37ef07c68b206a7a54ab70a21f94b04ada0cc3554b65b7e16db9a2b67",
+        "protocol": "Published profile, native tail padding and native evaluator; no independent normal calibration"
+      },
+      "metrics_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/score-3021/released/published_metrics.json",
+      "metrics_sha256": "ae6968affb190e6bd3fe866953f6173cfd242082ff86cdd97cd4478bba06864a",
+      "evaluation_receipt_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/score-3021/released/mixed_evaluation_receipt.json",
+      "evaluation_receipt_sha256": "408923bddbf8dcac5eb042f7686bc44271c89ac5423159b1a613824d35549e92",
+      "replay_tolerance": {
+        "score_rtol": 0.0001,
+        "score_atol": 1e-06,
+        "metric_atol": 1e-06,
+        "label_decision_mismatches_allowed": 0,
+        "bitwise_equality_required": false,
+        "saved_metric_arithmetic_atol": 1e-12
+      },
+      "archive_status": "not_applicable",
+      "replay_status": "not_applicable",
+      "training_gpu": "NVIDIA A40",
+      "training_torch": "2.13.0+cu126",
+      "training_python": "3.13.16 (main, Oct 14 2026, 01:04:01) [Clang 23.1.3 ]",
+      "replay_gpu": null,
+      "replay_comparison": null,
+      "original_historical_metrics_used": false
+    },
+    {
+      "profile": "score",
+      "seed": 4021,
+      "mode": "released",
+      "origin": "fresh_current_campaign",
+      "checkpoint_sha256": "57eaa47d2e346608fb4cf0fc1948def48ddb01e3adb7895a688eedaeec8ba749",
+      "metrics": {
+        "roc_auc": 0.340688310964115,
+        "average_precision": 0.14946021428133327,
+        "profile": "score",
+        "seed": 4021,
+        "mode": "released",
+        "zero_padded_tail_points": 1407,
+        "seconds": 4.713305484503508,
+        "freeze_sha256": "199ae2d06e8aa67b2c62ece928c38b667fde6781bd612ec99fcd7b62f84d5254",
+        "score_sha256": "60168578be46e06aa0a87d03f80ea8995122b8519a7557bac3955a1bc8c6c871",
+        "protocol": "Published profile, native tail padding and native evaluator; no independent normal calibration"
+      },
+      "metrics_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/score-4021/released/published_metrics.json",
+      "metrics_sha256": "8e35c7c038d0e1f8bf3bcacc8f38e33954beaee85f83cbb278ef1f40be7d6fef",
+      "evaluation_receipt_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/score-4021/released/mixed_evaluation_receipt.json",
+      "evaluation_receipt_sha256": "c80385c20fd229911679301c620224de96787c49f1ad4a8624e237f0ce8d5b5e",
+      "replay_tolerance": {
+        "score_rtol": 0.0001,
+        "score_atol": 1e-06,
+        "metric_atol": 1e-06,
+        "label_decision_mismatches_allowed": 0,
+        "bitwise_equality_required": false,
+        "saved_metric_arithmetic_atol": 1e-12
+      },
+      "archive_status": "not_applicable",
+      "replay_status": "not_applicable",
+      "training_gpu": "NVIDIA A40",
+      "training_torch": "2.13.0+cu126",
+      "training_python": "3.13.16 (main, Oct 14 2026, 01:04:01) [Clang 23.1.3 ]",
+      "replay_gpu": null,
+      "replay_comparison": null,
+      "original_historical_metrics_used": false
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official-freeze.json",
+      "sha256": "199ae2d06e8aa67b2c62ece928c38b667fde6781bd612ec99fcd7b62f84d5254"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/catch-label-2021/published_metrics.json",
+      "sha256": "ca4ba7a324058f5873786c654c58d448be4ac6e25527ce6d9e47cc9ab2f5ad8c"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/replay-label2021/replay_receipt.json",
+      "sha256": "90691125c4f22a687af1c7ca864e9042b49e2f2049ae1a340f1364b0fbfedbad"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-3021/released/published_metrics.json",
+      "sha256": "d770e2c5f0562c373aeb58f7b874cb404c66a463a1d57d8f07952856a10181c7"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-3021/released/mixed_evaluation_receipt.json",
+      "sha256": "91ca0b739b7a6651f52473649ce5081dfbcc0cb01ba87f9a0fa2cee4afcf6062"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-4021/released/published_metrics.json",
+      "sha256": "aa2d4e4ac3a02af8407b352554645ba584c2083dae2685d6ff6d2d47156bc1ed"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-4021/released/mixed_evaluation_receipt.json",
+      "sha256": "df27076a63302b688a9f845bb4fa35a03014624f674e3c8992fe466a594d9af1"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/catch-score-2021/published_metrics.json",
+      "sha256": "745e5a7e5d07ada80f4d0ecca5243dc1ef036d335d183c62a27612427fdf5487"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/replay-score2021/replay_receipt.json",
+      "sha256": "5b3579a91b4bb2653b811c634dfdb28192d5b1399dbdeb7374a14db3b63f94ef"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/score-3021/released/published_metrics.json",
+      "sha256": "ae6968affb190e6bd3fe866953f6173cfd242082ff86cdd97cd4478bba06864a"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/score-3021/released/mixed_evaluation_receipt.json",
+      "sha256": "408923bddbf8dcac5eb042f7686bc44271c89ac5423159b1a613824d35549e92"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/score-4021/released/published_metrics.json",
+      "sha256": "8e35c7c038d0e1f8bf3bcacc8f38e33954beaee85f83cbb278ef1f40be7d6fef"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/score-4021/released/mixed_evaluation_receipt.json",
+      "sha256": "c80385c20fd229911679301c620224de96787c49f1ad4a8624e237f0ce8d5b5e"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official-suite_table2.csv",
+      "sha256": "423c3a0a7264f6186a218ce48de811c2f889fc5a9ae7f0822fe59b25154f7b77"
+    }
+  ],
+  "historical2021_already_observed": true,
+  "fresh_seeds": [
+    3021,
+    4021
+  ],
+  "historical_replay_is_validation_not_new_selection": true,
+  "historical_replays_all_verified": false,
+  "replay_discrepancy_does_not_invalidate_authenticated_original_metrics": true,
+  "independent_normal_calibration": false
+}

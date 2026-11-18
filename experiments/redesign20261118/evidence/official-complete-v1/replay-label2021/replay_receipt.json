@@ -1,0 +1,64 @@
+{
+  "status": "DISCREPANCY",
+  "origin": "historical_replay",
+  "profile": "label",
+  "seed": 2021,
+  "archive": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/catch-label-2021",
+  "freeze_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official-freeze.json",
+  "freeze_sha256": "199ae2d06e8aa67b2c62ece928c38b667fde6781bd612ec99fcd7b62f84d5254",
+  "replay_tolerance": {
+    "score_rtol": 0.0001,
+    "score_atol": 1e-06,
+    "metric_atol": 1e-06,
+    "label_decision_mismatches_allowed": 0,
+    "bitwise_equality_required": false,
+    "saved_metric_arithmetic_atol": 1e-12
+  },
+  "all_six_checkpoints_verified_before_test_forward": true,
+  "original_historical_outputs_already_observed": true,
+  "environment": {
+    "python": "3.13.16 (main, Oct 14 2026, 01:04:01) [Clang 23.1.3 ]",
+    "platform": "Linux-5.4.0-162-generic-x86_64-with-glibc2.35",
+    "host": "f71de4630dd3",
+    "versions": {
+      "torch": "2.13.0+cu126",
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1"
+    },
+    "device": "cuda:0",
+    "cuda_runtime": "12.6",
+    "cudnn_deterministic": false,
+    "cudnn_benchmark": false,
+    "gpu": "NVIDIA A40"
+  },
+  "comparison": {
+    "score_bitwise_equal": false,
+    "score_within_tolerance": false,
+    "score_dtype": "float32",
+    "original_score_dtype": "float32",
+    "score_max_abs_difference": 0.1089634895324707,
+    "score_rms_difference": 0.0006509969853544241,
+    "score_points_outside_tolerance": 297035,
+    "metric_absolute_differences": {
+      "affiliation_f1": 0.0019174614192148942,
+      "f1": 0.0006229244759586305,
+      "anomaly_ratio_percent": 0.0,
+      "zero_padded_tail_points": 0
+    },
+    "metrics_within_tolerance": false,
+    "label_decision_mismatches": 1237,
+    "label_decisions_bitwise_equal": false,
+    "verified": false
+  },
+  "artifacts": {
+    "test_scores.npy": "43a31dab31fe1912302e18f935dc583676ec128263fb490f6b5d0b04c8c07f6c",
+    "published_metrics.json": "b54a321d2dca1f504dd0cd7dcb30080f0b110689c26a663ee57a40256e57038c",
+    "published_predictions.npy": "142f7aa506fc6e988daea2d778e7bddf1164da149dd06141c781f3dfe2679b9d"
+  },
+  "seconds": 4162.931982467882,
+  "completed_full_replay": true,
+  "primary_result_remains_original_historical_metrics": true,
+  "no_tolerance_adjustment_or_model_reselection": true
+}

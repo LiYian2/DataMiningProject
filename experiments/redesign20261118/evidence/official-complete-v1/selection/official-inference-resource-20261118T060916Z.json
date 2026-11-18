@@ -1,0 +1,51 @@
+{
+  "status": "MEASURED",
+  "utc": "2026-11-18T06:09:18.747340+00:00",
+  "snapshot_seconds": 2.001633033156395,
+  "cgroup_before": {
+    "/proc/self/cgroup": "12:rdma:/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4\n11:cpuset:/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4\n10:devices:/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4\n9:pids:/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4\n8:cpu,cpuacct:/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4\n7:freezer:/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4\n6:perf_event:/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4\n5:hugetlb:/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4\n4:blkio:/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4\n3:memory:/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4\n2:net_cls,net_prio:/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4\n1:name=systemd:/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4\n0::/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4",
+    "/sys/fs/cgroup/cpu/cpu.cfs_quota_us": "1600000",
+    "/sys/fs/cgroup/cpu/cpu.cfs_period_us": "100000",
+    "/sys/fs/cgroup/cpu/cpu.stat": "nr_periods 1880704\nnr_throttled 448\nthrottled_time 899897003423",
+    "/sys/fs/cgroup/cpuacct/cpuacct.usage": "395175537611249",
+    "/sys/fs/cgroup/cpu,cpuacct/cpu.cfs_quota_us": "1600000",
+    "/sys/fs/cgroup/cpu,cpuacct/cpu.cfs_period_us": "100000",
+    "/sys/fs/cgroup/cpu,cpuacct/cpu.stat": "nr_periods 1880704\nnr_throttled 448\nthrottled_time 899897003423",
+    "/sys/fs/cgroup/cpu,cpuacct/cpuacct.usage": "395175537611249",
+    "/sys/fs/cgroup/memory/memory.usage_in_bytes": "8893931520",
+    "/sys/fs/cgroup/memory/memory.limit_in_bytes": "9223372036854771712"
+  },
+  "cgroup_after": {
+    "/proc/self/cgroup": "12:rdma:/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4\n11:cpuset:/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4\n10:devices:/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4\n9:pids:/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4\n8:cpu,cpuacct:/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4\n7:freezer:/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4\n6:perf_event:/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4\n5:hugetlb:/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4\n4:blkio:/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4\n3:memory:/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4\n2:net_cls,net_prio:/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4\n1:name=systemd:/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4\n0::/docker/f71de4630dd3bccafe63b05bb367e062c9d2eaf6a87736e386fb7748291d1fb4",
+    "/sys/fs/cgroup/cpu/cpu.cfs_quota_us": "1600000",
+    "/sys/fs/cgroup/cpu/cpu.cfs_period_us": "100000",
+    "/sys/fs/cgroup/cpu/cpu.stat": "nr_periods 1880724\nnr_throttled 448\nthrottled_time 899897003423",
+    "/sys/fs/cgroup/cpuacct/cpuacct.usage": "395177075614672",
+    "/sys/fs/cgroup/cpu,cpuacct/cpu.cfs_quota_us": "1600000",
+    "/sys/fs/cgroup/cpu,cpuacct/cpu.cfs_period_us": "100000",
+    "/sys/fs/cgroup/cpu,cpuacct/cpu.stat": "nr_periods 1880724\nnr_throttled 448\nthrottled_time 899897003423",
+    "/sys/fs/cgroup/cpu,cpuacct/cpuacct.usage": "395177075614672",
+    "/sys/fs/cgroup/memory/memory.usage_in_bytes": "8892432384",
+    "/sys/fs/cgroup/memory/memory.limit_in_bytes": "9223372036854771712"
+  },
+  "nvidia_smi": {
+    "gpu": "0, GPU-a9d66a06-acb4-f3a5-2f1a-d09810527397, NVIDIA A40, 49140, 443, 34, 12\n1, GPU-bd399654-226a-ec8e-2c25-eec348c019ec, NVIDIA A40, 49140, 443, 34, 12",
+    "processes": "GPU-a9d66a06-acb4-f3a5-2f1a-d09810527397, 1201141, /hpc2hdd/home/wchen330/super_resolution/code/baseline/MINet/.venv/bin/python, 436\nGPU-bd399654-226a-ec8e-2c25-eec348c019ec, 1265150, /hpc2hdd/home/wchen330/super_resolution/code/baseline/MINet/.venv/bin/python, 436"
+  },
+  "frozen_source_unchanged": true,
+  "models_or_attack_arrays_read": false,
+  "planned_threads_per_job": 2,
+  "planned_gpu_profiles": {
+    "0": [
+      "score2021-replay",
+      "score3021-fresh",
+      "label2021-replay"
+    ],
+    "1": [
+      "score4021-fresh",
+      "label3021-fresh",
+      "label4021-fresh"
+    ]
+  },
+  "queue_capacity_unchanged": 4
+}

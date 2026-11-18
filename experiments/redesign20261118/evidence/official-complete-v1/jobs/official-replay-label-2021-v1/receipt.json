@@ -1,0 +1,30 @@
+{
+  "name": "official-replay-label-2021-v1",
+  "hostname": "f71de4630dd3",
+  "pid": 1266555,
+  "gpu": "0",
+  "cuda_visible_devices": "0",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.historical_official",
+    "replay",
+    "--profile",
+    "label",
+    "--freeze",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official-freeze.json",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/replay-label2021",
+    "--threads",
+    "2"
+  ],
+  "threads": 2,
+  "parent_commit": "a670ceae540a83a83dee87d4f11d4879dba77424",
+  "started_utc": "2026-11-18T06:09:49.401160+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 4175.014775348827,
+  "ended_utc": "2026-11-18T07:19:24.416678+00:00",
+  "child_peak_rss_kib": 23174164
+}

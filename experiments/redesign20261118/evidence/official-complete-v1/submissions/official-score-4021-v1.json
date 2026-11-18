@@ -1,0 +1,22 @@
+{
+  "name": "official-score-4021-v1",
+  "gpu": 0,
+  "socket": "/tmp/catch-redesign-20261118-gpu0.sock",
+  "tsp_id": 20,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.official_control",
+    "fit-auto",
+    "--profile",
+    "score",
+    "--seed",
+    "4021",
+    "--threads",
+    "2",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/score-4021"
+  ],
+  "source_commit": "da582a3e4f6ca18e74e6f68da4c7bbd7d09632bd",
+  "submitted_utc": "2026-11-17T19:02:49.922123+00:00"
+}

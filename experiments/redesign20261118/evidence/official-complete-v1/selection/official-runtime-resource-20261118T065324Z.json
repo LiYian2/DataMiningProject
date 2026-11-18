@@ -1,0 +1,208 @@
+{
+  "status": "MEASURED",
+  "utc": "2026-11-18T06:53:26.799551+00:00",
+  "snapshot_seconds": 2.004273128695786,
+  "cgroup_before": {
+    "/sys/fs/cgroup/cpu/cpu.cfs_quota_us": "1600000",
+    "/sys/fs/cgroup/cpu/cpu.cfs_period_us": "100000",
+    "/sys/fs/cgroup/cpu/cpu.stat": "nr_periods 1907184\nnr_throttled 448\nthrottled_time 899897003423",
+    "/sys/fs/cgroup/cpuacct/cpuacct.usage": "406517667462920",
+    "/sys/fs/cgroup/memory/memory.usage_in_bytes": "39331700736",
+    "/sys/fs/cgroup/memory/memory.limit_in_bytes": "9223372036854771712"
+  },
+  "cgroup_after": {
+    "/sys/fs/cgroup/cpu/cpu.cfs_quota_us": "1600000",
+    "/sys/fs/cgroup/cpu/cpu.cfs_period_us": "100000",
+    "/sys/fs/cgroup/cpu/cpu.stat": "nr_periods 1907204\nnr_throttled 448\nthrottled_time 899897003423",
+    "/sys/fs/cgroup/cpuacct/cpuacct.usage": "406525759120364",
+    "/sys/fs/cgroup/memory/memory.usage_in_bytes": "39330017280",
+    "/sys/fs/cgroup/memory/memory.limit_in_bytes": "9223372036854771712"
+  },
+  "cpu_cores_used": 4.037202978051887,
+  "throttle_delta": {
+    "nr_periods": 20,
+    "nr_throttled": 0,
+    "throttled_time": 0
+  },
+  "task_processes_before": [
+    {
+      "name": "official-replay-label-2021-v1",
+      "job_status": "RUNNING",
+      "gpu": "0",
+      "threads_cap": 2,
+      "wrapper": {
+        "pid": 1266555,
+        "alive": true,
+        "state": "S",
+        "utime_ticks": 4,
+        "stime_ticks": 1,
+        "threads": "1",
+        "vmrss": "13208 kB",
+        "wchan": "do_wait"
+      },
+      "payloads": [
+        {
+          "pid": 1266571,
+          "alive": true,
+          "state": "R",
+          "utime_ticks": 243066,
+          "stime_ticks": 131539,
+          "threads": "7",
+          "vmrss": "14572132 kB",
+          "wchan": "0"
+        }
+      ]
+    },
+    {
+      "name": "official-evaluate-label-3021-v1",
+      "job_status": "RUNNING",
+      "gpu": "1",
+      "threads_cap": 2,
+      "wrapper": {
+        "pid": 1266550,
+        "alive": true,
+        "state": "S",
+        "utime_ticks": 5,
+        "stime_ticks": 0,
+        "threads": "1",
+        "vmrss": "13092 kB",
+        "wchan": "do_wait"
+      },
+      "payloads": [
+        {
+          "pid": 1266569,
+          "alive": true,
+          "state": "R",
+          "utime_ticks": 236141,
+          "stime_ticks": 126724,
+          "threads": "7",
+          "vmrss": "11037980 kB",
+          "wchan": "0"
+        }
+      ]
+    },
+    {
+      "name": "official-evaluate-label-4021-v1",
+      "job_status": "RUNNING",
+      "gpu": "1",
+      "threads_cap": 2,
+      "wrapper": {
+        "pid": 1266560,
+        "alive": true,
+        "state": "S",
+        "utime_ticks": 3,
+        "stime_ticks": 1,
+        "threads": "1",
+        "vmrss": "13264 kB",
+        "wchan": "do_wait"
+      },
+      "payloads": [
+        {
+          "pid": 1266573,
+          "alive": true,
+          "state": "R",
+          "utime_ticks": 237516,
+          "stime_ticks": 125322,
+          "threads": "7",
+          "vmrss": "7628540 kB",
+          "wchan": "0"
+        }
+      ]
+    }
+  ],
+  "task_processes_after": [
+    {
+      "name": "official-replay-label-2021-v1",
+      "job_status": "RUNNING",
+      "gpu": "0",
+      "threads_cap": 2,
+      "wrapper": {
+        "pid": 1266555,
+        "alive": true,
+        "state": "S",
+        "utime_ticks": 4,
+        "stime_ticks": 1,
+        "threads": "1",
+        "vmrss": "13208 kB",
+        "wchan": "do_wait"
+      },
+      "payloads": [
+        {
+          "pid": 1266571,
+          "alive": true,
+          "state": "R",
+          "utime_ticks": 243337,
+          "stime_ticks": 131543,
+          "threads": "7",
+          "vmrss": "14572132 kB",
+          "wchan": "0"
+        }
+      ]
+    },
+    {
+      "name": "official-evaluate-label-3021-v1",
+      "job_status": "RUNNING",
+      "gpu": "1",
+      "threads_cap": 2,
+      "wrapper": {
+        "pid": 1266550,
+        "alive": true,
+        "state": "S",
+        "utime_ticks": 5,
+        "stime_ticks": 0,
+        "threads": "1",
+        "vmrss": "13092 kB",
+        "wchan": "do_wait"
+      },
+      "payloads": [
+        {
+          "pid": 1266569,
+          "alive": true,
+          "state": "R",
+          "utime_ticks": 236397,
+          "stime_ticks": 126726,
+          "threads": "7",
+          "vmrss": "11037980 kB",
+          "wchan": "0"
+        }
+      ]
+    },
+    {
+      "name": "official-evaluate-label-4021-v1",
+      "job_status": "RUNNING",
+      "gpu": "1",
+      "threads_cap": 2,
+      "wrapper": {
+        "pid": 1266560,
+        "alive": true,
+        "state": "S",
+        "utime_ticks": 3,
+        "stime_ticks": 1,
+        "threads": "1",
+        "vmrss": "13264 kB",
+        "wchan": "do_wait"
+      },
+      "payloads": [
+        {
+          "pid": 1266573,
+          "alive": true,
+          "state": "R",
+          "utime_ticks": 237770,
+          "stime_ticks": 125323,
+          "threads": "7",
+          "vmrss": "7628540 kB",
+          "wchan": "0"
+        }
+      ]
+    }
+  ],
+  "gpu": "0, GPU-a9d66a06-acb4-f3a5-2f1a-d09810527397, NVIDIA A40, 49140, 5573, 99, 36\n1, GPU-bd399654-226a-ec8e-2c25-eec348c019ec, NVIDIA A40, 49140, 11147, 90, 75",
+  "gpu_process_memory": "GPU-a9d66a06-acb4-f3a5-2f1a-d09810527397, 1266571, 5566\nGPU-bd399654-226a-ec8e-2c25-eec348c019ec, 1266569, 5568\nGPU-bd399654-226a-ec8e-2c25-eec348c019ec, 1266573, 5568",
+  "host_memory": {
+    "MemTotal": "1056485140 kB",
+    "MemAvailable": "976484724 kB"
+  },
+  "models_or_attack_arrays_read": false,
+  "other_project_files_read": false,
+  "queue_or_workload_changed": false
+}
