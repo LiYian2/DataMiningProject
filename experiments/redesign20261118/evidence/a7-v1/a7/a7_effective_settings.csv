@@ -1,0 +1,301 @@
+family,input,mask,access,setting,saved_effective_value
+access,controller,frequency,hidden,access,"""hidden"""
+access,controller,frequency,hidden,affine,0
+access,controller,frequency,hidden,cf_dim,32
+access,controller,frequency,hidden,channel_ids,"[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]"
+access,controller,frequency,hidden,d_ff,64
+access,controller,frequency,hidden,d_model,16
+access,controller,frequency,hidden,diagonal,"""fixed one with zero logit gradient"""
+access,controller,frequency,hidden,dropout,0.2
+access,controller,frequency,hidden,e_layers,2
+access,controller,frequency,hidden,frequency_training_weight,0
+access,controller,frequency,hidden,gumbel_coupling,"""same canonical node-pair noise across all patches"""
+access,controller,frequency,hidden,head_dim,16
+access,controller,frequency,hidden,head_dropout,0.1
+access,controller,frequency,hidden,head_dropout_effective,0
+access,controller,frequency,hidden,individual,0
+access,controller,frequency,hidden,mask_mode,"""frequency"""
+access,controller,frequency,hidden,n_heads,2
+access,controller,frequency,hidden,n_vars,32
+access,controller,frequency,hidden,omitted_unused_released_modules,"[""norm"",""rfftlayer"",""final""]"
+access,controller,frequency,hidden,patch_count,31
+access,controller,frequency,hidden,patch_size,16
+access,controller,frequency,hidden,patch_stride,8
+access,controller,frequency,hidden,regular_lambda,0.5
+access,controller,frequency,hidden,revin_eps,1e-05
+access,controller,frequency,hidden,sampler_keep_probability,"""sigmoid(2*logit)"""
+access,controller,frequency,hidden,seq_len,256
+access,controller,frequency,hidden,strict_gate,"""softmax(scores/sqrt(head_dim))*M_ST; normalize each row"""
+access,controller,frequency,hidden,subtract_last,0
+access,controller,frequency,hidden,target_count,15
+access,controller,frequency,hidden,temperature,0.07
+access,controller,frequency,visible,access,"""visible"""
+access,controller,frequency,visible,affine,0
+access,controller,frequency,visible,cf_dim,32
+access,controller,frequency,visible,channel_ids,"[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]"
+access,controller,frequency,visible,d_ff,64
+access,controller,frequency,visible,d_model,16
+access,controller,frequency,visible,diagonal,"""fixed one with zero logit gradient"""
+access,controller,frequency,visible,dropout,0.2
+access,controller,frequency,visible,e_layers,2
+access,controller,frequency,visible,frequency_training_weight,0
+access,controller,frequency,visible,gumbel_coupling,"""same canonical node-pair noise across all patches"""
+access,controller,frequency,visible,head_dim,16
+access,controller,frequency,visible,head_dropout,0.1
+access,controller,frequency,visible,head_dropout_effective,0
+access,controller,frequency,visible,individual,0
+access,controller,frequency,visible,mask_mode,"""frequency"""
+access,controller,frequency,visible,n_heads,2
+access,controller,frequency,visible,n_vars,32
+access,controller,frequency,visible,omitted_unused_released_modules,"[""norm"",""rfftlayer"",""final""]"
+access,controller,frequency,visible,patch_count,31
+access,controller,frequency,visible,patch_size,16
+access,controller,frequency,visible,patch_stride,8
+access,controller,frequency,visible,regular_lambda,0.5
+access,controller,frequency,visible,revin_eps,1e-05
+access,controller,frequency,visible,sampler_keep_probability,"""sigmoid(2*logit)"""
+access,controller,frequency,visible,seq_len,256
+access,controller,frequency,visible,strict_gate,"""softmax(scores/sqrt(head_dim))*M_ST; normalize each row"""
+access,controller,frequency,visible,subtract_last,0
+access,controller,frequency,visible,target_count,15
+access,controller,frequency,visible,temperature,0.07
+access,copy,frequency,hidden,access,"""hidden"""
+access,copy,frequency,hidden,affine,0
+access,copy,frequency,hidden,cf_dim,32
+access,copy,frequency,hidden,channel_ids,"[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]"
+access,copy,frequency,hidden,d_ff,64
+access,copy,frequency,hidden,d_model,16
+access,copy,frequency,hidden,diagonal,"""fixed one with zero logit gradient"""
+access,copy,frequency,hidden,dropout,0.2
+access,copy,frequency,hidden,e_layers,2
+access,copy,frequency,hidden,frequency_training_weight,0
+access,copy,frequency,hidden,gumbel_coupling,"""same canonical node-pair noise across all patches"""
+access,copy,frequency,hidden,head_dim,16
+access,copy,frequency,hidden,head_dropout,0.1
+access,copy,frequency,hidden,head_dropout_effective,0
+access,copy,frequency,hidden,individual,0
+access,copy,frequency,hidden,mask_mode,"""frequency"""
+access,copy,frequency,hidden,n_heads,2
+access,copy,frequency,hidden,n_vars,32
+access,copy,frequency,hidden,omitted_unused_released_modules,"[""norm"",""rfftlayer"",""final""]"
+access,copy,frequency,hidden,patch_count,31
+access,copy,frequency,hidden,patch_size,16
+access,copy,frequency,hidden,patch_stride,8
+access,copy,frequency,hidden,regular_lambda,0.5
+access,copy,frequency,hidden,revin_eps,1e-05
+access,copy,frequency,hidden,sampler_keep_probability,"""sigmoid(2*logit)"""
+access,copy,frequency,hidden,seq_len,256
+access,copy,frequency,hidden,strict_gate,"""softmax(scores/sqrt(head_dim))*M_ST; normalize each row"""
+access,copy,frequency,hidden,subtract_last,0
+access,copy,frequency,hidden,target_count,15
+access,copy,frequency,hidden,temperature,0.07
+access,copy,frequency,visible,access,"""visible"""
+access,copy,frequency,visible,affine,0
+access,copy,frequency,visible,cf_dim,32
+access,copy,frequency,visible,channel_ids,"[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]"
+access,copy,frequency,visible,d_ff,64
+access,copy,frequency,visible,d_model,16
+access,copy,frequency,visible,diagonal,"""fixed one with zero logit gradient"""
+access,copy,frequency,visible,dropout,0.2
+access,copy,frequency,visible,e_layers,2
+access,copy,frequency,visible,frequency_training_weight,0
+access,copy,frequency,visible,gumbel_coupling,"""same canonical node-pair noise across all patches"""
+access,copy,frequency,visible,head_dim,16
+access,copy,frequency,visible,head_dropout,0.1
+access,copy,frequency,visible,head_dropout_effective,0
+access,copy,frequency,visible,individual,0
+access,copy,frequency,visible,mask_mode,"""frequency"""
+access,copy,frequency,visible,n_heads,2
+access,copy,frequency,visible,n_vars,32
+access,copy,frequency,visible,omitted_unused_released_modules,"[""norm"",""rfftlayer"",""final""]"
+access,copy,frequency,visible,patch_count,31
+access,copy,frequency,visible,patch_size,16
+access,copy,frequency,visible,patch_stride,8
+access,copy,frequency,visible,regular_lambda,0.5
+access,copy,frequency,visible,revin_eps,1e-05
+access,copy,frequency,visible,sampler_keep_probability,"""sigmoid(2*logit)"""
+access,copy,frequency,visible,seq_len,256
+access,copy,frequency,visible,strict_gate,"""softmax(scores/sqrt(head_dim))*M_ST; normalize each row"""
+access,copy,frequency,visible,subtract_last,0
+access,copy,frequency,visible,target_count,15
+access,copy,frequency,visible,temperature,0.07
+main,B,frequency,ordinary,access,"""ordinary"""
+main,B,frequency,ordinary,affine,0
+main,B,frequency,ordinary,cf_dim,32
+main,B,frequency,ordinary,channel_ids,"[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28]"
+main,B,frequency,ordinary,d_ff,64
+main,B,frequency,ordinary,d_model,16
+main,B,frequency,ordinary,diagonal,"""fixed one with zero logit gradient"""
+main,B,frequency,ordinary,dropout,0.2
+main,B,frequency,ordinary,e_layers,2
+main,B,frequency,ordinary,frequency_training_weight,0
+main,B,frequency,ordinary,gumbel_coupling,"""same canonical node-pair noise across all patches"""
+main,B,frequency,ordinary,head_dim,16
+main,B,frequency,ordinary,head_dropout,0.1
+main,B,frequency,ordinary,head_dropout_effective,0
+main,B,frequency,ordinary,individual,0
+main,B,frequency,ordinary,mask_mode,"""frequency"""
+main,B,frequency,ordinary,n_heads,2
+main,B,frequency,ordinary,n_vars,29
+main,B,frequency,ordinary,omitted_unused_released_modules,"[""norm"",""rfftlayer"",""final""]"
+main,B,frequency,ordinary,patch_count,31
+main,B,frequency,ordinary,patch_size,16
+main,B,frequency,ordinary,patch_stride,8
+main,B,frequency,ordinary,regular_lambda,0.5
+main,B,frequency,ordinary,revin_eps,1e-05
+main,B,frequency,ordinary,sampler_keep_probability,"""sigmoid(2*logit)"""
+main,B,frequency,ordinary,seq_len,256
+main,B,frequency,ordinary,strict_gate,"""softmax(scores/sqrt(head_dim))*M_ST; normalize each row"""
+main,B,frequency,ordinary,subtract_last,0
+main,B,frequency,ordinary,target_count,15
+main,B,frequency,ordinary,temperature,0.07
+main,B,shared,ordinary,access,"""ordinary"""
+main,B,shared,ordinary,affine,0
+main,B,shared,ordinary,cf_dim,32
+main,B,shared,ordinary,channel_ids,"[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28]"
+main,B,shared,ordinary,d_ff,64
+main,B,shared,ordinary,d_model,16
+main,B,shared,ordinary,diagonal,"""fixed one with zero logit gradient"""
+main,B,shared,ordinary,dropout,0.2
+main,B,shared,ordinary,e_layers,2
+main,B,shared,ordinary,frequency_training_weight,0
+main,B,shared,ordinary,gumbel_coupling,"""same canonical node-pair noise across all patches"""
+main,B,shared,ordinary,head_dim,16
+main,B,shared,ordinary,head_dropout,0.1
+main,B,shared,ordinary,head_dropout_effective,0
+main,B,shared,ordinary,individual,0
+main,B,shared,ordinary,mask_mode,"""shared"""
+main,B,shared,ordinary,n_heads,2
+main,B,shared,ordinary,n_vars,29
+main,B,shared,ordinary,omitted_unused_released_modules,"[""norm"",""rfftlayer"",""final""]"
+main,B,shared,ordinary,patch_count,31
+main,B,shared,ordinary,patch_size,16
+main,B,shared,ordinary,patch_stride,8
+main,B,shared,ordinary,regular_lambda,0.5
+main,B,shared,ordinary,revin_eps,1e-05
+main,B,shared,ordinary,sampler_keep_probability,"""sigmoid(2*logit)"""
+main,B,shared,ordinary,seq_len,256
+main,B,shared,ordinary,strict_gate,"""softmax(scores/sqrt(head_dim))*M_ST; normalize each row"""
+main,B,shared,ordinary,subtract_last,0
+main,B,shared,ordinary,target_count,15
+main,B,shared,ordinary,temperature,0.07
+main,controller,frequency,ordinary,access,"""ordinary"""
+main,controller,frequency,ordinary,affine,0
+main,controller,frequency,ordinary,cf_dim,32
+main,controller,frequency,ordinary,channel_ids,"[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]"
+main,controller,frequency,ordinary,d_ff,64
+main,controller,frequency,ordinary,d_model,16
+main,controller,frequency,ordinary,diagonal,"""fixed one with zero logit gradient"""
+main,controller,frequency,ordinary,dropout,0.2
+main,controller,frequency,ordinary,e_layers,2
+main,controller,frequency,ordinary,frequency_training_weight,0
+main,controller,frequency,ordinary,gumbel_coupling,"""same canonical node-pair noise across all patches"""
+main,controller,frequency,ordinary,head_dim,16
+main,controller,frequency,ordinary,head_dropout,0.1
+main,controller,frequency,ordinary,head_dropout_effective,0
+main,controller,frequency,ordinary,individual,0
+main,controller,frequency,ordinary,mask_mode,"""frequency"""
+main,controller,frequency,ordinary,n_heads,2
+main,controller,frequency,ordinary,n_vars,32
+main,controller,frequency,ordinary,omitted_unused_released_modules,"[""norm"",""rfftlayer"",""final""]"
+main,controller,frequency,ordinary,patch_count,31
+main,controller,frequency,ordinary,patch_size,16
+main,controller,frequency,ordinary,patch_stride,8
+main,controller,frequency,ordinary,regular_lambda,0.5
+main,controller,frequency,ordinary,revin_eps,1e-05
+main,controller,frequency,ordinary,sampler_keep_probability,"""sigmoid(2*logit)"""
+main,controller,frequency,ordinary,seq_len,256
+main,controller,frequency,ordinary,strict_gate,"""softmax(scores/sqrt(head_dim))*M_ST; normalize each row"""
+main,controller,frequency,ordinary,subtract_last,0
+main,controller,frequency,ordinary,target_count,15
+main,controller,frequency,ordinary,temperature,0.07
+main,controller,shared,ordinary,access,"""ordinary"""
+main,controller,shared,ordinary,affine,0
+main,controller,shared,ordinary,cf_dim,32
+main,controller,shared,ordinary,channel_ids,"[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]"
+main,controller,shared,ordinary,d_ff,64
+main,controller,shared,ordinary,d_model,16
+main,controller,shared,ordinary,diagonal,"""fixed one with zero logit gradient"""
+main,controller,shared,ordinary,dropout,0.2
+main,controller,shared,ordinary,e_layers,2
+main,controller,shared,ordinary,frequency_training_weight,0
+main,controller,shared,ordinary,gumbel_coupling,"""same canonical node-pair noise across all patches"""
+main,controller,shared,ordinary,head_dim,16
+main,controller,shared,ordinary,head_dropout,0.1
+main,controller,shared,ordinary,head_dropout_effective,0
+main,controller,shared,ordinary,individual,0
+main,controller,shared,ordinary,mask_mode,"""shared"""
+main,controller,shared,ordinary,n_heads,2
+main,controller,shared,ordinary,n_vars,32
+main,controller,shared,ordinary,omitted_unused_released_modules,"[""norm"",""rfftlayer"",""final""]"
+main,controller,shared,ordinary,patch_count,31
+main,controller,shared,ordinary,patch_size,16
+main,controller,shared,ordinary,patch_stride,8
+main,controller,shared,ordinary,regular_lambda,0.5
+main,controller,shared,ordinary,revin_eps,1e-05
+main,controller,shared,ordinary,sampler_keep_probability,"""sigmoid(2*logit)"""
+main,controller,shared,ordinary,seq_len,256
+main,controller,shared,ordinary,strict_gate,"""softmax(scores/sqrt(head_dim))*M_ST; normalize each row"""
+main,controller,shared,ordinary,subtract_last,0
+main,controller,shared,ordinary,target_count,15
+main,controller,shared,ordinary,temperature,0.07
+main,copy,frequency,ordinary,access,"""ordinary"""
+main,copy,frequency,ordinary,affine,0
+main,copy,frequency,ordinary,cf_dim,32
+main,copy,frequency,ordinary,channel_ids,"[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]"
+main,copy,frequency,ordinary,d_ff,64
+main,copy,frequency,ordinary,d_model,16
+main,copy,frequency,ordinary,diagonal,"""fixed one with zero logit gradient"""
+main,copy,frequency,ordinary,dropout,0.2
+main,copy,frequency,ordinary,e_layers,2
+main,copy,frequency,ordinary,frequency_training_weight,0
+main,copy,frequency,ordinary,gumbel_coupling,"""same canonical node-pair noise across all patches"""
+main,copy,frequency,ordinary,head_dim,16
+main,copy,frequency,ordinary,head_dropout,0.1
+main,copy,frequency,ordinary,head_dropout_effective,0
+main,copy,frequency,ordinary,individual,0
+main,copy,frequency,ordinary,mask_mode,"""frequency"""
+main,copy,frequency,ordinary,n_heads,2
+main,copy,frequency,ordinary,n_vars,32
+main,copy,frequency,ordinary,omitted_unused_released_modules,"[""norm"",""rfftlayer"",""final""]"
+main,copy,frequency,ordinary,patch_count,31
+main,copy,frequency,ordinary,patch_size,16
+main,copy,frequency,ordinary,patch_stride,8
+main,copy,frequency,ordinary,regular_lambda,0.5
+main,copy,frequency,ordinary,revin_eps,1e-05
+main,copy,frequency,ordinary,sampler_keep_probability,"""sigmoid(2*logit)"""
+main,copy,frequency,ordinary,seq_len,256
+main,copy,frequency,ordinary,strict_gate,"""softmax(scores/sqrt(head_dim))*M_ST; normalize each row"""
+main,copy,frequency,ordinary,subtract_last,0
+main,copy,frequency,ordinary,target_count,15
+main,copy,frequency,ordinary,temperature,0.07
+main,copy,shared,ordinary,access,"""ordinary"""
+main,copy,shared,ordinary,affine,0
+main,copy,shared,ordinary,cf_dim,32
+main,copy,shared,ordinary,channel_ids,"[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31]"
+main,copy,shared,ordinary,d_ff,64
+main,copy,shared,ordinary,d_model,16
+main,copy,shared,ordinary,diagonal,"""fixed one with zero logit gradient"""
+main,copy,shared,ordinary,dropout,0.2
+main,copy,shared,ordinary,e_layers,2
+main,copy,shared,ordinary,frequency_training_weight,0
+main,copy,shared,ordinary,gumbel_coupling,"""same canonical node-pair noise across all patches"""
+main,copy,shared,ordinary,head_dim,16
+main,copy,shared,ordinary,head_dropout,0.1
+main,copy,shared,ordinary,head_dropout_effective,0
+main,copy,shared,ordinary,individual,0
+main,copy,shared,ordinary,mask_mode,"""shared"""
+main,copy,shared,ordinary,n_heads,2
+main,copy,shared,ordinary,n_vars,32
+main,copy,shared,ordinary,omitted_unused_released_modules,"[""norm"",""rfftlayer"",""final""]"
+main,copy,shared,ordinary,patch_count,31
+main,copy,shared,ordinary,patch_size,16
+main,copy,shared,ordinary,patch_stride,8
+main,copy,shared,ordinary,regular_lambda,0.5
+main,copy,shared,ordinary,revin_eps,1e-05
+main,copy,shared,ordinary,sampler_keep_probability,"""sigmoid(2*logit)"""
+main,copy,shared,ordinary,seq_len,256
+main,copy,shared,ordinary,strict_gate,"""softmax(scores/sqrt(head_dim))*M_ST; normalize each row"""
+main,copy,shared,ordinary,subtract_last,0
+main,copy,shared,ordinary,target_count,15
+main,copy,shared,ordinary,temperature,0.07
