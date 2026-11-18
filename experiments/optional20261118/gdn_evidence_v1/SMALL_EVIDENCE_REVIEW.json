@@ -1,0 +1,91 @@
+{
+  "status": "PASSED",
+  "audit": "independent stdlib arithmetic and identity audit of authenticated raw small evidence; no model/test prediction rerun",
+  "manifest_sha256": "1ee25fb52ba235c245051e0d1bcf3ef5a3d43ba4aa9900aef92bcc9c23f6e529",
+  "package_receipt_sha256": "83204bf5b4ac51985ce3485c255eed7fc0c267bb41f8bbad29e4f60c76443da6",
+  "source_commit": "56ff84fd79991412086cc680ad3e0d0f1748b231",
+  "artifact_count": 205,
+  "job_count": 20,
+  "new_fits": 6,
+  "normal_calibration_identities": 36,
+  "calibration_points": 110370,
+  "complete_reports": {
+    "128": 857,
+    "256": 428
+  },
+  "partial_reports": {
+    "128": 4,
+    "256": 4
+  },
+  "full_grid_counts": {
+    "point_metrics": 144,
+    "point_events": 1872,
+    "report_metrics": 1728,
+    "report_events": 22464,
+    "paired_ap": 54,
+    "paired_ap_summary": 18
+  },
+  "paired_delta_max_abs_error": 0.0,
+  "sample_sd_max_abs_error": 6.938893903907228e-18,
+  "all_fits_before_attack_freeze": true,
+  "all_test_predictions_before_evaluation": true,
+  "expected_events": 52,
+  "eligible_events": 13,
+  "fits": [
+    {
+      "id": "gdn-B-2021",
+      "parameters": 2817,
+      "best_update": 12288,
+      "best_validation_mse": 0.3663003151012225,
+      "terminal_validation_mse": 0.39164232608322647,
+      "fit_seconds": 159.75202685873955,
+      "peak_gpu_bytes": 254066688
+    },
+    {
+      "id": "gdn-controller-2021",
+      "parameters": 3009,
+      "best_update": 9216,
+      "best_validation_mse": 0.38901762762476244,
+      "terminal_validation_mse": 0.4360928493473619,
+      "fit_seconds": 161.42313231248409,
+      "peak_gpu_bytes": 276107264
+    },
+    {
+      "id": "gdn-B-3021",
+      "parameters": 2817,
+      "best_update": 10752,
+      "best_validation_mse": 0.3492594300182862,
+      "terminal_validation_mse": 0.3875779042233276,
+      "fit_seconds": 171.80194898787886,
+      "peak_gpu_bytes": 254066688
+    },
+    {
+      "id": "gdn-controller-3021",
+      "parameters": 3009,
+      "best_update": 7680,
+      "best_validation_mse": 0.35433352850898536,
+      "terminal_validation_mse": 0.4214702921314378,
+      "fit_seconds": 166.89846412837505,
+      "peak_gpu_bytes": 276107264
+    },
+    {
+      "id": "gdn-B-4021",
+      "parameters": 2817,
+      "best_update": 6144,
+      "best_validation_mse": 0.3758929541075188,
+      "terminal_validation_mse": 0.3812437471169028,
+      "fit_seconds": 165.67979423329234,
+      "peak_gpu_bytes": 254066688
+    },
+    {
+      "id": "gdn-controller-4021",
+      "parameters": 3009,
+      "best_update": 15360,
+      "best_validation_mse": 0.28653604733880556,
+      "terminal_validation_mse": 0.28653604733880556,
+      "fit_seconds": 164.2315088296309,
+      "peak_gpu_bytes": 276107264
+    }
+  ],
+  "verified_utc": "2026-11-18T11:30:35.439534+00:00"
+}

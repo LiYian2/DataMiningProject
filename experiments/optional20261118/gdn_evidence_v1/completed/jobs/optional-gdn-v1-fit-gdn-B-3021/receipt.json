@@ -1,0 +1,31 @@
+{
+  "name": "optional-gdn-v1-fit-gdn-B-3021",
+  "hostname": "f71de4630dd3",
+  "pid": 1424460,
+  "gpu": "0",
+  "cuda_visible_devices": "0",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.optional20261118.gdn_run",
+    "fit",
+    "--package",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/gdn-v1",
+    "--job-name",
+    "optional-gdn-v1-fit-gdn-B-3021",
+    "--cell",
+    "gdn-B-3021",
+    "--device",
+    "cuda"
+  ],
+  "threads": 2,
+  "parent_commit": "1a0b67516c344ebb5f7125a7a3d20390ad0a8187",
+  "started_utc": "2026-11-18T10:56:38.330807+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 186.85876983962953,
+  "ended_utc": "2026-11-18T10:59:45.190389+00:00",
+  "child_peak_rss_kib": 1906356
+}

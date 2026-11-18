@@ -1,0 +1,27 @@
+{
+  "ledger": {
+    "name": "optional-gdn-v1-attack-gdn-B-4021",
+    "gpu": "0",
+    "socket": "/tmp/catch-redesign-20261118-gpu0.sock",
+    "tsp_id": 300,
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.optional20261118.gdn_run",
+      "attack",
+      "--package",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/gdn-v1",
+      "--job-name",
+      "optional-gdn-v1-attack-gdn-B-4021",
+      "--cell",
+      "gdn-B-4021",
+      "--device",
+      "cuda"
+    ],
+    "source_commit": "1a0b67516c344ebb5f7125a7a3d20390ad0a8187",
+    "submitted_utc": "2026-11-18T11:02:13.200860+00:00"
+  },
+  "ledger_sha256": "3d7b9a6ea32f56d8194b4fd4c23a195f85199ca6a7f6a3ac88c99e967ea3016c",
+  "intent_sha256": "76d6ebde3292fe361e7a7dfce71340821096ff712702cb9dd2da7af225e027a9"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "optional-gdn-v1-evaluation-submit",
+  "gpu": "cpu",
+  "threads": 2,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.optional20261118.gdn_control",
+    "evaluation-submit",
+    "--package",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/gdn-v1"
+  ],
+  "prepared_utc": "2026-11-18T11:26:10.462359+00:00"
+}

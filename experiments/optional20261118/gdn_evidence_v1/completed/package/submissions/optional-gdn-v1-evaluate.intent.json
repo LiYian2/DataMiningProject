@@ -1,0 +1,20 @@
+{
+  "name": "optional-gdn-v1-evaluate",
+  "stage": "evaluate",
+  "cell": null,
+  "gpu": "cpu",
+  "threads": 2,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.optional20261118.gdn_run",
+    "evaluate",
+    "--package",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/gdn-v1",
+    "--job-name",
+    "optional-gdn-v1-evaluate"
+  ],
+  "freeze_sha256": "e74a1274681c24749ba76d5939974f9b5070b909ce2411b50a8de2204e402c5b",
+  "prepared_utc": "2026-11-18T11:26:14.140517+00:00"
+}

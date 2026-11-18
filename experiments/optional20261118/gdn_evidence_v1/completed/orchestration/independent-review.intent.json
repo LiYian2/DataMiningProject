@@ -1,0 +1,26 @@
+{
+  "name": "optional-gdn-review-v1",
+  "gpu": "cpu",
+  "threads": 2,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.optional20261118.gdn_results_audit",
+    "--package",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/gdn-v1",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/orchestration/gdn-v1/independent-results",
+    "--job-name",
+    "optional-gdn-review-v1"
+  ],
+  "package": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/gdn-v1/package_receipt.json",
+    "sha256": "83204bf5b4ac51985ce3485c255eed7fc0c267bb41f8bbad29e4f60c76443da6"
+  },
+  "source": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/optional20261118/gdn_results_audit.py",
+    "sha256": "181f5157b1ee21ad4b18f033424713adbe102022dda4d6390379f3773b3b0b76"
+  },
+  "prepared_utc": "2026-11-18T11:28:23.974084+00:00"
+}

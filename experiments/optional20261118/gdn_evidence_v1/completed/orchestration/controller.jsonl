@@ -1,0 +1,87 @@
+{"name": "optional-gdn-v1-checks", "gpu": "cpu", "socket": "/tmp/catch-redesign-20261118-cpu.sock", "tsp_id": 51, "command": ["/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python", "-B", "-m", "experiments.optional20261118.gdn_checks"], "source_commit": "56ff84fd79991412086cc680ad3e0d0f1748b231", "submitted_utc": "2026-11-18T10:16:10.127171+00:00"}
+{"utc":"2026-11-18T10:16:10.128872+00:00","event":"submitted","name":"optional-gdn-v1-checks","tsp_id":51}
+{"utc":"2026-11-18T10:16:10.129047+00:00","event":"job_state","name":"optional-gdn-v1-checks","job_status":"QUEUED"}
+{"utc":"2026-11-18T10:17:10.130018+00:00","event":"job_state","name":"optional-gdn-v1-checks","job_status":"COMPLETED"}
+{"utc":"2026-11-18T10:17:10.130490+00:00","event":"job_complete","name":"optional-gdn-v1-checks","receipt_sha256":"7fcb16558b8b2373fa394ec277e0bbbf8477df3e70a494af0f30ca7478cc16a4"}
+{"name": "optional-gdn-v1-freeze", "gpu": "cpu", "socket": "/tmp/catch-redesign-20261118-cpu.sock", "tsp_id": 52, "command": ["/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python", "-B", "-m", "experiments.optional20261118.gdn_control", "freeze", "--package", "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/gdn-v1", "--data-dir", "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/prepared-v2", "--main-receipt", "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/main-package-receipt.json", "--main-inference-dir", "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all"], "source_commit": "56ff84fd79991412086cc680ad3e0d0f1748b231", "submitted_utc": "2026-11-18T10:17:10.141921+00:00"}
+{"utc":"2026-11-18T10:17:10.145301+00:00","event":"submitted","name":"optional-gdn-v1-freeze","tsp_id":52}
+{"utc":"2026-11-18T10:17:10.145772+00:00","event":"job_state","name":"optional-gdn-v1-freeze","job_status":"QUEUED"}
+{"utc":"2026-11-18T10:18:10.146792+00:00","event":"job_state","name":"optional-gdn-v1-freeze","job_status":"COMPLETED"}
+{"utc":"2026-11-18T10:18:10.147259+00:00","event":"job_complete","name":"optional-gdn-v1-freeze","receipt_sha256":"c3885853f6231bf34e9883515effefa47bda6f221c8dcbe08ce0f3b81827fd67"}
+{"utc":"2026-11-18T10:18:10.148838+00:00","event":"source_frozen","freeze_sha256":"e74a1274681c24749ba76d5939974f9b5070b909ce2411b50a8de2204e402c5b","commit":"56ff84fd79991412086cc680ad3e0d0f1748b231"}
+{"name": "optional-gdn-v1-fit-submit", "gpu": "cpu", "socket": "/tmp/catch-redesign-20261118-cpu.sock", "tsp_id": 53, "command": ["/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python", "-B", "-m", "experiments.optional20261118.gdn_control", "fit-submit", "--package", "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/gdn-v1"], "source_commit": "56ff84fd79991412086cc680ad3e0d0f1748b231", "submitted_utc": "2026-11-18T10:18:10.160930+00:00"}
+{"utc":"2026-11-18T10:18:10.164022+00:00","event":"submitted","name":"optional-gdn-v1-fit-submit","tsp_id":53}
+{"utc":"2026-11-18T10:18:10.164484+00:00","event":"job_state","name":"optional-gdn-v1-fit-submit","job_status":"QUEUED"}
+{"utc":"2026-11-18T10:19:10.165484+00:00","event":"job_state","name":"optional-gdn-v1-fit-submit","job_status":"COMPLETED"}
+{"utc":"2026-11-18T10:19:10.165977+00:00","event":"job_complete","name":"optional-gdn-v1-fit-submit","receipt_sha256":"c45c6c830045427dc3b7cc11f966156997c2a3d4063a7e7f89a774a5077318f3"}
+{"utc":"2026-11-18T10:19:10.166617+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-B-2021","job_status":"QUEUED","native_status":"NOT_STARTED"}
+{"utc":"2026-11-18T10:19:10.167149+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-controller-2021","job_status":"QUEUED","native_status":"NOT_STARTED"}
+{"utc":"2026-11-18T10:19:10.167622+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-B-3021","job_status":"QUEUED","native_status":"NOT_STARTED"}
+{"utc":"2026-11-18T10:19:10.168497+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-controller-3021","job_status":"QUEUED","native_status":"NOT_STARTED"}
+{"utc":"2026-11-18T10:19:10.168968+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-B-4021","job_status":"QUEUED","native_status":"NOT_STARTED"}
+{"utc":"2026-11-18T10:19:10.169426+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-controller-4021","job_status":"QUEUED","native_status":"NOT_STARTED"}
+{"utc":"2026-11-18T10:55:10.267348+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-controller-2021","job_status":"RUNNING","native_status":"RUNNING"}
+{"utc":"2026-11-18T10:56:10.271206+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-controller-2021","job_status":"RUNNING","native_status":"RUNNING","update":4608}
+{"utc":"2026-11-18T10:56:10.272834+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-controller-3021","job_status":"RUNNING","native_status":"RUNNING","update":4608}
+{"utc":"2026-11-18T10:56:10.274261+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-controller-4021","job_status":"RUNNING","native_status":"RUNNING","update":3072}
+{"utc":"2026-11-18T10:57:10.275893+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-B-2021","job_status":"RUNNING","native_status":"RUNNING","update":3072}
+{"utc":"2026-11-18T10:57:10.277215+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-controller-2021","job_status":"RUNNING","native_status":"RUNNING","update":10752}
+{"utc":"2026-11-18T10:57:10.278278+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-B-3021","job_status":"RUNNING","native_status":"RUNNING","update":1536}
+{"utc":"2026-11-18T10:57:10.279364+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-controller-3021","job_status":"RUNNING","native_status":"RUNNING","update":9216}
+{"utc":"2026-11-18T10:57:10.280419+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-B-4021","job_status":"RUNNING","native_status":"RUNNING","update":1536}
+{"utc":"2026-11-18T10:57:10.281499+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-controller-4021","job_status":"RUNNING","native_status":"RUNNING","update":9216}
+{"utc":"2026-11-18T10:58:10.283110+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-B-2021","job_status":"RUNNING","native_status":"RUNNING","update":9216}
+{"utc":"2026-11-18T10:58:10.284701+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-controller-2021","job_status":"COMPLETED","native_status":"COMPLETED","update":15360}
+{"utc":"2026-11-18T10:58:10.285905+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-B-3021","job_status":"RUNNING","native_status":"RUNNING","update":7680}
+{"utc":"2026-11-18T10:58:10.287065+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-controller-3021","job_status":"RUNNING","native_status":"RUNNING","update":15360}
+{"utc":"2026-11-18T10:58:10.288131+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-B-4021","job_status":"RUNNING","native_status":"RUNNING","update":6144}
+{"utc":"2026-11-18T10:58:10.289232+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-controller-4021","job_status":"RUNNING","native_status":"RUNNING","update":13824}
+{"utc":"2026-11-18T10:59:10.290949+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-B-2021","job_status":"RUNNING","native_status":"RUNNING","update":15360}
+{"utc":"2026-11-18T10:59:10.293522+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-B-3021","job_status":"RUNNING","native_status":"RUNNING","update":12288}
+{"utc":"2026-11-18T10:59:10.294822+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-controller-3021","job_status":"COMPLETED","native_status":"COMPLETED","update":15360}
+{"utc":"2026-11-18T10:59:10.295955+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-B-4021","job_status":"RUNNING","native_status":"RUNNING","update":12288}
+{"utc":"2026-11-18T10:59:10.297199+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-controller-4021","job_status":"COMPLETED","native_status":"COMPLETED","update":15360}
+{"utc":"2026-11-18T11:00:10.299046+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-B-2021","job_status":"COMPLETED","native_status":"COMPLETED","update":15360}
+{"utc":"2026-11-18T11:00:10.302130+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-B-3021","job_status":"COMPLETED","native_status":"COMPLETED","update":15360}
+{"utc":"2026-11-18T11:00:10.304637+00:00","event":"job_state","name":"optional-gdn-v1-fit-gdn-B-4021","job_status":"COMPLETED","native_status":"COMPLETED","update":15360}
+{"utc":"2026-11-18T11:00:10.305935+00:00","event":"matrix_complete","stage":"fit","count":6}
+{"name": "optional-gdn-v1-freeze-attacks", "gpu": "cpu", "socket": "/tmp/catch-redesign-20261118-cpu.sock", "tsp_id": 59, "command": ["/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python", "-B", "-m", "experiments.optional20261118.gdn_control", "freeze-attacks", "--package", "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/gdn-v1"], "source_commit": "1a0b67516c344ebb5f7125a7a3d20390ad0a8187", "submitted_utc": "2026-11-18T11:00:10.317750+00:00"}
+{"utc":"2026-11-18T11:00:10.320674+00:00","event":"submitted","name":"optional-gdn-v1-freeze-attacks","tsp_id":59}
+{"utc":"2026-11-18T11:00:10.321145+00:00","event":"job_state","name":"optional-gdn-v1-freeze-attacks","job_status":"QUEUED"}
+{"utc":"2026-11-18T11:01:10.322125+00:00","event":"job_state","name":"optional-gdn-v1-freeze-attacks","job_status":"RUNNING"}
+{"utc":"2026-11-18T11:02:10.323539+00:00","event":"job_state","name":"optional-gdn-v1-freeze-attacks","job_status":"COMPLETED"}
+{"utc":"2026-11-18T11:02:10.324037+00:00","event":"job_complete","name":"optional-gdn-v1-freeze-attacks","receipt_sha256":"b79df266601d641ae2edfca479229fbf5b6132561eedbcc5800cb7fb51430cab"}
+{"utc":"2026-11-18T11:02:10.380902+00:00","event":"normal_gate_accepted","calibration_identities":36,"attack_freeze_sha256":"618ec57a5c70cec569633fb00b7d92d67de9b875c0bc5dc0678a681f3295ec41"}
+{"name": "optional-gdn-v1-attack-submit", "gpu": "cpu", "socket": "/tmp/catch-redesign-20261118-cpu.sock", "tsp_id": 60, "command": ["/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python", "-B", "-m", "experiments.optional20261118.gdn_control", "attack-submit", "--package", "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/gdn-v1"], "source_commit": "1a0b67516c344ebb5f7125a7a3d20390ad0a8187", "submitted_utc": "2026-11-18T11:02:10.390402+00:00"}
+{"utc":"2026-11-18T11:02:10.392016+00:00","event":"submitted","name":"optional-gdn-v1-attack-submit","tsp_id":60}
+{"utc":"2026-11-18T11:02:10.392167+00:00","event":"job_state","name":"optional-gdn-v1-attack-submit","job_status":"QUEUED"}
+{"utc":"2026-11-18T11:03:10.393113+00:00","event":"job_state","name":"optional-gdn-v1-attack-submit","job_status":"COMPLETED"}
+{"utc":"2026-11-18T11:03:10.393577+00:00","event":"job_complete","name":"optional-gdn-v1-attack-submit","receipt_sha256":"f3194e6022623c6616ac1528357dbc7d63a81a409b15a49625c757cb383a9c80"}
+{"utc":"2026-11-18T11:03:10.394213+00:00","event":"job_state","name":"optional-gdn-v1-attack-gdn-B-2021","job_status":"QUEUED","native_status":"NOT_STARTED"}
+{"utc":"2026-11-18T11:03:10.394723+00:00","event":"job_state","name":"optional-gdn-v1-attack-gdn-controller-2021","job_status":"QUEUED","native_status":"NOT_STARTED"}
+{"utc":"2026-11-18T11:03:10.395184+00:00","event":"job_state","name":"optional-gdn-v1-attack-gdn-B-3021","job_status":"QUEUED","native_status":"NOT_STARTED"}
+{"utc":"2026-11-18T11:03:10.395635+00:00","event":"job_state","name":"optional-gdn-v1-attack-gdn-controller-3021","job_status":"QUEUED","native_status":"NOT_STARTED"}
+{"utc":"2026-11-18T11:03:10.396113+00:00","event":"job_state","name":"optional-gdn-v1-attack-gdn-B-4021","job_status":"QUEUED","native_status":"NOT_STARTED"}
+{"utc":"2026-11-18T11:03:10.396561+00:00","event":"job_state","name":"optional-gdn-v1-attack-gdn-controller-4021","job_status":"QUEUED","native_status":"NOT_STARTED"}
+{"utc":"2026-11-18T11:24:10.447860+00:00","event":"job_state","name":"optional-gdn-v1-attack-gdn-controller-2021","job_status":"RUNNING","native_status":"NOT_STARTED"}
+{"utc":"2026-11-18T11:24:10.449368+00:00","event":"job_state","name":"optional-gdn-v1-attack-gdn-controller-3021","job_status":"RUNNING","native_status":"NOT_STARTED"}
+{"utc":"2026-11-18T11:25:10.452159+00:00","event":"job_state","name":"optional-gdn-v1-attack-gdn-controller-2021","job_status":"COMPLETED","native_status":"COMPLETED"}
+{"utc":"2026-11-18T11:25:10.454151+00:00","event":"job_state","name":"optional-gdn-v1-attack-gdn-controller-3021","job_status":"COMPLETED","native_status":"COMPLETED"}
+{"utc":"2026-11-18T11:25:10.455529+00:00","event":"job_state","name":"optional-gdn-v1-attack-gdn-controller-4021","job_status":"COMPLETED","native_status":"COMPLETED"}
+{"utc":"2026-11-18T11:26:10.457028+00:00","event":"job_state","name":"optional-gdn-v1-attack-gdn-B-2021","job_status":"COMPLETED","native_status":"COMPLETED"}
+{"utc":"2026-11-18T11:26:10.459325+00:00","event":"job_state","name":"optional-gdn-v1-attack-gdn-B-3021","job_status":"COMPLETED","native_status":"COMPLETED"}
+{"utc":"2026-11-18T11:26:10.461056+00:00","event":"job_state","name":"optional-gdn-v1-attack-gdn-B-4021","job_status":"COMPLETED","native_status":"COMPLETED"}
+{"utc":"2026-11-18T11:26:10.461953+00:00","event":"matrix_complete","stage":"attack","count":6}
+{"name": "optional-gdn-v1-evaluation-submit", "gpu": "cpu", "socket": "/tmp/catch-redesign-20261118-cpu.sock", "tsp_id": 63, "command": ["/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python", "-B", "-m", "experiments.optional20261118.gdn_control", "evaluation-submit", "--package", "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/gdn-v1"], "source_commit": "4724e6de2f077e159ff9ce6fdef9e146c687d97a", "submitted_utc": "2026-11-18T11:26:10.474023+00:00"}
+{"utc":"2026-11-18T11:26:10.477228+00:00","event":"submitted","name":"optional-gdn-v1-evaluation-submit","tsp_id":63}
+{"utc":"2026-11-18T11:26:10.477762+00:00","event":"job_state","name":"optional-gdn-v1-evaluation-submit","job_status":"QUEUED"}
+{"utc":"2026-11-18T11:27:10.478761+00:00","event":"job_state","name":"optional-gdn-v1-evaluation-submit","job_status":"COMPLETED"}
+{"utc":"2026-11-18T11:27:10.479640+00:00","event":"job_complete","name":"optional-gdn-v1-evaluation-submit","receipt_sha256":"b1e9edf9ecde01da6ecf98df2c7a74f608485171dfc53220576ded58414010ec"}
+{"utc":"2026-11-18T11:27:10.480709+00:00","event":"job_state","name":"optional-gdn-v1-evaluate","job_status":"COMPLETED","native_status":"COMPLETED"}
+{"utc":"2026-11-18T11:27:10.481046+00:00","event":"job_complete","name":"optional-gdn-v1-evaluate","receipt_sha256":"699f00db26cec5b0773ffa71b36639d347543e4b7ed7e5b034ae1d255f1faea9"}
+{"name": "optional-gdn-v1-complete", "gpu": "cpu", "socket": "/tmp/catch-redesign-20261118-cpu.sock", "tsp_id": 66, "command": ["/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python", "-B", "-m", "experiments.optional20261118.gdn_control", "complete", "--package", "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/gdn-v1"], "source_commit": "4724e6de2f077e159ff9ce6fdef9e146c687d97a", "submitted_utc": "2026-11-18T11:27:10.493296+00:00"}
+{"utc":"2026-11-18T11:27:10.496341+00:00","event":"submitted","name":"optional-gdn-v1-complete","tsp_id":66}
+{"utc":"2026-11-18T11:27:10.496804+00:00","event":"job_state","name":"optional-gdn-v1-complete","job_status":"QUEUED"}
+{"utc":"2026-11-18T11:28:10.497820+00:00","event":"job_state","name":"optional-gdn-v1-complete","job_status":"COMPLETED"}
+{"utc":"2026-11-18T11:28:10.498587+00:00","event":"job_complete","name":"optional-gdn-v1-complete","receipt_sha256":"4e5ab4e0d9cf4956a6f91ec362565d60975ba981e594fbe628327544a3416d4b"}
+{"utc":"2026-11-18T11:28:10.501068+00:00","event":"module_complete","package":"/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/gdn-v1","package_receipt_sha256":"83204bf5b4ac51985ce3485c255eed7fc0c267bb41f8bbad29e4f60c76443da6"}

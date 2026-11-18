@@ -1,0 +1,80 @@
+{
+  "cell": {
+    "id": "gdn-B-2021",
+    "input": "B",
+    "seed": 2021
+  },
+  "fixture": false,
+  "updates": 15360,
+  "validation_points": 10,
+  "best_update": 12288,
+  "best_validation_mse": 0.3663003151012225,
+  "terminal_validation_mse": 0.39164232608322647,
+  "spec": {
+    "history": 5,
+    "common_warmup": 8,
+    "length": 256,
+    "cadences": [
+      128,
+      256
+    ],
+    "dim": 64,
+    "topk": 5,
+    "dropout": 0.2,
+    "batch_size": 256,
+    "updates": 15360,
+    "validation_every": 1536,
+    "inference_batch": 1024,
+    "lr": 0.001,
+    "weight_decay": 0.0,
+    "threads": 2,
+    "target_count": 15,
+    "seeds": [
+      2021,
+      3021,
+      4021
+    ],
+    "views": [
+      "B",
+      "controller"
+    ],
+    "choices": [
+      "best",
+      "terminal"
+    ],
+    "scores": [
+      "TIME",
+      "ROBUST"
+    ],
+    "point_quantile": 0.99,
+    "early_stopping": false
+  },
+  "software": {
+    "python": "3.13.16",
+    "torch": "2.13.0+cu126",
+    "numpy": "2.5.4",
+    "cuda": "12.6",
+    "hip": null
+  },
+  "initial_state_sha256": "69596927f665fb9d2cb21ab3755c487c13bdef7e047ab5f2db23d76ec8174ab3",
+  "eligible_sha256": "fec8af90a95b633d5d976e2933b5710e08fcdb707e92995828a067bb321dd2b3",
+  "order_sha256": "8e711953b76413dda40dca43c58e91e9fcbbf2c978cb2bb6b2f45c45b50ecda3",
+  "fit_examples": 343428,
+  "parameters": 2817,
+  "fit_seconds": 159.75202685873955,
+  "peak_gpu_bytes": 254066688,
+  "gpu": "NVIDIA A40",
+  "normal_only": true,
+  "attack_features_read": false,
+  "attack_labels_read": false,
+  "checkpoints": {
+    "best": {
+      "path": "best.pt",
+      "sha256": "a3da94c903dc03a8934901654fd2f147d38539596c0e69a7da73e561d569e72d"
+    },
+    "terminal": {
+      "path": "terminal.pt",
+      "sha256": "d183ba0629724270681ff25c86dfb886055a26669da44492b0d2e1c14ed47ac9"
+    }
+  }
+}
