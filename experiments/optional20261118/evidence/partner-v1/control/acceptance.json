@@ -1,0 +1,1455 @@
+{
+  "status": "COMPLETED",
+  "scope": "independent_optional_partner_acceptance",
+  "observed_utc": "2026-11-18T11:31:53.119476+00:00",
+  "job": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-acceptance-v1/receipt.json",
+    "identity": {
+      "name": "partner-acceptance-v1",
+      "pid": 1460404,
+      "hostname": "f71de4630dd3",
+      "gpu": "cpu",
+      "threads": 2,
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1-control/acceptance.py"
+      ],
+      "parent_commit": "4724e6de2f077e159ff9ce6fdef9e146c687d97a",
+      "cuda_visible_devices": "",
+      "slurm_job_id": null
+    }
+  },
+  "script_sha256": "e12c1477cbbab23591bfaea14aba39319a62f8580719e8fa775838aa28c05cea",
+  "package_receipt_sha256": "293f5facdf6522995a1f96b3954d02883c8e15e7a928f9b98732f351e7cbecc6",
+  "main_receipt": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/main-package-receipt.json",
+    "sha256": "92ec410c60994cccdc1fd46adff4ad93c7f2818c5f2340165ea6833a1f512523"
+  },
+  "frozen_source_sha256": {
+    "experiments/optional20261118/partner_data.py": "cd26d5df5002c4170373a4d0862949a515d5c493af97d3a8ed1f58b6bf4a19f8",
+    "experiments/optional20261118/partner_common.py": "02ec621ced64ff84e4681b08f6cf7d5d9d0c21a2409bfa088341a05289e149d3",
+    "experiments/optional20261118/partner_models.py": "bf3f44e0153f8a88b97e773f275442e67c7db5ec714969a0287d18822a691645",
+    "experiments/optional20261118/partner_run.py": "6706cbe044d0404b1d566c12aa7c7bb17cfe8a5776f9e909746daa86a39fdf7a",
+    "experiments/optional20261118/partner_summary.py": "fd92a36471ca39579699fbd366987590dd0e2cd79f5222f6332885f2c1538aa3",
+    "experiments/optional20261118/partner_checks.py": "eb560d7ce679c28cdf765c176724053fd6dd9f8182176963a942766367d347ea",
+    "experiments/optional20261118/partner_protocol.md": "0c040eb055743779b7b26f35ac219214328adbe7a5cd0b511fa15ee7080365c0",
+    "experiments/redesign20261118/model.py": "781fe8f271e6ead2abf6d3374340ad70e1628a589eec3d35bf84a2c038cc29e7",
+    "experiments/redesign20261118/inference.py": "344a0edd7f42b8c6afdbdda43868b497c6c0c3ec9292bc616b4a65925bc0c701",
+    "experiments/redesign20261118/sampling_diagnostics.py": "7ff709debe8eff54e03f2dbf202eefc9b489da0256c83b20ba009cc31e71fddd",
+    "experiments/redesign20261118/job.py": "735c8831ba1b39c46e1c5a1bdcd62cfd4733ba7251f62f757176afce7877fd81"
+  },
+  "artifacts_checked": 609,
+  "formal_fits": 30,
+  "checkpoints_loaded": 60,
+  "finite_checkpoints": true,
+  "native_plus_outer_jobs_completed": 95,
+  "unique_checkpoint_state_digests": 44,
+  "checkpoints": [
+    {
+      "id": "partner-r1-same-frequency",
+      "choice": "best",
+      "update": 1216,
+      "checkpoint_sha256": "b5b4185e504bd742babc4bb13fb3e75a9ad5d66203f6c4494d34324561edd418",
+      "state_sha256": "3ce981388e0489658c126ac0e1e47417ef3398f663a630b17c98ae3b6d23ef00"
+    },
+    {
+      "id": "partner-r1-same-frequency",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "724225437b1f6a87a65da2d79670e7ce6d85d838a4f59cf76325c602426b32d0",
+      "state_sha256": "ee326f3c5b5e34d576c3a1ec0fe2d4354b5ae9dbdb22a3e445efbdabead09f2f"
+    },
+    {
+      "id": "partner-r1-same-shared",
+      "choice": "best",
+      "update": 1216,
+      "checkpoint_sha256": "01c7dca1ac5ba1d510809ffa119dded8e0d684c296af8c829c74eadcbc9f1ca7",
+      "state_sha256": "3a5d44fd327c18882fdcf4fe44bd9cdf88184a83c0a8d8b469e69ef9f6fd3706"
+    },
+    {
+      "id": "partner-r1-same-shared",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "d3b87fbc9dc07e974383108867ed953f2b12c13f4f088cf52a13269b8e24d259",
+      "state_sha256": "bbe932abd1a47e78f881513165780d494b209ef102e3409b80445c6831088f16"
+    },
+    {
+      "id": "partner-r1-different-frequency",
+      "choice": "best",
+      "update": 1216,
+      "checkpoint_sha256": "9db1df59ab7dc68faa9338d7c7d2236a502e1be02038cdd869244e027ebab368",
+      "state_sha256": "52bbf90919f7031d370ef8b60a80c6fcb5dc49155e6ff3e4034585dd6418a4a5"
+    },
+    {
+      "id": "partner-r1-different-frequency",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "38c811c193e002c388e058187960eff5032b654a28333d947ab9a71c79e72449",
+      "state_sha256": "15f689e55e01f2996735628fe6f914513b4a6556327b0628c86a5f3a811cacc9"
+    },
+    {
+      "id": "partner-r1-different-shared",
+      "choice": "best",
+      "update": 1216,
+      "checkpoint_sha256": "4efb79fe4ee1f328b0810fee11e774fad5e44bc0d78cf6d63cce1942ae659a42",
+      "state_sha256": "ed08bce71d2bfbecc617e9abcc6d1be010dcdae0fbdc9de8114049e41d6c1ba2"
+    },
+    {
+      "id": "partner-r1-different-shared",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "a5e0c2d9759b9e83a1a11f823b4d9bdde4602a108202d75ca1c3c8fbb2eaed50",
+      "state_sha256": "7a7c492090dab5b91e317cb25cc8af6bd245b52cd46204a9b294478ad09601a1"
+    },
+    {
+      "id": "partner-r1-none-frequency",
+      "choice": "best",
+      "update": 1216,
+      "checkpoint_sha256": "e57689041e2b875072bd71da73d4cfee57e7a32ec8783f4aeb7faeb3b288ceac",
+      "state_sha256": "5c6e0398a48c15cede7ec2cd9f11306b4112e8e295560e6dbc9d9d96af22e587"
+    },
+    {
+      "id": "partner-r1-none-frequency",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "8e55e90865ca2f808a52c786ac051f61bf380e33b6725fa12b20f870d82ecc2b",
+      "state_sha256": "b7394ffa0a63aa2fd77bef73494a9563f859da052e3374652d7ed837f8ebe754"
+    },
+    {
+      "id": "partner-r1-none-shared",
+      "choice": "best",
+      "update": 1216,
+      "checkpoint_sha256": "148ed8d0f75e4d0b2e877e9c0c783cf67a779ca9f3f5d8dac6c68cd3a6cfac9a",
+      "state_sha256": "b249717ecafe9eeefd8b4ff4fe30c794e57269b41dfe6f6494c934d924f94b07"
+    },
+    {
+      "id": "partner-r1-none-shared",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "3f883d1c7750fa8d942f79a592a7f8e1f3198cdbfaae3cdc31fa9c024b7e7922",
+      "state_sha256": "16265c4bc2f8d942cb9db63c1202778102d87efc92ff767b7c680b6eb97eb963"
+    },
+    {
+      "id": "partner-r2-same-frequency",
+      "choice": "best",
+      "update": 1280,
+      "checkpoint_sha256": "77fc420619b2aee98c7683a2a52c48f1b867d5c9e82c6bd789605b09e1e8dfb7",
+      "state_sha256": "f05dab909bc02aae3132bc5593a2682c691652c5548ec08db9bd221c221314a4"
+    },
+    {
+      "id": "partner-r2-same-frequency",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "b846e00d4fba8e9197f29d696e78369e4eac65d74e202af7802fb9bb554900c7",
+      "state_sha256": "f05dab909bc02aae3132bc5593a2682c691652c5548ec08db9bd221c221314a4"
+    },
+    {
+      "id": "partner-r2-same-shared",
+      "choice": "best",
+      "update": 1280,
+      "checkpoint_sha256": "40d15d3fb6786ca41c5280185a8a3dc5a3cde1824a2977db323f81fa9f211d6d",
+      "state_sha256": "b963442ea0bb200fecab6d145fbdc3ded684f15add2b5ed6b6a3790edaddd71f"
+    },
+    {
+      "id": "partner-r2-same-shared",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "ea30d2fa85d52a7a07636a1d859cfb829cc91ee1381c89f81e22a0f4c5f51ffa",
+      "state_sha256": "b963442ea0bb200fecab6d145fbdc3ded684f15add2b5ed6b6a3790edaddd71f"
+    },
+    {
+      "id": "partner-r2-different-frequency",
+      "choice": "best",
+      "update": 1280,
+      "checkpoint_sha256": "781e4e1819e5f8cc7d966ecdab38fb2e37bde7e1cc4f223983c812078cb5d1e6",
+      "state_sha256": "42ce7a77aa02ca0ef4320fe9b5d556bc3e148bcf2e519895553b21311914a15f"
+    },
+    {
+      "id": "partner-r2-different-frequency",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "67b2f94a09286058bf76400be6739300f8ef39960f45746f8cf48de977735a51",
+      "state_sha256": "42ce7a77aa02ca0ef4320fe9b5d556bc3e148bcf2e519895553b21311914a15f"
+    },
+    {
+      "id": "partner-r2-different-shared",
+      "choice": "best",
+      "update": 1280,
+      "checkpoint_sha256": "1317cef8e8e4f2a54b7f2c9d382cf97990180cfce6b91079f6738e616a195770",
+      "state_sha256": "cb9ac203f0db7cee8129221becf48df39002484d8e6c64d79b52e1eb6409faba"
+    },
+    {
+      "id": "partner-r2-different-shared",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "ee952b581cc8f8f84bd2d29d261ed20cea8efee1d484a7db78dc0cc595f3e72e",
+      "state_sha256": "cb9ac203f0db7cee8129221becf48df39002484d8e6c64d79b52e1eb6409faba"
+    },
+    {
+      "id": "partner-r2-none-frequency",
+      "choice": "best",
+      "update": 1216,
+      "checkpoint_sha256": "bd0ff93e547d1f97cae3c32ab5f85eebf06b2cb9bb12f3a6918a20d068e8401e",
+      "state_sha256": "7af3c7866d8138878eef60c55aa1e1bc84383aa936a1d33db362742fc2912dc1"
+    },
+    {
+      "id": "partner-r2-none-frequency",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "1ee02f4382a6e65990534ab209f5a8db53b94f96e40becfd14314a64e3f869a1",
+      "state_sha256": "cc11fdad7dcb72d4e9ef3e97deba29d294614292c7c978be9ba04be4a89965d0"
+    },
+    {
+      "id": "partner-r2-none-shared",
+      "choice": "best",
+      "update": 1216,
+      "checkpoint_sha256": "1e7c5eb3a0ffa546de202dd62a51387534031e66afb8cce48b2eb99f321ba459",
+      "state_sha256": "df5ca30043e89da20a82bea8529981bbbec66c0919e6e8b945be9a7ccedf3295"
+    },
+    {
+      "id": "partner-r2-none-shared",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "4cb783f2799fc8f20734fea19e35d796f7a9ee0f8c067cd1c87436fa7777d6ae",
+      "state_sha256": "d7b166db84c8f7298f3da75e0376e5b3ae47b1df192d8a813d6cfead9067a758"
+    },
+    {
+      "id": "partner-r3-same-frequency",
+      "choice": "best",
+      "update": 1280,
+      "checkpoint_sha256": "ef844bee3c35322187b3d5df4051e1bde6ea5405bcfa43d4ddc6f430b6aa1cac",
+      "state_sha256": "d345cac872ba3db42dad4ff74700bd6a56845e29a5721354dc75a6740c04a63e"
+    },
+    {
+      "id": "partner-r3-same-frequency",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "4e4db2a9a8809cfb258359bc8a9f1cf92c14e2ec1442061ab441b13f8883c6cc",
+      "state_sha256": "d345cac872ba3db42dad4ff74700bd6a56845e29a5721354dc75a6740c04a63e"
+    },
+    {
+      "id": "partner-r3-same-shared",
+      "choice": "best",
+      "update": 1280,
+      "checkpoint_sha256": "6918d2347fc8ca7800712861d5261811f7e7f561dee9228e2b3275ca88a42180",
+      "state_sha256": "ce0d92c24d0c5251ed7dd27e8d91c4567f789d3caf66c643857005117e7cc302"
+    },
+    {
+      "id": "partner-r3-same-shared",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "edeff48801f213c56bfc47e92ad68cf7c22122582db73b73f49f6d3e3e2fe88b",
+      "state_sha256": "ce0d92c24d0c5251ed7dd27e8d91c4567f789d3caf66c643857005117e7cc302"
+    },
+    {
+      "id": "partner-r3-different-frequency",
+      "choice": "best",
+      "update": 1152,
+      "checkpoint_sha256": "e4b2f460b15214483d2fb968f2a17e5955cbd005dbfe489038796f2b2c86b652",
+      "state_sha256": "f78732c7d2f117036b15ee9a3cfdfdb0a7b6556cc8b63f695cbf3ce8992eae0f"
+    },
+    {
+      "id": "partner-r3-different-frequency",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "011c1964a6a9679d4111143fd96bced086934a28956731f1779fc6511ccf0348",
+      "state_sha256": "2c7d7a71d42e2c8ad57a3d3611cc73b599b5394076423492973e6d14483a163f"
+    },
+    {
+      "id": "partner-r3-different-shared",
+      "choice": "best",
+      "update": 1152,
+      "checkpoint_sha256": "cbb391461b46243c472506a187f4bba7f52da6d6b0eb0718cfec90d69a0f520a",
+      "state_sha256": "5860d1dcfd1867f2ade34dacff77d81b79e3458b82195a52cf00f2e517f4cf97"
+    },
+    {
+      "id": "partner-r3-different-shared",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "e8d8d5b9e720e88c0361da21f0cf7ed48bf3c2c6fc4b74b74656d2180c88a561",
+      "state_sha256": "a5009805434152fb213ac8ca4690559be3d81ea870eb3f64e81406c2d98857df"
+    },
+    {
+      "id": "partner-r3-none-frequency",
+      "choice": "best",
+      "update": 1216,
+      "checkpoint_sha256": "bcce008a76479a70f9af52883910e2b247cc7561da9193c0e4c29050362aac5b",
+      "state_sha256": "46ec8ef9431cb6e7d3b4fbf75b8b000f1e2e8a4b309192cd9beed27650e46903"
+    },
+    {
+      "id": "partner-r3-none-frequency",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "8bbb9a09a1988d66cdb1178ceeb10f7ccb47ff1bceedb5f22eaa02f34376d43c",
+      "state_sha256": "5eecb7fe922cfa049e8f02b7dbf2244c911518061044897db6350d66d1c13276"
+    },
+    {
+      "id": "partner-r3-none-shared",
+      "choice": "best",
+      "update": 1216,
+      "checkpoint_sha256": "86b28eca8f211424dca9926a69393f7b696644c381960a47ea3eba8c40117d65",
+      "state_sha256": "49f997f1f90e7a7456ce37f4e071dc68ba526db7da3ff2c4cfdffd1e3c2b1fca"
+    },
+    {
+      "id": "partner-r3-none-shared",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "5906a5d23cd99dddb82a593ff4f7885512691b1057c0f587e01507ffdd360946",
+      "state_sha256": "e992740bd49a66453e0a51ea2d00b7f84fcca8fefbabcffd23c78b50dc43bdbb"
+    },
+    {
+      "id": "partner-r4-same-frequency",
+      "choice": "best",
+      "update": 1280,
+      "checkpoint_sha256": "009a16d43deb058a809e52a2881e6637c01f54e480065ae06709e2c93e821bbd",
+      "state_sha256": "2f12bdbf32b36f1021b14fba82713f05944e9843ccdc8175b25350678fe8147c"
+    },
+    {
+      "id": "partner-r4-same-frequency",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "5897bc9e8194578513bf8459ad32a4c070f97e87660f35d5d07db6c0170b81d8",
+      "state_sha256": "2f12bdbf32b36f1021b14fba82713f05944e9843ccdc8175b25350678fe8147c"
+    },
+    {
+      "id": "partner-r4-same-shared",
+      "choice": "best",
+      "update": 1280,
+      "checkpoint_sha256": "922be2f884cd07f1489d162885e73d93125a1fc6b886156030a13e362d837946",
+      "state_sha256": "e0bba033a42873692e7a10a4a86847a21b3e2624fcb206bc56d350782793f68d"
+    },
+    {
+      "id": "partner-r4-same-shared",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "564fc22535ca789580679200e7f1c2d21f542233a4aef6658935bf0f86489341",
+      "state_sha256": "e0bba033a42873692e7a10a4a86847a21b3e2624fcb206bc56d350782793f68d"
+    },
+    {
+      "id": "partner-r4-different-frequency",
+      "choice": "best",
+      "update": 1280,
+      "checkpoint_sha256": "5b082f421be5179fa1e98969599e19b6ecfc33779c8154035d03dc024dcecc8c",
+      "state_sha256": "2a16af9a6b47d2f40a012d6472e55039355454722a508f31823bd523f94a6cf7"
+    },
+    {
+      "id": "partner-r4-different-frequency",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "4fba7feb2a6401f4e7eb6f5986c994646a72e755c18ff9469d12ce24c7d5f37c",
+      "state_sha256": "2a16af9a6b47d2f40a012d6472e55039355454722a508f31823bd523f94a6cf7"
+    },
+    {
+      "id": "partner-r4-different-shared",
+      "choice": "best",
+      "update": 1280,
+      "checkpoint_sha256": "93064683942a06f0fc289da03ed269cbdf4163ddcc360568514dfd796b80cd57",
+      "state_sha256": "490d918667305ffeacf0b68baa9bdd4fcd13e6ac5d927c994a5a754482c0ee11"
+    },
+    {
+      "id": "partner-r4-different-shared",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "bd783d25144ad176a7de546a6de5970495f851a8e45fad135b45dc4240012dfd",
+      "state_sha256": "490d918667305ffeacf0b68baa9bdd4fcd13e6ac5d927c994a5a754482c0ee11"
+    },
+    {
+      "id": "partner-r4-none-frequency",
+      "choice": "best",
+      "update": 1280,
+      "checkpoint_sha256": "9536529e736ec3f79408927c4c91db6a9dcca4ac99b0544241c459245259ea99",
+      "state_sha256": "80f983dd1ccb01b45c692b440a804cd24990181fa91a7854674a8292af39280e"
+    },
+    {
+      "id": "partner-r4-none-frequency",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "beb71c4e5648351a6ce51b9d65008387f3a63e98d4b107e0a7a66c22599f5a4d",
+      "state_sha256": "80f983dd1ccb01b45c692b440a804cd24990181fa91a7854674a8292af39280e"
+    },
+    {
+      "id": "partner-r4-none-shared",
+      "choice": "best",
+      "update": 1280,
+      "checkpoint_sha256": "08371aba8bead8c985471951043a4f4884310d2dd2aeebc95d6828e2d7abd5a7",
+      "state_sha256": "793e45217e6165a928096d8c1bae890c20d2880194658ab2cb7514b5c347dc5a"
+    },
+    {
+      "id": "partner-r4-none-shared",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "77af6f3c881a0a8b9288db2ea9ca9afc544cbc3122974f7d575828e59eb09e3a",
+      "state_sha256": "793e45217e6165a928096d8c1bae890c20d2880194658ab2cb7514b5c347dc5a"
+    },
+    {
+      "id": "partner-r5-same-frequency",
+      "choice": "best",
+      "update": 1216,
+      "checkpoint_sha256": "691edc0c0f15d8be149fd6a43f83b5d8dec0a7a5a217c53c10412a67ed91a338",
+      "state_sha256": "a29bc6aab7c45f527163bb3e12f9c29ff8d98d8e8ae99dc4c6afcc23bed74c02"
+    },
+    {
+      "id": "partner-r5-same-frequency",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "2059b03cd92cb25c49a4b3980818770eee3477b6c9b491da2a659a7bfa48a424",
+      "state_sha256": "6f69389498baaf0107262c2eb664f2cb870e257cf1b5ec94a29852c573d02912"
+    },
+    {
+      "id": "partner-r5-same-shared",
+      "choice": "best",
+      "update": 1216,
+      "checkpoint_sha256": "6f66ec435c20e5f7ed8483d1916770477dc27a361ed1877af8937c223310db03",
+      "state_sha256": "39584d295c5b10138fdaa1a664cc1fda43ab148ea09a0059c9f92effd8a105a2"
+    },
+    {
+      "id": "partner-r5-same-shared",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "73ca56aa8fcd1afed028cc3313bc3215c22a8a264e202c37c75bce43a77d2bb4",
+      "state_sha256": "630b07f7002aa669404fc1262ba7841a94dfd92441dbc934a67d0477e39599a3"
+    },
+    {
+      "id": "partner-r5-different-frequency",
+      "choice": "best",
+      "update": 1280,
+      "checkpoint_sha256": "d6ff086301a46e6f2d10fbab7148dd26a24785077d804449504d19ca9a8e6680",
+      "state_sha256": "dad77202a3954851b35f14f6d20c8b6fa6db483bce61110f1a4f735e15436e51"
+    },
+    {
+      "id": "partner-r5-different-frequency",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "8c8853f098fd6e2cbe5ba90795ff3032582e3ddaa7a29da4b46aa822d4603100",
+      "state_sha256": "dad77202a3954851b35f14f6d20c8b6fa6db483bce61110f1a4f735e15436e51"
+    },
+    {
+      "id": "partner-r5-different-shared",
+      "choice": "best",
+      "update": 1280,
+      "checkpoint_sha256": "4e99b476c8fc34f6db6a470da1ac5c952224f748b2ccbfee2d8646c5a2006eff",
+      "state_sha256": "87755fd0ccb0bd4e2e1ebfb6c5018edca8a30fb541bc3837c71e70f8d72d5eae"
+    },
+    {
+      "id": "partner-r5-different-shared",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "80db0ea57121d8a7e0ea41cd5ad8864b984a053f7093997189519646b1227e8d",
+      "state_sha256": "87755fd0ccb0bd4e2e1ebfb6c5018edca8a30fb541bc3837c71e70f8d72d5eae"
+    },
+    {
+      "id": "partner-r5-none-frequency",
+      "choice": "best",
+      "update": 1280,
+      "checkpoint_sha256": "52536bfd737b491180613605c7b087a5d552e170f0cd27fcb348aaf75ebef11e",
+      "state_sha256": "af782175b15099136cca88c1b5bae3bbf8e7f40a2c19db1890eb1e7feba1e391"
+    },
+    {
+      "id": "partner-r5-none-frequency",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "3ae690b78f92e3d50f900c389679c836665372fc4bcf7643c30ec8f286bea1ea",
+      "state_sha256": "af782175b15099136cca88c1b5bae3bbf8e7f40a2c19db1890eb1e7feba1e391"
+    },
+    {
+      "id": "partner-r5-none-shared",
+      "choice": "best",
+      "update": 1280,
+      "checkpoint_sha256": "500f8d7ec4fbdb99ff1a107b853da13337aa5e08e8160b8c201bd8430d3b15c6",
+      "state_sha256": "204b1f02cf58123aec560665c4e012516891453fe3d1e39fc69933783f971ce0"
+    },
+    {
+      "id": "partner-r5-none-shared",
+      "choice": "terminal",
+      "update": 1280,
+      "checkpoint_sha256": "fc087edad0197c69d512f9c170b34f0048c40ab93d1e2181ca9808245ef73e67",
+      "state_sha256": "204b1f02cf58123aec560665c4e012516891453fe3d1e39fc69933783f971ce0"
+    }
+  ],
+  "wrappers": [
+    {
+      "name": "partner-freeze-v1",
+      "gpu": "cpu",
+      "seconds": 58.78557569719851,
+      "started_utc": "2026-11-18T10:07:41.486396+00:00",
+      "ended_utc": "2026-11-18T10:08:40.272920+00:00",
+      "job_receipt_sha256": "34fd5cf2b1b71c11f5b2187075e7f8c54a76c1f7c38b65046f240a97bb0cdcb2",
+      "submission_sha256": "2d153372d1fcc6b78060400307945374f9684d9e68199a1ab384bbe48790657d",
+      "intent_sha256": "c30e6d1dbd615c3db2eb8a9671b06ac62c4e4bfa490feadc06940fbe3babc59a"
+    },
+    {
+      "name": "partner-freeze-models-v1",
+      "gpu": "cpu",
+      "seconds": 2.611487202346325,
+      "started_utc": "2026-11-18T10:56:57.942234+00:00",
+      "ended_utc": "2026-11-18T10:57:00.554595+00:00",
+      "job_receipt_sha256": "5267b2329cacbb1c3dbec91dfe36196c2771cc63aa3bb3806cfed39ae35a111d",
+      "submission_sha256": "c0c76a01a81002908bd4a1b6d237c5af1bfef895c0afcc4cc9110fa265666263",
+      "intent_sha256": "17d397cfb11b182c786f22b7eab95112d37ec8c0bfbdf94ad1ba21225cd09a8f"
+    },
+    {
+      "name": "partner-freeze-tests-v1",
+      "gpu": "cpu",
+      "seconds": 2.5222873082384467,
+      "started_utc": "2026-11-18T11:25:44.298057+00:00",
+      "ended_utc": "2026-11-18T11:25:46.821052+00:00",
+      "job_receipt_sha256": "8ad578e1039ba6a1dc2a7abd639ecb9e2db46fc7b780943f232daa0468b3a207",
+      "submission_sha256": "2d33f0e376e38733706baef800fafa8da0e9c4be8eb378fac5134399d99fbcfe",
+      "intent_sha256": "ed926e8047b4ce6920bbf9761b072d6f2fb5400631180ec5e542f2ef20491712"
+    },
+    {
+      "name": "partner-summary-v1",
+      "gpu": "cpu",
+      "seconds": 10.339471629820764,
+      "started_utc": "2026-11-18T11:29:05.057423+00:00",
+      "ended_utc": "2026-11-18T11:29:15.397728+00:00",
+      "job_receipt_sha256": "c7376ff3a39e22d25bd899be59778eb25d6b8bf26efe050722804c663dde4ccc",
+      "submission_sha256": "cf4a119ab9dca7ff0956aee303125d3a8f6241b62607969c10da9ffddd550c61",
+      "intent_sha256": "82d0d36382df05b5d5049ce46b08d858eda1e13bb4bba37718507c7bea9eb717"
+    },
+    {
+      "name": "partner-complete-v1",
+      "gpu": "cpu",
+      "seconds": 59.536585442721844,
+      "started_utc": "2026-11-18T11:29:25.083619+00:00",
+      "ended_utc": "2026-11-18T11:30:24.621133+00:00",
+      "job_receipt_sha256": "4cf8825a97f0de959b57de0ffdfee5888189b63c7f78da09dc5194d168d5a6a8",
+      "submission_sha256": "967ac51b5342709946267f3db03614bdcb50c962eda7d6cee069049163632cf4",
+      "intent_sha256": "67d394272980819f32b1a7feb035b3bcebd46c1318564477e04957263e7a8a62"
+    },
+    {
+      "name": "partner-r1-same-frequency-fit-v1",
+      "gpu": "1",
+      "seconds": 68.707329117693,
+      "started_utc": "2026-11-18T10:45:08.987249+00:00",
+      "ended_utc": "2026-11-18T10:46:17.695401+00:00",
+      "job_receipt_sha256": "0a2e1d632289d7121748e4fbd0cdbfd502400b1e64be9545aaeffed5f42712fc",
+      "submission_sha256": "bf7295bda4fae29066e28b8f509f165b8d29e5871b96a10ae51a7ae47ddf5a52",
+      "intent_sha256": "0bc090346efe917f4e42218c40198ee547ba03d70c6c1f746e1a2915b8e6e0b3"
+    },
+    {
+      "name": "partner-r1-same-frequency-calibrate-v1",
+      "gpu": "1",
+      "seconds": 10.088022047653794,
+      "started_utc": "2026-11-18T11:23:16.577065+00:00",
+      "ended_utc": "2026-11-18T11:23:26.666251+00:00",
+      "job_receipt_sha256": "cbc45e1da943846191ba27c86935bffdc96594b6711387370980c4559b7cab79",
+      "submission_sha256": "be2cbc0c6be38680ae5cf6f186c91bf6b50d0c451066ca5cf1c5374f09562cd4",
+      "intent_sha256": "0daed863c5ddb36d5bd905da641cba45e96c64e07fd284ddb560e8418cadcff2"
+    },
+    {
+      "name": "partner-r1-same-frequency-evaluate-v1",
+      "gpu": "1",
+      "seconds": 33.33047520648688,
+      "started_utc": "2026-11-18T11:26:04.324471+00:00",
+      "ended_utc": "2026-11-18T11:26:37.655620+00:00",
+      "job_receipt_sha256": "52d82f3c8da8686147e24e3bccddea2d42845070ad554d6c30a7acd5a4c4afdb",
+      "submission_sha256": "2ee4b61160caab697a030696275e1c95150631b89c2e8cb0394006c0cebcb823",
+      "intent_sha256": "62d90d802209204aad25726684512f2874748880f06150f425456c09267912b5"
+    },
+    {
+      "name": "partner-r1-same-shared-fit-v1",
+      "gpu": "1",
+      "seconds": 70.93504736758769,
+      "started_utc": "2026-11-18T10:46:17.774784+00:00",
+      "ended_utc": "2026-11-18T10:47:28.710544+00:00",
+      "job_receipt_sha256": "c0df2bf023e77d1f9a64994277bd886606c6dd428f8856c74b51e77ef5d2f346",
+      "submission_sha256": "a114a794b88c4ff62df8ebad064eaacdcfdb92f82f2d1e872468e705f2e4595a",
+      "intent_sha256": "9891801de53c3b1803588bf3848a8189d2ccc9bb1d575cab861669126e351fc6"
+    },
+    {
+      "name": "partner-r1-same-shared-calibrate-v1",
+      "gpu": "1",
+      "seconds": 8.876890181563795,
+      "started_utc": "2026-11-18T11:23:19.772464+00:00",
+      "ended_utc": "2026-11-18T11:23:28.651006+00:00",
+      "job_receipt_sha256": "15cb882084d6082d48c76162be04eab7c46bea9d79e0c850fdcd3c61fb87465e",
+      "submission_sha256": "7ecb1fba9b2966e4ca69ac1a993f7d9eec9626d48d847865592734b0dc4c1bba",
+      "intent_sha256": "80a2e5642d549b0e8b5dc899dc6a1c6a9a791609a17e3a9275c0b1f8fa710653"
+    },
+    {
+      "name": "partner-r1-same-shared-evaluate-v1",
+      "gpu": "1",
+      "seconds": 33.146196803078055,
+      "started_utc": "2026-11-18T11:26:04.341334+00:00",
+      "ended_utc": "2026-11-18T11:26:37.488268+00:00",
+      "job_receipt_sha256": "5211d05e5144ebf864b82592a6dd8222f574859fdfa4334fa6479de58df0abec",
+      "submission_sha256": "4effec68d92214b5ac4858ceeb2192c216f835085c9cbf247021b7e0cd072bf8",
+      "intent_sha256": "6309041501aad7a3a3b02be35ffb883ab2d7902757c3d29d78de574a78462a46"
+    },
+    {
+      "name": "partner-r1-different-frequency-fit-v1",
+      "gpu": "1",
+      "seconds": 69.60076833888888,
+      "started_utc": "2026-11-18T10:47:28.791195+00:00",
+      "ended_utc": "2026-11-18T10:48:38.392828+00:00",
+      "job_receipt_sha256": "545f3c1907ba716285392e686f84139e6606bff02f4e0b5e5d3559aa12cea5b3",
+      "submission_sha256": "9d9b5ee63a33d3f34407141d8c373871b22c0fbd8656370acfa61a35b43a760d",
+      "intent_sha256": "f71c5d25131a0316b034704f00ed65fd23611a9f3c92f2b34d27a41e258e5488"
+    },
+    {
+      "name": "partner-r1-different-frequency-calibrate-v1",
+      "gpu": "1",
+      "seconds": 8.285940693691373,
+      "started_utc": "2026-11-18T11:23:26.792829+00:00",
+      "ended_utc": "2026-11-18T11:23:35.079515+00:00",
+      "job_receipt_sha256": "dbc28de90496b45e25afa825f115e3133f41df77dc695664a1b3aae7388a8a1a",
+      "submission_sha256": "44c914eb130b972ed030c8aef58037c9968a8f08dbb06273bc90db82d3308dfe",
+      "intent_sha256": "9258e19ff0cca042f321104ec4e58631af764f19c77477b287b50ae5e0f01929"
+    },
+    {
+      "name": "partner-r1-different-frequency-evaluate-v1",
+      "gpu": "1",
+      "seconds": 33.87366857379675,
+      "started_utc": "2026-11-18T11:26:04.354550+00:00",
+      "ended_utc": "2026-11-18T11:26:38.229029+00:00",
+      "job_receipt_sha256": "ea7f1569ac82c373b42f29bbe567c81bfc305808cd47e7ec1cf6595de8b202ca",
+      "submission_sha256": "0ff666c929c04a44a6636d365f732c1b79600465da1cd666f81f3fdfefa654cd",
+      "intent_sha256": "5362b1ce453c374199d99f431f3e0bcef5590b345607c9e50807f2f465f9111b"
+    },
+    {
+      "name": "partner-r1-different-shared-fit-v1",
+      "gpu": "1",
+      "seconds": 69.56160678528249,
+      "started_utc": "2026-11-18T10:48:38.468541+00:00",
+      "ended_utc": "2026-11-18T10:49:48.030858+00:00",
+      "job_receipt_sha256": "321b68e3f1013e38869997c2b650fad415ae333f9765875fe00bb06c0d10c5cb",
+      "submission_sha256": "1971d47d63fa9ea7d58d23ab489dc2e9980c5cca9ead962b8590dbf349e46ba7",
+      "intent_sha256": "4137dfdce70c1d7d2c207f678d6df237f29fcfa2e64a24c522d76c4a88155abf"
+    },
+    {
+      "name": "partner-r1-different-shared-calibrate-v1",
+      "gpu": "1",
+      "seconds": 8.02327064331621,
+      "started_utc": "2026-11-18T11:23:27.442686+00:00",
+      "ended_utc": "2026-11-18T11:23:35.466796+00:00",
+      "job_receipt_sha256": "5efe9e18088bc03d25dc64b27a48bcab4d085a084078783c64b43ffbf7bc69d7",
+      "submission_sha256": "3f8dcb22bde07667423aac2ee5c1382aa36eed1d3429f33e66e5a4213281d5f1",
+      "intent_sha256": "62fbc8e4ad7b7a0a14a5935f3dce39896296c2f14856de94ea8a9ac945697149"
+    },
+    {
+      "name": "partner-r1-different-shared-evaluate-v1",
+      "gpu": "1",
+      "seconds": 33.68913468811661,
+      "started_utc": "2026-11-18T11:26:04.371289+00:00",
+      "ended_utc": "2026-11-18T11:26:38.061276+00:00",
+      "job_receipt_sha256": "e703d08a91593097f300139a5cfb20eeaec38fd6b73da91ccf80e22949a88ca4",
+      "submission_sha256": "c4b6dc9a7007b1dc527a6531a3cfe455d613bc80fb682916f62583c59a7a5ae1",
+      "intent_sha256": "cf70460ed8b8a8171c3018b76ab1e8826e593c7c3eeb1bdeb4c13723318f175d"
+    },
+    {
+      "name": "partner-r1-none-frequency-fit-v1",
+      "gpu": "1",
+      "seconds": 71.04192246869206,
+      "started_utc": "2026-11-18T10:49:48.109814+00:00",
+      "ended_utc": "2026-11-18T10:50:59.152691+00:00",
+      "job_receipt_sha256": "471cf2d23aad7196949747c3789152e8c9b716404cdfb7236cd872fd69be939e",
+      "submission_sha256": "14d7b9eb503f1ca9301acede529713e7355b19199db15977b05dd8368ec0a3e8",
+      "intent_sha256": "ba606b833a0bcdadc881541d7fdbf92fe25e8baef33f8d900f6b9a19a55f2c41"
+    },
+    {
+      "name": "partner-r1-none-frequency-calibrate-v1",
+      "gpu": "1",
+      "seconds": 8.031779976561666,
+      "started_utc": "2026-11-18T11:23:28.731154+00:00",
+      "ended_utc": "2026-11-18T11:23:36.763773+00:00",
+      "job_receipt_sha256": "c99d670f81c8b9c7de64a07512b4c13b21e31083a31082be37aa1c5b3a705e5a",
+      "submission_sha256": "e7d4a84bbad227aa81c9acf834101e056c0538b80a565e2855dab6a878de6312",
+      "intent_sha256": "a281ab0fa79428270045db0c9a8e801266959a5172b35786dec7b4b5d4ec1d4c"
+    },
+    {
+      "name": "partner-r1-none-frequency-evaluate-v1",
+      "gpu": "1",
+      "seconds": 33.275270625948906,
+      "started_utc": "2026-11-18T11:26:37.568695+00:00",
+      "ended_utc": "2026-11-18T11:27:10.844733+00:00",
+      "job_receipt_sha256": "fc32246cc8ae08dc2ae305f023abe6dd68a117de74173eb7701a4e257578cb6b",
+      "submission_sha256": "9fa0ecd461e1eeaeda68561cc03ab1846ef7fd0c223273b74053e4107ba6824e",
+      "intent_sha256": "b9b51c4dad7ff4d8dcf04c9b7870a873f89ab6f597cfce0ad76f83b7046aa56c"
+    },
+    {
+      "name": "partner-r1-none-shared-fit-v1",
+      "gpu": "1",
+      "seconds": 70.69117431528866,
+      "started_utc": "2026-11-18T10:50:59.231146+00:00",
+      "ended_utc": "2026-11-18T10:52:09.923048+00:00",
+      "job_receipt_sha256": "e53dcc71c012436557e61fdfbe2e1a7105428a6f6529f6e59e376640ab9e4965",
+      "submission_sha256": "20ed445698cd04db77254c31f238ffb1f126f3771f0a0c7f5f7abff5210ab0db",
+      "intent_sha256": "904dbaeb5d3a893a7013dd6003859a6e8ceeb4c70b1482923e388898c0753264"
+    },
+    {
+      "name": "partner-r1-none-shared-calibrate-v1",
+      "gpu": "1",
+      "seconds": 8.241441802121699,
+      "started_utc": "2026-11-18T11:23:35.161838+00:00",
+      "ended_utc": "2026-11-18T11:23:43.404148+00:00",
+      "job_receipt_sha256": "f70d4d5c0acdf8c7dd07d81c18d4c026f4ba6431d1afed8825ec391c435dc462",
+      "submission_sha256": "ef60fd7b5e62994b0297aa1f95b08f469d3d5027968f94dfeb2ebf128d7fb87a",
+      "intent_sha256": "3cb135defdd1683e5f5a02cef61251a4e7d3f63dbf2c1287535db8cfbe172f35"
+    },
+    {
+      "name": "partner-r1-none-shared-evaluate-v1",
+      "gpu": "1",
+      "seconds": 33.54378714505583,
+      "started_utc": "2026-11-18T11:26:37.736195+00:00",
+      "ended_utc": "2026-11-18T11:27:11.280738+00:00",
+      "job_receipt_sha256": "aacdeed8cf3a11bc92b66ebaa4ee9b07282e778d945ae20f4fa4b380f7e47e77",
+      "submission_sha256": "98866ab8c48a5355421c6619623e9fa61547a7cc4c9c7aac951599d4dc02f54a",
+      "intent_sha256": "d0ab7ec804decfe24d935c4f8e33cef1ec6793d84e9b8c7dcf02bcf8ed6631bc"
+    },
+    {
+      "name": "partner-r2-same-frequency-fit-v1",
+      "gpu": "0",
+      "seconds": 67.51056298241019,
+      "started_utc": "2026-11-18T10:53:11.562614+00:00",
+      "ended_utc": "2026-11-18T10:54:19.074344+00:00",
+      "job_receipt_sha256": "50af91a5d2d7fe4662d4293dc00ab7eb68d4135cc83f84d0f9557162da494d68",
+      "submission_sha256": "d220cc39b28c9c7d12dfa41f819a313e99dd7ed4dbe3cfb39f7dc8786a2530b3",
+      "intent_sha256": "31086aa066b1733cf517fd02370ac306fdb2cf56fdda5468fe2e03bae9915f27"
+    },
+    {
+      "name": "partner-r2-same-frequency-calibrate-v1",
+      "gpu": "0",
+      "seconds": 9.094630748964846,
+      "started_utc": "2026-11-18T11:24:50.177908+00:00",
+      "ended_utc": "2026-11-18T11:24:59.273455+00:00",
+      "job_receipt_sha256": "596bb9169d6cdba0139decff3c91f0966fa6e61792d59fa319dc0482c48af2fb",
+      "submission_sha256": "44a770689df6a0c2446319e4ec5165d3cf874d2626161936f8d967e6f57c5dae",
+      "intent_sha256": "fc9155e1634821ee3769a9583c786550471599daf70f21ab34be737cfd5eaa3c"
+    },
+    {
+      "name": "partner-r2-same-frequency-evaluate-v1",
+      "gpu": "0",
+      "seconds": 33.913132932037115,
+      "started_utc": "2026-11-18T11:26:04.416200+00:00",
+      "ended_utc": "2026-11-18T11:26:38.330258+00:00",
+      "job_receipt_sha256": "163a58aade7b3f0e05f014f11fabf740204ad631153f28343b8ac4a1172ee01f",
+      "submission_sha256": "fb56d3dfaf26b1444a170e6c3ccc45fea093234fae3dfceaca665ac19134f45d",
+      "intent_sha256": "bd78a873ad2985de996a5876592fad5cb3c53257f7c082ad8c8c7043bb03b518"
+    },
+    {
+      "name": "partner-r2-same-shared-fit-v1",
+      "gpu": "0",
+      "seconds": 50.33903256803751,
+      "started_utc": "2026-11-18T10:54:09.812596+00:00",
+      "ended_utc": "2026-11-18T10:55:00.152624+00:00",
+      "job_receipt_sha256": "4bdaaee74b0c537b77a69d4b2146045612410cfe342f97cc3226f8d6213066d1",
+      "submission_sha256": "679d827a5caf68bdbe9f8db7e7684a9553a9cbb9e42baff90f028b14f5f710ed",
+      "intent_sha256": "ff019ea76abc2165690c8b2ebe4c5b2edb05e56eff3022e493647a71fc6dfc6d"
+    },
+    {
+      "name": "partner-r2-same-shared-calibrate-v1",
+      "gpu": "0",
+      "seconds": 9.095224858261645,
+      "started_utc": "2026-11-18T11:24:53.575740+00:00",
+      "ended_utc": "2026-11-18T11:25:02.671824+00:00",
+      "job_receipt_sha256": "d5ebaa29e03be510b24cd73eeee5e9cb85d40f16c024bf71e9e2c884c7d4a836",
+      "submission_sha256": "a86a6413570357a775a7c210ef85afa759964db893a6b3ce22652895ff5abef0",
+      "intent_sha256": "5dc08ab917baa7745e4cef4871f8da450ea18b47749f46140eccc575d512d0dd"
+    },
+    {
+      "name": "partner-r2-same-shared-evaluate-v1",
+      "gpu": "0",
+      "seconds": 34.08206341601908,
+      "started_utc": "2026-11-18T11:26:04.428203+00:00",
+      "ended_utc": "2026-11-18T11:26:38.511157+00:00",
+      "job_receipt_sha256": "2e3bbb2887865df0163c0b5f72d01b811b6fb9a03bbfba6f3d6be7384a115889",
+      "submission_sha256": "485f28b7cd6f4908acca0c8f3834130e0afa025891b047a7050c36670d7ba225",
+      "intent_sha256": "b0b09b8f21c8ac87e42c486dd15abe7abd825f1e2410f54d43aa219026e08b62"
+    },
+    {
+      "name": "partner-r2-different-frequency-fit-v1",
+      "gpu": "0",
+      "seconds": 49.477510009892285,
+      "started_utc": "2026-11-18T10:54:19.141658+00:00",
+      "ended_utc": "2026-11-18T10:55:08.620147+00:00",
+      "job_receipt_sha256": "f4a1fe8e6aa944eed49cbeb2948fda694c1a692ebebb21a90a9e36a468b4b965",
+      "submission_sha256": "70c62b847d847d7fb386d0b764f4827b3aaab8bd43549d0d3dd545e8342381b8",
+      "intent_sha256": "979ad13674c10469e671681fa64509227034b58138b90abecded6bf21260af61"
+    },
+    {
+      "name": "partner-r2-different-frequency-calibrate-v1",
+      "gpu": "0",
+      "seconds": 9.345318224281073,
+      "started_utc": "2026-11-18T11:24:59.355296+00:00",
+      "ended_utc": "2026-11-18T11:25:08.701283+00:00",
+      "job_receipt_sha256": "fcd841073ac993acb5e1d6865429e15fb86bf79ccd55f991fe4e62cabfd35801",
+      "submission_sha256": "8710937db6241e06935626ef1eafb1d83ced6b7681adca1fb4d4ae1fdc610513",
+      "intent_sha256": "e3c4eff940c4a7a37b34b6738b5e7971994330bd71bba0009a0360bd17cbdb96"
+    },
+    {
+      "name": "partner-r2-different-frequency-evaluate-v1",
+      "gpu": "0",
+      "seconds": 34.00695180427283,
+      "started_utc": "2026-11-18T11:26:04.446098+00:00",
+      "ended_utc": "2026-11-18T11:26:38.453928+00:00",
+      "job_receipt_sha256": "b574266cbf2031c86274e4e40a08283b37bf652e620db7aedc04f28dfba37eed",
+      "submission_sha256": "9013acadfb303ec63b084a7ddc51f6c4d9499b5ed6edeb1e891abd32f6af1617",
+      "intent_sha256": "4dd821d2d3ddcc968a92b639404359c02f53f40dc5689d582f0b8ccc8d30fa51"
+    },
+    {
+      "name": "partner-r2-different-shared-fit-v1",
+      "gpu": "0",
+      "seconds": 49.571275524795055,
+      "started_utc": "2026-11-18T10:54:20.087397+00:00",
+      "ended_utc": "2026-11-18T10:55:09.659513+00:00",
+      "job_receipt_sha256": "4326dd4b05eea3cb8db241cfd40eb19399ea8c75436da6e202594fc76f5f25dc",
+      "submission_sha256": "80089ba7288813a239c6dd5ce07f8525c11d5df4fe8170bd892a4608de34611b",
+      "intent_sha256": "a187b917e313fb3c8bd8869c01bb28eb93c3e3aea1c34ac71ed637c0767d81a2"
+    },
+    {
+      "name": "partner-r2-different-shared-calibrate-v1",
+      "gpu": "0",
+      "seconds": 8.446382539346814,
+      "started_utc": "2026-11-18T11:25:02.750814+00:00",
+      "ended_utc": "2026-11-18T11:25:11.198073+00:00",
+      "job_receipt_sha256": "62fe452bb4d27fc25ffbe09789d92907bd690d1f2e5b2ab28de4f2f65e6d53a0",
+      "submission_sha256": "03fd38676873400c0e9755a228be592c11396a00aaa98b770dfd1b9fe4068d60",
+      "intent_sha256": "646cf832ea23d5bd51fe96a7334e34b0eefe64fb67c657c096e491c9c3575e1b"
+    },
+    {
+      "name": "partner-r2-different-shared-evaluate-v1",
+      "gpu": "0",
+      "seconds": 34.188921299763024,
+      "started_utc": "2026-11-18T11:26:04.463462+00:00",
+      "ended_utc": "2026-11-18T11:26:38.653202+00:00",
+      "job_receipt_sha256": "f3cfe7d87bbf4e672f48b8ff1dac4cc1ccde6ca4f44e5faa7372671dc2dc79b4",
+      "submission_sha256": "142a0f0b85a84bb653551687d7e080d79c0a54dfe49ca906046381ae876ca1ab",
+      "intent_sha256": "2b799a087067e37a69d05cc192c60265623c7c4dd480cb36a1ae3641284b616e"
+    },
+    {
+      "name": "partner-r2-none-frequency-fit-v1",
+      "gpu": "0",
+      "seconds": 49.138140766881406,
+      "started_utc": "2026-11-18T10:54:47.425780+00:00",
+      "ended_utc": "2026-11-18T10:55:36.564705+00:00",
+      "job_receipt_sha256": "b1215116ba32e54463742dfeacce50e59f08eb1102a05e4d092f085f13f3d620",
+      "submission_sha256": "cb5c1ca8ff83e6205152784b762c50ffa1805670a4318eea4b76feed6d18c532",
+      "intent_sha256": "a6dda36767d15a95266f2bf46cf56c0faf892a36956d227cc9cd1baa5aaa9ec1"
+    },
+    {
+      "name": "partner-r2-none-frequency-calibrate-v1",
+      "gpu": "0",
+      "seconds": 8.148477779701352,
+      "started_utc": "2026-11-18T11:25:08.782020+00:00",
+      "ended_utc": "2026-11-18T11:25:16.931617+00:00",
+      "job_receipt_sha256": "7c75ef74f7da667d9350d2ea88e7ada9ebdbb90bab76278cd901ad64fe4751a0",
+      "submission_sha256": "1763bcce68c05de3d543eca0a766424528e2c9d3ac932ca76fd237feff857354",
+      "intent_sha256": "3da3dee61deda8abafd801fdecf206cc95c97b4f3d795a8d2e2578bea0449fb7"
+    },
+    {
+      "name": "partner-r2-none-frequency-evaluate-v1",
+      "gpu": "0",
+      "seconds": 33.31647292524576,
+      "started_utc": "2026-11-18T11:26:38.410572+00:00",
+      "ended_utc": "2026-11-18T11:27:11.728004+00:00",
+      "job_receipt_sha256": "3b5570e62120791bd5e176cd1c2a8ca93f8a702ebc6233234db238e47c1c9c39",
+      "submission_sha256": "4d83ef7f4f8c0f9cdf87be2f7359e980ce0bea068300f3f7b461f5ade5399808",
+      "intent_sha256": "a7645c261b005f36b32d8f3aba252a35322efd0e74a299c21322d9a14df2532e"
+    },
+    {
+      "name": "partner-r2-none-shared-fit-v1",
+      "gpu": "0",
+      "seconds": 48.99346811696887,
+      "started_utc": "2026-11-18T10:55:00.202977+00:00",
+      "ended_utc": "2026-11-18T10:55:49.197241+00:00",
+      "job_receipt_sha256": "d6b3ba14d058b189618ede3f8a24ebd3342c9ad53df4eeee7b3eda944524a051",
+      "submission_sha256": "f1cc22f347442405c1c5033330d7a019ff6f57b7b4a90518ec498957497895f9",
+      "intent_sha256": "85e0133b49e81c910d11f6e43eb164b07666e16d2077a7358dcf7e277159b2ea"
+    },
+    {
+      "name": "partner-r2-none-shared-calibrate-v1",
+      "gpu": "0",
+      "seconds": 8.012725168839097,
+      "started_utc": "2026-11-18T11:25:09.585530+00:00",
+      "ended_utc": "2026-11-18T11:25:17.599341+00:00",
+      "job_receipt_sha256": "59d837c1d02dd8d9a534014730d74bc1dda26060df5bcee1a595ad5b309580b9",
+      "submission_sha256": "532b684c32cbfd62dd77921eced556f4479b8aa18fdc7fd39c0a341aa150f42d",
+      "intent_sha256": "04814a90b57cffed25a151d3c8fbaf3d229d3a09d3ed1f31672fe1a0ee247327"
+    },
+    {
+      "name": "partner-r2-none-shared-evaluate-v1",
+      "gpu": "0",
+      "seconds": 32.893304442986846,
+      "started_utc": "2026-11-18T11:26:38.535917+00:00",
+      "ended_utc": "2026-11-18T11:27:11.430169+00:00",
+      "job_receipt_sha256": "938256c80c0876b6c3e37fb6472c52dfc477df77cc69e0ff4cbd9d1b62e25bd8",
+      "submission_sha256": "29fb8f08e5957fe6fd2b43971c9c4c0ee774021af4a99def7f2f7602035b8de7",
+      "intent_sha256": "692dab4d8a9fcecb37d80016a9705bfb17e69efb41b8703830db0673d08288cc"
+    },
+    {
+      "name": "partner-r3-same-frequency-fit-v1",
+      "gpu": "1",
+      "seconds": 60.57071999460459,
+      "started_utc": "2026-11-18T10:52:10.005649+00:00",
+      "ended_utc": "2026-11-18T10:53:10.577071+00:00",
+      "job_receipt_sha256": "289723910675826ba0697add7f9cc5ff63e9d1d3e1a9a3ab9a095d32fa0d5c0a",
+      "submission_sha256": "ffbd9fee6d1d170291f9c66b69954c9d92649ec5518823b4dbffdb6fb83b03ae",
+      "intent_sha256": "b61500d5ada31c2a376a5854eaeaf5fd4087a268c2822a913fb0288f23a551cc"
+    },
+    {
+      "name": "partner-r3-same-frequency-calibrate-v1",
+      "gpu": "1",
+      "seconds": 8.348867158405483,
+      "started_utc": "2026-11-18T11:23:35.547961+00:00",
+      "ended_utc": "2026-11-18T11:23:43.897690+00:00",
+      "job_receipt_sha256": "ede13feed7f6847ffc17d7ce8392296099c2c8cfe946cd0869b0a7a98670b6f3",
+      "submission_sha256": "58c6b6d3c4ccf4cf9b2fb1645d363663a4fdbef833217726938f4bac77684f90",
+      "intent_sha256": "ca34b92410882c8f3d904e492c9d5258de93691a79ea565e05c197f473c76a7d"
+    },
+    {
+      "name": "partner-r3-same-frequency-evaluate-v1",
+      "gpu": "1",
+      "seconds": 33.65213603153825,
+      "started_utc": "2026-11-18T11:26:38.144758+00:00",
+      "ended_utc": "2026-11-18T11:27:11.797628+00:00",
+      "job_receipt_sha256": "b10d8befec44473855eb7933c8ce4e7d62335ab2fd5a83de856b567152556725",
+      "submission_sha256": "9aec4beadae9442d2f6a09c69baa941fecabb2eff89a3d8e625ded18f6568c3d",
+      "intent_sha256": "5cab965c1904bd3c0f8507a206d8f49811c8abcef8a8473d8b3ff74575246b27"
+    },
+    {
+      "name": "partner-r3-same-shared-fit-v1",
+      "gpu": "1",
+      "seconds": 50.427671974524856,
+      "started_utc": "2026-11-18T10:52:46.514231+00:00",
+      "ended_utc": "2026-11-18T10:53:36.942772+00:00",
+      "job_receipt_sha256": "b00fc9a130d222b8ab734691b63d722f42a9db5640d40a1b7617592a54cb0a0c",
+      "submission_sha256": "839d82ae7dcc88f0ce4d714941d7b24aa2125370c4b11c0ad194971c8613478d",
+      "intent_sha256": "4664706b239118f601c70f3de8ad0f2ef33bcdde8b9129755434d653d7e6c47f"
+    },
+    {
+      "name": "partner-r3-same-shared-calibrate-v1",
+      "gpu": "1",
+      "seconds": 8.156239044852555,
+      "started_utc": "2026-11-18T11:23:36.832959+00:00",
+      "ended_utc": "2026-11-18T11:23:44.990127+00:00",
+      "job_receipt_sha256": "312ca94f4321616d13a28975514a886f1f38bd458d41732657de81e21117c254",
+      "submission_sha256": "96874454df9e98739205415a253b9ace7fea69b75e7a58a46fdc3aa9e9db7726",
+      "intent_sha256": "305bfa0b0e7b5cfa2ae946b467979fbaee0110e9f3c37b9147a03354e6d17cb8"
+    },
+    {
+      "name": "partner-r3-same-shared-evaluate-v1",
+      "gpu": "1",
+      "seconds": 33.279909127391875,
+      "started_utc": "2026-11-18T11:26:38.312541+00:00",
+      "ended_utc": "2026-11-18T11:27:11.593287+00:00",
+      "job_receipt_sha256": "4b28c120d00e546358e7b58e7463afad69b91cbfe6816ae999f0440d2ead8906",
+      "submission_sha256": "690ca889af859b7744d7f96c6842b5642069c8aa1ad276f3784c7c72c05ed983",
+      "intent_sha256": "eff07c5644027b27276b736003bd46cbcef24a9e97375247449f50f14878e12f"
+    },
+    {
+      "name": "partner-r3-different-frequency-fit-v1",
+      "gpu": "1",
+      "seconds": 49.03206698410213,
+      "started_utc": "2026-11-18T10:53:01.187696+00:00",
+      "ended_utc": "2026-11-18T10:53:50.220713+00:00",
+      "job_receipt_sha256": "4f1ee696af6cf1c4e544df4e669f499bcb03c7da991ae6ae92e7f4b8113475bd",
+      "submission_sha256": "9dc36df10a56ec436f0b2857a2dac5c54da5709ed0a63cece38564f8315b791f",
+      "intent_sha256": "b97dd4992b6c51bbce01fb4d5bc0a95e2a04b3a7865cb694519aa55fe0ecd908"
+    },
+    {
+      "name": "partner-r3-different-frequency-calibrate-v1",
+      "gpu": "1",
+      "seconds": 8.191045098938048,
+      "started_utc": "2026-11-18T11:23:43.486590+00:00",
+      "ended_utc": "2026-11-18T11:23:51.678358+00:00",
+      "job_receipt_sha256": "70d239b36003378ce869c9a5c72cde91a4da04c2119d3afa4957f3b6155f73a0",
+      "submission_sha256": "0875a57d76f4006e69dd7ae5eb90e1a4bf7b93c6c531ea35842523c659304d38",
+      "intent_sha256": "9a09c3f1794373eaa08b800abe3342ba05dd23e5b9824fac9a1b0f8f45fbe75e"
+    },
+    {
+      "name": "partner-r3-different-frequency-evaluate-v1",
+      "gpu": "1",
+      "seconds": 33.30818817950785,
+      "started_utc": "2026-11-18T11:27:10.927930+00:00",
+      "ended_utc": "2026-11-18T11:27:44.236917+00:00",
+      "job_receipt_sha256": "a3efad12b8c3e4bd7612b8d78713617c55ae9ef453f82f60c8929f0212c287f4",
+      "submission_sha256": "d00a62ee5bb6377e3a22e59586e3dc7df591d5fafa036869ddd354a2ea48b225",
+      "intent_sha256": "cf8ea06a83c361bf6f7cb8d0dec6642fd4142f431c809a89ce138fa132e7da3d"
+    },
+    {
+      "name": "partner-r3-different-shared-fit-v1",
+      "gpu": "1",
+      "seconds": 48.9836399583146,
+      "started_utc": "2026-11-18T10:53:10.656594+00:00",
+      "ended_utc": "2026-11-18T10:53:59.641000+00:00",
+      "job_receipt_sha256": "840de52384cfd6d3becef6a25a1411d5877f5ee0639765e3768d0638152d3966",
+      "submission_sha256": "755592083c4748d8214d2aed44c600d44bf90813a348439939330cdee73edaaa",
+      "intent_sha256": "aca6e3bdef919a29dfa9e99ae2b06d066d330f9ac7d58b32da149338bb7ff0d1"
+    },
+    {
+      "name": "partner-r3-different-shared-calibrate-v1",
+      "gpu": "1",
+      "seconds": 8.235960012301803,
+      "started_utc": "2026-11-18T11:23:43.979452+00:00",
+      "ended_utc": "2026-11-18T11:23:52.216311+00:00",
+      "job_receipt_sha256": "279121adbd2ad80cedfa005ee0ed58b7c8236351f3754e3425a4d0d880dfb7a0",
+      "submission_sha256": "14b617d508ee768a5c7b150f9a6b5d7e6ad1bb1e6069beb8c2997d4d88e4370d",
+      "intent_sha256": "8fee530227524d88ce7d3b0b64cd7042394adb744a94d579569eb435e78f634a"
+    },
+    {
+      "name": "partner-r3-different-shared-evaluate-v1",
+      "gpu": "1",
+      "seconds": 32.75066994223744,
+      "started_utc": "2026-11-18T11:27:11.360347+00:00",
+      "ended_utc": "2026-11-18T11:27:44.111725+00:00",
+      "job_receipt_sha256": "ea45cdfcc912dac6b562104b7faeab15115637afb06f5e151c4fc2e4b9fc743d",
+      "submission_sha256": "dfcb5b12404c6e576b185932ef58d39a096f70e2b29113f09582676669bdc0c0",
+      "intent_sha256": "4e09298006a1cd2b017660076c11d173c4056d5edf4f348b9afdcca440a4099d"
+    },
+    {
+      "name": "partner-r3-none-frequency-fit-v1",
+      "gpu": "1",
+      "seconds": 49.48028850927949,
+      "started_utc": "2026-11-18T10:53:28.299741+00:00",
+      "ended_utc": "2026-11-18T10:54:17.780765+00:00",
+      "job_receipt_sha256": "976fe5c8108ca26a0eade573deb0f61a1c810384a6b2da8c41094ce757509fc7",
+      "submission_sha256": "4f6fd72e06c6b9e207e437d88880731159b3d4b6d1e2e2d6e6f3130249a75cee",
+      "intent_sha256": "1caa769d092f24d8171f4b5119f4e91adfede117083c217a8bcebeb42bcb72bb"
+    },
+    {
+      "name": "partner-r3-none-frequency-calibrate-v1",
+      "gpu": "1",
+      "seconds": 8.206701872870326,
+      "started_utc": "2026-11-18T11:23:45.070528+00:00",
+      "ended_utc": "2026-11-18T11:23:53.277957+00:00",
+      "job_receipt_sha256": "1eec74f2f7e8ead1d25e889367ee793b63ba8d56ac413302be1594c320832ed6",
+      "submission_sha256": "51537123b457c9b0a1a64d69fc158b1cf36b55d1c6c93de34a0fc84ac213e331",
+      "intent_sha256": "7c0be92e5881ddc19e6923ef4f14e20de4e8cc44b0fb4734f8d4450c1518150c"
+    },
+    {
+      "name": "partner-r3-none-frequency-evaluate-v1",
+      "gpu": "1",
+      "seconds": 33.73808074835688,
+      "started_utc": "2026-11-18T11:27:11.674471+00:00",
+      "ended_utc": "2026-11-18T11:27:45.413447+00:00",
+      "job_receipt_sha256": "5e8580f62e20f85b172fc9f6980760ead3468e2b3462f608984c4a9227b5f0b5",
+      "submission_sha256": "689ca171add776cfb7daf139a859d736c5b71ec3611f080ae8dc66b6b907ef4c",
+      "intent_sha256": "b17595a10bd0de29c64adf6bf138f77032e21d2a88c20d6f1d543156a05c460e"
+    },
+    {
+      "name": "partner-r3-none-shared-fit-v1",
+      "gpu": "1",
+      "seconds": 48.59602657239884,
+      "started_utc": "2026-11-18T10:53:37.022838+00:00",
+      "ended_utc": "2026-11-18T10:54:25.620079+00:00",
+      "job_receipt_sha256": "6c1cba0e907f0eea9dd61db51bee227a22eecf49a6b1dcdaa93f0654f80118db",
+      "submission_sha256": "074784ca8f76e21cd8bf0054f861a3ff0c0da1a42bebd944ba94a4839687919a",
+      "intent_sha256": "9db319de69d079e660fe69bb679da6e49d6094091aae5cd16fd848441b9b8a79"
+    },
+    {
+      "name": "partner-r3-none-shared-calibrate-v1",
+      "gpu": "1",
+      "seconds": 8.01938930619508,
+      "started_utc": "2026-11-18T11:23:51.759772+00:00",
+      "ended_utc": "2026-11-18T11:23:59.780085+00:00",
+      "job_receipt_sha256": "fc128c08947902731e266a7325607a6afeb054600827fa07c683a409ca9800b5",
+      "submission_sha256": "1aa6ba063cb1b18f5888f8ac13b9eb25058434a135bdaaf77412134b8bd3ecf9",
+      "intent_sha256": "be76ba2288131ab2a24df5d373e588479f9344a57b78dd7e7dd86a77752f8c78"
+    },
+    {
+      "name": "partner-r3-none-shared-evaluate-v1",
+      "gpu": "1",
+      "seconds": 33.10176425985992,
+      "started_utc": "2026-11-18T11:27:11.878690+00:00",
+      "ended_utc": "2026-11-18T11:27:44.981345+00:00",
+      "job_receipt_sha256": "bce935e287eb2dcf63d5acf5601648d6a36432ac5f8e5c9f60617b717bdc933d",
+      "submission_sha256": "3330d63d23d8896e1d299d275f910ce46e5c01fe47eed6e3ef3ad343ccb5b558",
+      "intent_sha256": "b34ba5d408c663c0179d5bae213926a870fd10c81c51dd3e648de6561880c2dd"
+    },
+    {
+      "name": "partner-r4-same-frequency-fit-v1",
+      "gpu": "0",
+      "seconds": 49.131457085721195,
+      "started_utc": "2026-11-18T10:55:08.700443+00:00",
+      "ended_utc": "2026-11-18T10:55:57.832860+00:00",
+      "job_receipt_sha256": "7928a8b6b378656370716387a1974b2e98b0c582524ce4ec33109e5e8e963c57",
+      "submission_sha256": "9cc8abbc21f524c61ca5d3d83d009cf007ea8f7cef4f126940223ce6ea462857",
+      "intent_sha256": "3cecb588d243b0a7ab9eae0551a318985a9eaa8b3821082b8e7f66e0062cae37"
+    },
+    {
+      "name": "partner-r4-same-frequency-calibrate-v1",
+      "gpu": "0",
+      "seconds": 7.866977071389556,
+      "started_utc": "2026-11-18T11:25:11.277914+00:00",
+      "ended_utc": "2026-11-18T11:25:19.145834+00:00",
+      "job_receipt_sha256": "3dfe668c1a9cd5d7681b38d6ba38cba0b38ec2bd1ff2902e76ae986570a6314f",
+      "submission_sha256": "931a5d93f2b39894a2aefdbc593126462b47bb57502fde5e520b2d8e7cfa2335",
+      "intent_sha256": "87ac014a48bec303bb068f6dd9e71e2d8630cdb726b2202c91dea86df7f750af"
+    },
+    {
+      "name": "partner-r4-same-frequency-evaluate-v1",
+      "gpu": "0",
+      "seconds": 33.4317978117615,
+      "started_utc": "2026-11-18T11:26:38.592917+00:00",
+      "ended_utc": "2026-11-18T11:27:12.026321+00:00",
+      "job_receipt_sha256": "b01007be0b4b257a327980b045880b192b5ae69577be61bfc97850cf5c8e3aea",
+      "submission_sha256": "79eabd9504cb9d2d07e3f00e0a805442f30050f4e45eb941d2f58c5c3fc93a29",
+      "intent_sha256": "2eb724d0ac2d46c9a353f2613f4325ae2f3bd2ef96d55facd78e02fa69813222"
+    },
+    {
+      "name": "partner-r4-same-shared-fit-v1",
+      "gpu": "0",
+      "seconds": 49.30100429523736,
+      "started_utc": "2026-11-18T10:55:09.740787+00:00",
+      "ended_utc": "2026-11-18T10:55:59.042678+00:00",
+      "job_receipt_sha256": "0b64fddec9f32e601f7fcf01e091ffc5e7191af9cf3ff639760b81f0e54c2ec9",
+      "submission_sha256": "5459e99cdbbadb3e84024c9399d1d8710351908a339e49f574ac79a29e13b5c5",
+      "intent_sha256": "f1594ee9ad49bbd2c85f83485655fb3472532b74aec3396774e37912f47e705f"
+    },
+    {
+      "name": "partner-r4-same-shared-calibrate-v1",
+      "gpu": "0",
+      "seconds": 7.7994025675579906,
+      "started_utc": "2026-11-18T11:25:17.013078+00:00",
+      "ended_utc": "2026-11-18T11:25:24.813415+00:00",
+      "job_receipt_sha256": "4559c096d3db24ef3018ee3cd3b6496a4ff0bab6265af4549cc1626dcd5b943a",
+      "submission_sha256": "7dd16e3128a3b4bf1e44392a733989a0599805e98a41d9cc8bd71fd278310215",
+      "intent_sha256": "3dbd78df792418e8ca178819d206d2762efd4c4964d516cdba38936508ca2b68"
+    },
+    {
+      "name": "partner-r4-same-shared-evaluate-v1",
+      "gpu": "0",
+      "seconds": 32.8150210371241,
+      "started_utc": "2026-11-18T11:26:38.734124+00:00",
+      "ended_utc": "2026-11-18T11:27:11.550124+00:00",
+      "job_receipt_sha256": "980d581855018e37b13df6ef79e3bc076337d8ca14b71142b909977c086dd92b",
+      "submission_sha256": "b969cbc74580ac34a12676c54f0b18b3ac6d33a56dd84abc75c9f84d696eeb37",
+      "intent_sha256": "75f6b025a71905d781c9eae8f149991b6fa783addab3572be2b5c6c857702f50"
+    },
+    {
+      "name": "partner-r4-different-frequency-fit-v1",
+      "gpu": "0",
+      "seconds": 49.213152195326984,
+      "started_utc": "2026-11-18T10:55:36.644996+00:00",
+      "ended_utc": "2026-11-18T10:56:25.859251+00:00",
+      "job_receipt_sha256": "a689737ee4e2022a3d357e17604119169c5224752b38555da11f767b234cbb02",
+      "submission_sha256": "e23788d3a18e7da4502fbf5ea56f0970ef8fbc97481a252c3400bd44594ed5df",
+      "intent_sha256": "563e2965e6023e2aa70285939030ec015be24c125ec0f63964285e75535a6050"
+    },
+    {
+      "name": "partner-r4-different-frequency-calibrate-v1",
+      "gpu": "0",
+      "seconds": 7.929962085559964,
+      "started_utc": "2026-11-18T11:25:17.680824+00:00",
+      "ended_utc": "2026-11-18T11:25:25.611356+00:00",
+      "job_receipt_sha256": "3c08a36fa1a41840b95d72e23be2dc0b7166156534e1b9ffe88e7e082c309d9e",
+      "submission_sha256": "cc0b0e082bfed3fb0991b0c5e2e7b36a4e0c7f3881b26db807a4fc9435f075e7",
+      "intent_sha256": "dda40ba1d1c8cf7d084798e746f2f67b6097c39c53f2dbae56c6ac2f128cd3f2"
+    },
+    {
+      "name": "partner-r4-different-frequency-evaluate-v1",
+      "gpu": "0",
+      "seconds": 33.12760546710342,
+      "started_utc": "2026-11-18T11:27:11.513981+00:00",
+      "ended_utc": "2026-11-18T11:27:44.642388+00:00",
+      "job_receipt_sha256": "3a3c7c5d028ba665b43d97c8a8062a439e5479dcafc515fd448ee7c684f168e8",
+      "submission_sha256": "da5d642dac9860d06bec53b5c13ec2141778d8bf45ca695b1f7fe10fb4d0bafb",
+      "intent_sha256": "acbbbf69ff6e42aae8cf940f1d7241c1b0bfd3d03a425407fbe08e0376648ffe"
+    },
+    {
+      "name": "partner-r4-different-shared-fit-v1",
+      "gpu": "0",
+      "seconds": 48.982610834762454,
+      "started_utc": "2026-11-18T10:55:49.278395+00:00",
+      "ended_utc": "2026-11-18T10:56:38.261885+00:00",
+      "job_receipt_sha256": "69161ce196971da1bb52aa9fbd529b368ac2eee522a58f65e81c101d12cd8cd7",
+      "submission_sha256": "12a3e0cf1035a72b711dc9b1dfccf4ae8dc41c5868a3c78b012d8883fe386f17",
+      "intent_sha256": "cb52978a45fb85ab14a8bcc0167b0554ff7bdebd2a88c4c6374cfd79e5c2b10e"
+    },
+    {
+      "name": "partner-r4-different-shared-calibrate-v1",
+      "gpu": "0",
+      "seconds": 8.067562242038548,
+      "started_utc": "2026-11-18T11:25:19.226116+00:00",
+      "ended_utc": "2026-11-18T11:25:27.294505+00:00",
+      "job_receipt_sha256": "e26d8b390e46dc86011ed4a0b9af5951a8a458db899d812e3c873dbd45e8711c",
+      "submission_sha256": "2bb3ca03e51ca5927e75ca52de5b2b2ddf24cfe63715735369a5d3dc37217d02",
+      "intent_sha256": "ebc7df9ae17c86789098b4fc32ee45fd5afc4a9c8ff74f03cddefbcc77e3b308"
+    },
+    {
+      "name": "partner-r4-different-shared-evaluate-v1",
+      "gpu": "0",
+      "seconds": 33.42621797788888,
+      "started_utc": "2026-11-18T11:27:11.617212+00:00",
+      "ended_utc": "2026-11-18T11:27:45.044158+00:00",
+      "job_receipt_sha256": "d115d4d54082237864e88f4ec599201e462b1032fe920da9464f7062dc4c64e3",
+      "submission_sha256": "b588dc36f5febedde20bc5a802a3b89049663e319f57d2814720afdc1585af7d",
+      "intent_sha256": "147a981bc4a43365d957b8e41232deeb41fc39bb6ad5ea3603c12c2aaff34233"
+    },
+    {
+      "name": "partner-r4-none-frequency-fit-v1",
+      "gpu": "0",
+      "seconds": 48.97995218448341,
+      "started_utc": "2026-11-18T10:55:57.912588+00:00",
+      "ended_utc": "2026-11-18T10:56:46.893330+00:00",
+      "job_receipt_sha256": "4e8e796673afec3b691cd296cb90514a467527fc37e7d85e319d06a676cbb7d6",
+      "submission_sha256": "b5d8d64b7f5cacd366be7887004435806148c5ca1b790b439bc2f73bf9d93cad",
+      "intent_sha256": "10825e013574ae0e58a84b8c0ee950374ccd21eb5ef6da503f959e3c9b17b4b8"
+    },
+    {
+      "name": "partner-r4-none-frequency-calibrate-v1",
+      "gpu": "0",
+      "seconds": 7.986839200370014,
+      "started_utc": "2026-11-18T11:25:24.894137+00:00",
+      "ended_utc": "2026-11-18T11:25:32.881691+00:00",
+      "job_receipt_sha256": "1f1ae931be392fc59b1fe7dba78d5823120707aed47b8663b121cc5ee100618d",
+      "submission_sha256": "eb48bdb73a251f72a4112acfed32eb4d26ca04c4f0861abd53306bec21a6fa7d",
+      "intent_sha256": "08cb68cede47206f020ea25dc545031056f7b3eda8b09b901ec3e392cb99d8fe"
+    },
+    {
+      "name": "partner-r4-none-frequency-evaluate-v1",
+      "gpu": "0",
+      "seconds": 33.53530037403107,
+      "started_utc": "2026-11-18T11:27:11.809681+00:00",
+      "ended_utc": "2026-11-18T11:27:45.345866+00:00",
+      "job_receipt_sha256": "f696eb27d4b8f9bf894522fdfeb06386681036372bdfda838aa4bd9ae58b94cb",
+      "submission_sha256": "be8928dd3bfef914cfc63318e7859eaf63d4266bfc72f12c05ed9437e5e6bbed",
+      "intent_sha256": "2cbf84fa921e4b7b993699f82479c06431e82ef5e846bff19a001c6cee3b9efc"
+    },
+    {
+      "name": "partner-r4-none-shared-fit-v1",
+      "gpu": "0",
+      "seconds": 49.09675525967032,
+      "started_utc": "2026-11-18T10:55:59.168290+00:00",
+      "ended_utc": "2026-11-18T10:56:48.266921+00:00",
+      "job_receipt_sha256": "8e5664cf3b443433c91ec545a482a8eb43a979fb8c83927395a2921d19938a94",
+      "submission_sha256": "7abe79a468d5b4781c4bd5882e6109983703e975e97b58552b2f99fc7c2c9002",
+      "intent_sha256": "30773a09a4228d687d9c41de6a82b6087835e17c27492c179276f32e99b6ce76"
+    },
+    {
+      "name": "partner-r4-none-shared-calibrate-v1",
+      "gpu": "0",
+      "seconds": 7.7203995967283845,
+      "started_utc": "2026-11-18T11:25:25.675703+00:00",
+      "ended_utc": "2026-11-18T11:25:33.396920+00:00",
+      "job_receipt_sha256": "5843fa6ac26df4a2f244ea0d71c7948bef49c3276e5d2d67785323bc3af1eafa",
+      "submission_sha256": "e5f401f095e578ab1c9244076f2691f8c7c0a3e2e8e0adb42ecc94c326a7a09c",
+      "intent_sha256": "428675b5a92ae19cc391b8c6d523b1df593bbbac586f14c40bed24d28d07a925"
+    },
+    {
+      "name": "partner-r4-none-shared-evaluate-v1",
+      "gpu": "0",
+      "seconds": 33.04534525796771,
+      "started_utc": "2026-11-18T11:27:12.107035+00:00",
+      "ended_utc": "2026-11-18T11:27:45.153303+00:00",
+      "job_receipt_sha256": "809be644c853bc92aaea4298de62f53ae25650e9915fbef28169bbd7098a9091",
+      "submission_sha256": "6287dad24c9550b6782b79edbb57550f7767fde00cc118053418363d8034243f",
+      "intent_sha256": "6cd05fa12d43523aa3ae105852507f4c5aacbb8ef0ec7d176b2ef5a1f3421011"
+    },
+    {
+      "name": "partner-r5-same-frequency-fit-v1",
+      "gpu": "1",
+      "seconds": 48.92824544850737,
+      "started_utc": "2026-11-18T10:53:50.301555+00:00",
+      "ended_utc": "2026-11-18T10:54:39.230718+00:00",
+      "job_receipt_sha256": "ca5521c5651e69b58aa83bc69fb6e9b9af5211bbb2c398d77bfa61e17bbcc922",
+      "submission_sha256": "7ef1835e3d799b5637f2fbff373b61ba9ac182bc397b0ebd2cbfc21b0d0de956",
+      "intent_sha256": "401113fdb9f6d8f9ddfa8acd9e18f9a277e35e202ae4c0b4eb0ee75213b649bb"
+    },
+    {
+      "name": "partner-r5-same-frequency-calibrate-v1",
+      "gpu": "1",
+      "seconds": 8.033742114901543,
+      "started_utc": "2026-11-18T11:23:52.298283+00:00",
+      "ended_utc": "2026-11-18T11:24:00.332892+00:00",
+      "job_receipt_sha256": "0ed5f77b0e0e56197aa92be9072c0a485a65a53c1526393e97cdf9afaa403d54",
+      "submission_sha256": "d9e2d0cccdddc65f18212f1c5ee5ef14b459e5e9971b2b490f339b25b606a9fd",
+      "intent_sha256": "989dab38a0b05a72293dd09a46e73c7f31b828705378de0ee9c6107946191977"
+    },
+    {
+      "name": "partner-r5-same-frequency-evaluate-v1",
+      "gpu": "1",
+      "seconds": 33.365895996801555,
+      "started_utc": "2026-11-18T11:27:44.193610+00:00",
+      "ended_utc": "2026-11-18T11:28:17.560447+00:00",
+      "job_receipt_sha256": "222e55ec2396e7724a235f0b107d70f6d08ad950c1e7a5eae987dcfc1ea00d7b",
+      "submission_sha256": "ef6a8b146b71ae979e3adf15e1f734463c5953d613ce8becc42e0575c17bc980",
+      "intent_sha256": "a3e5a3078dd976e2143defdea13ae0fdab2af17991944a5b0ebe9cb2276dbf57"
+    },
+    {
+      "name": "partner-r5-same-shared-fit-v1",
+      "gpu": "1",
+      "seconds": 48.572862500324845,
+      "started_utc": "2026-11-18T10:53:59.720247+00:00",
+      "ended_utc": "2026-11-18T10:54:48.294086+00:00",
+      "job_receipt_sha256": "5005fa71c3aa83fefd469d1cc9911bf4ea1e4748406b0249e6842d521bb9b94e",
+      "submission_sha256": "ea50fbfbc3233df41cfe6245395609d5e27395b351cfcf119b29ea6dcd2f340e",
+      "intent_sha256": "6a9b0a7ed3c885f77ca6c1f879ab36091814586fcff7e9457f97bc4b27b7750f"
+    },
+    {
+      "name": "partner-r5-same-shared-calibrate-v1",
+      "gpu": "1",
+      "seconds": 7.981750166043639,
+      "started_utc": "2026-11-18T11:23:53.359376+00:00",
+      "ended_utc": "2026-11-18T11:24:01.341980+00:00",
+      "job_receipt_sha256": "079bebdce798505671cea58ba6d6945da460489c20a621c97268624411852ca8",
+      "submission_sha256": "34d5530e65de51530591b8b09d49c29505d7e58f978bb5217158dec3a0366266",
+      "intent_sha256": "f7021f52da04854bf293bdb1c13c31b92df130d65ebb8a557a8379a4ef824ed5"
+    },
+    {
+      "name": "partner-r5-same-shared-evaluate-v1",
+      "gpu": "1",
+      "seconds": 32.91814735159278,
+      "started_utc": "2026-11-18T11:27:44.318142+00:00",
+      "ended_utc": "2026-11-18T11:28:17.236974+00:00",
+      "job_receipt_sha256": "a9a5559f061316db3d4919ef21a9fe3bdf75229d3030618d09bc5b5134ea1e66",
+      "submission_sha256": "701446c486942134975640a2dfcc5b3de6ea3aa285b7fe6ece4edeea21a3c130",
+      "intent_sha256": "6f998a487c9ed06289762b199c418e1e29b1096c693d4114b6d2e6c62841217c"
+    },
+    {
+      "name": "partner-r5-different-frequency-fit-v1",
+      "gpu": "1",
+      "seconds": 49.070058120414615,
+      "started_utc": "2026-11-18T10:54:17.863141+00:00",
+      "ended_utc": "2026-11-18T10:55:06.933938+00:00",
+      "job_receipt_sha256": "db5f636f02791d408fd38aaf3c31e4cba2118718a5856b56120c3705aadaa4c3",
+      "submission_sha256": "27f6c159006b30fcad8d704c83dbbc223447c3d9ca627fa03a29048845af830a",
+      "intent_sha256": "837c9d13a6907712877aaac1f10e13d22e495d81dcab60bcb51a0202fc5c96c2"
+    },
+    {
+      "name": "partner-r5-different-frequency-calibrate-v1",
+      "gpu": "1",
+      "seconds": 8.012577294372022,
+      "started_utc": "2026-11-18T11:23:59.859917+00:00",
+      "ended_utc": "2026-11-18T11:24:07.873490+00:00",
+      "job_receipt_sha256": "00a58289a07e962b0e4340381e8fd5cdaf2bb6787797433ef8546d560af5e036",
+      "submission_sha256": "8225b347fa71bb3a621771df7c45cc8d5c3ca8351635140e1166739ae75fd035",
+      "intent_sha256": "4aff37d8f0595902a076c6d1f78a878093d59eff6eb482bfe4e9c61efb3be7dc"
+    },
+    {
+      "name": "partner-r5-different-frequency-evaluate-v1",
+      "gpu": "1",
+      "seconds": 33.04508491232991,
+      "started_utc": "2026-11-18T11:27:45.049458+00:00",
+      "ended_utc": "2026-11-18T11:28:18.095213+00:00",
+      "job_receipt_sha256": "4479a5efe25540d236fddd687892becc9d5388d8db01bda5d859038717a4102d",
+      "submission_sha256": "c1671f3ac63f682f2b4a50c0226224c205b50dcdb71fd8f9a3b6f9147f18a738",
+      "intent_sha256": "dbc22fbfde168fcb754dbfa885823d36410e37d838032ebfbc80a82b7460bee5"
+    },
+    {
+      "name": "partner-r5-different-shared-fit-v1",
+      "gpu": "1",
+      "seconds": 49.20892223715782,
+      "started_utc": "2026-11-18T10:54:25.699460+00:00",
+      "ended_utc": "2026-11-18T10:55:14.909224+00:00",
+      "job_receipt_sha256": "72beac64eba787f80bb81912327c8b5955fef964616a4930357d4ee92eceb8c9",
+      "submission_sha256": "642544a42fe8a561daae1feb1ffa47fb7b38911a8357a6f80c4303672c1d1434",
+      "intent_sha256": "0bf9d7c3f16c966503792f45ac2ccd710446614152b4530826846c9e7293ccde"
+    },
+    {
+      "name": "partner-r5-different-shared-calibrate-v1",
+      "gpu": "1",
+      "seconds": 8.000376721844077,
+      "started_utc": "2026-11-18T11:24:00.394861+00:00",
+      "ended_utc": "2026-11-18T11:24:08.396139+00:00",
+      "job_receipt_sha256": "411b784f83bff37e5dde36ba35eb33334cbd94d94772230ce1958b0ef34d5b27",
+      "submission_sha256": "e6f391f57d3c1179e809a206cc0ebfdf77f5f71a06d357634a5229d27ef86117",
+      "intent_sha256": "4e89e903ec97abb5fbbbe017d74ffc93db2b73e283b9fa0de20a79b92d3a3113"
+    },
+    {
+      "name": "partner-r5-different-shared-evaluate-v1",
+      "gpu": "1",
+      "seconds": 33.088777070865035,
+      "started_utc": "2026-11-18T11:27:45.493638+00:00",
+      "ended_utc": "2026-11-18T11:28:18.583339+00:00",
+      "job_receipt_sha256": "6aa74759d528abff8a1ffc3d56a0c208fe6f61589d6837f5449cc716a1753fa1",
+      "submission_sha256": "52a19089f213e5aca694a51884a1f271743bd5d86c4dc7ad0a301d6f4a4c1e11",
+      "intent_sha256": "76c87f57f4d087606c1e8bf222f9d791caef17f6199f25b426065830042aa8d2"
+    },
+    {
+      "name": "partner-r5-none-frequency-fit-v1",
+      "gpu": "1",
+      "seconds": 49.37328852713108,
+      "started_utc": "2026-11-18T10:54:39.312216+00:00",
+      "ended_utc": "2026-11-18T10:55:28.686210+00:00",
+      "job_receipt_sha256": "2f81dd280b8b6a7eb4467ee0f7c9cc23cbd336a1717e8ce0a292dd1a2fda9a47",
+      "submission_sha256": "ef7701667c328c0074752df9a64241feab612de3c6e6c45d44559d904b2e0423",
+      "intent_sha256": "e1ab1d803c8e1367a3ab3917324ee4083d9ff23e91d3630bc1d2f699ba9d4947"
+    },
+    {
+      "name": "partner-r5-none-frequency-calibrate-v1",
+      "gpu": "1",
+      "seconds": 8.070968847721815,
+      "started_utc": "2026-11-18T11:24:01.422841+00:00",
+      "ended_utc": "2026-11-18T11:24:09.494564+00:00",
+      "job_receipt_sha256": "256d56be88170eb894f27c6099978f96f60c65c2686736b82a8f65fe283f4c56",
+      "submission_sha256": "16ddfc30a54f35127c08d099f22270edd833e8b4e544d7b8c2e40857e1c9cb7a",
+      "intent_sha256": "5db6598642f0dde5f664ec1c32833082209f833e2c041db9db873bd35e1c82ab"
+    },
+    {
+      "name": "partner-r5-none-frequency-evaluate-v1",
+      "gpu": "1",
+      "seconds": 39.78920444846153,
+      "started_utc": "2026-11-18T11:28:17.318973+00:00",
+      "ended_utc": "2026-11-18T11:28:57.109055+00:00",
+      "job_receipt_sha256": "feef44f205b3af2bd795475c7eb118419abb12c2b0ed6199997bd145141fcb01",
+      "submission_sha256": "ffcc251c2401d9738a8f42fab12986e75464f34a5f79b184fe92e73dd8988bf7",
+      "intent_sha256": "566e43a07e3c69b781bb28e386632a9587e585adc97467ea0c737e1d9490b271"
+    },
+    {
+      "name": "partner-r5-none-shared-fit-v1",
+      "gpu": "1",
+      "seconds": 49.43854947015643,
+      "started_utc": "2026-11-18T10:54:48.380128+00:00",
+      "ended_utc": "2026-11-18T10:55:37.819544+00:00",
+      "job_receipt_sha256": "d5560e6bb18069f2d395d7d0c8762406a8fea3d4f211bb20b80cd0c18a058672",
+      "submission_sha256": "280b35cefbbc8c66f7a690e41981003e7e03c183050de83e4a25143fe6dffcc4",
+      "intent_sha256": "e79e56f8756d40446ec35820dd5a212876a4367a8e925dfb101a4bf0ae076a92"
+    },
+    {
+      "name": "partner-r5-none-shared-calibrate-v1",
+      "gpu": "1",
+      "seconds": 8.009070533327758,
+      "started_utc": "2026-11-18T11:24:07.955468+00:00",
+      "ended_utc": "2026-11-18T11:24:15.965430+00:00",
+      "job_receipt_sha256": "9449203d46befbc5ade248d5fbcfea3e0bae3f214bef94afd2118cbf486d6cef",
+      "submission_sha256": "02d034d3d9914ed9bb784962e01284c4fb35f5867a4f9ea9444977252a6abde1",
+      "intent_sha256": "1f1adcc5f849f1c86d658efb4782d85bbfcd1db9cd1fef9abbad267b3332c83f"
+    },
+    {
+      "name": "partner-r5-none-shared-evaluate-v1",
+      "gpu": "1",
+      "seconds": 40.569165740162134,
+      "started_utc": "2026-11-18T11:28:17.629432+00:00",
+      "ended_utc": "2026-11-18T11:28:58.199411+00:00",
+      "job_receipt_sha256": "d7af893bd7b30499c1b9acb29fc394d89468e6e24aaeea146b775577dac6411f",
+      "submission_sha256": "526a59df220a5af0088b31217dc13d42776460c28d5dfb909e501add0e86a090",
+      "intent_sha256": "417550191f9318234f9970aaf34ac342952300d9632e809565df356ac3f8276e"
+    }
+  ],
+  "summary": {
+    "status": "PASSED",
+    "formal_neural_fits": 30,
+    "independent_replicates": 5,
+    "metric_rows": 2250,
+    "benign_rows": 675,
+    "paired_contrast_rows": 1500,
+    "normal_history_rows": 600,
+    "normal_checkpoint_rows": 60,
+    "raw_table_sha256": {
+      "metrics.csv": "b0d8f5c48e03737596f1dd9a3333fe3a989b2884a403ec21f4ec79f8f59d62d4",
+      "metric_summary.csv": "d1061bc8971c73a1f2603538d3daba952e2ef55f8dba630a62f573ad06ebbef1",
+      "benign.csv": "01e4ffadd63fc1da02392e2fdc438a248acbd29fc1c748d1f55c6203a003697e",
+      "benign_summary.csv": "5c9cbdf1ba6cd4efea101f7e86abffda94c0823b6e1d86e607c51c992d0c7e98",
+      "paired_contrasts.csv": "473909123a034dde050b2544ad98a745867599c50045f467cc9cfb171a725cb4",
+      "contrast_summary.csv": "857ecc9bf084dfa0435870b867aa35ea487be1103c989d4af84df04f1c32f487",
+      "training.csv": "61757b0016cfc7cf72d2a4b28dde6667f48eaeda7db44cbaea1717eb208caa26",
+      "normal_calibration.csv": "549aca87305dce2a9d62564b2d6659244c28f526a10945b09d546ff5bd7cdc94",
+      "normal_mask_profiles.csv": "dece34cc680a037ac6d69d8bdc70a92daaf38175a1555d2b051b242b0fb81ddb",
+      "fits.csv": "9e3d3d8353b0330a78f8cd8065301a361504512d39e8fd15176a53efb04a2ff8"
+    },
+    "no_significance_test": true,
+    "preserves_unavailable_known_relation": true,
+    "model_selection_from_normal_only": true,
+    "independent_sklearn_ap_and_raw_count_replay": true,
+    "normal_threshold_replay": true
+  },
+  "gpu_worker_hours": 0.8043140938089022,
+  "cpu_wrapper_hours": 0.037165390911201635,
+  "runtime_scope": "95 completed partner wrappers only, excludes this audit and administrative monitor. Summed worker duration is not exclusive GPU time, physical GPU-active time, CPU compute time or energy.",
+  "fixture_not_counted": true,
+  "no_new_inference_or_training": true,
+  "visual_qa": "pending separate inspection of actual producer PNGs"
+}

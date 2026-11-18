@@ -1,0 +1,72 @@
+{
+  "cell": {
+    "id": "partner-r4-none-frequency",
+    "replicate": 4,
+    "data_seed": 844404,
+    "model_seed": 3521,
+    "condition": "none",
+    "arm": "frequency"
+  },
+  "calibration_array_sha256": "c77c305649a3bb55184bcf1c84aeb62c55117e54cc740da632e19b02db4b7b43",
+  "validation_array_sha256": "9e880f8960211c246b2d83f77a999eea1f6b049892b3e53498f823447774ca00",
+  "normal_records": 2048,
+  "quantile": 0.95,
+  "quantile_method": "linear",
+  "strict_greater": true,
+  "candidates": {
+    "best": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-none-frequency/best.pt",
+        "sha256": "9536529e736ec3f79408927c4c91db6a9dcca4ac99b0544241c459245259ea99"
+      },
+      "thresholds": {
+        "TIME": 0.005947070100076956,
+        "FREQ": 0.3650690884445793,
+        "JOINT": 0.024166768690016837
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.003840726094281173,
+        "target0_time_mse": 0.003865152040603252,
+        "target0_mean_error": 0.0038083540561025283,
+        "target0_prediction_variance": 5.679798371275272e-05,
+        "decomposition_max_error": 6.890331860631704e-09
+      }
+    },
+    "terminal": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-none-frequency/terminal.pt",
+        "sha256": "beb71c4e5648351a6ce51b9d65008387f3a63e98d4b107e0a7a66c22599f5a4d"
+      },
+      "thresholds": {
+        "TIME": 0.005947070100076956,
+        "FREQ": 0.3650690884445793,
+        "JOINT": 0.024166768690016837
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.003840726094281173,
+        "target0_time_mse": 0.003865152040603252,
+        "target0_mean_error": 0.0038083540561025283,
+        "target0_prediction_variance": 5.679798371275272e-05,
+        "decomposition_max_error": 6.890331860631704e-09
+      }
+    }
+  },
+  "baselines": {
+    "band_dense_ridge": {
+      "available": true,
+      "threshold": 1.3261688689555868,
+      "unavailable_reason": null
+    },
+    "target_power": {
+      "available": true,
+      "threshold": 2.487902802454227,
+      "unavailable_reason": null
+    },
+    "known_relation": {
+      "available": false,
+      "threshold": null,
+      "unavailable_reason": "No privileged partner exists in the none condition"
+    }
+  },
+  "normal_only": true
+}

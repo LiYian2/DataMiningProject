@@ -1,0 +1,72 @@
+{
+  "cell": {
+    "id": "partner-r5-same-frequency",
+    "replicate": 5,
+    "data_seed": 855505,
+    "model_seed": 4521,
+    "condition": "same",
+    "arm": "frequency"
+  },
+  "calibration_array_sha256": "0d5c9f009b69192ae25cd0914a4698e806c6a74aab23e22e9ff47d0399085755",
+  "validation_array_sha256": "47039a8873b25ee815a771939dab21e5e1612d7695f174d0ae6bcaff96650fbe",
+  "normal_records": 2048,
+  "quantile": 0.95,
+  "quantile_method": "linear",
+  "strict_greater": true,
+  "candidates": {
+    "best": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-same-frequency/best.pt",
+        "sha256": "691edc0c0f15d8be149fd6a43f83b5d8dec0a7a5a217c53c10412a67ed91a338"
+      },
+      "thresholds": {
+        "TIME": 0.005776957986856598,
+        "FREQ": 0.36049490750301627,
+        "JOINT": 0.023795218174796132
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.0039258154629073245,
+        "target0_time_mse": 0.0038369512869552294,
+        "target0_mean_error": 0.003788455345675423,
+        "target0_prediction_variance": 4.8495941013592314e-05,
+        "decomposition_max_error": 6.606569513678551e-09
+      }
+    },
+    "terminal": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-same-frequency/terminal.pt",
+        "sha256": "2059b03cd92cb25c49a4b3980818770eee3477b6c9b491da2a659a7bfa48a424"
+      },
+      "thresholds": {
+        "TIME": 0.005852506219492779,
+        "FREQ": 0.35934537175344294,
+        "JOINT": 0.023779344852814962
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.003960054100328873,
+        "target0_time_mse": 0.003890014495984714,
+        "target0_mean_error": 0.0038449157316692087,
+        "target0_prediction_variance": 4.5098763694948224e-05,
+        "decomposition_max_error": 7.249582267832011e-09
+      }
+    }
+  },
+  "baselines": {
+    "band_dense_ridge": {
+      "available": true,
+      "threshold": 1.323822424616964,
+      "unavailable_reason": null
+    },
+    "target_power": {
+      "available": true,
+      "threshold": 2.567536375347816,
+      "unavailable_reason": null
+    },
+    "known_relation": {
+      "available": true,
+      "threshold": 1.3261784148654585,
+      "unavailable_reason": null
+    }
+  },
+  "normal_only": true
+}

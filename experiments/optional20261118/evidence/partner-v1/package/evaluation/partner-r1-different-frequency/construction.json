@@ -1,0 +1,75 @@
+{
+  "clean_array_sha256": "3d9031db2cfc39d927217c8425e617e25e25440be894acbe83cbeee0c19f4395",
+  "transforms": [
+    {
+      "family": "phase90_low",
+      "finite": true,
+      "array_sha256": "2e17ac54bc5f545311cb56f5f6ce54b37db0279bdda63a0049eb952b109d12a2",
+      "preserves_whole_record_spectral_magnitude": true,
+      "magnitude_max_error": 1.1743977665901184e-06
+    },
+    {
+      "family": "phase90_high",
+      "finite": true,
+      "array_sha256": "505541dfef48088662306a6f6c864299425bbccfa6aa16c81bbd167fab37440a",
+      "preserves_whole_record_spectral_magnitude": true,
+      "magnitude_max_error": 1.1427327990531921e-06
+    },
+    {
+      "family": "phase45_low",
+      "finite": true,
+      "array_sha256": "64951d24e4f04b711f182c88296364d18f32076d9e5691c843b6bbe8dac0262e",
+      "preserves_whole_record_spectral_magnitude": true,
+      "magnitude_max_error": 1.0458752512931824e-06
+    },
+    {
+      "family": "phase45_high",
+      "finite": true,
+      "array_sha256": "32ef985044e6011bbd4f87bdb13fefadf98f73734a4e01d029add8f8851d2adf",
+      "preserves_whole_record_spectral_magnitude": true,
+      "magnitude_max_error": 1.1973315849900246e-06
+    },
+    {
+      "family": "amplitude2",
+      "finite": true,
+      "array_sha256": "ea9e730f6c84ddc1bf0476fc1d2458f2a153d67a8e79999b7783124182df4807",
+      "preserves_whole_record_spectral_magnitude": false,
+      "magnitude_max_error": 51.50628046219053
+    },
+    {
+      "family": "common_phase90",
+      "finite": true,
+      "array_sha256": "bc4708151c9ccc164b710f2f9fd4613db3851d4884b49adbbe3b0ebe6307e1b2",
+      "preserves_whole_record_spectral_magnitude": true,
+      "magnitude_max_error": 1.3433163985610008e-06
+    },
+    {
+      "family": "component_flip",
+      "finite": true,
+      "array_sha256": "3b22503a4e8afe669d77f57b0077c499fce4d1efaf0b88af71f81242af0248cd",
+      "preserves_whole_record_spectral_magnitude": true,
+      "magnitude_max_error": 1.1846423149108887e-06
+    },
+    {
+      "family": "nuisance_flip",
+      "finite": true,
+      "array_sha256": "fcb99bc22a48f3f6715407815e0c705833c400f398c1e4c26e090ce0a80b7d66",
+      "preserves_whole_record_spectral_magnitude": true,
+      "magnitude_max_error": 0.0
+    }
+  ],
+  "evaluated_array_sha256": {
+    "phase90_low": "01a7e970fa231bd5d27f6610f580c5e477da05e1e98f49ce86c22ef15a2b310d",
+    "phase90_high": "237026a685a658e37effd3fabe65bdc6e67f61af4ba9d39426b2490d6b3ca1bf",
+    "phase45_low": "5f98abea1d9855e2ca101f7d725f04c8d04af8209da587799681a8af00a76293",
+    "phase45_high": "a542733099b62c377c148120818407cf6d1c5d58efd003a99a1c276fbed493a3",
+    "amplitude2": "3927af6527aad4c7b6bca52d14a38a07a7323e40ac6fb7909678f305433353d9",
+    "common_phase90": "bc4708151c9ccc164b710f2f9fd4613db3851d4884b49adbbe3b0ebe6307e1b2",
+    "component_flip": "3b22503a4e8afe669d77f57b0077c499fce4d1efaf0b88af71f81242af0248cd",
+    "nuisance_flip": "fcb99bc22a48f3f6715407815e0c705833c400f398c1e4c26e090ce0a80b7d66"
+  },
+  "positive_order_sha256": "2cd09fb5090992c696bbe002c12a258f6dfc2b9b24497e8b755d431b1cb4428f",
+  "phase_includes_measurement_noise": true,
+  "none_condition_transform_is_normal_in_law": true,
+  "whole_record_only": true
+}

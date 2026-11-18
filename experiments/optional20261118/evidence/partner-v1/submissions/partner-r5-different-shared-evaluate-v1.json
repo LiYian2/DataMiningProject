@@ -1,0 +1,23 @@
+{
+  "name": "partner-r5-different-shared-evaluate-v1",
+  "gpu": 1,
+  "socket": "/tmp/catch-redesign-20261118-gpu1.sock",
+  "tsp_id": 335,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.optional20261118.partner_run",
+    "evaluate",
+    "--freeze",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/freeze.json",
+    "--fit-id",
+    "partner-r5-different-shared",
+    "--device",
+    "cuda",
+    "--job-name",
+    "partner-r5-different-shared-evaluate-v1"
+  ],
+  "source_commit": "4724e6de2f077e159ff9ce6fdef9e146c687d97a",
+  "submitted_utc": "2026-11-18T11:26:04.667548+00:00"
+}

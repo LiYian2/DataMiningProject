@@ -1,0 +1,95 @@
+{
+  "status": "COMPLETED",
+  "scope": "optional_partner_30",
+  "stage": "calibrate",
+  "cell": {
+    "id": "partner-r3-same-shared",
+    "replicate": 3,
+    "data_seed": 833303,
+    "model_seed": 2521,
+    "condition": "same",
+    "arm": "shared"
+  },
+  "freeze_sha256": "4869f7ac969c56219d5566b518cbbd91c016b27757ae978575eb0d3fa456ccdd",
+  "source_sha256": {
+    "experiments/optional20261118/partner_data.py": "cd26d5df5002c4170373a4d0862949a515d5c493af97d3a8ed1f58b6bf4a19f8",
+    "experiments/optional20261118/partner_common.py": "02ec621ced64ff84e4681b08f6cf7d5d9d0c21a2409bfa088341a05289e149d3",
+    "experiments/optional20261118/partner_models.py": "bf3f44e0153f8a88b97e773f275442e67c7db5ec714969a0287d18822a691645",
+    "experiments/optional20261118/partner_run.py": "6706cbe044d0404b1d566c12aa7c7bb17cfe8a5776f9e909746daa86a39fdf7a",
+    "experiments/optional20261118/partner_summary.py": "fd92a36471ca39579699fbd366987590dd0e2cd79f5222f6332885f2c1538aa3",
+    "experiments/optional20261118/partner_checks.py": "eb560d7ce679c28cdf765c176724053fd6dd9f8182176963a942766367d347ea",
+    "experiments/optional20261118/partner_protocol.md": "0c040eb055743779b7b26f35ac219214328adbe7a5cd0b511fa15ee7080365c0",
+    "experiments/redesign20261118/model.py": "781fe8f271e6ead2abf6d3374340ad70e1628a589eec3d35bf84a2c038cc29e7",
+    "experiments/redesign20261118/inference.py": "344a0edd7f42b8c6afdbdda43868b497c6c0c3ec9292bc616b4a65925bc0c701",
+    "experiments/redesign20261118/sampling_diagnostics.py": "7ff709debe8eff54e03f2dbf202eefc9b489da0256c83b20ba009cc31e71fddd",
+    "experiments/redesign20261118/job.py": "735c8831ba1b39c46e1c5a1bdcd62cfd4733ba7251f62f757176afce7877fd81"
+  },
+  "job": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r3-same-shared-calibrate-v1/receipt.json",
+    "identity": {
+      "name": "partner-r3-same-shared-calibrate-v1",
+      "pid": 1452884,
+      "hostname": "f71de4630dd3",
+      "gpu": "1",
+      "threads": 2,
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.optional20261118.partner_run",
+        "calibrate",
+        "--freeze",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/freeze.json",
+        "--fit-id",
+        "partner-r3-same-shared",
+        "--device",
+        "cuda",
+        "--job-name",
+        "partner-r3-same-shared-calibrate-v1"
+      ],
+      "parent_commit": "4724e6de2f077e159ff9ce6fdef9e146c687d97a",
+      "cuda_visible_devices": "1",
+      "slurm_job_id": null
+    }
+  },
+  "inputs": [
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/model_freeze.json",
+      "sha256": "eb5222d55fb1cf9b703c4cf7398f4fd26241da172810b8bc9a7a34d8e3993e2f"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-same-shared/receipt.json",
+      "sha256": "39f088fe3fec0e06027725099b5596cc7c55952696aa4c5f26190a6b199c2edd"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-same-shared/scaler.json",
+      "sha256": "4b3493f90f9da9f24dd372a90e51ea3014ca30b8ddcdd3ec861e1e8c5e6b8482"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-same-shared/best.pt",
+      "sha256": "6918d2347fc8ca7800712861d5261811f7e7f561dee9228e2b3275ca88a42180"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-same-shared/terminal.pt",
+      "sha256": "edeff48801f213c56bfc47e92ad68cf7c22122582db73b73f49f6d3e3e2fe88b"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r3-same-shared-fit-v1/receipt.json",
+      "sha256": "b00fc9a130d222b8ab734691b63d722f42a9db5640d40a1b7617592a54cb0a0c"
+    }
+  ],
+  "started_utc": "2026-11-18T11:23:39.063022+00:00",
+  "ended_utc": "2026-11-18T11:23:44.436195+00:00",
+  "seconds": 5.372057463973761,
+  "details": {
+    "candidates": 2,
+    "neural_thresholds": 6,
+    "baseline_models": 0,
+    "normal_only": true
+  },
+  "output_sha256": {
+    "calibration.json": "9ef6a03a65862be3710270c30326df8cdb16f93a0b737f7cf796350a3b1da4f6",
+    "normal_mask_profiles.json": "8aab4b2b728811f0a07b6bf49568372d1c1c3d47eb6e43fbdab5e2d821f23988",
+    "normal_scores.npz": "72a036ff13370ed499b148fd983113e4f3cb81fc4a049cbeb8f491b018c3386d"
+  }
+}

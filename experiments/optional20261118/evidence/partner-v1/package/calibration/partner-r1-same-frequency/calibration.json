@@ -1,0 +1,72 @@
+{
+  "cell": {
+    "id": "partner-r1-same-frequency",
+    "replicate": 1,
+    "data_seed": 811101,
+    "model_seed": 521,
+    "condition": "same",
+    "arm": "frequency"
+  },
+  "calibration_array_sha256": "074a92f3c2cede537f5e61d7808b19166f8412a6c92d2c3ff71c61150fb8eba5",
+  "validation_array_sha256": "ed7dd03c7268960247581f4778ca8254ae7a3a35d0d3f93e3926e741dc3ee45b",
+  "normal_records": 2048,
+  "quantile": 0.95,
+  "quantile_method": "linear",
+  "strict_greater": true,
+  "candidates": {
+    "best": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-same-frequency/best.pt",
+        "sha256": "b5b4185e504bd742babc4bb13fb3e75a9ad5d66203f6c4494d34324561edd418"
+      },
+      "thresholds": {
+        "TIME": 0.005673789550588282,
+        "FREQ": 0.35622448520734906,
+        "JOINT": 0.023346032376625164
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.0038560784349144684,
+        "target0_time_mse": 0.003812806794028588,
+        "target0_mean_error": 0.0037648927660626106,
+        "target0_prediction_variance": 4.7914027261942475e-05,
+        "decomposition_max_error": 7.0285750553011894e-09
+      }
+    },
+    "terminal": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-same-frequency/terminal.pt",
+        "sha256": "724225437b1f6a87a65da2d79670e7ce6d85d838a4f59cf76325c602426b32d0"
+      },
+      "thresholds": {
+        "TIME": 0.005979989534979067,
+        "FREQ": 0.36980623014387665,
+        "JOINT": 0.024405755536679657
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.004068289838680879,
+        "target0_time_mse": 0.004008239567765215,
+        "target0_mean_error": 0.0039629249516281995,
+        "target0_prediction_variance": 4.531461587524214e-05,
+        "decomposition_max_error": 6.686605047434568e-09
+      }
+    }
+  },
+  "baselines": {
+    "band_dense_ridge": {
+      "available": true,
+      "threshold": 1.3023398137677944,
+      "unavailable_reason": null
+    },
+    "target_power": {
+      "available": true,
+      "threshold": 2.329896535754006,
+      "unavailable_reason": null
+    },
+    "known_relation": {
+      "available": true,
+      "threshold": 1.2960759271179607,
+      "unavailable_reason": null
+    }
+  },
+  "normal_only": true
+}

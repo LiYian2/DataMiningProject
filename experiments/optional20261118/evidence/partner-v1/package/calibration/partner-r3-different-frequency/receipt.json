@@ -1,0 +1,96 @@
+{
+  "status": "COMPLETED",
+  "scope": "optional_partner_30",
+  "stage": "calibrate",
+  "cell": {
+    "id": "partner-r3-different-frequency",
+    "replicate": 3,
+    "data_seed": 833303,
+    "model_seed": 2521,
+    "condition": "different",
+    "arm": "frequency"
+  },
+  "freeze_sha256": "4869f7ac969c56219d5566b518cbbd91c016b27757ae978575eb0d3fa456ccdd",
+  "source_sha256": {
+    "experiments/optional20261118/partner_data.py": "cd26d5df5002c4170373a4d0862949a515d5c493af97d3a8ed1f58b6bf4a19f8",
+    "experiments/optional20261118/partner_common.py": "02ec621ced64ff84e4681b08f6cf7d5d9d0c21a2409bfa088341a05289e149d3",
+    "experiments/optional20261118/partner_models.py": "bf3f44e0153f8a88b97e773f275442e67c7db5ec714969a0287d18822a691645",
+    "experiments/optional20261118/partner_run.py": "6706cbe044d0404b1d566c12aa7c7bb17cfe8a5776f9e909746daa86a39fdf7a",
+    "experiments/optional20261118/partner_summary.py": "fd92a36471ca39579699fbd366987590dd0e2cd79f5222f6332885f2c1538aa3",
+    "experiments/optional20261118/partner_checks.py": "eb560d7ce679c28cdf765c176724053fd6dd9f8182176963a942766367d347ea",
+    "experiments/optional20261118/partner_protocol.md": "0c040eb055743779b7b26f35ac219214328adbe7a5cd0b511fa15ee7080365c0",
+    "experiments/redesign20261118/model.py": "781fe8f271e6ead2abf6d3374340ad70e1628a589eec3d35bf84a2c038cc29e7",
+    "experiments/redesign20261118/inference.py": "344a0edd7f42b8c6afdbdda43868b497c6c0c3ec9292bc616b4a65925bc0c701",
+    "experiments/redesign20261118/sampling_diagnostics.py": "7ff709debe8eff54e03f2dbf202eefc9b489da0256c83b20ba009cc31e71fddd",
+    "experiments/redesign20261118/job.py": "735c8831ba1b39c46e1c5a1bdcd62cfd4733ba7251f62f757176afce7877fd81"
+  },
+  "job": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r3-different-frequency-calibrate-v1/receipt.json",
+    "identity": {
+      "name": "partner-r3-different-frequency-calibrate-v1",
+      "pid": 1452938,
+      "hostname": "f71de4630dd3",
+      "gpu": "1",
+      "threads": 2,
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.optional20261118.partner_run",
+        "calibrate",
+        "--freeze",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/freeze.json",
+        "--fit-id",
+        "partner-r3-different-frequency",
+        "--device",
+        "cuda",
+        "--job-name",
+        "partner-r3-different-frequency-calibrate-v1"
+      ],
+      "parent_commit": "4724e6de2f077e159ff9ce6fdef9e146c687d97a",
+      "cuda_visible_devices": "1",
+      "slurm_job_id": null
+    }
+  },
+  "inputs": [
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/model_freeze.json",
+      "sha256": "eb5222d55fb1cf9b703c4cf7398f4fd26241da172810b8bc9a7a34d8e3993e2f"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-different-frequency/receipt.json",
+      "sha256": "7d3f8e336ba8973861621fd81d7ab54fc03ed0b31468d48ca5168f3ef144807e"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-different-frequency/scaler.json",
+      "sha256": "edaf7c7fc8f25c79ceee7e7dd2fae5b1b91cc82c51239663f38db1331a5c9671"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-different-frequency/best.pt",
+      "sha256": "e4b2f460b15214483d2fb968f2a17e5955cbd005dbfe489038796f2b2c86b652"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-different-frequency/terminal.pt",
+      "sha256": "011c1964a6a9679d4111143fd96bced086934a28956731f1779fc6511ccf0348"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r3-different-frequency-fit-v1/receipt.json",
+      "sha256": "4f1ee696af6cf1c4e544df4e669f499bcb03c7da991ae6ae92e7f4b8113475bd"
+    }
+  ],
+  "started_utc": "2026-11-18T11:23:45.819258+00:00",
+  "ended_utc": "2026-11-18T11:23:51.190499+00:00",
+  "seconds": 5.370047929696739,
+  "details": {
+    "candidates": 2,
+    "neural_thresholds": 6,
+    "baseline_models": 3,
+    "normal_only": true
+  },
+  "output_sha256": {
+    "baselines.npz": "1032c0e52bbc0e2b76723f8752f31cefd5967091c8395e3d61f952d588198d11",
+    "calibration.json": "8ef72dac36bfad1fdde97f6d4d0f939aee9305c480bd62171677d97421469901",
+    "normal_mask_profiles.json": "9237c10031eee60ccab074fad1ed5c39d94c97398a0192995514276aefb8a8c8",
+    "normal_scores.npz": "a857499a54cca0f6868bb996b1c22e760c7c8c47eb93e26648dbd2dfbd77b414"
+  }
+}

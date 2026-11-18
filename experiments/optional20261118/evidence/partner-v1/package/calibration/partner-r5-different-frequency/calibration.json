@@ -1,0 +1,72 @@
+{
+  "cell": {
+    "id": "partner-r5-different-frequency",
+    "replicate": 5,
+    "data_seed": 855505,
+    "model_seed": 4521,
+    "condition": "different",
+    "arm": "frequency"
+  },
+  "calibration_array_sha256": "d2ae19de46a6194bdbfc24c62c050b149bfc7e05af21744761a0b1fbcda1475f",
+  "validation_array_sha256": "e0919b3c8e0a62f18e2ac93da7eb906fa72581272d08a66a321a88ebfe74d46b",
+  "normal_records": 2048,
+  "quantile": 0.95,
+  "quantile_method": "linear",
+  "strict_greater": true,
+  "candidates": {
+    "best": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-different-frequency/best.pt",
+        "sha256": "d6ff086301a46e6f2d10fbab7148dd26a24785077d804449504d19ca9a8e6680"
+      },
+      "thresholds": {
+        "TIME": 0.005890614320645948,
+        "FREQ": 0.363977252447512,
+        "JOINT": 0.02401062654947363
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.003934955208298126,
+        "target0_time_mse": 0.003870651468609547,
+        "target0_mean_error": 0.003825723829292068,
+        "target0_prediction_variance": 4.492763930503694e-05,
+        "decomposition_max_error": 6.539266905747354e-09
+      }
+    },
+    "terminal": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-different-frequency/terminal.pt",
+        "sha256": "8c8853f098fd6e2cbe5ba90795ff3032582e3ddaa7a29da4b46aa822d4603100"
+      },
+      "thresholds": {
+        "TIME": 0.005890614320645948,
+        "FREQ": 0.363977252447512,
+        "JOINT": 0.02401062654947363
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.003934955208298126,
+        "target0_time_mse": 0.003870651468609547,
+        "target0_mean_error": 0.003825723829292068,
+        "target0_prediction_variance": 4.492763930503694e-05,
+        "decomposition_max_error": 6.539266905747354e-09
+      }
+    }
+  },
+  "baselines": {
+    "band_dense_ridge": {
+      "available": true,
+      "threshold": 1.3238203213798587,
+      "unavailable_reason": null
+    },
+    "target_power": {
+      "available": true,
+      "threshold": 2.567536375347816,
+      "unavailable_reason": null
+    },
+    "known_relation": {
+      "available": true,
+      "threshold": 1.3261783783595558,
+      "unavailable_reason": null
+    }
+  },
+  "normal_only": true
+}

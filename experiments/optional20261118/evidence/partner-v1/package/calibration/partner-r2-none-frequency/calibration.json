@@ -1,0 +1,72 @@
+{
+  "cell": {
+    "id": "partner-r2-none-frequency",
+    "replicate": 2,
+    "data_seed": 822202,
+    "model_seed": 1521,
+    "condition": "none",
+    "arm": "frequency"
+  },
+  "calibration_array_sha256": "4f9cba85fa7c86ab111d3db53d11ae59490c1136b8c2b7aa01ce7d8d4cf448a8",
+  "validation_array_sha256": "a7107b1489b142ab38a17428701c010528c783d1bcf215e24c48094d95636dc3",
+  "normal_records": 2048,
+  "quantile": 0.95,
+  "quantile_method": "linear",
+  "strict_greater": true,
+  "candidates": {
+    "best": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-none-frequency/best.pt",
+        "sha256": "bd0ff93e547d1f97cae3c32ab5f85eebf06b2cb9bb12f3a6918a20d068e8401e"
+      },
+      "thresholds": {
+        "TIME": 0.005995256208548127,
+        "FREQ": 0.36780280186794695,
+        "JOINT": 0.024324357516471475
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.004026247063224518,
+        "target0_time_mse": 0.0039779349670061165,
+        "target0_mean_error": 0.003933174969194264,
+        "target0_prediction_variance": 4.4759997404129614e-05,
+        "decomposition_max_error": 7.114067557267845e-09
+      }
+    },
+    "terminal": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-none-frequency/terminal.pt",
+        "sha256": "1ee02f4382a6e65990534ab209f5a8db53b94f96e40becfd14314a64e3f869a1"
+      },
+      "thresholds": {
+        "TIME": 0.006150895021714575,
+        "FREQ": 0.3741766658728011,
+        "JOINT": 0.02484423327807196
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.004071205045787896,
+        "target0_time_mse": 0.004037439435907487,
+        "target0_mean_error": 0.003995611057457261,
+        "target0_prediction_variance": 4.1828377190789284e-05,
+        "decomposition_max_error": 8.523784345015883e-09
+      }
+    }
+  },
+  "baselines": {
+    "band_dense_ridge": {
+      "available": true,
+      "threshold": 1.2906649511299357,
+      "unavailable_reason": null
+    },
+    "target_power": {
+      "available": true,
+      "threshold": 2.4947124384829302,
+      "unavailable_reason": null
+    },
+    "known_relation": {
+      "available": false,
+      "threshold": null,
+      "unavailable_reason": "No privileged partner exists in the none condition"
+    }
+  },
+  "normal_only": true
+}

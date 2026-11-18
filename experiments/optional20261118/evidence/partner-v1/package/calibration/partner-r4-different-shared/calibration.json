@@ -1,0 +1,56 @@
+{
+  "cell": {
+    "id": "partner-r4-different-shared",
+    "replicate": 4,
+    "data_seed": 844404,
+    "model_seed": 3521,
+    "condition": "different",
+    "arm": "shared"
+  },
+  "calibration_array_sha256": "7c3aec6f03ee8e53ee1846f687bac09095989645ffb9d4205ebc80d54a37bf00",
+  "validation_array_sha256": "719cb06e9e5f12b08dc23b6029ddc24bfbe7afb0c359189fbebbcb2dd9194b6c",
+  "normal_records": 2048,
+  "quantile": 0.95,
+  "quantile_method": "linear",
+  "strict_greater": true,
+  "candidates": {
+    "best": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-different-shared/best.pt",
+        "sha256": "93064683942a06f0fc289da03ed269cbdf4163ddcc360568514dfd796b80cd57"
+      },
+      "thresholds": {
+        "TIME": 0.005793705601743327,
+        "FREQ": 0.35718551266472787,
+        "JOINT": 0.023608340346922174
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.0038230762298086573,
+        "target0_time_mse": 0.003801064059997368,
+        "target0_mean_error": 0.003748246182535535,
+        "target0_prediction_variance": 5.28178774181871e-05,
+        "decomposition_max_error": 7.07223080098629e-09
+      }
+    },
+    "terminal": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-different-shared/terminal.pt",
+        "sha256": "bd783d25144ad176a7de546a6de5970495f851a8e45fad135b45dc4240012dfd"
+      },
+      "thresholds": {
+        "TIME": 0.005793705601743327,
+        "FREQ": 0.35718551266472787,
+        "JOINT": 0.023608340346922174
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.0038230762298086573,
+        "target0_time_mse": 0.003801064059997368,
+        "target0_mean_error": 0.003748246182535535,
+        "target0_prediction_variance": 5.28178774181871e-05,
+        "decomposition_max_error": 7.07223080098629e-09
+      }
+    }
+  },
+  "baselines": {},
+  "normal_only": true
+}

@@ -1,0 +1,56 @@
+{
+  "cell": {
+    "id": "partner-r1-different-shared",
+    "replicate": 1,
+    "data_seed": 811101,
+    "model_seed": 521,
+    "condition": "different",
+    "arm": "shared"
+  },
+  "calibration_array_sha256": "0eebfabbfcf59e265ed8f6e02a708240fd6339bb386dd6ac5e86e7254c493678",
+  "validation_array_sha256": "ac2d4e80eeab0fc3e69461ca9341459e6256699057fc8a95253e758d023d93f8",
+  "normal_records": 2048,
+  "quantile": 0.95,
+  "quantile_method": "linear",
+  "strict_greater": true,
+  "candidates": {
+    "best": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-different-shared/best.pt",
+        "sha256": "4efb79fe4ee1f328b0810fee11e774fad5e44bc0d78cf6d63cce1942ae659a42"
+      },
+      "thresholds": {
+        "TIME": 0.00582392057355321,
+        "FREQ": 0.3590339476126246,
+        "JOINT": 0.023795529205370158
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.003982660059183068,
+        "target0_time_mse": 0.003918109495436986,
+        "target0_mean_error": 0.0038704879794443873,
+        "target0_prediction_variance": 4.7621515628972554e-05,
+        "decomposition_max_error": 6.803020369261503e-09
+      }
+    },
+    "terminal": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-different-shared/terminal.pt",
+        "sha256": "a5e0c2d9759b9e83a1a11f823b4d9bdde4602a108202d75ca1c3c8fbb2eaed50"
+      },
+      "thresholds": {
+        "TIME": 0.005944808077315676,
+        "FREQ": 0.3666288101114333,
+        "JOINT": 0.024177279273053142
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.004005898089399804,
+        "target0_time_mse": 0.00394341772440318,
+        "target0_mean_error": 0.003898290985801964,
+        "target0_prediction_variance": 4.5126738262644825e-05,
+        "decomposition_max_error": 6.948539521545172e-09
+      }
+    }
+  },
+  "baselines": {},
+  "normal_only": true
+}

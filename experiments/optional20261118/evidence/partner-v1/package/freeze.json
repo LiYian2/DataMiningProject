@@ -1,0 +1,422 @@
+{
+  "status": "FROZEN",
+  "scope": "optional_partner_30",
+  "fixture": false,
+  "package": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1",
+  "main_receipt": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/main-package-receipt.json",
+    "sha256": "92ec410c60994cccdc1fd46adff4ad93c7f2818c5f2340165ea6833a1f512523"
+  },
+  "source_commit": "8b3bdbbb775d75bb103de29a3fe0ee64d44d378c",
+  "source_sha256": {
+    "experiments/optional20261118/partner_data.py": "cd26d5df5002c4170373a4d0862949a515d5c493af97d3a8ed1f58b6bf4a19f8",
+    "experiments/optional20261118/partner_common.py": "02ec621ced64ff84e4681b08f6cf7d5d9d0c21a2409bfa088341a05289e149d3",
+    "experiments/optional20261118/partner_models.py": "bf3f44e0153f8a88b97e773f275442e67c7db5ec714969a0287d18822a691645",
+    "experiments/optional20261118/partner_run.py": "6706cbe044d0404b1d566c12aa7c7bb17cfe8a5776f9e909746daa86a39fdf7a",
+    "experiments/optional20261118/partner_summary.py": "fd92a36471ca39579699fbd366987590dd0e2cd79f5222f6332885f2c1538aa3",
+    "experiments/optional20261118/partner_checks.py": "eb560d7ce679c28cdf765c176724053fd6dd9f8182176963a942766367d347ea",
+    "experiments/optional20261118/partner_protocol.md": "0c040eb055743779b7b26f35ac219214328adbe7a5cd0b511fa15ee7080365c0",
+    "experiments/redesign20261118/model.py": "781fe8f271e6ead2abf6d3374340ad70e1628a589eec3d35bf84a2c038cc29e7",
+    "experiments/redesign20261118/inference.py": "344a0edd7f42b8c6afdbdda43868b497c6c0c3ec9292bc616b4a65925bc0c701",
+    "experiments/redesign20261118/sampling_diagnostics.py": "7ff709debe8eff54e03f2dbf202eefc9b489da0256c83b20ba009cc31e71fddd",
+    "experiments/redesign20261118/job.py": "735c8831ba1b39c46e1c5a1bdcd62cfd4733ba7251f62f757176afce7877fd81"
+  },
+  "spec": {
+    "format": "catch-partner-optional-20261118-v1",
+    "conditions": [
+      "same",
+      "different",
+      "none"
+    ],
+    "arms": [
+      "frequency",
+      "shared"
+    ],
+    "replicates": [
+      {
+        "replicate": 1,
+        "data_seed": 811101,
+        "model_seed": 521
+      },
+      {
+        "replicate": 2,
+        "data_seed": 822202,
+        "model_seed": 1521
+      },
+      {
+        "replicate": 3,
+        "data_seed": 833303,
+        "model_seed": 2521
+      },
+      {
+        "replicate": 4,
+        "data_seed": 844404,
+        "model_seed": 3521
+      },
+      {
+        "replicate": 5,
+        "data_seed": 855505,
+        "model_seed": 4521
+      }
+    ],
+    "length": 128,
+    "channels": 4,
+    "target": 0,
+    "noise_sd": 0.2,
+    "bands": [
+      [
+        4,
+        12
+      ],
+      [
+        20,
+        28
+      ],
+      [
+        36,
+        44
+      ],
+      [
+        52,
+        60
+      ]
+    ],
+    "signs": [
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "split_sizes": {
+      "fit": 1024,
+      "validation": 256,
+      "calibration": 2048,
+      "test": 2048
+    },
+    "split_offsets": {
+      "fit": 110000000,
+      "validation": 120000000,
+      "calibration": 130000000,
+      "test": 140000000
+    },
+    "updates": 1280,
+    "batch_size": 64,
+    "validation_every": 64,
+    "draws": 8,
+    "inference_batch_size": 64,
+    "model": {
+      "seq_len": 128,
+      "n_vars": 4,
+      "target_count": 4,
+      "access": "ordinary",
+      "d_model": 8,
+      "cf_dim": 16,
+      "d_ff": 32,
+      "e_layers": 1,
+      "n_heads": 2,
+      "head_dim": 8,
+      "dropout": 0.1
+    },
+    "objective": "mean TIME reconstruction MSE across all four visible channels + 0.005 DCL",
+    "optimizer": {
+      "kind": "synchronous Adam",
+      "backbone_lr": 0.0001,
+      "mask_lr": 1e-05,
+      "dcl_weight": 0.005
+    },
+    "normal_scaler": "per-channel normal-fit mean/population SD; no clipping or padding",
+    "choices": [
+      "best",
+      "terminal"
+    ],
+    "selection": "minimum fixed eight-draw normal validation all-channel TIME MSE; earliest exact tie",
+    "quantile": 0.95,
+    "quantile_method": "linear",
+    "alarm_comparison": "strict >",
+    "primary_score": "TIME",
+    "secondary_scores": [
+      "FREQ",
+      "JOINT"
+    ],
+    "joint_weight": 0.05,
+    "primary_families": [
+      "phase90_low",
+      "phase90_high"
+    ],
+    "families": [
+      "phase90_low",
+      "phase90_high",
+      "phase45_low",
+      "phase45_high",
+      "amplitude2",
+      "common_phase90",
+      "component_flip",
+      "nuisance_flip"
+    ],
+    "benign_families": [
+      "common_phase90",
+      "component_flip",
+      "nuisance_flip"
+    ],
+    "prevalences": [
+      0.05,
+      0.5
+    ],
+    "primary_prevalence": 0.05,
+    "prevalence_rounding": "floor(prevalence * 2048)",
+    "evaluation_unit": "one independent complete periodic 128-sample record; no timing or localization claim",
+    "ridge_penalty": 0.01,
+    "baseline_names": [
+      "band_dense_ridge",
+      "target_power",
+      "known_relation"
+    ],
+    "threads": 2,
+    "formal_neural_fits": 30,
+    "no_performance_gate": true
+  },
+  "cells": [
+    {
+      "id": "partner-r1-same-frequency",
+      "replicate": 1,
+      "data_seed": 811101,
+      "model_seed": 521,
+      "condition": "same",
+      "arm": "frequency"
+    },
+    {
+      "id": "partner-r1-same-shared",
+      "replicate": 1,
+      "data_seed": 811101,
+      "model_seed": 521,
+      "condition": "same",
+      "arm": "shared"
+    },
+    {
+      "id": "partner-r1-different-frequency",
+      "replicate": 1,
+      "data_seed": 811101,
+      "model_seed": 521,
+      "condition": "different",
+      "arm": "frequency"
+    },
+    {
+      "id": "partner-r1-different-shared",
+      "replicate": 1,
+      "data_seed": 811101,
+      "model_seed": 521,
+      "condition": "different",
+      "arm": "shared"
+    },
+    {
+      "id": "partner-r1-none-frequency",
+      "replicate": 1,
+      "data_seed": 811101,
+      "model_seed": 521,
+      "condition": "none",
+      "arm": "frequency"
+    },
+    {
+      "id": "partner-r1-none-shared",
+      "replicate": 1,
+      "data_seed": 811101,
+      "model_seed": 521,
+      "condition": "none",
+      "arm": "shared"
+    },
+    {
+      "id": "partner-r2-same-frequency",
+      "replicate": 2,
+      "data_seed": 822202,
+      "model_seed": 1521,
+      "condition": "same",
+      "arm": "frequency"
+    },
+    {
+      "id": "partner-r2-same-shared",
+      "replicate": 2,
+      "data_seed": 822202,
+      "model_seed": 1521,
+      "condition": "same",
+      "arm": "shared"
+    },
+    {
+      "id": "partner-r2-different-frequency",
+      "replicate": 2,
+      "data_seed": 822202,
+      "model_seed": 1521,
+      "condition": "different",
+      "arm": "frequency"
+    },
+    {
+      "id": "partner-r2-different-shared",
+      "replicate": 2,
+      "data_seed": 822202,
+      "model_seed": 1521,
+      "condition": "different",
+      "arm": "shared"
+    },
+    {
+      "id": "partner-r2-none-frequency",
+      "replicate": 2,
+      "data_seed": 822202,
+      "model_seed": 1521,
+      "condition": "none",
+      "arm": "frequency"
+    },
+    {
+      "id": "partner-r2-none-shared",
+      "replicate": 2,
+      "data_seed": 822202,
+      "model_seed": 1521,
+      "condition": "none",
+      "arm": "shared"
+    },
+    {
+      "id": "partner-r3-same-frequency",
+      "replicate": 3,
+      "data_seed": 833303,
+      "model_seed": 2521,
+      "condition": "same",
+      "arm": "frequency"
+    },
+    {
+      "id": "partner-r3-same-shared",
+      "replicate": 3,
+      "data_seed": 833303,
+      "model_seed": 2521,
+      "condition": "same",
+      "arm": "shared"
+    },
+    {
+      "id": "partner-r3-different-frequency",
+      "replicate": 3,
+      "data_seed": 833303,
+      "model_seed": 2521,
+      "condition": "different",
+      "arm": "frequency"
+    },
+    {
+      "id": "partner-r3-different-shared",
+      "replicate": 3,
+      "data_seed": 833303,
+      "model_seed": 2521,
+      "condition": "different",
+      "arm": "shared"
+    },
+    {
+      "id": "partner-r3-none-frequency",
+      "replicate": 3,
+      "data_seed": 833303,
+      "model_seed": 2521,
+      "condition": "none",
+      "arm": "frequency"
+    },
+    {
+      "id": "partner-r3-none-shared",
+      "replicate": 3,
+      "data_seed": 833303,
+      "model_seed": 2521,
+      "condition": "none",
+      "arm": "shared"
+    },
+    {
+      "id": "partner-r4-same-frequency",
+      "replicate": 4,
+      "data_seed": 844404,
+      "model_seed": 3521,
+      "condition": "same",
+      "arm": "frequency"
+    },
+    {
+      "id": "partner-r4-same-shared",
+      "replicate": 4,
+      "data_seed": 844404,
+      "model_seed": 3521,
+      "condition": "same",
+      "arm": "shared"
+    },
+    {
+      "id": "partner-r4-different-frequency",
+      "replicate": 4,
+      "data_seed": 844404,
+      "model_seed": 3521,
+      "condition": "different",
+      "arm": "frequency"
+    },
+    {
+      "id": "partner-r4-different-shared",
+      "replicate": 4,
+      "data_seed": 844404,
+      "model_seed": 3521,
+      "condition": "different",
+      "arm": "shared"
+    },
+    {
+      "id": "partner-r4-none-frequency",
+      "replicate": 4,
+      "data_seed": 844404,
+      "model_seed": 3521,
+      "condition": "none",
+      "arm": "frequency"
+    },
+    {
+      "id": "partner-r4-none-shared",
+      "replicate": 4,
+      "data_seed": 844404,
+      "model_seed": 3521,
+      "condition": "none",
+      "arm": "shared"
+    },
+    {
+      "id": "partner-r5-same-frequency",
+      "replicate": 5,
+      "data_seed": 855505,
+      "model_seed": 4521,
+      "condition": "same",
+      "arm": "frequency"
+    },
+    {
+      "id": "partner-r5-same-shared",
+      "replicate": 5,
+      "data_seed": 855505,
+      "model_seed": 4521,
+      "condition": "same",
+      "arm": "shared"
+    },
+    {
+      "id": "partner-r5-different-frequency",
+      "replicate": 5,
+      "data_seed": 855505,
+      "model_seed": 4521,
+      "condition": "different",
+      "arm": "frequency"
+    },
+    {
+      "id": "partner-r5-different-shared",
+      "replicate": 5,
+      "data_seed": 855505,
+      "model_seed": 4521,
+      "condition": "different",
+      "arm": "shared"
+    },
+    {
+      "id": "partner-r5-none-frequency",
+      "replicate": 5,
+      "data_seed": 855505,
+      "model_seed": 4521,
+      "condition": "none",
+      "arm": "frequency"
+    },
+    {
+      "id": "partner-r5-none-shared",
+      "replicate": 5,
+      "data_seed": 855505,
+      "model_seed": 4521,
+      "condition": "none",
+      "arm": "shared"
+    }
+  ],
+  "created_utc": "2026-11-18T10:08:39.892693+00:00",
+  "python": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python"
+}

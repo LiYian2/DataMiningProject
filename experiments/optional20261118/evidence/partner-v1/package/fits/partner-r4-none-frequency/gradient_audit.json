@@ -1,0 +1,106 @@
+[
+  {
+    "update": 1,
+    "gradient": {
+      "MSE": {
+        "generator_gradient_norm": 0.0006010973011143506,
+        "finite": true,
+        "open": {
+          "n": 12555,
+          "norm": 5.320905529515585e-06,
+          "max_abs": 3.951205371777178e-07
+        },
+        "closed": {
+          "n": 11253,
+          "norm": 1.8485028704162687e-05,
+          "max_abs": 2.4928876882768236e-06
+        },
+        "self": {
+          "n": 7936,
+          "norm": 0.0,
+          "max_abs": 0.0
+        }
+      },
+      "DCL": {
+        "generator_gradient_norm": 655.099853515625,
+        "finite": true,
+        "open": {
+          "n": 12555,
+          "norm": 0.0018010300118476152,
+          "max_abs": 5.2471546950982884e-05
+        },
+        "closed": {
+          "n": 11253,
+          "norm": 26.85625457763672,
+          "max_abs": 18.355039596557617
+        },
+        "self": {
+          "n": 7936,
+          "norm": 0.0,
+          "max_abs": 0.0
+        }
+      }
+    },
+    "mask": {
+      "off_diagonal_density": 0.52734375,
+      "row_degree_min": 1.0,
+      "row_degree_mean": 2.58203125,
+      "row_degree_max": 4.0,
+      "across_patch_mask_std": 0.0,
+      "blocked_attention_max": 0.0,
+      "attention_row_sum_error": 1.1920928955078125e-07
+    }
+  },
+  {
+    "update": 1280,
+    "gradient": {
+      "MSE": {
+        "generator_gradient_norm": 0.00086233951151371,
+        "finite": true,
+        "open": {
+          "n": 12809,
+          "norm": 9.899017641146202e-06,
+          "max_abs": 8.647174354337039e-07
+        },
+        "closed": {
+          "n": 10999,
+          "norm": 2.2291756977210753e-05,
+          "max_abs": 5.5691607485641725e-06
+        },
+        "self": {
+          "n": 7936,
+          "norm": 0.0,
+          "max_abs": 0.0
+        }
+      },
+      "DCL": {
+        "generator_gradient_norm": 0.0709073394536972,
+        "finite": true,
+        "open": {
+          "n": 12809,
+          "norm": 0.0008436065400019288,
+          "max_abs": 3.4625994885573164e-05
+        },
+        "closed": {
+          "n": 10999,
+          "norm": 0.0019599616061896086,
+          "max_abs": 0.0009792700875550508
+        },
+        "self": {
+          "n": 7936,
+          "norm": 0.0,
+          "max_abs": 0.0
+        }
+      }
+    },
+    "mask": {
+      "off_diagonal_density": 0.5380124449729919,
+      "row_degree_min": 1.0,
+      "row_degree_mean": 2.614037275314331,
+      "row_degree_max": 4.0,
+      "across_patch_mask_std": 0.0015046544140204787,
+      "blocked_attention_max": 0.0,
+      "attention_row_sum_error": 1.1920928955078125e-07
+    }
+  }
+]

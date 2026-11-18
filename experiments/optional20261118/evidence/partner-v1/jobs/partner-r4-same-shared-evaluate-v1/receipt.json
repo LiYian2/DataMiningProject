@@ -1,0 +1,31 @@
+{
+  "name": "partner-r4-same-shared-evaluate-v1",
+  "hostname": "f71de4630dd3",
+  "pid": 1455179,
+  "gpu": "0",
+  "cuda_visible_devices": "0",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.optional20261118.partner_run",
+    "evaluate",
+    "--freeze",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/freeze.json",
+    "--fit-id",
+    "partner-r4-same-shared",
+    "--device",
+    "cuda",
+    "--job-name",
+    "partner-r4-same-shared-evaluate-v1"
+  ],
+  "threads": 2,
+  "parent_commit": "4724e6de2f077e159ff9ce6fdef9e146c687d97a",
+  "started_utc": "2026-11-18T11:26:38.734124+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 32.8150210371241,
+  "ended_utc": "2026-11-18T11:27:11.550124+00:00",
+  "child_peak_rss_kib": 1235768
+}

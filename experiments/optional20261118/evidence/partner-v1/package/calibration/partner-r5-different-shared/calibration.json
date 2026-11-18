@@ -1,0 +1,56 @@
+{
+  "cell": {
+    "id": "partner-r5-different-shared",
+    "replicate": 5,
+    "data_seed": 855505,
+    "model_seed": 4521,
+    "condition": "different",
+    "arm": "shared"
+  },
+  "calibration_array_sha256": "d2ae19de46a6194bdbfc24c62c050b149bfc7e05af21744761a0b1fbcda1475f",
+  "validation_array_sha256": "e0919b3c8e0a62f18e2ac93da7eb906fa72581272d08a66a321a88ebfe74d46b",
+  "normal_records": 2048,
+  "quantile": 0.95,
+  "quantile_method": "linear",
+  "strict_greater": true,
+  "candidates": {
+    "best": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-different-shared/best.pt",
+        "sha256": "4e99b476c8fc34f6db6a470da1ac5c952224f748b2ccbfee2d8646c5a2006eff"
+      },
+      "thresholds": {
+        "TIME": 0.005894475306993739,
+        "FREQ": 0.3641247040242888,
+        "JOINT": 0.024040527199466373
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.003934729843050346,
+        "target0_time_mse": 0.0038709966842890168,
+        "target0_mean_error": 0.0038261224474808453,
+        "target0_prediction_variance": 4.487423601913107e-05,
+        "decomposition_max_error": 7.232301868498325e-09
+      }
+    },
+    "terminal": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-different-shared/terminal.pt",
+        "sha256": "80db0ea57121d8a7e0ea41cd5ad8864b984a053f7093997189519646b1227e8d"
+      },
+      "thresholds": {
+        "TIME": 0.005894475306993739,
+        "FREQ": 0.3641247040242888,
+        "JOINT": 0.024040527199466373
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.003934729843050346,
+        "target0_time_mse": 0.0038709966842890168,
+        "target0_mean_error": 0.0038261224474808453,
+        "target0_prediction_variance": 4.487423601913107e-05,
+        "decomposition_max_error": 7.232301868498325e-09
+      }
+    }
+  },
+  "baselines": {},
+  "normal_only": true
+}

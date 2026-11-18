@@ -1,0 +1,1466 @@
+{
+  "status": "FROZEN",
+  "scope": "optional_partner_30",
+  "stage": "models",
+  "freeze_sha256": "4869f7ac969c56219d5566b518cbbd91c016b27757ae978575eb0d3fa456ccdd",
+  "source_sha256": {
+    "experiments/optional20261118/partner_data.py": "cd26d5df5002c4170373a4d0862949a515d5c493af97d3a8ed1f58b6bf4a19f8",
+    "experiments/optional20261118/partner_common.py": "02ec621ced64ff84e4681b08f6cf7d5d9d0c21a2409bfa088341a05289e149d3",
+    "experiments/optional20261118/partner_models.py": "bf3f44e0153f8a88b97e773f275442e67c7db5ec714969a0287d18822a691645",
+    "experiments/optional20261118/partner_run.py": "6706cbe044d0404b1d566c12aa7c7bb17cfe8a5776f9e909746daa86a39fdf7a",
+    "experiments/optional20261118/partner_summary.py": "fd92a36471ca39579699fbd366987590dd0e2cd79f5222f6332885f2c1538aa3",
+    "experiments/optional20261118/partner_checks.py": "eb560d7ce679c28cdf765c176724053fd6dd9f8182176963a942766367d347ea",
+    "experiments/optional20261118/partner_protocol.md": "0c040eb055743779b7b26f35ac219214328adbe7a5cd0b511fa15ee7080365c0",
+    "experiments/redesign20261118/model.py": "781fe8f271e6ead2abf6d3374340ad70e1628a589eec3d35bf84a2c038cc29e7",
+    "experiments/redesign20261118/inference.py": "344a0edd7f42b8c6afdbdda43868b497c6c0c3ec9292bc616b4a65925bc0c701",
+    "experiments/redesign20261118/sampling_diagnostics.py": "7ff709debe8eff54e03f2dbf202eefc9b489da0256c83b20ba009cc31e71fddd",
+    "experiments/redesign20261118/job.py": "735c8831ba1b39c46e1c5a1bdcd62cfd4733ba7251f62f757176afce7877fd81"
+  },
+  "members": [
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-same-frequency/receipt.json",
+      "sha256": "e4e187ea2cb63fde3048db2c617bc5110078106ac10054352ed890451a0a580b"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r1-same-frequency-fit-v1/receipt.json",
+      "sha256": "0a2e1d632289d7121748e4fbd0cdbfd502400b1e64be9545aaeffed5f42712fc"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-same-frequency/fit.json",
+      "sha256": "74628f5a8a9e93217562b9e917430c6337ef93f05d7561a282ca8b40ac2bb768"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-same-frequency/scaler.json",
+      "sha256": "a72d7340419af9b2a67b3ba8a8aaa32a513e1eb02f5e7c949eba49fd8cb47496"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-same-frequency/history.json",
+      "sha256": "d10577a0d22125fc038e24a1a536574d0079f4aa543773a546f5f16472dc16b8"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-same-frequency/best.pt",
+      "sha256": "b5b4185e504bd742babc4bb13fb3e75a9ad5d66203f6c4494d34324561edd418"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-same-frequency/terminal.pt",
+      "sha256": "724225437b1f6a87a65da2d79670e7ce6d85d838a4f59cf76325c602426b32d0"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-same-shared/receipt.json",
+      "sha256": "dab8bc0d9e125d2daaed2a2da7e5daf8e4b982ae7bc89cc014fbf04de9bfca65"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r1-same-shared-fit-v1/receipt.json",
+      "sha256": "c0df2bf023e77d1f9a64994277bd886606c6dd428f8856c74b51e77ef5d2f346"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-same-shared/fit.json",
+      "sha256": "7ccbc65a96dcf61d973ac9a49e62c6101f7d5a90f89e5f3c374352bef76316ec"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-same-shared/scaler.json",
+      "sha256": "a72d7340419af9b2a67b3ba8a8aaa32a513e1eb02f5e7c949eba49fd8cb47496"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-same-shared/history.json",
+      "sha256": "5b54af8620cd65fc8865d73c0f2afe60438ee4d401f56f20bc45491919dacd29"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-same-shared/best.pt",
+      "sha256": "01c7dca1ac5ba1d510809ffa119dded8e0d684c296af8c829c74eadcbc9f1ca7"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-same-shared/terminal.pt",
+      "sha256": "d3b87fbc9dc07e974383108867ed953f2b12c13f4f088cf52a13269b8e24d259"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-different-frequency/receipt.json",
+      "sha256": "2c7dcedd507f6b84b28bf1a70b360582b2920886c818b07f94ca1bce65b6921b"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r1-different-frequency-fit-v1/receipt.json",
+      "sha256": "545f3c1907ba716285392e686f84139e6606bff02f4e0b5e5d3559aa12cea5b3"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-different-frequency/fit.json",
+      "sha256": "83f3e689ca59583e05c6f3eca44df623ddd087b4c1ac7b207c9bbb1e62d4f195"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-different-frequency/scaler.json",
+      "sha256": "7c2a02480672609079b0fe6091352bda2c81c9edc99d066233775ea9f385b8b8"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-different-frequency/history.json",
+      "sha256": "4a1fa1470de2b88fc903cf20c8dda901c17db07f35edb3807e98431c2de2942a"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-different-frequency/best.pt",
+      "sha256": "9db1df59ab7dc68faa9338d7c7d2236a502e1be02038cdd869244e027ebab368"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-different-frequency/terminal.pt",
+      "sha256": "38c811c193e002c388e058187960eff5032b654a28333d947ab9a71c79e72449"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-different-shared/receipt.json",
+      "sha256": "892544508fa86adb7a9ab6b6519df8d681fadf12d7b3d03dfbea43da883af584"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r1-different-shared-fit-v1/receipt.json",
+      "sha256": "321b68e3f1013e38869997c2b650fad415ae333f9765875fe00bb06c0d10c5cb"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-different-shared/fit.json",
+      "sha256": "a34ef053ae2f735e214be7d0a54b8af6518535c562eb3e6728e4c6f944e4adb9"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-different-shared/scaler.json",
+      "sha256": "7c2a02480672609079b0fe6091352bda2c81c9edc99d066233775ea9f385b8b8"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-different-shared/history.json",
+      "sha256": "226dc09f37805da31cc6d9bc4a40140bd87573944819ff87795efdaca1dd97bf"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-different-shared/best.pt",
+      "sha256": "4efb79fe4ee1f328b0810fee11e774fad5e44bc0d78cf6d63cce1942ae659a42"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-different-shared/terminal.pt",
+      "sha256": "a5e0c2d9759b9e83a1a11f823b4d9bdde4602a108202d75ca1c3c8fbb2eaed50"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-none-frequency/receipt.json",
+      "sha256": "0209380a209e9a10b473bd804b918528aaf5f875abbeccbc79db37428c5bff5f"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r1-none-frequency-fit-v1/receipt.json",
+      "sha256": "471cf2d23aad7196949747c3789152e8c9b716404cdfb7236cd872fd69be939e"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-none-frequency/fit.json",
+      "sha256": "f95fd23b65dc93aac8c6e899a4c177735205547339f2027d5307d683bf0aa5a5"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-none-frequency/scaler.json",
+      "sha256": "1932d89d5410a7709e2ae154180ac684fcf7fab13edfec328c85a77151a25c93"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-none-frequency/history.json",
+      "sha256": "024666a9a16e33e88ed08859e3dd90cae28eaea581cac09eec974d6be6c25aac"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-none-frequency/best.pt",
+      "sha256": "e57689041e2b875072bd71da73d4cfee57e7a32ec8783f4aeb7faeb3b288ceac"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-none-frequency/terminal.pt",
+      "sha256": "8e55e90865ca2f808a52c786ac051f61bf380e33b6725fa12b20f870d82ecc2b"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-none-shared/receipt.json",
+      "sha256": "5fb0bf9575383ed2c00992db92f9c94ccfcd8dde13ec2c2375c255139c929992"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r1-none-shared-fit-v1/receipt.json",
+      "sha256": "e53dcc71c012436557e61fdfbe2e1a7105428a6f6529f6e59e376640ab9e4965"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-none-shared/fit.json",
+      "sha256": "2105f1d69b164ae6953946677c01096d9317fdbc990fd6385b01696eb9086b0d"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-none-shared/scaler.json",
+      "sha256": "1932d89d5410a7709e2ae154180ac684fcf7fab13edfec328c85a77151a25c93"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-none-shared/history.json",
+      "sha256": "f210f6aa0e8df6b76de1b0018f9a9fe45db7174dfbdd39d8346fdf7da141ddfe"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-none-shared/best.pt",
+      "sha256": "148ed8d0f75e4d0b2e877e9c0c783cf67a779ca9f3f5d8dac6c68cd3a6cfac9a"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-none-shared/terminal.pt",
+      "sha256": "3f883d1c7750fa8d942f79a592a7f8e1f3198cdbfaae3cdc31fa9c024b7e7922"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-same-frequency/receipt.json",
+      "sha256": "493853f1995c96965b64aee1fd3bbbb7fc886c51584bc815c94b52546d7bbd0f"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r2-same-frequency-fit-v1/receipt.json",
+      "sha256": "50af91a5d2d7fe4662d4293dc00ab7eb68d4135cc83f84d0f9557162da494d68"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-same-frequency/fit.json",
+      "sha256": "276f7a879b179957120295025300893829b8535d4ba3b237a626b0eac606312d"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-same-frequency/scaler.json",
+      "sha256": "53399f126058b832711a846068bdf22716299e52429b0a2f2530e3f484e9cb47"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-same-frequency/history.json",
+      "sha256": "b19a532450e1d93a011a511bc0691451e9a830a8bf17e1e921c3c10bf7904d7c"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-same-frequency/best.pt",
+      "sha256": "77fc420619b2aee98c7683a2a52c48f1b867d5c9e82c6bd789605b09e1e8dfb7"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-same-frequency/terminal.pt",
+      "sha256": "b846e00d4fba8e9197f29d696e78369e4eac65d74e202af7802fb9bb554900c7"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-same-shared/receipt.json",
+      "sha256": "b39e9485d17e4b2d32140e45942340f16dd44b142514e68e3fdd03e5de156ad5"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r2-same-shared-fit-v1/receipt.json",
+      "sha256": "4bdaaee74b0c537b77a69d4b2146045612410cfe342f97cc3226f8d6213066d1"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-same-shared/fit.json",
+      "sha256": "18e05a885329ebb279d2222fc2fe31d3201dde0b5d7f9e7292f28817281d7b83"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-same-shared/scaler.json",
+      "sha256": "53399f126058b832711a846068bdf22716299e52429b0a2f2530e3f484e9cb47"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-same-shared/history.json",
+      "sha256": "daca1476aa3eb0012e3752f428f0834a7796080b2aba97c8ed6160d7ab9ee3db"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-same-shared/best.pt",
+      "sha256": "40d15d3fb6786ca41c5280185a8a3dc5a3cde1824a2977db323f81fa9f211d6d"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-same-shared/terminal.pt",
+      "sha256": "ea30d2fa85d52a7a07636a1d859cfb829cc91ee1381c89f81e22a0f4c5f51ffa"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-different-frequency/receipt.json",
+      "sha256": "966fc9d24d64ccc26da8c49c85ffbafe55c09090077870359c708450a67f0264"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r2-different-frequency-fit-v1/receipt.json",
+      "sha256": "f4a1fe8e6aa944eed49cbeb2948fda694c1a692ebebb21a90a9e36a468b4b965"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-different-frequency/fit.json",
+      "sha256": "00f6f1235e44920c6f8cad6aafc7bb39fde1112072007b4cf71fa1c5fa645a3c"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-different-frequency/scaler.json",
+      "sha256": "846c11205cc3211722d1f2fc91ae06216d594a08968fba7f80358873291a3daa"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-different-frequency/history.json",
+      "sha256": "1e228825d157bd2faeb13d28b86927cb26227947371c6680381acb07879e2860"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-different-frequency/best.pt",
+      "sha256": "781e4e1819e5f8cc7d966ecdab38fb2e37bde7e1cc4f223983c812078cb5d1e6"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-different-frequency/terminal.pt",
+      "sha256": "67b2f94a09286058bf76400be6739300f8ef39960f45746f8cf48de977735a51"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-different-shared/receipt.json",
+      "sha256": "c032830158892e000bfc0ea413e899d770cdf1f2911fdc0da96ec5dea2b02e98"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r2-different-shared-fit-v1/receipt.json",
+      "sha256": "4326dd4b05eea3cb8db241cfd40eb19399ea8c75436da6e202594fc76f5f25dc"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-different-shared/fit.json",
+      "sha256": "f942c77b94a6fe86e304de0595904b36c9a154880dbd94fb9adaf663e49476be"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-different-shared/scaler.json",
+      "sha256": "846c11205cc3211722d1f2fc91ae06216d594a08968fba7f80358873291a3daa"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-different-shared/history.json",
+      "sha256": "b829520b623a9fd7ae8a91bd90d4f48455adcf9c35f4a67058411ed7fb3d5e40"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-different-shared/best.pt",
+      "sha256": "1317cef8e8e4f2a54b7f2c9d382cf97990180cfce6b91079f6738e616a195770"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-different-shared/terminal.pt",
+      "sha256": "ee952b581cc8f8f84bd2d29d261ed20cea8efee1d484a7db78dc0cc595f3e72e"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-none-frequency/receipt.json",
+      "sha256": "4a369b911ecbf77314cf6ad4663d3a430c6fb18ea9ea4cd29760a3b9b62547ab"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r2-none-frequency-fit-v1/receipt.json",
+      "sha256": "b1215116ba32e54463742dfeacce50e59f08eb1102a05e4d092f085f13f3d620"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-none-frequency/fit.json",
+      "sha256": "0e8d8a64a24c5f3ee65a07a8d665ad6f3a6e0115c57e12e72c3f238a3e1288d3"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-none-frequency/scaler.json",
+      "sha256": "f8f8a72627b1bbcc1fca9c8889161f976f71c2b7cb015ada9bd7313208c064d4"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-none-frequency/history.json",
+      "sha256": "65fb3aebb8fa58d4578d16a72c5119313869e23fb4fe77fdaa4c11a1104cf9c6"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-none-frequency/best.pt",
+      "sha256": "bd0ff93e547d1f97cae3c32ab5f85eebf06b2cb9bb12f3a6918a20d068e8401e"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-none-frequency/terminal.pt",
+      "sha256": "1ee02f4382a6e65990534ab209f5a8db53b94f96e40becfd14314a64e3f869a1"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-none-shared/receipt.json",
+      "sha256": "6ccbfd641c11dc8a992676950fd0c9905348cddf8fd4191ee65156fddc42fb0d"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r2-none-shared-fit-v1/receipt.json",
+      "sha256": "d6b3ba14d058b189618ede3f8a24ebd3342c9ad53df4eeee7b3eda944524a051"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-none-shared/fit.json",
+      "sha256": "4c2f76e049eda7b06843f058ca46f16a8aed449afdce77e07df4d2f352faaa38"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-none-shared/scaler.json",
+      "sha256": "f8f8a72627b1bbcc1fca9c8889161f976f71c2b7cb015ada9bd7313208c064d4"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-none-shared/history.json",
+      "sha256": "0419be0eed9eb39a16af59d7fe232690d1c5c09bf7410e5c7d45f4f3f9326449"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-none-shared/best.pt",
+      "sha256": "1e7c5eb3a0ffa546de202dd62a51387534031e66afb8cce48b2eb99f321ba459"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-none-shared/terminal.pt",
+      "sha256": "4cb783f2799fc8f20734fea19e35d796f7a9ee0f8c067cd1c87436fa7777d6ae"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-same-frequency/receipt.json",
+      "sha256": "a0f446d19b848458f4d2cd54f9808ef1ab1913a478d82c29de949f652cbe5751"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r3-same-frequency-fit-v1/receipt.json",
+      "sha256": "289723910675826ba0697add7f9cc5ff63e9d1d3e1a9a3ab9a095d32fa0d5c0a"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-same-frequency/fit.json",
+      "sha256": "8a3e0accae2462f34472093e052a27ca5c693b4a40039401219d6177bf049519"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-same-frequency/scaler.json",
+      "sha256": "4b3493f90f9da9f24dd372a90e51ea3014ca30b8ddcdd3ec861e1e8c5e6b8482"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-same-frequency/history.json",
+      "sha256": "af6fc221e59a36f0cc7705799d6231050e82f5b7edb536b7b701395e2c65e361"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-same-frequency/best.pt",
+      "sha256": "ef844bee3c35322187b3d5df4051e1bde6ea5405bcfa43d4ddc6f430b6aa1cac"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-same-frequency/terminal.pt",
+      "sha256": "4e4db2a9a8809cfb258359bc8a9f1cf92c14e2ec1442061ab441b13f8883c6cc"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-same-shared/receipt.json",
+      "sha256": "39f088fe3fec0e06027725099b5596cc7c55952696aa4c5f26190a6b199c2edd"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r3-same-shared-fit-v1/receipt.json",
+      "sha256": "b00fc9a130d222b8ab734691b63d722f42a9db5640d40a1b7617592a54cb0a0c"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-same-shared/fit.json",
+      "sha256": "47595af2977481d6c4ad145bf84885f5b469a9d7c8680231b17ea30603fc7717"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-same-shared/scaler.json",
+      "sha256": "4b3493f90f9da9f24dd372a90e51ea3014ca30b8ddcdd3ec861e1e8c5e6b8482"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-same-shared/history.json",
+      "sha256": "fe911a4d8a0c816f45a73da3d4509015fcbd5b2f9790d796772ec13a5a956cab"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-same-shared/best.pt",
+      "sha256": "6918d2347fc8ca7800712861d5261811f7e7f561dee9228e2b3275ca88a42180"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-same-shared/terminal.pt",
+      "sha256": "edeff48801f213c56bfc47e92ad68cf7c22122582db73b73f49f6d3e3e2fe88b"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-different-frequency/receipt.json",
+      "sha256": "7d3f8e336ba8973861621fd81d7ab54fc03ed0b31468d48ca5168f3ef144807e"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r3-different-frequency-fit-v1/receipt.json",
+      "sha256": "4f1ee696af6cf1c4e544df4e669f499bcb03c7da991ae6ae92e7f4b8113475bd"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-different-frequency/fit.json",
+      "sha256": "b32541cb70bead9bb6a23ec2cfdc2912096ab57ada43099df104e03c85b563cd"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-different-frequency/scaler.json",
+      "sha256": "edaf7c7fc8f25c79ceee7e7dd2fae5b1b91cc82c51239663f38db1331a5c9671"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-different-frequency/history.json",
+      "sha256": "117c426271c39963cdccf047cd6a059b28c988db238252a9d96f194ebff5cfe0"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-different-frequency/best.pt",
+      "sha256": "e4b2f460b15214483d2fb968f2a17e5955cbd005dbfe489038796f2b2c86b652"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-different-frequency/terminal.pt",
+      "sha256": "011c1964a6a9679d4111143fd96bced086934a28956731f1779fc6511ccf0348"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-different-shared/receipt.json",
+      "sha256": "f8d7180868f966d872b5fcdf7bc42061290f125996309379610a474d5f23d31b"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r3-different-shared-fit-v1/receipt.json",
+      "sha256": "840de52384cfd6d3becef6a25a1411d5877f5ee0639765e3768d0638152d3966"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-different-shared/fit.json",
+      "sha256": "4390775307860817c6c8e188795d6be0fd0789a597261374f22844a7ec4408e9"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-different-shared/scaler.json",
+      "sha256": "edaf7c7fc8f25c79ceee7e7dd2fae5b1b91cc82c51239663f38db1331a5c9671"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-different-shared/history.json",
+      "sha256": "7a47144c256f902c6536b46c484500dbf9e765f4833cbe63f76b27bba6fb4f97"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-different-shared/best.pt",
+      "sha256": "cbb391461b46243c472506a187f4bba7f52da6d6b0eb0718cfec90d69a0f520a"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-different-shared/terminal.pt",
+      "sha256": "e8d8d5b9e720e88c0361da21f0cf7ed48bf3c2c6fc4b74b74656d2180c88a561"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-none-frequency/receipt.json",
+      "sha256": "1a10e48d0dd573e6525b179c326f1d61ffb3b50a0a73f2460f45d43479cd078c"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r3-none-frequency-fit-v1/receipt.json",
+      "sha256": "976fe5c8108ca26a0eade573deb0f61a1c810384a6b2da8c41094ce757509fc7"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-none-frequency/fit.json",
+      "sha256": "ce2e6622b649427c8f39695ae03e9c10da90ba96cab5605c785d0894973a302f"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-none-frequency/scaler.json",
+      "sha256": "b47cec1808b85a663515d0f0d296c24db7d74eff3c1c1c3b4e5d3961c6951a27"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-none-frequency/history.json",
+      "sha256": "ff35a19e6795380653293ca76b27b744980400639401b130391a871f4ca41c5d"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-none-frequency/best.pt",
+      "sha256": "bcce008a76479a70f9af52883910e2b247cc7561da9193c0e4c29050362aac5b"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-none-frequency/terminal.pt",
+      "sha256": "8bbb9a09a1988d66cdb1178ceeb10f7ccb47ff1bceedb5f22eaa02f34376d43c"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-none-shared/receipt.json",
+      "sha256": "f07c318f4c606dfd1ea9ca306f6c4b9fe8dd8d2691fb598ab7e87e41a6bd43c2"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r3-none-shared-fit-v1/receipt.json",
+      "sha256": "6c1cba0e907f0eea9dd61db51bee227a22eecf49a6b1dcdaa93f0654f80118db"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-none-shared/fit.json",
+      "sha256": "91ad2fe50520938b2739d9cd60c37962324a851e1c226d341d2bd4fc9d76c7eb"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-none-shared/scaler.json",
+      "sha256": "b47cec1808b85a663515d0f0d296c24db7d74eff3c1c1c3b4e5d3961c6951a27"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-none-shared/history.json",
+      "sha256": "ece3cdb651f80e4c2c56514eb0c065dd0809831809f1c40366f3bfc4071d9958"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-none-shared/best.pt",
+      "sha256": "86b28eca8f211424dca9926a69393f7b696644c381960a47ea3eba8c40117d65"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-none-shared/terminal.pt",
+      "sha256": "5906a5d23cd99dddb82a593ff4f7885512691b1057c0f587e01507ffdd360946"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-same-frequency/receipt.json",
+      "sha256": "9782393a0219f58c884abaa4a841de4066ec8a5d2458fe74999e6ca50c9e1612"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r4-same-frequency-fit-v1/receipt.json",
+      "sha256": "7928a8b6b378656370716387a1974b2e98b0c582524ce4ec33109e5e8e963c57"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-same-frequency/fit.json",
+      "sha256": "f43fa30ba5c061b939bc3833dfdd38d0026c41aab0555d483d41888c1fa94d79"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-same-frequency/scaler.json",
+      "sha256": "d63c7c54ef65b9ae019c27389760bb2bf86cf83837e0033969ceae9b454eab02"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-same-frequency/history.json",
+      "sha256": "28b80444a93e9e51cc0f9c677b14bedcb2343ab5bedf8d4c4158d6e386d37efd"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-same-frequency/best.pt",
+      "sha256": "009a16d43deb058a809e52a2881e6637c01f54e480065ae06709e2c93e821bbd"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-same-frequency/terminal.pt",
+      "sha256": "5897bc9e8194578513bf8459ad32a4c070f97e87660f35d5d07db6c0170b81d8"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-same-shared/receipt.json",
+      "sha256": "f15ef1ed4d805768968ba89dda62de8b51538fcb1c6b283a36da7cd03e741383"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r4-same-shared-fit-v1/receipt.json",
+      "sha256": "0b64fddec9f32e601f7fcf01e091ffc5e7191af9cf3ff639760b81f0e54c2ec9"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-same-shared/fit.json",
+      "sha256": "143c4cdaece51a9eec1c92a34c8730b32c327d12c68cbc22ee2e1a2ccea754b4"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-same-shared/scaler.json",
+      "sha256": "d63c7c54ef65b9ae019c27389760bb2bf86cf83837e0033969ceae9b454eab02"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-same-shared/history.json",
+      "sha256": "1026f945cddd6f2070dfd492c136565c7e3ac6d43954a7a07347f7f8ff51c59e"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-same-shared/best.pt",
+      "sha256": "922be2f884cd07f1489d162885e73d93125a1fc6b886156030a13e362d837946"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-same-shared/terminal.pt",
+      "sha256": "564fc22535ca789580679200e7f1c2d21f542233a4aef6658935bf0f86489341"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-different-frequency/receipt.json",
+      "sha256": "72a750fc2595f845051f1f98db5078ba853235c00f7642c5b04d68e117168916"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r4-different-frequency-fit-v1/receipt.json",
+      "sha256": "a689737ee4e2022a3d357e17604119169c5224752b38555da11f767b234cbb02"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-different-frequency/fit.json",
+      "sha256": "e88ab35a46ffde194243aa78bc667a1518d087f7621d34e25b26d596c9ccea65"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-different-frequency/scaler.json",
+      "sha256": "92f65dc12c6b6a2412e88ecb8c68b8487d260c984ae827b4929e9999f0da9ce9"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-different-frequency/history.json",
+      "sha256": "6486662e486020d6e1f62bdc12ecb42669ee997c6e22cda41c5cf5bf1f130cad"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-different-frequency/best.pt",
+      "sha256": "5b082f421be5179fa1e98969599e19b6ecfc33779c8154035d03dc024dcecc8c"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-different-frequency/terminal.pt",
+      "sha256": "4fba7feb2a6401f4e7eb6f5986c994646a72e755c18ff9469d12ce24c7d5f37c"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-different-shared/receipt.json",
+      "sha256": "b9879c8ed2ecc9517cbfe019acdd068d2b0bd3b7796bc90a21008c811bd2bd08"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r4-different-shared-fit-v1/receipt.json",
+      "sha256": "69161ce196971da1bb52aa9fbd529b368ac2eee522a58f65e81c101d12cd8cd7"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-different-shared/fit.json",
+      "sha256": "74eeb0ac2114fcf7faf3f519cd6a80d74976e0a23c2c1b3341a357cbfbb74e0c"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-different-shared/scaler.json",
+      "sha256": "92f65dc12c6b6a2412e88ecb8c68b8487d260c984ae827b4929e9999f0da9ce9"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-different-shared/history.json",
+      "sha256": "72f8a0d5fc935848d2871602f0aed14ff8763b456cf4a87ea60cc5d63b437c52"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-different-shared/best.pt",
+      "sha256": "93064683942a06f0fc289da03ed269cbdf4163ddcc360568514dfd796b80cd57"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-different-shared/terminal.pt",
+      "sha256": "bd783d25144ad176a7de546a6de5970495f851a8e45fad135b45dc4240012dfd"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-none-frequency/receipt.json",
+      "sha256": "6da95ba44e1ad8e5fa92b16a345ac5a87d71f9832cd9700e4003a15a577c7e45"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r4-none-frequency-fit-v1/receipt.json",
+      "sha256": "4e8e796673afec3b691cd296cb90514a467527fc37e7d85e319d06a676cbb7d6"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-none-frequency/fit.json",
+      "sha256": "82caa0ec41ba6d15834d8be4fd139cb5c9cbee5f6cac7a1c8e4a4e19a479b570"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-none-frequency/scaler.json",
+      "sha256": "1c9e5086ced1cd16bb6092dc2c3ff0b6684501bd04238a4900293fda56d95c34"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-none-frequency/history.json",
+      "sha256": "ed24b18ba5f53eb188a00354958fcf45d62b3e9fdd73bab953f668e7c461500a"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-none-frequency/best.pt",
+      "sha256": "9536529e736ec3f79408927c4c91db6a9dcca4ac99b0544241c459245259ea99"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-none-frequency/terminal.pt",
+      "sha256": "beb71c4e5648351a6ce51b9d65008387f3a63e98d4b107e0a7a66c22599f5a4d"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-none-shared/receipt.json",
+      "sha256": "9a6392948558e4df6153944c347ba1aabfdfe8d870262f3170e521b3a21f371f"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r4-none-shared-fit-v1/receipt.json",
+      "sha256": "8e5664cf3b443433c91ec545a482a8eb43a979fb8c83927395a2921d19938a94"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-none-shared/fit.json",
+      "sha256": "eb48a92abd8e26a572c08ffb2ae45d3c665ebf02261a5e076ce8cc8da4b74a08"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-none-shared/scaler.json",
+      "sha256": "1c9e5086ced1cd16bb6092dc2c3ff0b6684501bd04238a4900293fda56d95c34"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-none-shared/history.json",
+      "sha256": "36ad67a92953b194da8f7cb8b05c6790da16b365a2bff6eb409b61d35e8bce62"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-none-shared/best.pt",
+      "sha256": "08371aba8bead8c985471951043a4f4884310d2dd2aeebc95d6828e2d7abd5a7"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-none-shared/terminal.pt",
+      "sha256": "77af6f3c881a0a8b9288db2ea9ca9afc544cbc3122974f7d575828e59eb09e3a"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-same-frequency/receipt.json",
+      "sha256": "981566fcf7a0440b9836a9aa980d51285345e0a615102a12e7e10391dce257c3"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r5-same-frequency-fit-v1/receipt.json",
+      "sha256": "ca5521c5651e69b58aa83bc69fb6e9b9af5211bbb2c398d77bfa61e17bbcc922"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-same-frequency/fit.json",
+      "sha256": "f2250cb4aaeb9dfa8e5f80f5ce90c274df5943af6a9a60e8e3f6d362ddb8e233"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-same-frequency/scaler.json",
+      "sha256": "179cf9a420ff63fa60473e8246f51609fcdc0968cd600f03a7cf85fe1dd5ca8f"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-same-frequency/history.json",
+      "sha256": "af07e732567da92811efdfb2437bd7b29246cdb3f017caf7bdf91f5033e24e16"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-same-frequency/best.pt",
+      "sha256": "691edc0c0f15d8be149fd6a43f83b5d8dec0a7a5a217c53c10412a67ed91a338"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-same-frequency/terminal.pt",
+      "sha256": "2059b03cd92cb25c49a4b3980818770eee3477b6c9b491da2a659a7bfa48a424"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-same-shared/receipt.json",
+      "sha256": "4f4ca021b08451d83aedd26e0913f0e643cb804662e6c9fef69dff1c8ef53f7d"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r5-same-shared-fit-v1/receipt.json",
+      "sha256": "5005fa71c3aa83fefd469d1cc9911bf4ea1e4748406b0249e6842d521bb9b94e"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-same-shared/fit.json",
+      "sha256": "4e37ff8002f154c831cd892248771c75e293aaff9529ef6891119ddced719e88"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-same-shared/scaler.json",
+      "sha256": "179cf9a420ff63fa60473e8246f51609fcdc0968cd600f03a7cf85fe1dd5ca8f"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-same-shared/history.json",
+      "sha256": "7d885c840fe439d915d570cea64aa0c059417b09ed4ee213d2f04da340fa8d2a"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-same-shared/best.pt",
+      "sha256": "6f66ec435c20e5f7ed8483d1916770477dc27a361ed1877af8937c223310db03"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-same-shared/terminal.pt",
+      "sha256": "73ca56aa8fcd1afed028cc3313bc3215c22a8a264e202c37c75bce43a77d2bb4"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-different-frequency/receipt.json",
+      "sha256": "1fa064c3e5451db5a1acf2bcc9ac03c0962241cfc86fa895ce7fc7413995bc41"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r5-different-frequency-fit-v1/receipt.json",
+      "sha256": "db5f636f02791d408fd38aaf3c31e4cba2118718a5856b56120c3705aadaa4c3"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-different-frequency/fit.json",
+      "sha256": "6685dbe3108f3a059c1e02750e0f0e5ee0f9449d87566e26840ebbea1a99d3ce"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-different-frequency/scaler.json",
+      "sha256": "1dae4abbc99c4bb45df19a02e5b2f5d38556ef963bd76f7955847431dc711891"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-different-frequency/history.json",
+      "sha256": "61dfcebf32ab5f519c8cc22973b90b821875a80dd3ed5273f13e31170cf007c4"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-different-frequency/best.pt",
+      "sha256": "d6ff086301a46e6f2d10fbab7148dd26a24785077d804449504d19ca9a8e6680"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-different-frequency/terminal.pt",
+      "sha256": "8c8853f098fd6e2cbe5ba90795ff3032582e3ddaa7a29da4b46aa822d4603100"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-different-shared/receipt.json",
+      "sha256": "b56b1bc0effdf47630398b6051a21bfee3543366cfff395c669635c7c7939de1"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r5-different-shared-fit-v1/receipt.json",
+      "sha256": "72beac64eba787f80bb81912327c8b5955fef964616a4930357d4ee92eceb8c9"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-different-shared/fit.json",
+      "sha256": "28cc2b7a660f7ae36fd64b0751dafa77985e68a0ffff675bb2edcdea50d5773f"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-different-shared/scaler.json",
+      "sha256": "1dae4abbc99c4bb45df19a02e5b2f5d38556ef963bd76f7955847431dc711891"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-different-shared/history.json",
+      "sha256": "ce600d33064d3bc73ce2876c94d01aa1fcd0fc59ccb658c389ce1ebe36868db4"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-different-shared/best.pt",
+      "sha256": "4e99b476c8fc34f6db6a470da1ac5c952224f748b2ccbfee2d8646c5a2006eff"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-different-shared/terminal.pt",
+      "sha256": "80db0ea57121d8a7e0ea41cd5ad8864b984a053f7093997189519646b1227e8d"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-none-frequency/receipt.json",
+      "sha256": "df59a1bf54401b18aa01b80585cea913e5e1c0f8df9cd0f9e3aa7627be6a04a5"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r5-none-frequency-fit-v1/receipt.json",
+      "sha256": "2f81dd280b8b6a7eb4467ee0f7c9cc23cbd336a1717e8ce0a292dd1a2fda9a47"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-none-frequency/fit.json",
+      "sha256": "9a9ca2edde9fecd4b164c17ad1541a9672a80f9549a122c7fe48f745021d1864"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-none-frequency/scaler.json",
+      "sha256": "d92644fa2601eddbc232b28f095350ac440c12aa08fb43fd73dcec9c936fefa1"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-none-frequency/history.json",
+      "sha256": "3faa1fbd305504cd83574e82e774fcbdf1f55431897b9962c4b864b188fcece5"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-none-frequency/best.pt",
+      "sha256": "52536bfd737b491180613605c7b087a5d552e170f0cd27fcb348aaf75ebef11e"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-none-frequency/terminal.pt",
+      "sha256": "3ae690b78f92e3d50f900c389679c836665372fc4bcf7643c30ec8f286bea1ea"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-none-shared/receipt.json",
+      "sha256": "3de196ef9348f441aa492758fc343dcc92139f4ced349c579e609afbe05837d0"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r5-none-shared-fit-v1/receipt.json",
+      "sha256": "d5560e6bb18069f2d395d7d0c8762406a8fea3d4f211bb20b80cd0c18a058672"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-none-shared/fit.json",
+      "sha256": "bfa623c1f7b4dade77d6b3757a6381d529823fb96da8d53b8ee81a1b7db45774"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-none-shared/scaler.json",
+      "sha256": "d92644fa2601eddbc232b28f095350ac440c12aa08fb43fd73dcec9c936fefa1"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-none-shared/history.json",
+      "sha256": "93235d7dbd51e7d1f95026930ceaeda902162b9d8ec6d9c68624e064ac46c6be"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-none-shared/best.pt",
+      "sha256": "500f8d7ec4fbdb99ff1a107b853da13337aa5e08e8160b8c201bd8430d3b15c6"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-none-shared/terminal.pt",
+      "sha256": "fc087edad0197c69d512f9c170b34f0048c40ab93d1e2181ca9808245ef73e67"
+    }
+  ],
+  "cells": [
+    {
+      "id": "partner-r1-same-frequency",
+      "replicate": 1,
+      "data_seed": 811101,
+      "model_seed": 521,
+      "condition": "same",
+      "arm": "frequency",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-same-frequency/best.pt",
+          "sha256": "b5b4185e504bd742babc4bb13fb3e75a9ad5d66203f6c4494d34324561edd418"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-same-frequency/terminal.pt",
+          "sha256": "724225437b1f6a87a65da2d79670e7ce6d85d838a4f59cf76325c602426b32d0"
+        }
+      },
+      "best_update": 1216,
+      "initial_state_sha256": "c21ae97a91e0f6a2160819b69ee4f42717719042636c5e74cea426610442ddd4"
+    },
+    {
+      "id": "partner-r1-same-shared",
+      "replicate": 1,
+      "data_seed": 811101,
+      "model_seed": 521,
+      "condition": "same",
+      "arm": "shared",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-same-shared/best.pt",
+          "sha256": "01c7dca1ac5ba1d510809ffa119dded8e0d684c296af8c829c74eadcbc9f1ca7"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-same-shared/terminal.pt",
+          "sha256": "d3b87fbc9dc07e974383108867ed953f2b12c13f4f088cf52a13269b8e24d259"
+        }
+      },
+      "best_update": 1216,
+      "initial_state_sha256": "c21ae97a91e0f6a2160819b69ee4f42717719042636c5e74cea426610442ddd4"
+    },
+    {
+      "id": "partner-r1-different-frequency",
+      "replicate": 1,
+      "data_seed": 811101,
+      "model_seed": 521,
+      "condition": "different",
+      "arm": "frequency",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-different-frequency/best.pt",
+          "sha256": "9db1df59ab7dc68faa9338d7c7d2236a502e1be02038cdd869244e027ebab368"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-different-frequency/terminal.pt",
+          "sha256": "38c811c193e002c388e058187960eff5032b654a28333d947ab9a71c79e72449"
+        }
+      },
+      "best_update": 1216,
+      "initial_state_sha256": "c21ae97a91e0f6a2160819b69ee4f42717719042636c5e74cea426610442ddd4"
+    },
+    {
+      "id": "partner-r1-different-shared",
+      "replicate": 1,
+      "data_seed": 811101,
+      "model_seed": 521,
+      "condition": "different",
+      "arm": "shared",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-different-shared/best.pt",
+          "sha256": "4efb79fe4ee1f328b0810fee11e774fad5e44bc0d78cf6d63cce1942ae659a42"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-different-shared/terminal.pt",
+          "sha256": "a5e0c2d9759b9e83a1a11f823b4d9bdde4602a108202d75ca1c3c8fbb2eaed50"
+        }
+      },
+      "best_update": 1216,
+      "initial_state_sha256": "c21ae97a91e0f6a2160819b69ee4f42717719042636c5e74cea426610442ddd4"
+    },
+    {
+      "id": "partner-r1-none-frequency",
+      "replicate": 1,
+      "data_seed": 811101,
+      "model_seed": 521,
+      "condition": "none",
+      "arm": "frequency",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-none-frequency/best.pt",
+          "sha256": "e57689041e2b875072bd71da73d4cfee57e7a32ec8783f4aeb7faeb3b288ceac"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-none-frequency/terminal.pt",
+          "sha256": "8e55e90865ca2f808a52c786ac051f61bf380e33b6725fa12b20f870d82ecc2b"
+        }
+      },
+      "best_update": 1216,
+      "initial_state_sha256": "c21ae97a91e0f6a2160819b69ee4f42717719042636c5e74cea426610442ddd4"
+    },
+    {
+      "id": "partner-r1-none-shared",
+      "replicate": 1,
+      "data_seed": 811101,
+      "model_seed": 521,
+      "condition": "none",
+      "arm": "shared",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-none-shared/best.pt",
+          "sha256": "148ed8d0f75e4d0b2e877e9c0c783cf67a779ca9f3f5d8dac6c68cd3a6cfac9a"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r1-none-shared/terminal.pt",
+          "sha256": "3f883d1c7750fa8d942f79a592a7f8e1f3198cdbfaae3cdc31fa9c024b7e7922"
+        }
+      },
+      "best_update": 1216,
+      "initial_state_sha256": "c21ae97a91e0f6a2160819b69ee4f42717719042636c5e74cea426610442ddd4"
+    },
+    {
+      "id": "partner-r2-same-frequency",
+      "replicate": 2,
+      "data_seed": 822202,
+      "model_seed": 1521,
+      "condition": "same",
+      "arm": "frequency",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-same-frequency/best.pt",
+          "sha256": "77fc420619b2aee98c7683a2a52c48f1b867d5c9e82c6bd789605b09e1e8dfb7"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-same-frequency/terminal.pt",
+          "sha256": "b846e00d4fba8e9197f29d696e78369e4eac65d74e202af7802fb9bb554900c7"
+        }
+      },
+      "best_update": 1280,
+      "initial_state_sha256": "55d6b849fcece3eb380db98eeedbd5374e295667b41890dcca3e89eea18140e1"
+    },
+    {
+      "id": "partner-r2-same-shared",
+      "replicate": 2,
+      "data_seed": 822202,
+      "model_seed": 1521,
+      "condition": "same",
+      "arm": "shared",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-same-shared/best.pt",
+          "sha256": "40d15d3fb6786ca41c5280185a8a3dc5a3cde1824a2977db323f81fa9f211d6d"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-same-shared/terminal.pt",
+          "sha256": "ea30d2fa85d52a7a07636a1d859cfb829cc91ee1381c89f81e22a0f4c5f51ffa"
+        }
+      },
+      "best_update": 1280,
+      "initial_state_sha256": "55d6b849fcece3eb380db98eeedbd5374e295667b41890dcca3e89eea18140e1"
+    },
+    {
+      "id": "partner-r2-different-frequency",
+      "replicate": 2,
+      "data_seed": 822202,
+      "model_seed": 1521,
+      "condition": "different",
+      "arm": "frequency",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-different-frequency/best.pt",
+          "sha256": "781e4e1819e5f8cc7d966ecdab38fb2e37bde7e1cc4f223983c812078cb5d1e6"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-different-frequency/terminal.pt",
+          "sha256": "67b2f94a09286058bf76400be6739300f8ef39960f45746f8cf48de977735a51"
+        }
+      },
+      "best_update": 1280,
+      "initial_state_sha256": "55d6b849fcece3eb380db98eeedbd5374e295667b41890dcca3e89eea18140e1"
+    },
+    {
+      "id": "partner-r2-different-shared",
+      "replicate": 2,
+      "data_seed": 822202,
+      "model_seed": 1521,
+      "condition": "different",
+      "arm": "shared",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-different-shared/best.pt",
+          "sha256": "1317cef8e8e4f2a54b7f2c9d382cf97990180cfce6b91079f6738e616a195770"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-different-shared/terminal.pt",
+          "sha256": "ee952b581cc8f8f84bd2d29d261ed20cea8efee1d484a7db78dc0cc595f3e72e"
+        }
+      },
+      "best_update": 1280,
+      "initial_state_sha256": "55d6b849fcece3eb380db98eeedbd5374e295667b41890dcca3e89eea18140e1"
+    },
+    {
+      "id": "partner-r2-none-frequency",
+      "replicate": 2,
+      "data_seed": 822202,
+      "model_seed": 1521,
+      "condition": "none",
+      "arm": "frequency",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-none-frequency/best.pt",
+          "sha256": "bd0ff93e547d1f97cae3c32ab5f85eebf06b2cb9bb12f3a6918a20d068e8401e"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-none-frequency/terminal.pt",
+          "sha256": "1ee02f4382a6e65990534ab209f5a8db53b94f96e40becfd14314a64e3f869a1"
+        }
+      },
+      "best_update": 1216,
+      "initial_state_sha256": "55d6b849fcece3eb380db98eeedbd5374e295667b41890dcca3e89eea18140e1"
+    },
+    {
+      "id": "partner-r2-none-shared",
+      "replicate": 2,
+      "data_seed": 822202,
+      "model_seed": 1521,
+      "condition": "none",
+      "arm": "shared",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-none-shared/best.pt",
+          "sha256": "1e7c5eb3a0ffa546de202dd62a51387534031e66afb8cce48b2eb99f321ba459"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-none-shared/terminal.pt",
+          "sha256": "4cb783f2799fc8f20734fea19e35d796f7a9ee0f8c067cd1c87436fa7777d6ae"
+        }
+      },
+      "best_update": 1216,
+      "initial_state_sha256": "55d6b849fcece3eb380db98eeedbd5374e295667b41890dcca3e89eea18140e1"
+    },
+    {
+      "id": "partner-r3-same-frequency",
+      "replicate": 3,
+      "data_seed": 833303,
+      "model_seed": 2521,
+      "condition": "same",
+      "arm": "frequency",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-same-frequency/best.pt",
+          "sha256": "ef844bee3c35322187b3d5df4051e1bde6ea5405bcfa43d4ddc6f430b6aa1cac"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-same-frequency/terminal.pt",
+          "sha256": "4e4db2a9a8809cfb258359bc8a9f1cf92c14e2ec1442061ab441b13f8883c6cc"
+        }
+      },
+      "best_update": 1280,
+      "initial_state_sha256": "6c537b1206cc0a36dc629aba817a8addb09440e741092d4a58a1a7abc1e7b65b"
+    },
+    {
+      "id": "partner-r3-same-shared",
+      "replicate": 3,
+      "data_seed": 833303,
+      "model_seed": 2521,
+      "condition": "same",
+      "arm": "shared",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-same-shared/best.pt",
+          "sha256": "6918d2347fc8ca7800712861d5261811f7e7f561dee9228e2b3275ca88a42180"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-same-shared/terminal.pt",
+          "sha256": "edeff48801f213c56bfc47e92ad68cf7c22122582db73b73f49f6d3e3e2fe88b"
+        }
+      },
+      "best_update": 1280,
+      "initial_state_sha256": "6c537b1206cc0a36dc629aba817a8addb09440e741092d4a58a1a7abc1e7b65b"
+    },
+    {
+      "id": "partner-r3-different-frequency",
+      "replicate": 3,
+      "data_seed": 833303,
+      "model_seed": 2521,
+      "condition": "different",
+      "arm": "frequency",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-different-frequency/best.pt",
+          "sha256": "e4b2f460b15214483d2fb968f2a17e5955cbd005dbfe489038796f2b2c86b652"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-different-frequency/terminal.pt",
+          "sha256": "011c1964a6a9679d4111143fd96bced086934a28956731f1779fc6511ccf0348"
+        }
+      },
+      "best_update": 1152,
+      "initial_state_sha256": "6c537b1206cc0a36dc629aba817a8addb09440e741092d4a58a1a7abc1e7b65b"
+    },
+    {
+      "id": "partner-r3-different-shared",
+      "replicate": 3,
+      "data_seed": 833303,
+      "model_seed": 2521,
+      "condition": "different",
+      "arm": "shared",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-different-shared/best.pt",
+          "sha256": "cbb391461b46243c472506a187f4bba7f52da6d6b0eb0718cfec90d69a0f520a"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-different-shared/terminal.pt",
+          "sha256": "e8d8d5b9e720e88c0361da21f0cf7ed48bf3c2c6fc4b74b74656d2180c88a561"
+        }
+      },
+      "best_update": 1152,
+      "initial_state_sha256": "6c537b1206cc0a36dc629aba817a8addb09440e741092d4a58a1a7abc1e7b65b"
+    },
+    {
+      "id": "partner-r3-none-frequency",
+      "replicate": 3,
+      "data_seed": 833303,
+      "model_seed": 2521,
+      "condition": "none",
+      "arm": "frequency",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-none-frequency/best.pt",
+          "sha256": "bcce008a76479a70f9af52883910e2b247cc7561da9193c0e4c29050362aac5b"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-none-frequency/terminal.pt",
+          "sha256": "8bbb9a09a1988d66cdb1178ceeb10f7ccb47ff1bceedb5f22eaa02f34376d43c"
+        }
+      },
+      "best_update": 1216,
+      "initial_state_sha256": "6c537b1206cc0a36dc629aba817a8addb09440e741092d4a58a1a7abc1e7b65b"
+    },
+    {
+      "id": "partner-r3-none-shared",
+      "replicate": 3,
+      "data_seed": 833303,
+      "model_seed": 2521,
+      "condition": "none",
+      "arm": "shared",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-none-shared/best.pt",
+          "sha256": "86b28eca8f211424dca9926a69393f7b696644c381960a47ea3eba8c40117d65"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-none-shared/terminal.pt",
+          "sha256": "5906a5d23cd99dddb82a593ff4f7885512691b1057c0f587e01507ffdd360946"
+        }
+      },
+      "best_update": 1216,
+      "initial_state_sha256": "6c537b1206cc0a36dc629aba817a8addb09440e741092d4a58a1a7abc1e7b65b"
+    },
+    {
+      "id": "partner-r4-same-frequency",
+      "replicate": 4,
+      "data_seed": 844404,
+      "model_seed": 3521,
+      "condition": "same",
+      "arm": "frequency",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-same-frequency/best.pt",
+          "sha256": "009a16d43deb058a809e52a2881e6637c01f54e480065ae06709e2c93e821bbd"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-same-frequency/terminal.pt",
+          "sha256": "5897bc9e8194578513bf8459ad32a4c070f97e87660f35d5d07db6c0170b81d8"
+        }
+      },
+      "best_update": 1280,
+      "initial_state_sha256": "a8b798952cf67806dc93d95ca03a4f9ac7b8f5e5e7b38a55368b95073d792e27"
+    },
+    {
+      "id": "partner-r4-same-shared",
+      "replicate": 4,
+      "data_seed": 844404,
+      "model_seed": 3521,
+      "condition": "same",
+      "arm": "shared",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-same-shared/best.pt",
+          "sha256": "922be2f884cd07f1489d162885e73d93125a1fc6b886156030a13e362d837946"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-same-shared/terminal.pt",
+          "sha256": "564fc22535ca789580679200e7f1c2d21f542233a4aef6658935bf0f86489341"
+        }
+      },
+      "best_update": 1280,
+      "initial_state_sha256": "a8b798952cf67806dc93d95ca03a4f9ac7b8f5e5e7b38a55368b95073d792e27"
+    },
+    {
+      "id": "partner-r4-different-frequency",
+      "replicate": 4,
+      "data_seed": 844404,
+      "model_seed": 3521,
+      "condition": "different",
+      "arm": "frequency",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-different-frequency/best.pt",
+          "sha256": "5b082f421be5179fa1e98969599e19b6ecfc33779c8154035d03dc024dcecc8c"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-different-frequency/terminal.pt",
+          "sha256": "4fba7feb2a6401f4e7eb6f5986c994646a72e755c18ff9469d12ce24c7d5f37c"
+        }
+      },
+      "best_update": 1280,
+      "initial_state_sha256": "a8b798952cf67806dc93d95ca03a4f9ac7b8f5e5e7b38a55368b95073d792e27"
+    },
+    {
+      "id": "partner-r4-different-shared",
+      "replicate": 4,
+      "data_seed": 844404,
+      "model_seed": 3521,
+      "condition": "different",
+      "arm": "shared",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-different-shared/best.pt",
+          "sha256": "93064683942a06f0fc289da03ed269cbdf4163ddcc360568514dfd796b80cd57"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-different-shared/terminal.pt",
+          "sha256": "bd783d25144ad176a7de546a6de5970495f851a8e45fad135b45dc4240012dfd"
+        }
+      },
+      "best_update": 1280,
+      "initial_state_sha256": "a8b798952cf67806dc93d95ca03a4f9ac7b8f5e5e7b38a55368b95073d792e27"
+    },
+    {
+      "id": "partner-r4-none-frequency",
+      "replicate": 4,
+      "data_seed": 844404,
+      "model_seed": 3521,
+      "condition": "none",
+      "arm": "frequency",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-none-frequency/best.pt",
+          "sha256": "9536529e736ec3f79408927c4c91db6a9dcca4ac99b0544241c459245259ea99"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-none-frequency/terminal.pt",
+          "sha256": "beb71c4e5648351a6ce51b9d65008387f3a63e98d4b107e0a7a66c22599f5a4d"
+        }
+      },
+      "best_update": 1280,
+      "initial_state_sha256": "a8b798952cf67806dc93d95ca03a4f9ac7b8f5e5e7b38a55368b95073d792e27"
+    },
+    {
+      "id": "partner-r4-none-shared",
+      "replicate": 4,
+      "data_seed": 844404,
+      "model_seed": 3521,
+      "condition": "none",
+      "arm": "shared",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-none-shared/best.pt",
+          "sha256": "08371aba8bead8c985471951043a4f4884310d2dd2aeebc95d6828e2d7abd5a7"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-none-shared/terminal.pt",
+          "sha256": "77af6f3c881a0a8b9288db2ea9ca9afc544cbc3122974f7d575828e59eb09e3a"
+        }
+      },
+      "best_update": 1280,
+      "initial_state_sha256": "a8b798952cf67806dc93d95ca03a4f9ac7b8f5e5e7b38a55368b95073d792e27"
+    },
+    {
+      "id": "partner-r5-same-frequency",
+      "replicate": 5,
+      "data_seed": 855505,
+      "model_seed": 4521,
+      "condition": "same",
+      "arm": "frequency",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-same-frequency/best.pt",
+          "sha256": "691edc0c0f15d8be149fd6a43f83b5d8dec0a7a5a217c53c10412a67ed91a338"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-same-frequency/terminal.pt",
+          "sha256": "2059b03cd92cb25c49a4b3980818770eee3477b6c9b491da2a659a7bfa48a424"
+        }
+      },
+      "best_update": 1216,
+      "initial_state_sha256": "15284f29ca12b99f6ce5d97481d0a38c1bbd5cdd01c44b39e3d3668b9d14a061"
+    },
+    {
+      "id": "partner-r5-same-shared",
+      "replicate": 5,
+      "data_seed": 855505,
+      "model_seed": 4521,
+      "condition": "same",
+      "arm": "shared",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-same-shared/best.pt",
+          "sha256": "6f66ec435c20e5f7ed8483d1916770477dc27a361ed1877af8937c223310db03"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-same-shared/terminal.pt",
+          "sha256": "73ca56aa8fcd1afed028cc3313bc3215c22a8a264e202c37c75bce43a77d2bb4"
+        }
+      },
+      "best_update": 1216,
+      "initial_state_sha256": "15284f29ca12b99f6ce5d97481d0a38c1bbd5cdd01c44b39e3d3668b9d14a061"
+    },
+    {
+      "id": "partner-r5-different-frequency",
+      "replicate": 5,
+      "data_seed": 855505,
+      "model_seed": 4521,
+      "condition": "different",
+      "arm": "frequency",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-different-frequency/best.pt",
+          "sha256": "d6ff086301a46e6f2d10fbab7148dd26a24785077d804449504d19ca9a8e6680"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-different-frequency/terminal.pt",
+          "sha256": "8c8853f098fd6e2cbe5ba90795ff3032582e3ddaa7a29da4b46aa822d4603100"
+        }
+      },
+      "best_update": 1280,
+      "initial_state_sha256": "15284f29ca12b99f6ce5d97481d0a38c1bbd5cdd01c44b39e3d3668b9d14a061"
+    },
+    {
+      "id": "partner-r5-different-shared",
+      "replicate": 5,
+      "data_seed": 855505,
+      "model_seed": 4521,
+      "condition": "different",
+      "arm": "shared",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-different-shared/best.pt",
+          "sha256": "4e99b476c8fc34f6db6a470da1ac5c952224f748b2ccbfee2d8646c5a2006eff"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-different-shared/terminal.pt",
+          "sha256": "80db0ea57121d8a7e0ea41cd5ad8864b984a053f7093997189519646b1227e8d"
+        }
+      },
+      "best_update": 1280,
+      "initial_state_sha256": "15284f29ca12b99f6ce5d97481d0a38c1bbd5cdd01c44b39e3d3668b9d14a061"
+    },
+    {
+      "id": "partner-r5-none-frequency",
+      "replicate": 5,
+      "data_seed": 855505,
+      "model_seed": 4521,
+      "condition": "none",
+      "arm": "frequency",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-none-frequency/best.pt",
+          "sha256": "52536bfd737b491180613605c7b087a5d552e170f0cd27fcb348aaf75ebef11e"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-none-frequency/terminal.pt",
+          "sha256": "3ae690b78f92e3d50f900c389679c836665372fc4bcf7643c30ec8f286bea1ea"
+        }
+      },
+      "best_update": 1280,
+      "initial_state_sha256": "15284f29ca12b99f6ce5d97481d0a38c1bbd5cdd01c44b39e3d3668b9d14a061"
+    },
+    {
+      "id": "partner-r5-none-shared",
+      "replicate": 5,
+      "data_seed": 855505,
+      "model_seed": 4521,
+      "condition": "none",
+      "arm": "shared",
+      "checkpoints": {
+        "best": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-none-shared/best.pt",
+          "sha256": "500f8d7ec4fbdb99ff1a107b853da13337aa5e08e8160b8c201bd8430d3b15c6"
+        },
+        "terminal": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-none-shared/terminal.pt",
+          "sha256": "fc087edad0197c69d512f9c170b34f0048c40ab93d1e2181ca9808245ef73e67"
+        }
+      },
+      "best_update": 1280,
+      "initial_state_sha256": "15284f29ca12b99f6ce5d97481d0a38c1bbd5cdd01c44b39e3d3668b9d14a061"
+    }
+  ],
+  "fits": 30,
+  "updates_per_fit": 1280,
+  "test_generated": false
+}

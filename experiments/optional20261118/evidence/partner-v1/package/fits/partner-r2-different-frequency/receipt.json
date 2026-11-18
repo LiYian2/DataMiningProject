@@ -1,0 +1,156 @@
+{
+  "status": "COMPLETED",
+  "scope": "optional_partner_30",
+  "stage": "fit",
+  "cell": {
+    "id": "partner-r2-different-frequency",
+    "replicate": 2,
+    "data_seed": 822202,
+    "model_seed": 1521,
+    "condition": "different",
+    "arm": "frequency"
+  },
+  "freeze_sha256": "4869f7ac969c56219d5566b518cbbd91c016b27757ae978575eb0d3fa456ccdd",
+  "source_sha256": {
+    "experiments/optional20261118/partner_data.py": "cd26d5df5002c4170373a4d0862949a515d5c493af97d3a8ed1f58b6bf4a19f8",
+    "experiments/optional20261118/partner_common.py": "02ec621ced64ff84e4681b08f6cf7d5d9d0c21a2409bfa088341a05289e149d3",
+    "experiments/optional20261118/partner_models.py": "bf3f44e0153f8a88b97e773f275442e67c7db5ec714969a0287d18822a691645",
+    "experiments/optional20261118/partner_run.py": "6706cbe044d0404b1d566c12aa7c7bb17cfe8a5776f9e909746daa86a39fdf7a",
+    "experiments/optional20261118/partner_summary.py": "fd92a36471ca39579699fbd366987590dd0e2cd79f5222f6332885f2c1538aa3",
+    "experiments/optional20261118/partner_checks.py": "eb560d7ce679c28cdf765c176724053fd6dd9f8182176963a942766367d347ea",
+    "experiments/optional20261118/partner_protocol.md": "0c040eb055743779b7b26f35ac219214328adbe7a5cd0b511fa15ee7080365c0",
+    "experiments/redesign20261118/model.py": "781fe8f271e6ead2abf6d3374340ad70e1628a589eec3d35bf84a2c038cc29e7",
+    "experiments/redesign20261118/inference.py": "344a0edd7f42b8c6afdbdda43868b497c6c0c3ec9292bc616b4a65925bc0c701",
+    "experiments/redesign20261118/sampling_diagnostics.py": "7ff709debe8eff54e03f2dbf202eefc9b489da0256c83b20ba009cc31e71fddd",
+    "experiments/redesign20261118/job.py": "735c8831ba1b39c46e1c5a1bdcd62cfd4733ba7251f62f757176afce7877fd81"
+  },
+  "job": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r2-different-frequency-fit-v1/receipt.json",
+    "identity": {
+      "name": "partner-r2-different-frequency-fit-v1",
+      "pid": 1422509,
+      "hostname": "f71de4630dd3",
+      "gpu": "0",
+      "threads": 2,
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.optional20261118.partner_run",
+        "fit",
+        "--freeze",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/freeze.json",
+        "--fit-id",
+        "partner-r2-different-frequency",
+        "--device",
+        "cuda",
+        "--job-name",
+        "partner-r2-different-frequency-fit-v1"
+      ],
+      "parent_commit": "1a0b67516c344ebb5f7125a7a3d20390ad0a8187",
+      "cuda_visible_devices": "0",
+      "slurm_job_id": null
+    }
+  },
+  "inputs": [
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/freeze.json",
+      "sha256": "4869f7ac969c56219d5566b518cbbd91c016b27757ae978575eb0d3fa456ccdd"
+    }
+  ],
+  "started_utc": "2026-11-18T10:54:20.898678+00:00",
+  "ended_utc": "2026-11-18T10:55:07.955531+00:00",
+  "seconds": 47.05594324693084,
+  "details": {
+    "cell": {
+      "id": "partner-r2-different-frequency",
+      "replicate": 2,
+      "data_seed": 822202,
+      "model_seed": 1521,
+      "condition": "different",
+      "arm": "frequency"
+    },
+    "fixture": false,
+    "updates": 1280,
+    "batch_size": 64,
+    "validation_draws": 8,
+    "validation_every": 64,
+    "validation_points": 20,
+    "best_update": 1280,
+    "best_validation_mse": 0.003926985006215577,
+    "terminal_validation_mse": 0.003926985006215577,
+    "normal_input_array_sha256": {
+      "fit": "da9f68fbcea0e9afafe8117c871ffdcef741fbde685bb27064721c7e349192b2",
+      "validation": "6d203ce4aa22a64c871079140316b236a708023fcdb68857202879bc8d54b370"
+    },
+    "initial_state_sha256": "55d6b849fcece3eb380db98eeedbd5374e295667b41890dcca3e89eea18140e1",
+    "order_prefix_sha256": "531a6986713ecf30d57b1fa19bbefa81d30a5b9123803779a146c45b220f6400",
+    "model_configuration": {
+      "seq_len": 128,
+      "n_vars": 4,
+      "mask_mode": "frequency",
+      "access": "ordinary",
+      "target_count": 4,
+      "d_model": 8,
+      "cf_dim": 16,
+      "d_ff": 32,
+      "e_layers": 1,
+      "n_heads": 2,
+      "head_dim": 8,
+      "dropout": 0.1,
+      "head_dropout": 0.1,
+      "regular_lambda": 0.5,
+      "temperature": 0.07,
+      "revin_eps": 1e-05,
+      "channel_ids": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "patch_size": 8,
+      "patch_stride": 4,
+      "patch_count": 31,
+      "individual": 0,
+      "affine": 0,
+      "subtract_last": 0,
+      "frequency_training_weight": 0,
+      "head_dropout_effective": 0,
+      "omitted_unused_released_modules": [
+        "norm",
+        "rfftlayer",
+        "final"
+      ],
+      "sampler_keep_probability": "sigmoid(2*logit)",
+      "strict_gate": "softmax(scores/sqrt(head_dim))*M_ST; normalize each row",
+      "diagonal": "fixed one with zero logit gradient",
+      "gumbel_coupling": "same canonical node-pair noise across all patches"
+    },
+    "parameters": 1642576,
+    "checkpoint_sha256": {
+      "best": "781e4e1819e5f8cc7d966ecdab38fb2e37bde7e1cc4f223983c812078cb5d1e6",
+      "terminal": "67b2f94a09286058bf76400be6739300f8ef39960f45746f8cf48de977735a51"
+    },
+    "scaler_sha256": "846c11205cc3211722d1f2fc91ae06216d594a08968fba7f80358873291a3daa",
+    "environment": {
+      "python": "3.13.16",
+      "numpy": "2.5.4",
+      "torch": "2.13.0+cu126",
+      "device": "cuda",
+      "device_name": "NVIDIA A40",
+      "configured_cpu_threads": 2
+    },
+    "seconds": 45.78845683950931,
+    "validation_seconds": 5.155159767717123,
+    "peak_gpu_allocated_bytes": 62216192,
+    "training_scope": "normal-only; fixed update cap, not a convergence claim"
+  },
+  "output_sha256": {
+    "best.pt": "781e4e1819e5f8cc7d966ecdab38fb2e37bde7e1cc4f223983c812078cb5d1e6",
+    "fit.json": "00f6f1235e44920c6f8cad6aafc7bb39fde1112072007b4cf71fa1c5fa645a3c",
+    "gradient_audit.json": "d8d453073662559f7e05c4f4e9e05e1a99decfe70b663dfb347abdb43d037201",
+    "history.json": "1e228825d157bd2faeb13d28b86927cb26227947371c6680381acb07879e2860",
+    "scaler.json": "846c11205cc3211722d1f2fc91ae06216d594a08968fba7f80358873291a3daa",
+    "terminal.pt": "67b2f94a09286058bf76400be6739300f8ef39960f45746f8cf48de977735a51"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "cell": {
+    "id": "partner-r4-none-shared",
+    "replicate": 4,
+    "data_seed": 844404,
+    "model_seed": 3521,
+    "condition": "none",
+    "arm": "shared"
+  },
+  "calibration_array_sha256": "c77c305649a3bb55184bcf1c84aeb62c55117e54cc740da632e19b02db4b7b43",
+  "validation_array_sha256": "9e880f8960211c246b2d83f77a999eea1f6b049892b3e53498f823447774ca00",
+  "normal_records": 2048,
+  "quantile": 0.95,
+  "quantile_method": "linear",
+  "strict_greater": true,
+  "candidates": {
+    "best": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-none-shared/best.pt",
+        "sha256": "08371aba8bead8c985471951043a4f4884310d2dd2aeebc95d6828e2d7abd5a7"
+      },
+      "thresholds": {
+        "TIME": 0.005956800970099251,
+        "FREQ": 0.36486208181595425,
+        "JOINT": 0.024176830579433355
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.0038408361702141096,
+        "target0_time_mse": 0.003865049791457705,
+        "target0_mean_error": 0.003808245242290632,
+        "target0_prediction_variance": 5.680454906967077e-05,
+        "decomposition_max_error": 7.05040292814374e-09
+      }
+    },
+    "terminal": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-none-shared/terminal.pt",
+        "sha256": "77af6f3c881a0a8b9288db2ea9ca9afc544cbc3122974f7d575828e59eb09e3a"
+      },
+      "thresholds": {
+        "TIME": 0.005956800970099251,
+        "FREQ": 0.36486208181595425,
+        "JOINT": 0.024176830579433355
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.0038408361702141096,
+        "target0_time_mse": 0.003865049791457705,
+        "target0_mean_error": 0.003808245242290632,
+        "target0_prediction_variance": 5.680454906967077e-05,
+        "decomposition_max_error": 7.05040292814374e-09
+      }
+    }
+  },
+  "baselines": {},
+  "normal_only": true
+}

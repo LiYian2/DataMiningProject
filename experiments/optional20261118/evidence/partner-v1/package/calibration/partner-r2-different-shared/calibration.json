@@ -1,0 +1,56 @@
+{
+  "cell": {
+    "id": "partner-r2-different-shared",
+    "replicate": 2,
+    "data_seed": 822202,
+    "model_seed": 1521,
+    "condition": "different",
+    "arm": "shared"
+  },
+  "calibration_array_sha256": "c12bb5d27acdaf78ee1ef635e270c78c8c5812ebc20945d117bd4b1d69d553b8",
+  "validation_array_sha256": "6d203ce4aa22a64c871079140316b236a708023fcdb68857202879bc8d54b370",
+  "normal_records": 2048,
+  "quantile": 0.95,
+  "quantile_method": "linear",
+  "strict_greater": true,
+  "candidates": {
+    "best": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-different-shared/best.pt",
+        "sha256": "1317cef8e8e4f2a54b7f2c9d382cf97990180cfce6b91079f6738e616a195770"
+      },
+      "thresholds": {
+        "TIME": 0.005849904030242925,
+        "FREQ": 0.3623868799302727,
+        "JOINT": 0.024021140289506623
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.003915862186273795,
+        "target0_time_mse": 0.003860739337743551,
+        "target0_mean_error": 0.003821068685952738,
+        "target0_prediction_variance": 3.967065242639095e-05,
+        "decomposition_max_error": 6.607024261029437e-09
+      }
+    },
+    "terminal": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r2-different-shared/terminal.pt",
+        "sha256": "ee952b581cc8f8f84bd2d29d261ed20cea8efee1d484a7db78dc0cc595f3e72e"
+      },
+      "thresholds": {
+        "TIME": 0.005849904030242925,
+        "FREQ": 0.3623868799302727,
+        "JOINT": 0.024021140289506623
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.003915862186273795,
+        "target0_time_mse": 0.003860739337743551,
+        "target0_mean_error": 0.003821068685952738,
+        "target0_prediction_variance": 3.967065242639095e-05,
+        "decomposition_max_error": 6.607024261029437e-09
+      }
+    }
+  },
+  "baselines": {},
+  "normal_only": true
+}

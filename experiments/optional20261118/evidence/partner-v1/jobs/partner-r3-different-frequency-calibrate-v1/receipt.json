@@ -1,0 +1,31 @@
+{
+  "name": "partner-r3-different-frequency-calibrate-v1",
+  "hostname": "f71de4630dd3",
+  "pid": 1452938,
+  "gpu": "1",
+  "cuda_visible_devices": "1",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.optional20261118.partner_run",
+    "calibrate",
+    "--freeze",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/freeze.json",
+    "--fit-id",
+    "partner-r3-different-frequency",
+    "--device",
+    "cuda",
+    "--job-name",
+    "partner-r3-different-frequency-calibrate-v1"
+  ],
+  "threads": 2,
+  "parent_commit": "4724e6de2f077e159ff9ce6fdef9e146c687d97a",
+  "started_utc": "2026-11-18T11:23:43.486590+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 8.191045098938048,
+  "ended_utc": "2026-11-18T11:23:51.678358+00:00",
+  "child_peak_rss_kib": 1252232
+}

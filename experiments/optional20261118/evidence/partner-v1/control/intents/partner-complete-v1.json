@@ -1,0 +1,14 @@
+{
+  "stage": "complete",
+  "name": "partner-complete-v1",
+  "gpu": "cpu",
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.optional20261118.partner_run",
+    "complete",
+    "--freeze",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/freeze.json"
+  ]
+}

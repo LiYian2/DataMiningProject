@@ -1,0 +1,84 @@
+{
+  "cell": {
+    "id": "partner-r4-different-shared",
+    "replicate": 4,
+    "data_seed": 844404,
+    "model_seed": 3521,
+    "condition": "different",
+    "arm": "shared"
+  },
+  "fixture": false,
+  "updates": 1280,
+  "batch_size": 64,
+  "validation_draws": 8,
+  "validation_every": 64,
+  "validation_points": 20,
+  "best_update": 1280,
+  "best_validation_mse": 0.003793312411047718,
+  "terminal_validation_mse": 0.003793312411047718,
+  "normal_input_array_sha256": {
+    "fit": "f5cdff83530bedb4560147266797035ab4cb1df6cd42b6c11c8b354009a956e9",
+    "validation": "719cb06e9e5f12b08dc23b6029ddc24bfbe7afb0c359189fbebbcb2dd9194b6c"
+  },
+  "initial_state_sha256": "a8b798952cf67806dc93d95ca03a4f9ac7b8f5e5e7b38a55368b95073d792e27",
+  "order_prefix_sha256": "ae5407040fccace10a81cfa43464d6ad882178524419c08d951da02b2a1064bf",
+  "model_configuration": {
+    "seq_len": 128,
+    "n_vars": 4,
+    "mask_mode": "shared",
+    "access": "ordinary",
+    "target_count": 4,
+    "d_model": 8,
+    "cf_dim": 16,
+    "d_ff": 32,
+    "e_layers": 1,
+    "n_heads": 2,
+    "head_dim": 8,
+    "dropout": 0.1,
+    "head_dropout": 0.1,
+    "regular_lambda": 0.5,
+    "temperature": 0.07,
+    "revin_eps": 1e-05,
+    "channel_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "patch_size": 8,
+    "patch_stride": 4,
+    "patch_count": 31,
+    "individual": 0,
+    "affine": 0,
+    "subtract_last": 0,
+    "frequency_training_weight": 0,
+    "head_dropout_effective": 0,
+    "omitted_unused_released_modules": [
+      "norm",
+      "rfftlayer",
+      "final"
+    ],
+    "sampler_keep_probability": "sigmoid(2*logit)",
+    "strict_gate": "softmax(scores/sqrt(head_dim))*M_ST; normalize each row",
+    "diagonal": "fixed one with zero logit gradient",
+    "gumbel_coupling": "same canonical node-pair noise across all patches"
+  },
+  "parameters": 1642576,
+  "checkpoint_sha256": {
+    "best": "93064683942a06f0fc289da03ed269cbdf4163ddcc360568514dfd796b80cd57",
+    "terminal": "bd783d25144ad176a7de546a6de5970495f851a8e45fad135b45dc4240012dfd"
+  },
+  "scaler_sha256": "92f65dc12c6b6a2412e88ecb8c68b8487d260c984ae827b4929e9999f0da9ce9",
+  "environment": {
+    "python": "3.13.16",
+    "numpy": "2.5.4",
+    "torch": "2.13.0+cu126",
+    "device": "cuda",
+    "device_name": "NVIDIA A40",
+    "configured_cpu_threads": 2
+  },
+  "seconds": 45.2555437264964,
+  "validation_seconds": 4.71157934051007,
+  "peak_gpu_allocated_bytes": 62220288,
+  "training_scope": "normal-only; fixed update cap, not a convergence claim"
+}

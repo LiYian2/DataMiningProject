@@ -1,0 +1,21 @@
+{
+  "stage": "evaluate",
+  "name": "partner-r5-different-frequency-evaluate-v1",
+  "gpu": 1,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.optional20261118.partner_run",
+    "evaluate",
+    "--freeze",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/freeze.json",
+    "--fit-id",
+    "partner-r5-different-frequency",
+    "--device",
+    "cuda",
+    "--job-name",
+    "partner-r5-different-frequency-evaluate-v1"
+  ],
+  "fit_id": "partner-r5-different-frequency"
+}

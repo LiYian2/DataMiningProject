@@ -1,0 +1,27 @@
+{
+  "status": "PASSED_WITH_PRESENTATION_NOTE",
+  "scope": "actual_producer_PNG_visual_inspection",
+  "reviewed_utc": "2026-11-18T11:41:46.669565+00:00",
+  "figures": [
+    {
+      "path": "package/summary/partner_results.png",
+      "sha256": "3abe4edac0ca99875ab271374331d5f817e502dc5a0af00369bc22af312a9502"
+    },
+    {
+      "path": "package/summary/partner_learning_curves.png",
+      "sha256": "f673ab4d9f4ae421f1b14b339b8a479607c7eaa688ed21bfd03d0d030c513278"
+    },
+    {
+      "path": "package/summary/partner_normal_masks.png",
+      "sha256": "a30b5f80a2068c112126e52456c57f2b596aea50ac418e202f90bd25b26721f7"
+    }
+  ],
+  "findings": [
+    "Primary AP/paired-difference axes, all five raw replicates, legend and SD footnote are readable; signed values and true small scale retained.",
+    "All six learning panels and five trajectories render; linear scale compresses late errors and some best-star lower tips clip at the nonnegative y boundary. Exact minima are retained in CSV; no convergence claim.",
+    "Normal-mask panels/axes/colorbar render; near-0.5 non-self cells are true frozen outputs."
+  ],
+  "frozen_png_or_pdf_modified": false,
+  "fixture_images_published": false,
+  "pdf_scope": "Original authenticated exports retained; visual inspection here is of producer PNGs."
+}

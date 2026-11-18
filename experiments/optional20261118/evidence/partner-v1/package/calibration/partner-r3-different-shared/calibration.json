@@ -1,0 +1,56 @@
+{
+  "cell": {
+    "id": "partner-r3-different-shared",
+    "replicate": 3,
+    "data_seed": 833303,
+    "model_seed": 2521,
+    "condition": "different",
+    "arm": "shared"
+  },
+  "calibration_array_sha256": "7ff7a9ee7aaeb6536d8d9cbded686647a6b7c2287fa905fefd6f311f3c74f9f7",
+  "validation_array_sha256": "b001e95c5e860c4e29015bedb9b64e1d7d56cd19855f4cb62d7cb533ad80e2cd",
+  "normal_records": 2048,
+  "quantile": 0.95,
+  "quantile_method": "linear",
+  "strict_greater": true,
+  "candidates": {
+    "best": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-different-shared/best.pt",
+        "sha256": "cbb391461b46243c472506a187f4bba7f52da6d6b0eb0718cfec90d69a0f520a"
+      },
+      "thresholds": {
+        "TIME": 0.006800587106845945,
+        "FREQ": 0.38934186641126867,
+        "JOINT": 0.02621397279546208
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.004426984394817075,
+        "target0_time_mse": 0.004410666509641114,
+        "target0_mean_error": 0.0043654799034602565,
+        "target0_prediction_variance": 4.5186605767428e-05,
+        "decomposition_max_error": 1.1983502190560102e-08
+      }
+    },
+    "terminal": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-different-shared/terminal.pt",
+        "sha256": "e8d8d5b9e720e88c0361da21f0cf7ed48bf3c2c6fc4b74b74656d2180c88a561"
+      },
+      "thresholds": {
+        "TIME": 0.006839617301566213,
+        "FREQ": 0.3900557474349625,
+        "JOINT": 0.02638305023789648
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.004472347621076641,
+        "target0_time_mse": 0.004451302925613347,
+        "target0_mean_error": 0.004411207190508662,
+        "target0_prediction_variance": 4.009573555509158e-05,
+        "decomposition_max_error": 7.239577826112509e-09
+      }
+    }
+  },
+  "baselines": {},
+  "normal_only": true
+}

@@ -1,0 +1,21 @@
+{
+  "stage": "calibrate",
+  "name": "partner-r2-none-frequency-calibrate-v1",
+  "gpu": 0,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.optional20261118.partner_run",
+    "calibrate",
+    "--freeze",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/freeze.json",
+    "--fit-id",
+    "partner-r2-none-frequency",
+    "--device",
+    "cuda",
+    "--job-name",
+    "partner-r2-none-frequency-calibrate-v1"
+  ],
+  "fit_id": "partner-r2-none-frequency"
+}

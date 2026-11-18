@@ -1,0 +1,72 @@
+{
+  "cell": {
+    "id": "partner-r5-none-frequency",
+    "replicate": 5,
+    "data_seed": 855505,
+    "model_seed": 4521,
+    "condition": "none",
+    "arm": "frequency"
+  },
+  "calibration_array_sha256": "dc46fb390575bfad3098d3d12821836b745e46d96316c9e7b6e77e37e2d4a071",
+  "validation_array_sha256": "73f4c506a81002d6b5a81a435ea16224a503a66c2cdd0db0d6a8fcdb3336363e",
+  "normal_records": 2048,
+  "quantile": 0.95,
+  "quantile_method": "linear",
+  "strict_greater": true,
+  "candidates": {
+    "best": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-none-frequency/best.pt",
+        "sha256": "52536bfd737b491180613605c7b087a5d552e170f0cd27fcb348aaf75ebef11e"
+      },
+      "thresholds": {
+        "TIME": 0.005591706668020179,
+        "FREQ": 0.3524390406673774,
+        "JOINT": 0.023234996250465587
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.0037032638345800267,
+        "target0_time_mse": 0.003659218408023997,
+        "target0_mean_error": 0.0036114767111089727,
+        "target0_prediction_variance": 4.7741696829910454e-05,
+        "decomposition_max_error": 6.868503987789154e-09
+      }
+    },
+    "terminal": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r5-none-frequency/terminal.pt",
+        "sha256": "3ae690b78f92e3d50f900c389679c836665372fc4bcf7643c30ec8f286bea1ea"
+      },
+      "thresholds": {
+        "TIME": 0.005591706668020179,
+        "FREQ": 0.3524390406673774,
+        "JOINT": 0.023234996250465587
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.0037032638345800267,
+        "target0_time_mse": 0.003659218408023997,
+        "target0_mean_error": 0.0036114767111089727,
+        "target0_prediction_variance": 4.7741696829910454e-05,
+        "decomposition_max_error": 6.868503987789154e-09
+      }
+    }
+  },
+  "baselines": {
+    "band_dense_ridge": {
+      "available": true,
+      "threshold": 1.2862995885032327,
+      "unavailable_reason": null
+    },
+    "target_power": {
+      "available": true,
+      "threshold": 2.567536375347816,
+      "unavailable_reason": null
+    },
+    "known_relation": {
+      "available": false,
+      "threshold": null,
+      "unavailable_reason": "No privileged partner exists in the none condition"
+    }
+  },
+  "normal_only": true
+}

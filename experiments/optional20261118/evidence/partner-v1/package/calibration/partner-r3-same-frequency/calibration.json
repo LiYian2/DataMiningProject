@@ -1,0 +1,72 @@
+{
+  "cell": {
+    "id": "partner-r3-same-frequency",
+    "replicate": 3,
+    "data_seed": 833303,
+    "model_seed": 2521,
+    "condition": "same",
+    "arm": "frequency"
+  },
+  "calibration_array_sha256": "46d87a28d4a0e5d2811515b1c68795538cb0202c77eae56019548e47a206b5fd",
+  "validation_array_sha256": "b759ecba4307446072241dbd5fe9933858898770f32124d51be18e39a050593f",
+  "normal_records": 2048,
+  "quantile": 0.95,
+  "quantile_method": "linear",
+  "strict_greater": true,
+  "candidates": {
+    "best": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-same-frequency/best.pt",
+        "sha256": "ef844bee3c35322187b3d5df4051e1bde6ea5405bcfa43d4ddc6f430b6aa1cac"
+      },
+      "thresholds": {
+        "TIME": 0.006679527263696626,
+        "FREQ": 0.38498056102544065,
+        "JOINT": 0.025975859004033097
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.00432875393186276,
+        "target0_time_mse": 0.00432276279090408,
+        "target0_mean_error": 0.004282762617281334,
+        "target0_prediction_variance": 4.000017283518616e-05,
+        "decomposition_max_error": 6.832124199718237e-09
+      }
+    },
+    "terminal": {
+      "checkpoint": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r3-same-frequency/terminal.pt",
+        "sha256": "4e4db2a9a8809cfb258359bc8a9f1cf92c14e2ec1442061ab441b13f8883c6cc"
+      },
+      "thresholds": {
+        "TIME": 0.006679527263696626,
+        "FREQ": 0.38498056102544065,
+        "JOINT": 0.025975859004033097
+      },
+      "diagnostics": {
+        "all_channel_time_mse": 0.00432875393186276,
+        "target0_time_mse": 0.00432276279090408,
+        "target0_mean_error": 0.004282762617281334,
+        "target0_prediction_variance": 4.000017283518616e-05,
+        "decomposition_max_error": 6.832124199718237e-09
+      }
+    }
+  },
+  "baselines": {
+    "band_dense_ridge": {
+      "available": true,
+      "threshold": 1.317843733690559,
+      "unavailable_reason": null
+    },
+    "target_power": {
+      "available": true,
+      "threshold": 2.45601762841382,
+      "unavailable_reason": null
+    },
+    "known_relation": {
+      "available": true,
+      "threshold": 1.3201003247887382,
+      "unavailable_reason": null
+    }
+  },
+  "normal_only": true
+}

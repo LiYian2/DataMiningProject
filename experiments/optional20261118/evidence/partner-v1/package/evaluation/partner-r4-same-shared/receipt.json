@@ -1,0 +1,102 @@
+{
+  "status": "COMPLETED",
+  "scope": "optional_partner_30",
+  "stage": "evaluate",
+  "cell": {
+    "id": "partner-r4-same-shared",
+    "replicate": 4,
+    "data_seed": 844404,
+    "model_seed": 3521,
+    "condition": "same",
+    "arm": "shared"
+  },
+  "freeze_sha256": "4869f7ac969c56219d5566b518cbbd91c016b27757ae978575eb0d3fa456ccdd",
+  "source_sha256": {
+    "experiments/optional20261118/partner_data.py": "cd26d5df5002c4170373a4d0862949a515d5c493af97d3a8ed1f58b6bf4a19f8",
+    "experiments/optional20261118/partner_common.py": "02ec621ced64ff84e4681b08f6cf7d5d9d0c21a2409bfa088341a05289e149d3",
+    "experiments/optional20261118/partner_models.py": "bf3f44e0153f8a88b97e773f275442e67c7db5ec714969a0287d18822a691645",
+    "experiments/optional20261118/partner_run.py": "6706cbe044d0404b1d566c12aa7c7bb17cfe8a5776f9e909746daa86a39fdf7a",
+    "experiments/optional20261118/partner_summary.py": "fd92a36471ca39579699fbd366987590dd0e2cd79f5222f6332885f2c1538aa3",
+    "experiments/optional20261118/partner_checks.py": "eb560d7ce679c28cdf765c176724053fd6dd9f8182176963a942766367d347ea",
+    "experiments/optional20261118/partner_protocol.md": "0c040eb055743779b7b26f35ac219214328adbe7a5cd0b511fa15ee7080365c0",
+    "experiments/redesign20261118/model.py": "781fe8f271e6ead2abf6d3374340ad70e1628a589eec3d35bf84a2c038cc29e7",
+    "experiments/redesign20261118/inference.py": "344a0edd7f42b8c6afdbdda43868b497c6c0c3ec9292bc616b4a65925bc0c701",
+    "experiments/redesign20261118/sampling_diagnostics.py": "7ff709debe8eff54e03f2dbf202eefc9b489da0256c83b20ba009cc31e71fddd",
+    "experiments/redesign20261118/job.py": "735c8831ba1b39c46e1c5a1bdcd62cfd4733ba7251f62f757176afce7877fd81"
+  },
+  "job": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r4-same-shared-evaluate-v1/receipt.json",
+    "identity": {
+      "name": "partner-r4-same-shared-evaluate-v1",
+      "pid": 1455179,
+      "hostname": "f71de4630dd3",
+      "gpu": "0",
+      "threads": 2,
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.optional20261118.partner_run",
+        "evaluate",
+        "--freeze",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/freeze.json",
+        "--fit-id",
+        "partner-r4-same-shared",
+        "--device",
+        "cuda",
+        "--job-name",
+        "partner-r4-same-shared-evaluate-v1"
+      ],
+      "parent_commit": "4724e6de2f077e159ff9ce6fdef9e146c687d97a",
+      "cuda_visible_devices": "0",
+      "slurm_job_id": null
+    }
+  },
+  "inputs": [
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/test_freeze.json",
+      "sha256": "a17c474464d7e839d748d8a25773afee3c67ceaad72e59ebc3c89470eb1aa23d"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/calibration/partner-r4-same-shared/receipt.json",
+      "sha256": "ab33fcf33ed867f9616097562bd1f9b262d0045789c7dcd5910b0fbf077d49ad"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/calibration/partner-r4-same-shared/calibration.json",
+      "sha256": "e075a1368bb2df8234ab67dd04bbfe88b8a959311d846ae5659f14099d16567b"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-same-shared/scaler.json",
+      "sha256": "d63c7c54ef65b9ae019c27389760bb2bf86cf83837e0033969ceae9b454eab02"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/partner-r4-same-shared-calibrate-v1/receipt.json",
+      "sha256": "4559c096d3db24ef3018ee3cd3b6496a4ff0bab6265af4549cc1626dcd5b943a"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-same-shared/best.pt",
+      "sha256": "922be2f884cd07f1489d162885e73d93125a1fc6b886156030a13e362d837946"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/partner-v1/fits/partner-r4-same-shared/terminal.pt",
+      "sha256": "564fc22535ca789580679200e7f1c2d21f542233a4aef6658935bf0f86489341"
+    }
+  ],
+  "started_utc": "2026-11-18T11:26:40.695030+00:00",
+  "ended_utc": "2026-11-18T11:27:10.968617+00:00",
+  "seconds": 30.27256084419787,
+  "details": {
+    "neural_candidates": 2,
+    "baseline_methods": 0,
+    "metric_rows": 60,
+    "benign_rows": 18,
+    "test_array_sha256": "40945d346c1e801f96c436332df08a5b8d503cb9b032e3772ed8874c6ef08998",
+    "no_fits": true
+  },
+  "output_sha256": {
+    "benign.csv": "c9fdbe2c121a0e87c8b64b4cdedc8babc42e0fc03bc541b3c949473bdfae9968",
+    "construction.json": "2cddc3ae0c65f5e3344742233ba9eddfdefaed59e0a4bce8000bdaaf491b0bfc",
+    "metrics.csv": "e05fa776e9874040f88578189d566a6654063902d776f28f08227fc0057c1ca8",
+    "raw_scores.npz": "253e60f9aa3767a62e692432f149d4faa8e6fa8f655bbcedd11bc852221ab618"
+  }
+}
