@@ -1,3 +1,7 @@
+# SWaT extensions in progress — 18 November 2026
+
+The previously deferred modules have started on the dual A40 container. All 15 formal fits are queued under separate frozen plans, six for independent normal calibration and nine for the 2×2 label implementation bridge. The bridge also reuses three official references. Two brief early bridge attempts were superseded before validation. Current evidence includes the [runbook](swat20261118/RUNBOOK.md), [15 submissions](swat20261118/evidence/launch-v2/MANIFEST.json) and [diagnosis](swat20261118/evidence/execution/bridge-v1-superseded/README.md). The following section records the earlier completed round.
+
 # CATCH continuation — November 18 optional HAI and synthetic experiments complete
 
 The [optional results](optional20261118/FINAL_RESULTS.md) cover **93 new fits** (63 HAI and 30 synthetic) after the [45-identity redesign](redesign20261118/FINAL_RESULTS.md). All four modules completed training, normal calibration, evaluation and independent checks. The [ledger](optional20261118/evidence/resources-v1/optional-resources-v1.json) records 328 successful jobs and two recovered pre-training validation failures. The [terminal queue snapshot](optional20261118/evidence/resources-v1/optional-terminal-v1.json) confirms that all three dedicated queues finished. The two heavy SWaT modules remain deferred by request. Independent human clean-checkout replay remains a team action.
