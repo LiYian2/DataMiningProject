@@ -1,0 +1,38 @@
+{
+  "status": "SUPERSEDED",
+  "reason": "Authenticated original released seed2021 fit admitted under redesign section4.2; stop redundant new fit without claiming completion",
+  "profile": "label",
+  "seed": 2021,
+  "tsp_socket": "/tmp/catch-redesign-20261118-gpu1.sock",
+  "tsp_id": 0,
+  "original_job_receipt": {
+    "name": "official-label-2021-v1",
+    "hostname": "f71de4630dd3",
+    "pid": 948048,
+    "gpu": "1",
+    "command": [
+      ".venv/bin/python",
+      "-m",
+      "experiments.redesign20261118.official",
+      "fit-auto",
+      "--profile",
+      "label",
+      "--seed",
+      "2021",
+      "--out",
+      "results/redesign20261118/official/label-2021"
+    ],
+    "threads": 2,
+    "parent_commit": "ddcadac456b0818a9f1adc51367af76c3f039f91",
+    "started_utc": "2026-11-17T17:34:26.065560+00:00",
+    "status": "RUNNING"
+  },
+  "job_info": "Command: .venv/bin/python -m experiments.redesign20261118.job --name official-label-2021-v1 --gpu 1 --threads 2 -- .venv/bin/python -m experiments.redesign20261118.official fit-auto --profile label --seed 2021 --out results/redesign20261118/official/label-2021\nSlots required: 1\nEnqueue time: Wed Nov 18 01:34:25 2026\nStart time: Wed Nov 18 01:34:25 2026\nTime running: 4067.827393s\n",
+  "admission": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/label-2021-admission.json",
+  "admission_sha256": "83bc2c942cf8cce84926667d2e5228e723515c972fdbfbc19ee5dcf16e08c8c8",
+  "requested_utc": "2026-11-17T18:42:13.777571+00:00",
+  "artifacts_preserved": true,
+  "queue_state": "finished",
+  "ended_utc": "2026-11-17T18:42:14.034832+00:00",
+  "original_training_completed": false
+}

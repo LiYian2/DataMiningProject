@@ -184,12 +184,42 @@ the reviewed main RESULTS.md SHA256 is
 Both the original report and every bound main artifact are now immutable inputs
 to the enhancement adapter.
 
-## Remaining enhancements
+## Final completion on November18
 
-Run the declared physical priors, local phase and E-only IF through the final-main
-adapter, preserving both checkpoint choices and all negative/null outcomes.
-Only their complete final package brings the formal identity count to45.
-Afterward produce the execution resource ledger and a separate final campaign
-report without editing the bound main results. Preserve all failures, including
-the initial data-event serialization attempt. Human team replay is a separate
-deliverable and is not claimed by these automated checks.
+All three predeclared enhancements are complete. Eight normal-only pilots froze
+physical/shuffled strength0.02 and generic strength0.005 before all nine new
+U8000 formal fits. The pipeline completed20 normal workers, both calibrations,
+15 attack workers, both checkpoint evaluations and the final prior summary.
+All formal prior density matches meet the frozen0.005 tolerance. Independent
+review recomputed all signed contrasts and retained negative/null outcomes.
+
+E-only IF completed three CPU fits and independent normal calibration; its
+three-seed equal-record AP is0.041330±0.004839. The local-phase block reuses18
+historical models, passed original replay/equivalence checks, and retains all72
+primary cells and432 raw result rows with no new neural fit.
+
+The complete enhancement package ended2026-11-18T09:09:04.518910Z. It binds4,083
+artifacts and the immutable main package, with45 formal identities:43 fresh and
+two historical. Its receipt SHA256 is
+`1b6a4793105c18e2c42b37721371acec2fee6c2c1d8d32615e820667bb5c3283`.
+Original small outputs and verification are in `evidence/enhancement-final-v1/`;
+complete prior stages and independent review in `evidence/enhancement-prior-v1/`;
+E-only and original phase figures in `evidence/enhancement-e-phase-v1/`.
+
+The resource ledger is complete, SHA256
+`cffcac8b2b9fb2275de1103f4aad8be1ff727182f79f6ef75801f68f2ef2e078`.
+It inventories520 native jobs,517 known native runtimes, two authenticated
+SUPERSEDED attempts and its own ACCOUNTING_SELF_RUNNING snapshot. There are no
+unexplained running or unclassified jobs. One failed data-preparation attempt
+remains counted. Known GPU workload totals76.764426 worker-hours; same-container
+GPU0/1 interval unions are10.312220/13.851983 hours, not exclusive GPU activity.
+The19 Slurm GPU allocations remain separate. Native-duration coverage remains
+explicitly incomplete; the final outer receipt does not rewrite its live snapshot.
+
+The final queue snapshot verifies no running or queued jobs in this campaign's
+three dedicated tsp sockets; all recorded entries are finished. See
+`evidence/campaign-terminal-v1/`. Other projects' queues and processes were not
+changed. The separate `FINAL_RESULTS.md` links all completed scientific packages,
+original figures/tables, resource records and limitations without changing the
+bound main results. Two historical SWaT replays remain DISCREPANCY. Human team
+clean-checkout replay is still a human deliverable, not an automated claim.

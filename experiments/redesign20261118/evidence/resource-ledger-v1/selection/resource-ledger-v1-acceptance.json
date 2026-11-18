@@ -1,0 +1,94 @@
+{
+  "status": "PASSED",
+  "scope": "independent_validation_of_single_recorded_execution_inventory",
+  "observed_utc": "2026-11-18T09:15:03.867482+00:00",
+  "ledger_receipt_sha256": "cffcac8b2b9fb2275de1103f4aad8be1ff727182f79f6ef75801f68f2ef2e078",
+  "ledger_job_receipt_sha256": "c22ab7f2a71530a455c1c10773a447c3855cf55deb39a222437e1a46bbf268a5",
+  "submission_sha256": "b19346e145b0cf9db0575423bcee3c03b169ad51de52c8e9cd24c227d39ea985",
+  "package_receipts": {
+    "main": {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/main-package-receipt.json",
+      "sha256": "92ec410c60994cccdc1fd46adff4ad93c7f2818c5f2340165ea6833a1f512523",
+      "scope": "complete_main_package"
+    },
+    "enhancement": {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/enhancement-v1/enhancement-package-receipt.json",
+      "sha256": "1b6a4793105c18e2c42b37721371acec2fee6c2c1d8d32615e820667bb5c3283",
+      "scope": "complete_enhancement_package"
+    }
+  },
+  "strict_input_hashes_verified": 4215,
+  "output_hashes_verified": 9,
+  "native_receipt_snapshots_verified": 520,
+  "strict_native_receipts": 519,
+  "captured_mutable_sources": [
+    "resource-ledger-v1"
+  ],
+  "self_original_RUNNING_snapshot_preserved_after_job_completed": true,
+  "all_declared_strict_hashes_still_valid_after_self_completion": true,
+  "accounting": {
+    "native_job_directories": 520,
+    "known_runtime_jobs": 517,
+    "missing_runtime_jobs": 3,
+    "unresolved_job_names": [],
+    "self_accounting_job_names": [
+      "resource-ledger-v1"
+    ],
+    "superseded_job_names": [
+      "official-label-2021-v1",
+      "official-score-2021-v1"
+    ],
+    "failed_job_names": [
+      "hai-prepare-v1"
+    ],
+    "unclassified_job_names": [],
+    "summed_known_GPU_workload_worker_hours": 76.76442554927858,
+    "summed_known_CPU_workload_worker_hours": 0.5792975673489531,
+    "summed_known_GPU_selected_wrapper_hours": 76.77095798023174,
+    "slurm_GPU_selected_jobs_excluded_from_union": 19,
+    "native_duration_accounting_complete": false,
+    "queue_wait_included": false,
+    "historical_old_fit_cost_included": false,
+    "nested_producer_attempt_times_added": false,
+    "CPU_thread_seconds_or_energy_estimated": false
+  },
+  "container_interval_sweep_checks": [
+    {
+      "binding": "f71de4630dd3/container-index-0",
+      "interval_union_hours": 10.312219554166665,
+      "sum_known_wrapper_hours": 32.3618521475347,
+      "included_intervals": 221,
+      "omitted_intervals": 1
+    },
+    {
+      "binding": "f71de4630dd3/container-index-1",
+      "interval_union_hours": 13.851983293055548,
+      "sum_known_wrapper_hours": 44.0203639743534,
+      "included_intervals": 230,
+      "omitted_intervals": 1
+    }
+  ],
+  "superseded_records": [
+    {
+      "name": "official-label-2021-v1",
+      "native_status": "RUNNING",
+      "effective_status": "SUPERSEDED",
+      "native_wrapper_seconds": "NA",
+      "tsp_observed_running_seconds": "4067.827393",
+      "administrative_ended_utc": "2026-11-17T18:42:14.034832+00:00"
+    },
+    {
+      "name": "official-score-2021-v1",
+      "native_status": "RUNNING",
+      "effective_status": "SUPERSEDED",
+      "native_wrapper_seconds": "NA",
+      "tsp_observed_running_seconds": "4067.568359",
+      "administrative_ended_utc": "2026-11-17T18:42:13.772407+00:00"
+    }
+  ],
+  "continuous_budget_trajectories": 10,
+  "continuous_budget_wrapper_segments": 30,
+  "ledger_outer_seconds_not_added_to_snapshot": 70.16477642115206,
+  "no_arrays_models_or_performance_values_loaded": true,
+  "no_new_resource_measurements": true
+}

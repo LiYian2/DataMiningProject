@@ -1,0 +1,30 @@
+{
+  "status": "AUTHORIZED_SUBMISSION_INTENT",
+  "created_utc": "2026-11-18T09:10:21.919198+00:00",
+  "name": "resource-ledger-v1",
+  "gpu": "cpu",
+  "threads": 2,
+  "queue_slots": 2,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.redesign20261118.resource_ledger",
+    "--results-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118",
+    "--main-package-receipt",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/main-package-receipt.json",
+    "--enhancement-package-receipt",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/enhancement-v1/enhancement-package-receipt.json",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/resource-ledger-v1"
+  ],
+  "main_package_sha256": "92ec410c60994cccdc1fd46adff4ad93c7f2818c5f2340165ea6833a1f512523",
+  "enhancement_package_sha256": "1b6a4793105c18e2c42b37721371acec2fee6c2c1d8d32615e820667bb5c3283",
+  "assemble_job_sha256": "d2813f5b368f2d10191904f74beaf5b8d10053d099d107e588b1e4fa99cab469",
+  "assemble_job_status": "COMPLETED",
+  "assemble_job_exit_code": 0,
+  "source_sha256": "e5802c6f5245c70afd494e0c403e149cd43ac7565f6603eb6bd64f83b442b3ca",
+  "source_commit": "93f5d485cc8f9b8e163a937a9a08dd2294fa933d",
+  "fresh_output_and_job_identity_verified": true
+}
