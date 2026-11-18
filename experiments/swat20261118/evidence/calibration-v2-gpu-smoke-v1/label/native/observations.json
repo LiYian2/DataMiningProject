@@ -1,0 +1,432 @@
+{
+  "epochs": [
+    {
+      "epoch": 1,
+      "native_validation_type": "numpy.float32",
+      "validation_mse": 0.9786732196807861,
+      "main_adam_steps": [
+        10
+      ],
+      "mask_adam_steps": [
+        9
+      ],
+      "main_lr": 4.000000000000002e-06,
+      "mask_lr": 3.9999999999999956e-07,
+      "parameter_count": 230106816,
+      "parameters_finite": true
+    },
+    {
+      "epoch": 2,
+      "native_validation_type": "numpy.float32",
+      "validation_mse": 0.5570889115333557,
+      "main_adam_steps": [
+        20
+      ],
+      "mask_adam_steps": [
+        19
+      ],
+      "main_lr": 0.0001,
+      "mask_lr": 0.0001,
+      "parameter_count": 230106816,
+      "parameters_finite": true
+    },
+    {
+      "epoch": 3,
+      "native_validation_type": "numpy.float32",
+      "validation_mse": 0.3673754036426544,
+      "main_adam_steps": [
+        30
+      ],
+      "mask_adam_steps": [
+        29
+      ],
+      "main_lr": 5e-05,
+      "mask_lr": 5e-05,
+      "parameter_count": 230106816,
+      "parameters_finite": true
+    }
+  ],
+  "stopping_calls": [
+    {
+      "epoch": 1,
+      "input_type": "numpy.float32",
+      "best_score_before_type": "builtins.NoneType",
+      "best_score_after_type": "numpy.float32",
+      "best_mse": 0.9786732196807861
+    },
+    {
+      "epoch": 2,
+      "input_type": "numpy.float32",
+      "best_score_before_type": "numpy.float32",
+      "best_score_after_type": "numpy.float32",
+      "best_mse": 0.5570889115333557
+    },
+    {
+      "epoch": 3,
+      "input_type": "numpy.float32",
+      "best_score_before_type": "numpy.float32",
+      "best_score_after_type": "numpy.float32",
+      "best_mse": 0.3673754036426544
+    }
+  ],
+  "native_save_calls": [
+    {
+      "epoch": 1,
+      "validation_mse": 0.9786732196807861
+    },
+    {
+      "epoch": 2,
+      "validation_mse": 0.5570889115333557
+    },
+    {
+      "epoch": 3,
+      "validation_mse": 0.3673754036426544
+    }
+  ],
+  "forwards": [
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": false,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": false,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    },
+    {
+      "training": false,
+      "shape": [
+        64,
+        192,
+        51
+      ]
+    }
+  ],
+  "fit_info": {
+    "config": {
+      "lr": 0.0001,
+      "Mlr": 1e-05,
+      "e_layers": 3,
+      "n_heads": 16,
+      "cf_dim": 64,
+      "d_ff": 128,
+      "d_model": 128,
+      "head_dim": 64,
+      "individual": 0,
+      "dropout": 0.2,
+      "head_dropout": 0.1,
+      "auxi_loss": "MAE",
+      "auxi_type": "complex",
+      "auxi_mode": "fft",
+      "auxi_lambda": 0.005,
+      "score_lambda": 0.05,
+      "regular_lambda": 0.5,
+      "temperature": 0.07,
+      "patch_stride": 8,
+      "patch_size": 8,
+      "inference_patch_stride": 1,
+      "inference_patch_size": 32,
+      "dc_lambda": 0.005,
+      "module_first": true,
+      "mask": false,
+      "pretrained_model": null,
+      "num_epochs": 3,
+      "batch_size": 64,
+      "patience": 3,
+      "anomaly_ratio": 3.0,
+      "seq_len": 192,
+      "pct_start": 0.3,
+      "revin": 1,
+      "affine": 0,
+      "subtract_last": 0,
+      "lradj": "type1",
+      "freq": "s",
+      "enc_in": 51,
+      "dec_in": 51,
+      "c_out": 51,
+      "label_len": 48,
+      "task_name": "anomaly_detection",
+      "c_in": 51
+    },
+    "epochs": 3,
+    "train_batches_per_epoch": 10,
+    "validation_batches": 1,
+    "train_windows": 640,
+    "validation_windows": 64,
+    "updates": 30,
+    "best_epoch": 3,
+    "best_validation_mse": 0.3673754036426544,
+    "parameter_count": 230106816,
+    "optimizer": "released accumulated-gradient mask step before current backward",
+    "fit_bounds": [
+      0,
+      831
+    ],
+    "validation_bounds": [
+      1022,
+      1277
+    ],
+    "terminal_is_audit_only": true
+  },
+  "native_fit_source_sha256": "86290b38a58cd17e48e5696ee723f3d4a98ab2e5bbbd0a86887c71f834745e0b",
+  "actual_model_class": "ObservedModel",
+  "actual_stopper_mro": [
+    "RecordedStopping",
+    "ObservedStopping",
+    "EarlyStopping",
+    "object"
+  ],
+  "sampler_forward": "forward",
+  "best_and_terminal_exact": true,
+  "saved_rng_exact": true,
+  "validation_rows_json_finite": true,
+  "native_numpy_scalar_branches_exercised": 3,
+  "no_native_loader_or_loop_patch": true
+}

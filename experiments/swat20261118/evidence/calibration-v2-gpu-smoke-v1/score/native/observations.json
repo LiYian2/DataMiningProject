@@ -1,0 +1,443 @@
+{
+  "epochs": [
+    {
+      "epoch": 1,
+      "native_validation_type": "numpy.float32",
+      "validation_mse": 0.9868603944778442,
+      "main_adam_steps": [
+        10
+      ],
+      "mask_adam_steps": [
+        9
+      ],
+      "main_lr": 4.000000000000002e-06,
+      "mask_lr": 3.9999999999999956e-07,
+      "parameter_count": 386727232,
+      "parameters_finite": true
+    },
+    {
+      "epoch": 2,
+      "native_validation_type": "numpy.float32",
+      "validation_mse": 0.9498364329338074,
+      "main_adam_steps": [
+        20
+      ],
+      "mask_adam_steps": [
+        19
+      ],
+      "main_lr": 0.0001,
+      "mask_lr": 0.0001,
+      "parameter_count": 386727232,
+      "parameters_finite": true
+    },
+    {
+      "epoch": 3,
+      "native_validation_type": "numpy.float32",
+      "validation_mse": 0.9256354570388794,
+      "main_adam_steps": [
+        30
+      ],
+      "mask_adam_steps": [
+        29
+      ],
+      "main_lr": 5e-05,
+      "mask_lr": 5e-05,
+      "parameter_count": 386727232,
+      "parameters_finite": true
+    }
+  ],
+  "stopping_calls": [
+    {
+      "epoch": 1,
+      "input_type": "numpy.float32",
+      "best_score_before_type": "builtins.NoneType",
+      "best_score_after_type": "numpy.float32",
+      "best_mse": 0.9868603944778442
+    },
+    {
+      "epoch": 2,
+      "input_type": "numpy.float32",
+      "best_score_before_type": "numpy.float32",
+      "best_score_after_type": "numpy.float32",
+      "best_mse": 0.9498364329338074
+    },
+    {
+      "epoch": 3,
+      "input_type": "numpy.float32",
+      "best_score_before_type": "numpy.float32",
+      "best_score_after_type": "numpy.float32",
+      "best_mse": 0.9256354570388794
+    }
+  ],
+  "native_save_calls": [
+    {
+      "epoch": 1,
+      "validation_mse": 0.9868603944778442
+    },
+    {
+      "epoch": 2,
+      "validation_mse": 0.9498364329338074
+    },
+    {
+      "epoch": 3,
+      "validation_mse": 0.9256354570388794
+    }
+  ],
+  "forwards": [
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": false,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": false,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": true,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "training": false,
+      "shape": [
+        32,
+        2048,
+        51
+      ]
+    }
+  ],
+  "fit_info": {
+    "config": {
+      "lr": 0.0001,
+      "Mlr": 1e-05,
+      "e_layers": 3,
+      "n_heads": 2,
+      "cf_dim": 64,
+      "d_ff": 256,
+      "d_model": 128,
+      "head_dim": 64,
+      "individual": 0,
+      "dropout": 0.2,
+      "head_dropout": 0.1,
+      "auxi_loss": "MAE",
+      "auxi_type": "complex",
+      "auxi_mode": "fft",
+      "auxi_lambda": 0,
+      "score_lambda": 0,
+      "regular_lambda": 0.5,
+      "temperature": 0.07,
+      "patch_stride": 64,
+      "patch_size": 256,
+      "inference_patch_stride": 32,
+      "inference_patch_size": 256,
+      "dc_lambda": 0.005,
+      "module_first": true,
+      "mask": false,
+      "pretrained_model": null,
+      "num_epochs": 3,
+      "batch_size": 32,
+      "patience": 3,
+      "anomaly_ratio": [
+        0.1,
+        0.5,
+        1.0,
+        2,
+        3,
+        5.0,
+        10.0,
+        15,
+        20,
+        25
+      ],
+      "seq_len": 2048,
+      "pct_start": 0.3,
+      "revin": 1,
+      "affine": 0,
+      "subtract_last": 0,
+      "lradj": "type1",
+      "freq": "s",
+      "enc_in": 51,
+      "dec_in": 51,
+      "c_out": 51,
+      "label_len": 48,
+      "task_name": "anomaly_detection",
+      "c_in": 51
+    },
+    "epochs": 3,
+    "train_batches_per_epoch": 10,
+    "validation_batches": 1,
+    "train_windows": 320,
+    "validation_windows": 32,
+    "updates": 30,
+    "best_epoch": 3,
+    "best_validation_mse": 0.9256354570388794,
+    "parameter_count": 386727232,
+    "optimizer": "released accumulated-gradient mask step before current backward",
+    "fit_bounds": [
+      0,
+      2367
+    ],
+    "validation_bounds": [
+      4414,
+      6493
+    ],
+    "terminal_is_audit_only": true
+  },
+  "native_fit_source_sha256": "86290b38a58cd17e48e5696ee723f3d4a98ab2e5bbbd0a86887c71f834745e0b",
+  "actual_model_class": "ObservedModel",
+  "actual_stopper_mro": [
+    "RecordedStopping",
+    "ObservedStopping",
+    "EarlyStopping",
+    "object"
+  ],
+  "sampler_forward": "stable_forward",
+  "best_and_terminal_exact": true,
+  "saved_rng_exact": true,
+  "validation_rows_json_finite": true,
+  "native_numpy_scalar_branches_exercised": 3,
+  "no_native_loader_or_loop_patch": true
+}
