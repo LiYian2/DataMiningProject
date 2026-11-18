@@ -1,0 +1,26 @@
+{
+  "status": "AUTHORIZED_LAUNCH_INTENT",
+  "created_utc": "2026-11-18T13:15:18.885995+00:00",
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.swat20261118.calibration_post",
+    "--package-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1",
+    "--control-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1-post-control"
+  ],
+  "cwd": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118",
+  "source_commit": "d53c43b360369da10c1de020b86328df67512e62",
+  "source_sha256": {
+    "experiments/swat20261118/calibration_post.py": "4f331f90d67df200a730f5c1fedee09bf4e3dc28136b5527d64ab2a6cb17189e",
+    "experiments/swat20261118/calibration_summary.py": "e81b902cf8f2d5de947804d16a4eb6319b66e8f1ddc240a88ae4b60bcf114741",
+    "experiments/swat20261118/audit.py": "f083f4f334f7a1d75535df6e738d7842a9bf560ed52bacec135f1f3f594d7b07",
+    "experiments/swat20261118/audit_checks.py": "30db63321bc8fabf8c09d400dcacde9251599bf0d1df15f738a3b541cb65f2c6",
+    "experiments/swat20261118/audit_PROTOCOL.md": "9e8a5fbf4c920dfa52c0638d8ef4d555d14d8de0e9d26afb3bb332d3a0bc4ed4"
+  },
+  "freeze_sha256": "90b26b8aa5b58a9ffd0870d1c5323c5f3e356703e87f2b1d575c0a787f44c84a",
+  "fit_submission_authority": "Root already queued all6; this controller never submits fit",
+  "queue_capacity_changes": false
+}

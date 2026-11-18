@@ -1,0 +1,71 @@
+{
+  "status": "VERIFIED_CONTROLLER_STARTED_WAITING",
+  "captured_utc": "2026-11-18T13:16:48.974507+00:00",
+  "pid": 1521728,
+  "alive_at_capture": true,
+  "phase": "WAIT_FITS",
+  "completed_fits_at_capture": 0,
+  "total_fits": 6,
+  "running_fits_at_capture": 5,
+  "pending_fits_at_capture": 1,
+  "source_commit": "d53c43b360369da10c1de020b86328df67512e62",
+  "freeze_sha256": "90b26b8aa5b58a9ffd0870d1c5323c5f3e356703e87f2b1d575c0a787f44c84a",
+  "files": [
+    {
+      "path": "immutable/launch_intent.json",
+      "remote_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1-post-control/launch_intent.json",
+      "bytes": 1530,
+      "sha256": "de873e18cb446d09e7a64e0f5c2a6a5e7dba353ade70fe97331e7c9acd9f1946",
+      "kind": "immutable_administrative_original"
+    },
+    {
+      "path": "immutable/launch.json",
+      "remote_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1-post-control/launch.json",
+      "bytes": 711,
+      "sha256": "1675a81582fa454965a613ff8958109583dee9c72ab8ed583216572206cf9b0e",
+      "kind": "immutable_administrative_original"
+    },
+    {
+      "path": "immutable/contract.json",
+      "remote_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1-post-control/contract.json",
+      "bytes": 1315,
+      "sha256": "16349074cc21f884723af819ae4f4a800121c55d29fab81eec802abc69b0a37d",
+      "kind": "immutable_administrative_original"
+    },
+    {
+      "path": "immutable/commands.json",
+      "remote_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1-post-control/commands.json",
+      "bytes": 10750,
+      "sha256": "ae4b2f09c1e6f3cbc59f8d130c08936a3d70526615d8b4f86dc41266eb3fe7a0",
+      "kind": "immutable_administrative_original"
+    },
+    {
+      "path": "observed/status.json",
+      "remote_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1-post-control/status.json",
+      "bytes": 794,
+      "sha256": "2edfe4c97bfd30e49a8c34d35b46573290137dfd510eea1a014b97dbd849d2ad",
+      "kind": "observed_live_file_snapshot"
+    },
+    {
+      "path": "observed/journal.jsonl",
+      "remote_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1-post-control/journal.jsonl",
+      "bytes": 1166,
+      "sha256": "2c302558e1b8390e132bac56af20b84d2747bcb9ff4a8735106982a23dd4ca36",
+      "kind": "observed_live_file_snapshot"
+    },
+    {
+      "path": "observed/controller_stderr.log",
+      "remote_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1-post-control/controller_stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "observed_live_file_snapshot"
+    },
+    {
+      "path": "observed/prelaunch_fit_state.json",
+      "bytes": 3031,
+      "sha256": "8a173c356a53080a8be9ee9b33643fc429540bf0bdcdd20f9c064d2f81a459d4",
+      "kind": "read_only_prelaunch_metadata_observation"
+    }
+  ],
+  "notes": "Status/journal/stderr are captured observations, not claims that their live remote source bytes remain unchanged. No GPU task was submitted by launch; all6 fits were already root-submitted. Downstream-only controller holds a unique lock and waits for native+outer completion."
+}
