@@ -1,0 +1,2995 @@
+{
+  "seed": 2021,
+  "input": "E_only",
+  "columns": [
+    "DM-PWIT-03",
+    "DM-HT01-D",
+    "DM-TWIT-04"
+  ],
+  "length": 256,
+  "fit_rows": 343438,
+  "fit_seconds": 2.2706382358446717,
+  "model_sha256": "dd88765b59f3f940c90cfb34bc47cf9e9624a71d0bb2fdbfdc4a35551cc2be8f",
+  "parameters": {
+    "n_estimators": 300,
+    "max_samples": 256,
+    "contamination": "auto",
+    "max_features": 1.0,
+    "bootstrap": false,
+    "random_state": 2021
+  },
+  "point_threshold": 0.6838833640093038,
+  "point_quantile": 0.99,
+  "reports": {
+    "128": {
+      "complete_reports": 857,
+      "partial_reports": 4,
+      "quantile_method": "numpy linear (Hyndman-Fan type 7)",
+      "comparison": "strict >",
+      "partial_policy": "excluded from fit; same complete-report threshold; nominally unmatched",
+      "largest_scores": [
+        0.7105793970071232,
+        0.7105793970071232,
+        0.7060433430262084,
+        0.7034532032099027,
+        0.6962157726729822
+      ],
+      "partials": [
+        {
+          "record": "train1",
+          "q": 226941,
+          "score": 0.39812867257327733,
+          "n_emitted": 1,
+          "partial_kind": "first"
+        },
+        {
+          "record": "train1",
+          "q": 280798,
+          "score": 0.4159857339960209,
+          "n_emitted": 97,
+          "partial_kind": "tail"
+        },
+        {
+          "record": "train2",
+          "q": 235581,
+          "score": 0.40013117703891476,
+          "n_emitted": 1,
+          "partial_kind": "first"
+        },
+        {
+          "record": "train2",
+          "q": 291598,
+          "score": 0.6696839074366204,
+          "n_emitted": 81,
+          "partial_kind": "tail"
+        }
+      ],
+      "bootstrap_unit": "whole one-hour blocks within record and continuous segment",
+      "bootstrap_draws": 1000,
+      "bootstrap_seed": 20261118,
+      "blocks": 32,
+      "operating_points": [
+        {
+          "quantile": 0.9,
+          "threshold": 0.6106632142413061,
+          "n": 857,
+          "lower_order_rank_1based": 771,
+          "upper_order_rank_1based": 772,
+          "interpolation_weight": 0.39999999999997726,
+          "strict_exceedances": 86,
+          "threshold_ties": 0,
+          "realized_exceedance_fraction": 0.10035005834305717,
+          "nominal_tail_observations": 85.69999999999997,
+          "at_least_five_nominal_tail_observations": true,
+          "partial_exceedances": 1,
+          "delete_largest_thresholds": [
+            0.6102686501422898,
+            0.6101324225285836,
+            0.6099280811080243
+          ],
+          "block_exceedance_fractions": [
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 0,
+              "n": 26,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 1,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 2,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 3,
+              "n": 28,
+              "exceedances": 1,
+              "fraction": 0.03571428571428571
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 4,
+              "n": 28,
+              "exceedances": 2,
+              "fraction": 0.07142857142857142
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 5,
+              "n": 28,
+              "exceedances": 1,
+              "fraction": 0.03571428571428571
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 6,
+              "n": 28,
+              "exceedances": 2,
+              "fraction": 0.07142857142857142
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 7,
+              "n": 29,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 8,
+              "n": 28,
+              "exceedances": 4,
+              "fraction": 0.14285714285714285
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 9,
+              "n": 28,
+              "exceedances": 1,
+              "fraction": 0.03571428571428571
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 10,
+              "n": 28,
+              "exceedances": 2,
+              "fraction": 0.07142857142857142
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 11,
+              "n": 28,
+              "exceedances": 3,
+              "fraction": 0.10714285714285714
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 12,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 13,
+              "n": 28,
+              "exceedances": 6,
+              "fraction": 0.21428571428571427
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 14,
+              "n": 28,
+              "exceedances": 3,
+              "fraction": 0.10714285714285714
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 15,
+              "n": 1,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 0,
+              "n": 26,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 1,
+              "n": 28,
+              "exceedances": 3,
+              "fraction": 0.10714285714285714
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 2,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 3,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 4,
+              "n": 28,
+              "exceedances": 7,
+              "fraction": 0.25
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 5,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 6,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 7,
+              "n": 29,
+              "exceedances": 8,
+              "fraction": 0.27586206896551724
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 8,
+              "n": 28,
+              "exceedances": 3,
+              "fraction": 0.10714285714285714
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 9,
+              "n": 28,
+              "exceedances": 8,
+              "fraction": 0.2857142857142857
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 10,
+              "n": 28,
+              "exceedances": 7,
+              "fraction": 0.25
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 11,
+              "n": 28,
+              "exceedances": 7,
+              "fraction": 0.25
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 12,
+              "n": 28,
+              "exceedances": 5,
+              "fraction": 0.17857142857142858
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 13,
+              "n": 28,
+              "exceedances": 11,
+              "fraction": 0.39285714285714285
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 14,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 15,
+              "n": 18,
+              "exceedances": 2,
+              "fraction": 0.1111111111111111
+            }
+          ],
+          "block_bootstrap_threshold_interval": [
+            0.592902334089764,
+            0.6443904200444354
+          ]
+        },
+        {
+          "quantile": 0.95,
+          "threshold": 0.6577302629543521,
+          "n": 857,
+          "lower_order_rank_1based": 814,
+          "upper_order_rank_1based": 815,
+          "interpolation_weight": 0.1999999999999318,
+          "strict_exceedances": 42,
+          "threshold_ties": 2,
+          "realized_exceedance_fraction": 0.049008168028004666,
+          "nominal_tail_observations": 42.85000000000004,
+          "at_least_five_nominal_tail_observations": true,
+          "partial_exceedances": 1,
+          "delete_largest_thresholds": [
+            0.6575243040134982,
+            0.6564250094149631,
+            0.6559833058642844
+          ],
+          "block_exceedance_fractions": [
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 0,
+              "n": 26,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 1,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 2,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 3,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 4,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 5,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 6,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 7,
+              "n": 29,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 8,
+              "n": 28,
+              "exceedances": 2,
+              "fraction": 0.07142857142857142
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 9,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 10,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 11,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 12,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 13,
+              "n": 28,
+              "exceedances": 3,
+              "fraction": 0.10714285714285714
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 14,
+              "n": 28,
+              "exceedances": 3,
+              "fraction": 0.10714285714285714
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 15,
+              "n": 1,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 0,
+              "n": 26,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 1,
+              "n": 28,
+              "exceedances": 1,
+              "fraction": 0.03571428571428571
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 2,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 3,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 4,
+              "n": 28,
+              "exceedances": 3,
+              "fraction": 0.10714285714285714
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 5,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 6,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 7,
+              "n": 29,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 8,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 9,
+              "n": 28,
+              "exceedances": 6,
+              "fraction": 0.21428571428571427
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 10,
+              "n": 28,
+              "exceedances": 4,
+              "fraction": 0.14285714285714285
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 11,
+              "n": 28,
+              "exceedances": 6,
+              "fraction": 0.21428571428571427
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 12,
+              "n": 28,
+              "exceedances": 3,
+              "fraction": 0.10714285714285714
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 13,
+              "n": 28,
+              "exceedances": 9,
+              "fraction": 0.32142857142857145
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 14,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 15,
+              "n": 18,
+              "exceedances": 2,
+              "fraction": 0.1111111111111111
+            }
+          ],
+          "block_bootstrap_threshold_interval": [
+            0.6284511512155379,
+            0.6741175706608035
+          ]
+        },
+        {
+          "quantile": 0.975,
+          "threshold": 0.6768978245616173,
+          "n": 857,
+          "lower_order_rank_1based": 835,
+          "upper_order_rank_1based": 836,
+          "interpolation_weight": 0.6000000000000227,
+          "strict_exceedances": 21,
+          "threshold_ties": 2,
+          "realized_exceedance_fraction": 0.024504084014002333,
+          "nominal_tail_observations": 21.42500000000002,
+          "at_least_five_nominal_tail_observations": true,
+          "partial_exceedances": 0,
+          "delete_largest_thresholds": [
+            0.6761915799556933,
+            0.6746446355293183,
+            0.6738589582657837
+          ],
+          "block_exceedance_fractions": [
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 0,
+              "n": 26,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 1,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 2,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 3,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 4,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 5,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 6,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 7,
+              "n": 29,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 8,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 9,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 10,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 11,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 12,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 13,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 14,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 15,
+              "n": 1,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 0,
+              "n": 26,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 1,
+              "n": 28,
+              "exceedances": 1,
+              "fraction": 0.03571428571428571
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 2,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 3,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 4,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 5,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 6,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 7,
+              "n": 29,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 8,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 9,
+              "n": 28,
+              "exceedances": 6,
+              "fraction": 0.21428571428571427
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 10,
+              "n": 28,
+              "exceedances": 2,
+              "fraction": 0.07142857142857142
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 11,
+              "n": 28,
+              "exceedances": 4,
+              "fraction": 0.14285714285714285
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 12,
+              "n": 28,
+              "exceedances": 3,
+              "fraction": 0.10714285714285714
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 13,
+              "n": 28,
+              "exceedances": 5,
+              "fraction": 0.17857142857142858
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 14,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 15,
+              "n": 18,
+              "exceedances": 0,
+              "fraction": 0.0
+            }
+          ],
+          "block_bootstrap_threshold_interval": [
+            0.6573915224306346,
+            0.6873819584502256
+          ]
+        },
+        {
+          "quantile": 0.99,
+          "threshold": 0.687353182859741,
+          "n": 857,
+          "lower_order_rank_1based": 848,
+          "upper_order_rank_1based": 849,
+          "interpolation_weight": 0.4399999999999409,
+          "strict_exceedances": 9,
+          "threshold_ties": 0,
+          "realized_exceedance_fraction": 0.010501750291715286,
+          "nominal_tail_observations": 8.570000000000007,
+          "at_least_five_nominal_tail_observations": true,
+          "partial_exceedances": 0,
+          "delete_largest_thresholds": [
+            0.6865783682809642,
+            0.6858579241297706,
+            0.6850815562210908
+          ],
+          "block_exceedance_fractions": [
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 0,
+              "n": 26,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 1,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 2,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 3,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 4,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 5,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 6,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 7,
+              "n": 29,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 8,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 9,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 10,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 11,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 12,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 13,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 14,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 15,
+              "n": 1,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 0,
+              "n": 26,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 1,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 2,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 3,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 4,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 5,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 6,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 7,
+              "n": 29,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 8,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 9,
+              "n": 28,
+              "exceedances": 3,
+              "fraction": 0.10714285714285714
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 10,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 11,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 12,
+              "n": 28,
+              "exceedances": 1,
+              "fraction": 0.03571428571428571
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 13,
+              "n": 28,
+              "exceedances": 5,
+              "fraction": 0.17857142857142858
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 14,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 15,
+              "n": 18,
+              "exceedances": 0,
+              "fraction": 0.0
+            }
+          ],
+          "block_bootstrap_threshold_interval": [
+            0.6739576579649988,
+            0.7034532032099027
+          ]
+        },
+        {
+          "quantile": 0.995,
+          "threshold": 0.6939907769869774,
+          "n": 857,
+          "lower_order_rank_1based": 852,
+          "upper_order_rank_1based": 853,
+          "interpolation_weight": 0.7200000000000273,
+          "strict_exceedances": 5,
+          "threshold_ties": 0,
+          "realized_exceedance_fraction": 0.005834305717619603,
+          "nominal_tail_observations": 4.285000000000004,
+          "at_least_five_nominal_tail_observations": false,
+          "partial_exceedances": 0,
+          "delete_largest_thresholds": [
+            0.6882613532923473,
+            0.6882335966489646,
+            0.6880100782375068
+          ],
+          "block_exceedance_fractions": [
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 0,
+              "n": 26,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 1,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 2,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 3,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 4,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 5,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 6,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 7,
+              "n": 29,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 8,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 9,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 10,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 11,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 12,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 13,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 14,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 15,
+              "n": 1,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 0,
+              "n": 26,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 1,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 2,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 3,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 4,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 5,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 6,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 7,
+              "n": 29,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 8,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 9,
+              "n": 28,
+              "exceedances": 2,
+              "fraction": 0.07142857142857142
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 10,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 11,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 12,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 13,
+              "n": 28,
+              "exceedances": 3,
+              "fraction": 0.10714285714285714
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 14,
+              "n": 28,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 15,
+              "n": 18,
+              "exceedances": 0,
+              "fraction": 0.0
+            }
+          ],
+          "block_bootstrap_threshold_interval": [
+            0.6785552297115095,
+            0.7105793970071232
+          ]
+        }
+      ]
+    },
+    "256": {
+      "complete_reports": 428,
+      "partial_reports": 4,
+      "quantile_method": "numpy linear (Hyndman-Fan type 7)",
+      "comparison": "strict >",
+      "partial_policy": "excluded from fit; same complete-report threshold; nominally unmatched",
+      "largest_scores": [
+        0.7105793970071232,
+        0.7060433430262084,
+        0.6962157726729822,
+        0.6882693595086788,
+        0.6882402459947458
+      ],
+      "partials": [
+        {
+          "record": "train1",
+          "q": 226941,
+          "score": 0.39812867257327733,
+          "n_emitted": 1,
+          "partial_kind": "first"
+        },
+        {
+          "record": "train1",
+          "q": 280798,
+          "score": 0.4159857339960209,
+          "n_emitted": 97,
+          "partial_kind": "tail"
+        },
+        {
+          "record": "train2",
+          "q": 235581,
+          "score": 0.40013117703891476,
+          "n_emitted": 1,
+          "partial_kind": "first"
+        },
+        {
+          "record": "train2",
+          "q": 291598,
+          "score": 0.6739577339462915,
+          "n_emitted": 209,
+          "partial_kind": "tail"
+        }
+      ],
+      "bootstrap_unit": "whole one-hour blocks within record and continuous segment",
+      "bootstrap_draws": 1000,
+      "bootstrap_seed": 20261118,
+      "blocks": 32,
+      "operating_points": [
+        {
+          "quantile": 0.9,
+          "threshold": 0.6317938974904694,
+          "n": 428,
+          "lower_order_rank_1based": 385,
+          "upper_order_rank_1based": 386,
+          "interpolation_weight": 0.30000000000001137,
+          "strict_exceedances": 43,
+          "threshold_ties": 0,
+          "realized_exceedance_fraction": 0.10046728971962617,
+          "nominal_tail_observations": 42.79999999999999,
+          "at_least_five_nominal_tail_observations": true,
+          "partial_exceedances": 1,
+          "delete_largest_thresholds": [
+            0.630543033036601,
+            0.6295505102224442,
+            0.6273016971262466
+          ],
+          "block_exceedance_fractions": [
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 0,
+              "n": 13,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 1,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 2,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 3,
+              "n": 14,
+              "exceedances": 1,
+              "fraction": 0.07142857142857142
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 4,
+              "n": 14,
+              "exceedances": 1,
+              "fraction": 0.07142857142857142
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 5,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 6,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 7,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 8,
+              "n": 14,
+              "exceedances": 2,
+              "fraction": 0.14285714285714285
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 9,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 10,
+              "n": 14,
+              "exceedances": 2,
+              "fraction": 0.14285714285714285
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 11,
+              "n": 14,
+              "exceedances": 2,
+              "fraction": 0.14285714285714285
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 12,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 13,
+              "n": 14,
+              "exceedances": 3,
+              "fraction": 0.21428571428571427
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 14,
+              "n": 14,
+              "exceedances": 2,
+              "fraction": 0.14285714285714285
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 15,
+              "n": 1,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 0,
+              "n": 13,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 1,
+              "n": 14,
+              "exceedances": 2,
+              "fraction": 0.14285714285714285
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 2,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 3,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 4,
+              "n": 14,
+              "exceedances": 2,
+              "fraction": 0.14285714285714285
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 5,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 6,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 7,
+              "n": 14,
+              "exceedances": 4,
+              "fraction": 0.2857142857142857
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 8,
+              "n": 14,
+              "exceedances": 1,
+              "fraction": 0.07142857142857142
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 9,
+              "n": 14,
+              "exceedances": 3,
+              "fraction": 0.21428571428571427
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 10,
+              "n": 14,
+              "exceedances": 4,
+              "fraction": 0.2857142857142857
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 11,
+              "n": 14,
+              "exceedances": 4,
+              "fraction": 0.2857142857142857
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 12,
+              "n": 14,
+              "exceedances": 2,
+              "fraction": 0.14285714285714285
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 13,
+              "n": 14,
+              "exceedances": 7,
+              "fraction": 0.5
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 14,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 15,
+              "n": 9,
+              "exceedances": 1,
+              "fraction": 0.1111111111111111
+            }
+          ],
+          "block_bootstrap_threshold_interval": [
+            0.6043792900290516,
+            0.6560617587170896
+          ]
+        },
+        {
+          "quantile": 0.95,
+          "threshold": 0.6604341446363476,
+          "n": 428,
+          "lower_order_rank_1based": 406,
+          "upper_order_rank_1based": 407,
+          "interpolation_weight": 0.6499999999999773,
+          "strict_exceedances": 22,
+          "threshold_ties": 0,
+          "realized_exceedance_fraction": 0.0514018691588785,
+          "nominal_tail_observations": 21.40000000000002,
+          "at_least_five_nominal_tail_observations": true,
+          "partial_exceedances": 1,
+          "delete_largest_thresholds": [
+            0.6600516984684994,
+            0.659791397855619,
+            0.6587544494044527
+          ],
+          "block_exceedance_fractions": [
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 0,
+              "n": 13,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 1,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 2,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 3,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 4,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 5,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 6,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 7,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 8,
+              "n": 14,
+              "exceedances": 1,
+              "fraction": 0.07142857142857142
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 9,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 10,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 11,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 12,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 13,
+              "n": 14,
+              "exceedances": 2,
+              "fraction": 0.14285714285714285
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 14,
+              "n": 14,
+              "exceedances": 2,
+              "fraction": 0.14285714285714285
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 15,
+              "n": 1,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 0,
+              "n": 13,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 1,
+              "n": 14,
+              "exceedances": 1,
+              "fraction": 0.07142857142857142
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 2,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 3,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 4,
+              "n": 14,
+              "exceedances": 2,
+              "fraction": 0.14285714285714285
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 5,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 6,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 7,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 8,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 9,
+              "n": 14,
+              "exceedances": 3,
+              "fraction": 0.21428571428571427
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 10,
+              "n": 14,
+              "exceedances": 2,
+              "fraction": 0.14285714285714285
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 11,
+              "n": 14,
+              "exceedances": 2,
+              "fraction": 0.14285714285714285
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 12,
+              "n": 14,
+              "exceedances": 2,
+              "fraction": 0.14285714285714285
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 13,
+              "n": 14,
+              "exceedances": 4,
+              "fraction": 0.2857142857142857
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 14,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 15,
+              "n": 9,
+              "exceedances": 1,
+              "fraction": 0.1111111111111111
+            }
+          ],
+          "block_bootstrap_threshold_interval": [
+            0.6370501017625267,
+            0.6795489919008331
+          ]
+        },
+        {
+          "quantile": 0.975,
+          "threshold": 0.6792014753506745,
+          "n": 428,
+          "lower_order_rank_1based": 417,
+          "upper_order_rank_1based": 418,
+          "interpolation_weight": 0.32499999999998863,
+          "strict_exceedances": 11,
+          "threshold_ties": 0,
+          "realized_exceedance_fraction": 0.02570093457943925,
+          "nominal_tail_observations": 10.70000000000001,
+          "at_least_five_nominal_tail_observations": true,
+          "partial_exceedances": 0,
+          "delete_largest_thresholds": [
+            0.6781094107093124,
+            0.677174787801142,
+            0.6757678331921388
+          ],
+          "block_exceedance_fractions": [
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 0,
+              "n": 13,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 1,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 2,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 3,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 4,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 5,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 6,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 7,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 8,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 9,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 10,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 11,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 12,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 13,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 14,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 15,
+              "n": 1,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 0,
+              "n": 13,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 1,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 2,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 3,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 4,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 5,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 6,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 7,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 8,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 9,
+              "n": 14,
+              "exceedances": 3,
+              "fraction": 0.21428571428571427
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 10,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 11,
+              "n": 14,
+              "exceedances": 2,
+              "fraction": 0.14285714285714285
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 12,
+              "n": 14,
+              "exceedances": 2,
+              "fraction": 0.14285714285714285
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 13,
+              "n": 14,
+              "exceedances": 4,
+              "fraction": 0.2857142857142857
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 14,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 15,
+              "n": 9,
+              "exceedances": 0,
+              "fraction": 0.0
+            }
+          ],
+          "block_bootstrap_threshold_interval": [
+            0.6600516984684994,
+            0.6882489982448718
+          ]
+        },
+        {
+          "quantile": 0.99,
+          "threshold": 0.6882335966489646,
+          "n": 428,
+          "lower_order_rank_1based": 423,
+          "upper_order_rank_1based": 424,
+          "interpolation_weight": 0.7300000000000182,
+          "strict_exceedances": 5,
+          "threshold_ties": 0,
+          "realized_exceedance_fraction": 0.011682242990654205,
+          "nominal_tail_observations": 4.280000000000004,
+          "at_least_five_nominal_tail_observations": false,
+          "partial_exceedances": 0,
+          "delete_largest_thresholds": [
+            0.6880139563611039,
+            0.6874012390647256,
+            0.6869766369886506
+          ],
+          "block_exceedance_fractions": [
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 0,
+              "n": 13,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 1,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 2,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 3,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 4,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 5,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 6,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 7,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 8,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 9,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 10,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 11,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 12,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 13,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 14,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 15,
+              "n": 1,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 0,
+              "n": 13,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 1,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 2,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 3,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 4,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 5,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 6,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 7,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 8,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 9,
+              "n": 14,
+              "exceedances": 1,
+              "fraction": 0.07142857142857142
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 10,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 11,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 12,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 13,
+              "n": 14,
+              "exceedances": 4,
+              "fraction": 0.2857142857142857
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 14,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 15,
+              "n": 9,
+              "exceedances": 0,
+              "fraction": 0.0
+            }
+          ],
+          "block_bootstrap_threshold_interval": [
+            0.6761583396107178,
+            0.703294080219893
+          ]
+        },
+        {
+          "quantile": 0.995,
+          "threshold": 0.6951430068958013,
+          "n": 428,
+          "lower_order_rank_1based": 425,
+          "upper_order_rank_1based": 426,
+          "interpolation_weight": 0.8650000000000091,
+          "strict_exceedances": 3,
+          "threshold_ties": 0,
+          "realized_exceedance_fraction": 0.007009345794392523,
+          "nominal_tail_observations": 2.140000000000002,
+          "at_least_five_nominal_tail_observations": false,
+          "partial_exceedances": 0,
+          "delete_largest_thresholds": [
+            0.6882655747518676,
+            0.6882371675939212,
+            0.6881225438218203
+          ],
+          "block_exceedance_fractions": [
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 0,
+              "n": 13,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 1,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 2,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 3,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 4,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 5,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 6,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 7,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 8,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 9,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 10,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 11,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 12,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 13,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 14,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train1",
+              "segment_id": 0,
+              "hour": 15,
+              "n": 1,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 0,
+              "n": 13,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 1,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 2,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 3,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 4,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 5,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 6,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 7,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 8,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 9,
+              "n": 14,
+              "exceedances": 1,
+              "fraction": 0.07142857142857142
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 10,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 11,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 12,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 13,
+              "n": 14,
+              "exceedances": 2,
+              "fraction": 0.14285714285714285
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 14,
+              "n": 14,
+              "exceedances": 0,
+              "fraction": 0.0
+            },
+            {
+              "record": "train2",
+              "segment_id": 0,
+              "hour": 15,
+              "n": 9,
+              "exceedances": 0,
+              "fraction": 0.0
+            }
+          ],
+          "block_bootstrap_threshold_interval": [
+            0.678778392614845,
+            0.710286333641528
+          ]
+        }
+      ]
+    }
+  },
+  "primary": {
+    "primary_quantile": 0.95,
+    "minimum_complete_reports": 428,
+    "minimum_nominal_tail_observations": 5,
+    "rule": "shared q95 if all cadences n>=100; else q90 if n>=50; else exploratory only",
+    "independence_claim": false
+  },
+  "normal_products": [
+    {
+      "path": "train1_validation_offline.npz",
+      "sha256": "4f0d5350c36a91f66bb8a5e61e8d79359350a5c6d3bdddd9700ae7468aeecb73"
+    },
+    {
+      "path": "train1_validation_R128.npz",
+      "sha256": "712421953d3bdbb9355ba9317b6ccc8591cd2dab992ba04545e51762d2f2a2b1"
+    },
+    {
+      "path": "train1_validation_R256.npz",
+      "sha256": "40fd68d6d1c865c0393097a180d8d4acb32df781520c13acd3d4dd021b195e6d"
+    },
+    {
+      "path": "train1_calibration_offline.npz",
+      "sha256": "c090a9821f37c6f17a5678367c3cc30d6445680b4269951b18a553351f95f161"
+    },
+    {
+      "path": "train1_calibration_R128.npz",
+      "sha256": "5edea64c6a659787d803f9ddac656642eb653b21ab8036cf241411f51b7cccac"
+    },
+    {
+      "path": "train1_calibration_R256.npz",
+      "sha256": "9d651f70515b29882ab9264b01ae5206b97c53aba09ef75380691fb21e8b81d7"
+    },
+    {
+      "path": "train2_validation_offline.npz",
+      "sha256": "851c8e3d847e73cf3ac75a5d56893a53872ce3fc9e4bfd693e3433da3de3ffef"
+    },
+    {
+      "path": "train2_validation_R128.npz",
+      "sha256": "8b88f4f6a942865d72393d025167d92241c75caaef1a4ab29a513fdb0541362b"
+    },
+    {
+      "path": "train2_validation_R256.npz",
+      "sha256": "80f34e8121b5aebfa3a0455488220c247d05ce27edf8222a19b058adb32fb267"
+    },
+    {
+      "path": "train2_calibration_offline.npz",
+      "sha256": "69504c71a9ef7fceedcb6c12d544826575eb97f6e69ddd73d59e904e6aeba95e"
+    },
+    {
+      "path": "train2_calibration_R128.npz",
+      "sha256": "ff6d7741c7c79c380f3e692b23c00f6d60de5267d4ed5094ee53389e2f704e1e"
+    },
+    {
+      "path": "train2_calibration_R256.npz",
+      "sha256": "bab90892176ae69be9a12a6aba4811b2e42fe3f989fab393dbdcebdf398f0e4b"
+    }
+  ],
+  "score": "negative score_samples; contemporaneous three-field observation",
+  "no_hyperparameter_selection": true,
+  "no_target_localization": true
+}
