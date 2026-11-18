@@ -1,0 +1,209 @@
+{
+  "utc": "2026-11-18T13:13:49.517264+00:00",
+  "panel": {
+    "0": {
+      "rows": {
+        "swat-calibration-label-2021-fit-v1": {
+          "previous_s_per_iter": [
+            [
+              100,
+              1.0114
+            ],
+            [
+              200,
+              1.0605
+            ]
+          ],
+          "concurrent_s_per_iter": [
+            [
+              400,
+              1.5139
+            ],
+            [
+              500,
+              1.5146
+            ],
+            [
+              600,
+              1.5146
+            ],
+            [
+              700,
+              1.5145
+            ]
+          ]
+        },
+        "swat-calibration-score-2021-fit-v1": {
+          "previous_s_per_iter": [
+            [
+              400,
+              0.616
+            ],
+            [
+              500,
+              0.5843
+            ],
+            [
+              600,
+              0.5764
+            ]
+          ],
+          "concurrent_s_per_iter": [
+            [
+              1100,
+              0.86
+            ],
+            [
+              1200,
+              0.8596
+            ],
+            [
+              1300,
+              0.8599
+            ],
+            [
+              1400,
+              0.8596
+            ]
+          ]
+        },
+        "swat-bridge-label-strict-current-2021-v2": {
+          "previous_s_per_iter": [],
+          "concurrent_s_per_iter": [
+            [
+              200,
+              1.6054
+            ],
+            [
+              300,
+              1.6067
+            ],
+            [
+              400,
+              1.6071
+            ]
+          ]
+        }
+      },
+      "profile_reference": {
+        "label": 1.0359500000000001,
+        "score": 0.5922333333333334
+      },
+      "normalized_S2": 2.0,
+      "normalized_S3": 2.0177791164466936,
+      "relative_change": 0.008889558223346805
+    },
+    "1": {
+      "rows": {
+        "swat-calibration-label-3021-fit-v1": {
+          "previous_s_per_iter": [
+            [
+              100,
+              1.0114
+            ],
+            [
+              200,
+              1.0158
+            ]
+          ],
+          "concurrent_s_per_iter": [
+            [
+              400,
+              1.5054
+            ],
+            [
+              500,
+              1.5102
+            ],
+            [
+              600,
+              1.511
+            ],
+            [
+              700,
+              1.5104
+            ]
+          ]
+        },
+        "swat-calibration-score-3021-fit-v1": {
+          "previous_s_per_iter": [
+            [
+              400,
+              0.5744
+            ],
+            [
+              500,
+              0.5753
+            ],
+            [
+              600,
+              0.5744
+            ]
+          ],
+          "concurrent_s_per_iter": [
+            [
+              1100,
+              0.8575
+            ],
+            [
+              1200,
+              0.8576
+            ],
+            [
+              1300,
+              0.8577
+            ],
+            [
+              1400,
+              0.8575
+            ]
+          ]
+        },
+        "swat-calibration-score-4021-fit-v1": {
+          "previous_s_per_iter": [],
+          "concurrent_s_per_iter": [
+            [
+              500,
+              0.8577
+            ],
+            [
+              600,
+              0.8578
+            ],
+            [
+              700,
+              0.8574
+            ],
+            [
+              800,
+              0.8575
+            ]
+          ]
+        }
+      },
+      "profile_reference": {
+        "label": 1.0136,
+        "score": 0.5747
+      },
+      "normalized_S2": 2.0,
+      "normalized_S3": 2.0118632514189563,
+      "relative_change": 0.005931625709478139
+    }
+  },
+  "raw_gpu": [
+    [
+      "0",
+      "41446",
+      "100",
+      "291.49"
+    ],
+    [
+      "1",
+      "35038",
+      "100",
+      "293.85"
+    ]
+  ],
+  "admission_sha256": "d66ee982a92f5d3d1453d5b035412373f29951cb29fb25bd32f74723c5cc3207",
+  "interpretation": "Within each card, normalize each active worker rate by the S2 reference rate for its profile and sum. GPU1 adds the same native score profile. GPU0 adds a strict/current bridge and its label reference is approximate. Speed clocks span 100 training iterations, prior to validation. This short workload-specific comparison does not measure final makespan."
+}
