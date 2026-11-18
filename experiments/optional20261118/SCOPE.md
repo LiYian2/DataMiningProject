@@ -1,5 +1,7 @@
 # Optional experiment round, 18 November 2026
 
+The [final results](FINAL_RESULTS.md) cover all 93 new fits selected below.
+
 Revision e750cfc completed all 45 formal identities in the prior campaign. The current round was selected after those results had been seen. HAI and synthetic extensions have priority. The user deferred both heavy SWaT modules.
 
 | Design item | Status at the start of this round | New fits selected |

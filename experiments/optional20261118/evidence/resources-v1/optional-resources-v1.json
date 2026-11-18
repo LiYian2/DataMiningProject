@@ -1,0 +1,46 @@
+{
+  "utc": "2026-11-18T11:44:20.859629+00:00",
+  "packages": {
+    "hai": {
+      "path": "hai-v1/complete.json",
+      "sha256": "7886cb69b6be2b541b4bda072ddbbe42128d0c77044b16ebe76564ed0fade028"
+    },
+    "copy_prior": {
+      "path": "copy-prior-v2/summary/receipt.json",
+      "sha256": "862c8bead7703aefdc77613aa44c8b3c0e06b69dcc0b9d4880abfd4208742f7b"
+    },
+    "gdn": {
+      "path": "gdn-v1/package_receipt.json",
+      "sha256": "83204bf5b4ac51985ce3485c255eed7fc0c267bb41f8bbad29e4f60c76443da6"
+    },
+    "partner": {
+      "path": "partner-v1/package_receipt.json",
+      "sha256": "293f5facdf6522995a1f96b3954d02883c8e15e7a928f9b98732f351e7cbecc6"
+    }
+  },
+  "scope": "optional module job wrappers with native duration; excludes queue waits and work outside wrappers",
+  "status_counts": {
+    "COMPLETED": 328,
+    "FAILED": 2
+  },
+  "module_counts": {
+    "copy_prior": 90,
+    "hai": 123,
+    "gdn": 21,
+    "partner": 96
+  },
+  "worker_hours": {
+    "0": 5.870796221305564,
+    "1": 5.816875331984936,
+    "cpu": 0.39962491523784893
+  },
+  "container_binding_interval_union_hours": {
+    "f71de4630dd3/0": 1.473246025277778,
+    "f71de4630dd3/1": 1.459190091111111
+  },
+  "jobs_sha256": "f704a042ba303fed7d38174db6ef836ffbeef0f119335f125a804f65b24e12c9",
+  "failed": [
+    "opt-copyprior-source-freeze-v1",
+    "opt-copyprior-source-freeze-v2"
+  ]
+}

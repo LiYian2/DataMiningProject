@@ -1,0 +1,51 @@
+{
+  "status": "COMPLETED",
+  "captured_utc": "2026-11-18T11:44:20.937282+00:00",
+  "host": "f71de4630dd3",
+  "packages": {
+    "hai": {
+      "path": "hai-v1/complete.json",
+      "sha256": "7886cb69b6be2b541b4bda072ddbbe42128d0c77044b16ebe76564ed0fade028"
+    },
+    "copy_prior": {
+      "path": "copy-prior-v2/summary/receipt.json",
+      "sha256": "862c8bead7703aefdc77613aa44c8b3c0e06b69dcc0b9d4880abfd4208742f7b"
+    },
+    "gdn": {
+      "path": "gdn-v1/package_receipt.json",
+      "sha256": "83204bf5b4ac51985ce3485c255eed7fc0c267bb41f8bbad29e4f60c76443da6"
+    },
+    "partner": {
+      "path": "partner-v1/package_receipt.json",
+      "sha256": "293f5facdf6522995a1f96b3954d02883c8e15e7a928f9b98732f351e7cbecc6"
+    }
+  },
+  "queues": {
+    "gpu0": {
+      "socket": "/tmp/catch-redesign-20261118-gpu0.sock",
+      "header": "ID   State      Output               E-Level  Times(r/u/s)   Command [run=0/4]",
+      "states": {
+        "finished": 363
+      },
+      "sha256": "271da4b5a8ed2bc3d8338b141c4851149915bff7a7b3c7f591c9e6483ad9f828"
+    },
+    "gpu1": {
+      "socket": "/tmp/catch-redesign-20261118-gpu1.sock",
+      "header": "ID   State      Output               E-Level  Times(r/u/s)   Command [run=0/4]",
+      "states": {
+        "finished": 387
+      },
+      "sha256": "509f7b4f2b4d7c2860843d2bd0a707d01686dd010e978801527ca76551b139f3"
+    },
+    "cpu": {
+      "socket": "/tmp/catch-redesign-20261118-cpu.sock",
+      "header": "ID   State      Output               E-Level  Times(r/u/s)   Command [run=0/2]",
+      "states": {
+        "finished": 82
+      },
+      "sha256": "7d606b8c9027e42493494ef05275762f19b51148398cc401bbb744a8595509a5"
+    }
+  },
+  "resource_sha256": "c903669bc1ea903d4b99cc5cb8daaebf1305c18c6cb3d35858a0cdacea54680e",
+  "queue_scope": "dedicated whole sockets, including completed earlier rounds; resource ledger counts the optional wrappers only"
+}

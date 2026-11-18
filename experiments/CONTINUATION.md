@@ -1,6 +1,6 @@
-# CATCH continuation — November 18 optional HAI and synthetic round
+# CATCH continuation — November 18 optional HAI and synthetic experiments complete
 
-The 45-identity redesign completed at commit `e750cfc`. Its [final report](redesign20261118/FINAL_RESULTS.md) links the frozen evidence, all main figures and the execution ledger. The user then selected the HAI and synthetic extensions, with SWaT normal recalibration and the SWaT implementation bridge deferred. The [optional scope](optional20261118/SCOPE.md) lists the 63 HAI fits and 30 small partner fits. The independent human replay is still outstanding.
+The [optional results](optional20261118/FINAL_RESULTS.md) cover **93 new fits** (63 HAI and 30 synthetic) after the [45-identity redesign](redesign20261118/FINAL_RESULTS.md). All four modules completed training, normal calibration, evaluation and independent checks. The [ledger](optional20261118/evidence/resources-v1/optional-resources-v1.json) records 328 successful jobs and two recovered pre-training validation failures. The [terminal queue snapshot](optional20261118/evidence/resources-v1/optional-terminal-v1.json) confirms that all three dedicated queues finished. The two heavy SWaT modules remain deferred by request. Independent human clean-checkout replay remains a team action.
 
 # CATCH continuation — issue 4 experimental results, 2026-11-14
 

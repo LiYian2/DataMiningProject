@@ -6,7 +6,7 @@
 
 关闭每窗 RevIN 后，两份测试记录的等权 AP 差在两种输入、两种检查点和三个种子上均为正。best 下 B 的平均 AP 从 0.35816 升到 0.41588，controller 从 0.35387 升到 0.41584。两者的收益都以 test1 为主。terminal 的 test2 中，B、controller 的三个种子反而全部下降，均值分别为 −0.05066 和 −0.04948。以相同宽度的冗余输入作对照，增加四个物理字段的等权 AP 差小于 0.001，按种子看符号混合。用正常 donor 的三个字段替换同步 context 后，等权差也很小。该处理同时改变窗口同步性和测试时 context 的来源。[逐记录指标](evidence/hai-complete-v1/evaluation-best/point_metrics.csv)
 
-固定全连通或仅自边并关闭 DCL 后，B 的 best AP 平均分别低 0.00560 和 0.00578。全连通与仅自边相差 0.00018。这个比较同时改变了掩码和辅助损失。发布算子下 controller 相对 copy 的 best 差为 +0.00325，三个种子中仅一个为正；terminal 差为 −0.00029。本实验仅比较频率掩码的 controller 增量，正均值不能证明跨实现的稳定优势。[配对汇总](evidence/hai-complete-v1/contrasts/paired_summary.csv)
+固定全连通或仅自边并关闭 DCL 后，B 的 best AP 平均分别低 0.00560 和 0.00578。全连通与仅自边相差 0.00018。这个比较同时改变了掩码和辅助损失。发布算子下 controller 相对 copy 的 best 差为 +0.00325，三个种子中仅一个为正。terminal 差为 −0.00029。本实验仅比较频率掩码的 controller 增量，正均值不能证明跨实现的稳定优势。[配对汇总](evidence/hai-complete-v1/contrasts/paired_summary.csv)
 
 SD 表示三次种子配对差的样本标准差。下表的正、零、负计数取 best 的两记录等权差。图中每个点代表一个种子，空心菱形代表均值。[配对图 PNG](evidence/hai-figures-v1/hai-paired-ap.png) · [矢量 PDF](evidence/hai-figures-v1/hai-paired-ap.pdf)
 
