@@ -1,0 +1,22 @@
+{
+  "state": "SUBMITTED",
+  "name": "inference-prediction-358828ac38fb0c878255",
+  "task_sha256": "0b3ce9e15b936998eaea617d1661f06af52a51bc23f1eb659212aee61e697a48",
+  "gpu": "0",
+  "socket": "/tmp/catch-redesign-20261118-gpu0.sock",
+  "worker_command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.inference_control",
+    "run-task",
+    "--package-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all",
+    "--task",
+    "inference-prediction-358828ac38fb0c878255"
+  ],
+  "configured_queue_capacity": 4,
+  "requested_slots": 1,
+  "source_commit": "c1f5256ea558abfe373e18bf78082b892da8681e",
+  "submitted_utc": "2026-11-18T03:15:59.103769+00:00",
+  "tsp_id": 182
+}

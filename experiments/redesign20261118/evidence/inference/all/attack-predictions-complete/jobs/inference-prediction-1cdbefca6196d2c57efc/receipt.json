@@ -1,0 +1,26 @@
+{
+  "name": "inference-prediction-1cdbefca6196d2c57efc",
+  "hostname": "f71de4630dd3",
+  "pid": 1199318,
+  "gpu": "0",
+  "cuda_visible_devices": "0",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.inference_control",
+    "run-task",
+    "--package-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all",
+    "--task",
+    "inference-prediction-1cdbefca6196d2c57efc"
+  ],
+  "threads": 2,
+  "parent_commit": "5b627696983a3b0c419b9bfa0b7346423ac8ded3",
+  "started_utc": "2026-11-18T03:22:29.839404+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 5.931432054378092,
+  "ended_utc": "2026-11-18T03:22:35.771791+00:00",
+  "child_peak_rss_kib": 1256188
+}

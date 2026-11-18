@@ -1,0 +1,66 @@
+{
+  "phase": "inference/all/evaluation-submissions",
+  "remote_root": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118",
+  "summary": {
+    "stage": "evaluation-submissions",
+    "captured_utc": "2026-11-18T04:10:32.756066+00:00",
+    "remote_head": "5b627696983a3b0c419b9bfa0b7346423ac8ded3",
+    "checkpoint_freeze_sha256": "89a4c4f7792a6b6e2a85b34aafe5b4384e497e0a703217c6a280df7145beedee",
+    "block": "all",
+    "formal_fits": 30,
+    "task_count": 3,
+    "tasks": [
+      {
+        "name": "inference-baseline-evaluate-9fe427bcff39efecc827",
+        "kind": "baseline-evaluate",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/evaluation-baselines/receipt.json"
+      },
+      {
+        "name": "inference-evaluation-4d2cf30e61b1e3cf039c",
+        "kind": "evaluation",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/evaluation-terminal/evaluation_receipt.json"
+      },
+      {
+        "name": "inference-evaluation-90ae22db74bec2adc032",
+        "kind": "evaluation",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/evaluation-best/evaluation_receipt.json"
+      }
+    ],
+    "small_artifacts_only": true,
+    "prediction_arrays_transferred": false,
+    "original_byte_hashes_verified": true,
+    "scientific_or_execution_settings_changed": false
+  },
+  "inventory": {
+    "inference/all/evaluation-submissions/tasks/inference-baseline-evaluate-9fe427bcff39efecc827.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-baseline-evaluate-9fe427bcff39efecc827.json",
+      "sha256": "f00af2f3a781febc89d3d9a9e9306c082fc5f55ac773b9b22b2b3d208c293557",
+      "bytes": 374662
+    },
+    "inference/all/evaluation-submissions/submissions/inference-baseline-evaluate-9fe427bcff39efecc827.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-baseline-evaluate-9fe427bcff39efecc827.json",
+      "sha256": "d771cbc701d63e1a0b9317778a8a5bb96a8a721c56196d893b98167c489c42da",
+      "bytes": 842
+    },
+    "inference/all/evaluation-submissions/tasks/inference-evaluation-4d2cf30e61b1e3cf039c.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-evaluation-4d2cf30e61b1e3cf039c.json",
+      "sha256": "2a323faa4e4840c6590883e9516fe910ce9ec9c37ef9023e9c73acedaf54f710",
+      "bytes": 585770
+    },
+    "inference/all/evaluation-submissions/submissions/inference-evaluation-4d2cf30e61b1e3cf039c.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-evaluation-4d2cf30e61b1e3cf039c.json",
+      "sha256": "15e0fff5d5831b8cc405969b5cee4f953394d3fc41f02a314ea80ffa51c16db0",
+      "bytes": 828
+    },
+    "inference/all/evaluation-submissions/tasks/inference-evaluation-90ae22db74bec2adc032.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-evaluation-90ae22db74bec2adc032.json",
+      "sha256": "8cceff667db6cd0e5a96a3e1af818c9c3e3b58eb4fc8128f35d17e4691864bfc",
+      "bytes": 585742
+    },
+    "inference/all/evaluation-submissions/submissions/inference-evaluation-90ae22db74bec2adc032.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-evaluation-90ae22db74bec2adc032.json",
+      "sha256": "c0e8965043dbff9409fa76663299dbe5fa41fe365677235d2beca9b6d45a211d",
+      "bytes": 828
+    }
+  }
+}
