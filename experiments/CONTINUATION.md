@@ -1,3 +1,7 @@
+# CATCH continuation — November 18 optional HAI and synthetic round
+
+The 45-identity redesign completed at commit `e750cfc`. Its [final report](redesign20261118/FINAL_RESULTS.md) links the frozen evidence, all main figures and the execution ledger. The user then selected the HAI and synthetic extensions, with SWaT normal recalibration and the SWaT implementation bridge deferred. The [optional scope](optional20261118/SCOPE.md) lists the 63 HAI fits and 30 small partner fits. The independent human replay is still outstanding.
+
 # CATCH continuation — issue 4 experimental results, 2026-11-14
 
 The course A40 account completed the 18-fit equal-update visibility check and the 12-fit HAI target-access × controller/copy study. Test2's small positive AP interaction appeared in all three seeds. The test1 interaction changed sign. New record-specific AP, false alarm burden, coverage and report-time retrieval results are in [the issue 4 report](issue4/RESULTS.md). The 128-step reporting candidate remains exploratory. [Measured timing and data eligibility](issue4/DATA_FEASIBILITY.md) · [Course HPC evidence](issue4/evidence/slurm.psv).
