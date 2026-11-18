@@ -36,6 +36,11 @@ def collect_jobs(directory):
         job = json.loads(raw)
         command = " ".join(job["command"])
         module = next((m for m in MODULES if f"experiments.optional20261118.{m}" in command), None)
+        if job["name"] == "partner-acceptance-v1":
+            script = ROOT / "results/optional20261118/partner-v1-control/acceptance.py"
+            if job["command"][-1] != str(script):
+                raise ValueError(f"Unexpected partner acceptance script {path}")
+            module = "partner"
         if module is None:
             continue
         if job["status"] not in ("FAILED", "COMPLETED"):
@@ -47,6 +52,10 @@ def collect_jobs(directory):
                          source_path=str(path)))
     if {row["module"] for row in rows} != set(MODULES):
         raise ValueError("Missing optional job group")
+    audits = {"partner-acceptance-v1", "optional-gdn-review-v1",
+              "opt-copyprior-independent-review-v2", "opt-hai-point-audit-v1"}
+    if not audits <= {row["job"] for row in rows if row["status"] == "COMPLETED"}:
+        raise ValueError("Missing independent audit")
     return rows
 
 
