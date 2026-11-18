@@ -1,6 +1,8 @@
 # Execution evidence — 2026-11-18
 
-The campaign is in progress. No new HAI attack prediction has been evaluated.
+The campaign is in progress. All thirty HAI fits, normal calibration, attack
+predictions and industrial evaluations are complete. The official SWaT label
+fits, complete main-package assembly and predeclared enhancements remain.
 The selected normal-only window is **L256**, batch32. All ten continuous pilot
 trajectories completed8000 updates, and the common budget is **U8000**, the
 predeclared maximum. Six ordinary-target cells still improved1.66–2.41% over
@@ -123,25 +125,46 @@ The final all-fit audit passed without a failed formal fit. Their small evidence
 is in `evidence/fits/` and `evidence/jobs/`. Checkpoint freezing and normal
 prediction/calibration follow this completed training block; no new attack
 prediction has been evaluated at this timestamp.
+The subsequent industrial inference/evaluation package completed at
+2026-11-18T04:15Z:208 normal neural predictions,104 test neural predictions,
+13 adopted baselines, both normal calibrations and all three evaluators passed
+their native/job gates. The final package SHA256 is
+`c3b3530e984dccf443a2beeaf9a427a19e857b948fce6e6a547a2c4c170b3766`.
+It remains an industrial intermediate, not the complete main package.
+Best and terminal each retain30 candidates;52 distinct checkpoint hashes avoid
+duplicating identical model predictions. Each report calibration retains857/428
+complete reports atR128/R256, excludes four partial reports per cadence, and
+selects the predeclared sharedq95. All attack work followed the normal gates.
+
+The completed summaries and comparison/diagnostic/event consumers preserve all
+seeds, records and signed results. Best-checkpoint equal-record mask interaction
+is-0.000418 with sampleSD0.000812; access interaction is-0.000044 with
+sampleSD0.000895. These are descriptive three-seed summaries. All eight generated
+result PNGs and the separate Figure1 pipeline were visually inspected; their
+source tables, receipts and review are in `evidence/main-analysis-v1/` and
+`evidence/industrial-consumers-v1/`.
 Both original SWaT2021 fits are now ADMITTED: exact source/config/data/cache
 identity, transfer SHA, saved metric arithmetic and repeated normal CPU forwards
 passed. Their new duplicate fits were superseded after about one hour each;
 all partial artifacts and explicit supersession records are preserved. They
-are not completed new fits. All four new3021/4021 fits are running.
-All four have passed their first native normal validation and saved an improved
-checkpoint; these intermediate epoch snapshots are not completed fit receipts.
+are not completed new fits. Both new score fits completed in released mode
+without a numerical fallback at02:01/02:36 UTC on November18. The two new label
+fits continue their independent five-epoch native schedules. Intermediate
+normal-validation snapshots are not completed fit receipts.
 No new SWaT test forward occurs before all six checkpoint identities freeze.
 The later A40 replay verdict remains separate from the original archive status.
 
 Slurm normal-prediction acceptance13989730 also passed:861 validation windows,
 all six saved score components, actual availability/timestamps and float64
 aggregates agreed under the correctedR=L replay contract. Bulk arrays remain
-remote; the small acceptance evidence is committed. No new HAI attack output
-has been inspected.
+remote; the small acceptance evidence is committed. That pre-attack acceptance
+read no HAI attack output.
 
 Complete or independently verify all six official SWaT profile/seed identities.
-Produce baseline, fixed-alarm localization, timing, terminal-checkpoint and
-scoring-sensitivity tables and figures. The declared physics, local phase and
-E-only IF enhancements follow the complete main package. Preserve all failures,
+The baseline, fixed-alarm localization, timing, terminal-checkpoint and
+scoring-sensitivity tables and figures are complete. Finish official Table2/A7,
+the predeclared case plots, reviewed main results and final main receipt.
+The declared physics, local phase and E-only IF enhancements follow that
+complete main package. Preserve all failures,
 including the initial data-event serialization attempt; human team replay is a
 separate deliverable and is not claimed by these automated checks.
