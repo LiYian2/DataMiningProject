@@ -82,8 +82,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--completed-receipt", action="append", type=Path, required=True)
     args = parser.parse_args()
-    if len(set(p.resolve() for p in args.completed_receipt)) != 3:
-        parser.error("Supply distinct calibration, bridge and independent audit receipts.")
+    if len(set(p.resolve() for p in args.completed_receipt)) != 4:
+        parser.error("Supply both science packages and their two independent audit receipts.")
     packages = {}
     for path in args.completed_receipt:
         if read(path).get("status") not in ("COMPLETED", "PASSED"):

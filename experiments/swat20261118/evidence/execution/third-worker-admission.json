@@ -1,0 +1,135 @@
+{
+  "utc": "2026-11-18T13:01:41.542074+00:00",
+  "before": {
+    "utc": "2026-11-18T13:01:40.348382+00:00",
+    "counts": {
+      "COMPLETED": 5,
+      "QUEUED": 11,
+      "FAILED": 2,
+      "RUNNING": 4
+    },
+    "in_progress": {
+      "swat-bridge-label-released-current-2021-v2": {
+        "gpu": 0,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-released-current-3021-v1": {
+        "gpu": 1,
+        "state": "FAILED"
+      },
+      "swat-bridge-label-released-current-3021-v2": {
+        "gpu": 1,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-released-current-4021-v2": {
+        "gpu": 1,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-strict-current-2021-v1": {
+        "gpu": 0,
+        "state": "FAILED"
+      },
+      "swat-bridge-label-strict-current-2021-v2": {
+        "gpu": 0,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-strict-current-3021-v2": {
+        "gpu": 0,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-strict-current-4021-v2": {
+        "gpu": 1,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-strict-released-2021-v2": {
+        "gpu": 0,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-strict-released-3021-v2": {
+        "gpu": 1,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-strict-released-4021-v2": {
+        "gpu": 0,
+        "state": "QUEUED"
+      },
+      "swat-calibration-label-2021-fit-v1": {
+        "gpu": 0,
+        "state": "RUNNING",
+        "last_iter": 200,
+        "epoch": 1,
+        "seconds_per_iter": 1.0605
+      },
+      "swat-calibration-label-3021-fit-v1": {
+        "gpu": 1,
+        "state": "RUNNING",
+        "last_iter": 200,
+        "epoch": 1,
+        "seconds_per_iter": 1.0158
+      },
+      "swat-calibration-label-4021-fit-v1": {
+        "gpu": 1,
+        "state": "QUEUED"
+      },
+      "swat-calibration-score-2021-fit-v1": {
+        "gpu": 0,
+        "state": "RUNNING",
+        "last_iter": 600,
+        "epoch": 1,
+        "seconds_per_iter": 0.5764
+      },
+      "swat-calibration-score-3021-fit-v1": {
+        "gpu": 1,
+        "state": "RUNNING",
+        "last_iter": 600,
+        "epoch": 1,
+        "seconds_per_iter": 0.5744
+      },
+      "swat-calibration-score-4021-fit-v1": {
+        "gpu": 1,
+        "state": "QUEUED"
+      }
+    },
+    "gpu": [
+      [
+        "0",
+        "25105",
+        "100",
+        "290.34"
+      ],
+      [
+        "1",
+        "25105",
+        "100",
+        "298.64"
+      ]
+    ],
+    "processes": [
+      [
+        "GPU-a9d66a06-acb4-f3a5-2f1a-d09810527397",
+        "1505900",
+        "9930"
+      ],
+      [
+        "GPU-a9d66a06-acb4-f3a5-2f1a-d09810527397",
+        "1506738",
+        "15164"
+      ],
+      [
+        "GPU-bd399654-226a-ec8e-2c25-eec348c019ec",
+        "1505905",
+        "9930"
+      ],
+      [
+        "GPU-bd399654-226a-ec8e-2c25-eec348c019ec",
+        "1506742",
+        "15164"
+      ]
+    ]
+  },
+  "admitted": [
+    "swat-bridge-label-strict-current-2021-v2",
+    "swat-calibration-score-4021-fit-v1"
+  ],
+  "policy": "Allow one measured three-worker wave on each GPU. Start with score+label, add full strict/current label on GPU0 and another score on GPU1. Only the two named workers are admitted. Subsequent admission resets to 2 as active jobs drain. Measure aggregate profile-normalized rates after warmup and retain full GPU-memory headroom at later epochs."
+}
