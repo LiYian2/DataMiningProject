@@ -1,0 +1,36 @@
+{
+  "status": "PASSED",
+  "scope": "excluded_downstream_software_fixtures",
+  "created_utc": "2026-11-18T13:07:09.536031+00:00",
+  "checks_passed": 8,
+  "checks_failed": 0,
+  "formal_fits": 0,
+  "jobs_submitted": 0,
+  "real_swat_values_read": false,
+  "frozen_scientific_producer_sha256_unchanged": true,
+  "command": "OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 python -B -m experiments.swat20261118.calibration_post_checks",
+  "source_sha256": {
+    "experiments/swat20261118/calibration_summary.py": "e81b902cf8f2d5de947804d16a4eb6319b66e8f1ddc240a88ae4b60bcf114741",
+    "experiments/swat20261118/calibration_post.py": "4f331f90d67df200a730f5c1fedee09bf4e3dc28136b5527d64ab2a6cb17189e",
+    "experiments/swat20261118/calibration_post_checks.py": "25fa3c58e999fd33e354f61585ed51eaccf384ab8e466a1ba4778bbe0171ed7d",
+    "experiments/swat20261118/calibration_postprocess.md": "41385153e18faf8663a854a4fe1aaccbfbf6151c8981ecdb0e415c48661e1583"
+  },
+  "figure_fixture": "Temporary synthetic PNG/PDF smoke marked SOFTWARE FIXTURE \u2014 NOT RESULTS; no fixture images published",
+  "logs": [
+    {
+      "path": "catch-swat-calibration-post-checks-v1.log",
+      "sha256": "420208ee6fb3e0829ffcc88323a995a71ced98db907028aa326236c67f4d659f",
+      "bytes": 932
+    },
+    {
+      "path": "catch-swat-calibration-post-checks-v2.log",
+      "sha256": "b417cdf8655a3682111ddaf4c254231bdd0909bd419629358ca2af8e87ccdecf",
+      "bytes": 1075
+    },
+    {
+      "path": "catch-swat-calibration-post-checks-v3.log",
+      "sha256": "9eae4165027db719720050ae3bc26264e1656fcdf122fdbd29ec6e5f41e56030",
+      "bytes": 1216
+    }
+  ]
+}
