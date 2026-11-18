@@ -2,7 +2,6 @@
 import argparse
 import csv
 import json
-import os
 import re
 import subprocess
 import time
@@ -42,7 +41,8 @@ def sample():
     jobs = {}
     for path in sorted((WRAPPERS / "submissions").glob("*.json")):
         entry = read_json(path)
-        if not any("experiments.swat20261118." in arg for arg in entry["command"]):
+        if not isinstance(entry, dict) or not any(
+                "experiments.swat20261118." in arg for arg in entry.get("command", [])):
             continue
         folder = WRAPPERS / "jobs" / entry["name"]
         receipt = read_json(folder / "receipt.json") if (folder / "receipt.json").exists() else {}
