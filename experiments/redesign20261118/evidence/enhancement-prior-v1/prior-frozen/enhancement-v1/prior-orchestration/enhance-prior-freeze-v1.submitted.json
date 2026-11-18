@@ -1,0 +1,27 @@
+{
+  "state": "SUBMITTED",
+  "intent_sha256": "a1e032b6b59afd748390a67359cbc12ecd029c08c20fa90ad2ffd94d613d2973",
+  "ledger": {
+    "name": "enhance-prior-freeze-v1",
+    "gpu": "cpu",
+    "socket": "/tmp/catch-redesign-20261118-cpu.sock",
+    "tsp_id": 41,
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.redesign20261118.enhancement_control",
+      "run",
+      "--package-dir",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/enhancement-v1",
+      "--stage",
+      "prior-freeze",
+      "--job-name",
+      "enhance-prior-freeze-v1"
+    ],
+    "source_commit": "34989deede4622f5f2954809fcea8fec34cefda7",
+    "submitted_utc": "2026-11-18T08:35:59.303650+00:00"
+  },
+  "ledger_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/enhance-prior-freeze-v1.json",
+  "ledger_sha256": "fffb0a7d68dcca243c0623f9958dc26cb8a96f44e7701262c440e46a3d795c93"
+}

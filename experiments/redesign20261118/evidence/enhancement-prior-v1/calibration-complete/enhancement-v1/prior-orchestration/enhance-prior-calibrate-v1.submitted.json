@@ -1,0 +1,27 @@
+{
+  "state": "SUBMITTED",
+  "intent_sha256": "16c26d454b2ac7efca11a9d09de6d18bdc60c0db5b361c8a0e128b985e1352ef",
+  "ledger": {
+    "name": "enhance-prior-calibrate-v1",
+    "gpu": "cpu",
+    "socket": "/tmp/catch-redesign-20261118-cpu.sock",
+    "tsp_id": 42,
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.redesign20261118.enhancement_control",
+      "run",
+      "--package-dir",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/enhancement-v1",
+      "--stage",
+      "prior-calibrate",
+      "--job-name",
+      "enhance-prior-calibrate-v1"
+    ],
+    "source_commit": "d8711df384bd7e8dba758cba9d67ead2ef718820",
+    "submitted_utc": "2026-11-18T08:48:12.483336+00:00"
+  },
+  "ledger_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/enhance-prior-calibrate-v1.json",
+  "ledger_sha256": "a15c9a5d3203c3ded71f3478ed60796819564212ee517bfa4d58c4b36e702dab"
+}

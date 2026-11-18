@@ -1,0 +1,54 @@
+{
+  "status": "PASSED",
+  "normal_only": true,
+  "attack_performance_read": false,
+  "checked_utc": "2026-11-18T08:51:34.556601+00:00",
+  "choices": {
+    "best": {
+      "path": "/home/leo/.codex/worktrees/catch-redesign-20261118/DataMiningProject/experiments/redesign20261118/evidence/enhancement-prior-v1/calibration-complete/enhancement-v1/prior/calibration-best.json",
+      "sha256": "2752442641b28228a80fbe6ec41bbcf7047635a67f22c6925f075269aa8c9721",
+      "candidates": 12,
+      "calibration_points_each": 110386,
+      "complete_reports": {
+        "128": 857,
+        "256": 428
+      },
+      "partials_each_cadence": 4,
+      "partial_excluded": true,
+      "point_quantile": 0.99,
+      "shared_report_primary_quantile": 0.95,
+      "full_report_grid": [
+        0.9,
+        0.95,
+        0.975,
+        0.99,
+        0.995
+      ],
+      "all_thresholds_finite": true,
+      "strict_comparison": ">"
+    },
+    "terminal": {
+      "path": "/home/leo/.codex/worktrees/catch-redesign-20261118/DataMiningProject/experiments/redesign20261118/evidence/enhancement-prior-v1/calibration-complete/enhancement-v1/prior/calibration-terminal.json",
+      "sha256": "945cbc843219e250fcfa21a00a788e231e4e362923d094b1f1af3d4d3d30f1ae",
+      "candidates": 12,
+      "calibration_points_each": 110386,
+      "complete_reports": {
+        "128": 857,
+        "256": 428
+      },
+      "partials_each_cadence": 4,
+      "partial_excluded": true,
+      "point_quantile": 0.99,
+      "shared_report_primary_quantile": 0.95,
+      "full_report_grid": [
+        0.9,
+        0.95,
+        0.975,
+        0.99,
+        0.995
+      ],
+      "all_thresholds_finite": true,
+      "strict_comparison": ">"
+    }
+  }
+}

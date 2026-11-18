@@ -1,0 +1,82 @@
+{
+  "status": "COMPLETED",
+  "contract": {
+    "record": "train3",
+    "split": "evaluation",
+    "checkpoint_sha256": "da4f39e3e11aabc9fa351344ce397c7dffcdc5ecc5f0172582567ff077fa1ee4",
+    "seed": 4021,
+    "input": "B",
+    "mask": "frequency",
+    "access": "ordinary",
+    "length": 256,
+    "draws": 8,
+    "modes": [
+      "offline",
+      "R128",
+      "R256"
+    ],
+    "input_sha256": {
+      "train3/B.npy": "0edfec9455b8b95d147edc3bab8cb1f956679835f6bdfd97a8ffc7f62558b07f",
+      "train3/timestamps.npy": "99efd2086af826fece69625e1a870814694f9dc57c0bc8bb92ffad7610d42073"
+    },
+    "data_manifest_sha256": "f603b177523bb82ee710fe97a395cd6c595a5f7f40265b6c0eab295fb50efe3f",
+    "source_sha256": {
+      "model.py": "781fe8f271e6ead2abf6d3374340ad70e1628a589eec3d35bf84a2c038cc29e7",
+      "inference.py": "344a0edd7f42b8c6afdbdda43868b497c6c0c3ec9292bc616b4a65925bc0c701",
+      "predict.py": "b47d1b5139eac09bb952c95a976945cd027f7fd52cb9be45a2208ad1feee4630",
+      "evaluate.py": "4c076e0939fce6e26203ce8b358af54431fa0ef0999e5c56ea81c36000ffcf3a",
+      "sampling_diagnostics.py": "7ff709debe8eff54e03f2dbf202eefc9b489da0256c83b20ba009cc31e71fddd"
+    },
+    "freeze_sha256": "57f1fe0b8ad481301a763202fed97cf62db7df6a6ab8e4cfa1155f1907531c9b",
+    "frequency_score_definition": "mean per-draw complex-modulus local FFT error; patch32/stride1; geometric coverage",
+    "joint_score_definition": "TIME + 0.05*FREQ"
+  },
+  "artifacts": [
+    {
+      "record": "train3",
+      "split": "evaluation",
+      "mode": "offline",
+      "path": "train3_evaluation_offline.npz",
+      "sha256": "15c65dd620a40a2156f042889634ea14c3f77969236c8183008b0e923c2aabaf",
+      "points": 125999,
+      "reports": 493,
+      "complete_reports": 492
+    },
+    {
+      "record": "train3",
+      "split": "evaluation",
+      "mode": "R128",
+      "path": "train3_evaluation_R128.npz",
+      "sha256": "229c8d78b95ddc96c5a7bae5af347a5ef8234fe7528de8d637960d2784e9c320",
+      "points": 125744,
+      "reports": 984,
+      "complete_reports": 982
+    },
+    {
+      "record": "train3",
+      "split": "evaluation",
+      "mode": "R256",
+      "path": "train3_evaluation_R256.npz",
+      "sha256": "0af91aec77bc941fadfce7a36ff7363c331ef98ffcbe01d5ff98a6f1f1f745ce",
+      "points": 125744,
+      "reports": 493,
+      "complete_reports": 491
+    }
+  ],
+  "diagnostics": {
+    "unique_windows": 984,
+    "schedule_windows": {
+      "offline": 493,
+      "R128": 984,
+      "R256": 493
+    },
+    "window_draw_forwards": 7872,
+    "R_equals_L_replay": {
+      "exact_on_common_support": true,
+      "common_points": 125744
+    },
+    "inference_seconds": 5.834137794561684
+  },
+  "label_arrays_read": false,
+  "peak_gpu_bytes": 161489408
+}

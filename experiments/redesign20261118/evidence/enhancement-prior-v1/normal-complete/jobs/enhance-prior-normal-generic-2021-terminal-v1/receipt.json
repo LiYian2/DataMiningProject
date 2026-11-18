@@ -1,0 +1,33 @@
+{
+  "name": "enhance-prior-normal-generic-2021-terminal-v1",
+  "hostname": "f71de4630dd3",
+  "pid": 1334177,
+  "gpu": "1",
+  "cuda_visible_devices": "1",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.redesign20261118.enhancement_control",
+    "run",
+    "--package-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/enhancement-v1",
+    "--stage",
+    "prior-normal",
+    "--job-name",
+    "enhance-prior-normal-generic-2021-terminal-v1",
+    "--candidate",
+    "prior-generic-2021",
+    "--choice",
+    "terminal"
+  ],
+  "threads": 2,
+  "parent_commit": "d8711df384bd7e8dba758cba9d67ead2ef718820",
+  "started_utc": "2026-11-18T08:42:59.117587+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 98.44479800388217,
+  "ended_utc": "2026-11-18T08:44:37.563302+00:00",
+  "child_peak_rss_kib": 1449340
+}
