@@ -1,0 +1,96 @@
+{
+  "status": "COMPLETED",
+  "source_sha256": {
+    "cases.py": "ff36b643b9898ad4eb30e0bc83ef23746790d97d0f69f8217937527f640432f8",
+    "CASE_PROTOCOL.md": "f8541b2a5a1bd662fde3504f17139a3d8d5a40ff465297a01bd32b61ede6d34d",
+    "data.py": "b12f86a347293c767dc28c25cc18c29bd229ed24b89b91127a5e56ce5d23392b",
+    "model.py": "781fe8f271e6ead2abf6d3374340ad70e1628a589eec3d35bf84a2c038cc29e7",
+    "evaluate.py": "4c076e0939fce6e26203ce8b358af54431fa0ef0999e5c56ea81c36000ffcf3a"
+  },
+  "model_config": {
+    "seq_len": 256,
+    "n_vars": 29,
+    "mask_mode": "frequency",
+    "access": "ordinary",
+    "target_count": 15,
+    "d_model": 16,
+    "cf_dim": 32,
+    "d_ff": 64,
+    "e_layers": 2,
+    "n_heads": 2,
+    "head_dim": 16,
+    "dropout": 0.2,
+    "head_dropout": 0.1,
+    "regular_lambda": 0.5,
+    "temperature": 0.07,
+    "revin_eps": 1e-05,
+    "channel_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "patch_size": 16,
+    "patch_stride": 8,
+    "patch_count": 31,
+    "individual": 0,
+    "affine": 0,
+    "subtract_last": 0,
+    "frequency_training_weight": 0,
+    "head_dropout_effective": 0,
+    "omitted_unused_released_modules": [
+      "norm",
+      "rfftlayer",
+      "final"
+    ],
+    "sampler_keep_probability": "sigmoid(2*logit)",
+    "strict_gate": "softmax(scores/sqrt(head_dim))*M_ST; normalize each row",
+    "diagonal": "fixed one with zero logit gradient",
+    "gumbel_coupling": "same canonical node-pair noise across all patches"
+  },
+  "copy_sources": [
+    "P1_FCV01D",
+    "P1_FCV02D",
+    "P1_FCV03D"
+  ],
+  "artifacts": [
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/figure1/figure1_pipeline.png",
+      "sha256": "e9ee0b3f274caa3506a33a1eee0501de29b1c395b05ae4ea6fcae9d007067959"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/figure1/figure1_pipeline.pdf",
+      "sha256": "481d3e0e6bfa54e49fc3a652670a88748a60a6b96597461b17b924872aa686bc"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/figure1/figure1_pipeline.svg",
+      "sha256": "eb3d31d6d5932cb26aeb539a43d03d48f14afbe25a210fabf34e58918035f583"
+    }
+  ],
+  "model_results_read": false
+}

@@ -33,7 +33,10 @@ and inspected after verifying SHA256
 Its six boxes, arrows, copy-source list and source/configuration footer render
 cleanly. It shows B29/controller32/copy32, the separate 18/12-fit factorials,
 the corrected release clock and the direct13/all52 populations. Its original
-receipt and complete formats will be retained with the final main package.
+receipt and all three formats are authenticated in
+`../figure1-original-v1/MANIFEST.json`; the four original files total 569,031
+bytes. The receipt SHA256 is
+`fa9fcd23730174a5828c4ed24a492769051336fb313d2defa46387ce3828b225`.
 
 Predeclared case plots and official Table 2/A7 are still pending their own
 upstream gates and are not claimed by this review.
