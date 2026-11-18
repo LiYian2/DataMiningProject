@@ -4,7 +4,7 @@
 
 ## 两份测试记录的配对 AP
 
-关闭每窗 RevIN 的 AP 变化在两种输入、两种检查点和三个种子上均为正。best 下 B 的平均 AP 从 0.35816 升到 0.41588，controller 从 0.35387 升到 0.41584。两者的收益都以 test1 为主。以相同宽度的冗余输入作对照，增加四个物理字段的等权 AP 差小于 0.001，按种子看符号混合。用正常 donor 的三个字段替换同步 context 后，等权差也很小。该处理同时改变窗口同步性和测试时 context 的来源。[逐记录指标](evidence/hai-complete-v1/evaluation-best/point_metrics.csv)
+关闭每窗 RevIN 后，两份测试记录的等权 AP 差在两种输入、两种检查点和三个种子上均为正。best 下 B 的平均 AP 从 0.35816 升到 0.41588，controller 从 0.35387 升到 0.41584。两者的收益都以 test1 为主。terminal 的 test2 中，B、controller 的三个种子反而全部下降，均值分别为 −0.05066 和 −0.04948。以相同宽度的冗余输入作对照，增加四个物理字段的等权 AP 差小于 0.001，按种子看符号混合。用正常 donor 的三个字段替换同步 context 后，等权差也很小。该处理同时改变窗口同步性和测试时 context 的来源。[逐记录指标](evidence/hai-complete-v1/evaluation-best/point_metrics.csv)
 
 固定全连通或仅自边并关闭 DCL 后，B 的 best AP 平均分别低 0.00560 和 0.00578。全连通与仅自边相差 0.00018。这个比较同时改变了掩码和辅助损失。发布算子下 controller 相对 copy 的 best 差为 +0.00325，三个种子中仅一个为正；terminal 差为 −0.00029。本实验仅比较频率掩码的 controller 增量，正均值不能证明跨实现的稳定优势。[配对汇总](evidence/hai-complete-v1/contrasts/paired_summary.csv)
 
@@ -33,7 +33,7 @@ SD 表示三次种子配对差的样本标准差。下表的正、零、负计�
 
 ## 正常误报与报警时机
 
-下表为正常点 FPR。每一格先按正常记录算比例，再对三个种子取平均，阈值来自独立正常校准。关闭 RevIN 后 train4 的 FPR 上升，末次检查点尤为明显。进一步看 controller 的 best，R128 下 RevIN 开启时三个种子分别及时报告 28、28、27 个事件，关闭时为 22、23、23 个（分母均为 52）。两份正常记录合计，每小时新报警 episode 的三种子均值从 0.87 升至 1.21。R256 下及时数分别为 10、12、12 和 13、12、12。更高的离线 AP 没有带来一致的报告时钟收益。[正常点指标](evidence/hai-complete-v1/contrasts/revin_normal_shift.csv) · [新模型报告时钟与正常负担](evidence/hai-complete-v1/evaluation-best/report_metrics.csv) · [原模型对应结果](../redesign20261118/evidence/inference/all/complete/evaluation-best/report_metrics.csv)
+下表为正常点 FPR。每一格先按正常记录算比例，再对三个种子取平均，点阈值为独立正常校准的 q99。关闭 RevIN 后 train4 的 FPR 上升，末次检查点尤为明显。完整正常报告单独以 q95 校准 R128 和 R256 的报告阈值。对 controller 的 best，R128 下 RevIN 开启时三个种子分别及时报告 28、28、27 个事件，关闭时为 22、23、23 个（分母均为 52）。两份正常记录合计，每小时新报警 episode 的三种子均值从 0.87 升至 1.21。R256 下及时数分别为 10、12、12 和 13、12、12。更高的离线 AP 没有带来一致的报告时钟收益。[正常点指标](evidence/hai-complete-v1/contrasts/revin_normal_shift.csv) · [新模型报告时钟与正常负担](evidence/hai-complete-v1/evaluation-best/report_metrics.csv) · [原模型对应结果](../redesign20261118/evidence/inference/all/complete/evaluation-best/report_metrics.csv)
 
 | 输入 | best · train3 开 → 关 | best · train4 开 → 关 | terminal · train3 开 → 关 | terminal · train4 开 → 关 |
 |---|---:|---:|---:|---:|
@@ -42,13 +42,13 @@ SD 表示三次种子配对差的样本标准差。下表的正、零、负计�
 
 ## 按官方事件目标分组
 
-下表给出 best 检查点的平均事件覆盖率。先算每个事件内超过点阈值的秒数占比，再按组内事件和种子等权平均。使用冻结的官方目标名称归类，每种子共 52 个事件。涉及多个工艺过程或 P1 旧控制器标签的事件覆盖率随关闭 RevIN 上升，另两组均下降。该归类描述事件所涉及的设备和过程，不能判定故障机理。[逐事件、种子和检查点](evidence/hai-complete-v1/contrasts/revin_event_detail.csv) · [按组的分子与分母](evidence/hai-complete-v1/contrasts/revin_event_strata.csv)
+下表给出 best 检查点的平均事件覆盖率。先算每个事件内超过点阈值的秒数占比，再按组内事件和种子等权平均。使用冻结的官方目标名称归类，每种子共 52 个事件。含 P2/P3 目标标签或 P1 旧控制器标签的事件覆盖率随关闭 RevIN 上升，另两组均下降。该归类描述事件所涉及的设备和过程，不能判定故障机理。[逐事件、种子和检查点](evidence/hai-complete-v1/contrasts/revin_event_detail.csv) · [按组的分子与分母](evidence/hai-complete-v1/contrasts/revin_event_strata.csv)
 
 | 官方事件目标类别 | 每个种子的事件数 | B 开 → 关 | controller 开 → 关 |
 |---|---:|---:|---:|
 | P1 旧控制器标签 | 14 | 48.86% → 56.98% | 49.55% → 57.00% |
 | P1 阀或泵 | 24 | 34.78% → 32.76% | 34.60% → 32.78% |
-| 涉及多个工艺过程 | 6 | 50.56% → 62.59% | 50.59% → 62.59% |
+| 含 P2/P3 目标标签 | 6 | 50.56% → 62.59% | 50.59% → 62.59% |
 | 其他控制或内部标签 | 8 | 0.79% → 0.42% | 1.37% → 0.44% |
 
 ## 验收与重算
