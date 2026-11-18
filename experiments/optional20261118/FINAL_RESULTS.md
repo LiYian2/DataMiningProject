@@ -27,6 +27,6 @@
 
 两张 A40 分成两个单卡 tsp 队列，实测每张卡最高同时运行 4 个单卡任务。四个模块共 330 份作业收据，328 份成功。两次失败均发生在 copy/先验的历史来源检查阶段，分别涉及旧模型未单存的逐步日志和历史增强包路径。修正后复核历史收据及已有验证记录，随后 18 个新拟合和全部评估成功。两次失败的原记录与用时均保留。两卡累计作业时长 11.688 worker-hours，各卡实际被本轮作业绑定的时间并集为 1.473 和 1.459 小时，CPU 作业累计 0.400 小时。并发会使累计作业时长高于经过时间。这些数字不衡量计费时间。最终 GPU0、GPU1 与 CPU 三个专用队列的运行和等待数均为 0。[逐作业账本](evidence/resources-v1/optional-jobs-v1.csv) · [四份完成收据及资源口径](evidence/resources-v1/optional-resources-v1.json) · [队列终态](evidence/resources-v1/optional-terminal-v1.json)
 
-计算目录在 `docker-16c2a40:/hpc2hdd/home/wchen330/jhspoolers/DataMiningProject-redesign-20261118/results/optional20261118/`。其中 `hai-v1`、`copy-prior-v2`、`gdn-v1`、`partner-v1` 保存模型、预测和各自的冻结收据。Git 存放复现实验代码、原始小表、图和完整性证据。HAI 的 156 个逐记录 AP 用 sklearn 从保存的分数复算，最大绝对差 1.11×10⁻¹⁶。[HAI 复核收据](evidence/hai-checks-v1/receipt.json) · [合并两份测试记录后的 AP 附表](evidence/hai-checks-v1/pooled_attack_ap.csv)
+计算目录在 `docker-16c2a40:/hpc2hdd/home/wchen330/jhspoolers/DataMiningProject-redesign-20261118/results/optional20261118/`。其中 `hai-v1`、`copy-prior-v2`、`gdn-v1`、`partner-v1` 保存模型、预测和各自的冻结收据。从已提交的 Git 对象逐一读回四个模块归档清单中的 3,715 个原件，其大小和 SHA256 与来源一致。HAI 的 156 个逐记录 AP 用 sklearn 从保存的分数复算，最大绝对差 1.11×10⁻¹⁶。[Git 归档复核](evidence/resources-v1/git-archive-verification.json) · [HAI 复核收据](evidence/hai-checks-v1/receipt.json) · [合并两份测试记录后的 AP 附表](evidence/hai-checks-v1/pooled_attack_ap.csv)
 
 本轮所选 HAI 与合成项已经完成。按用户选择另排的两项为 **SWaT 独立正常校准（6 个拟合）** 和 **SWaT 实现桥接（9 个拟合）**，均未提交。HAI 发布算子的 shared 分支是提出跨实现掩码交互主张时才启用的条件扩展，本轮只检查 frequency 下的 controller 增量。原合成模型重放已通过，备用的 18 次恢复性重训未触发。人类成员从干净 checkout 独立重放仍待团队完成。[完整可选清单](SCOPE.md)

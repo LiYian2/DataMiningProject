@@ -1,0 +1,29 @@
+{
+  "status": "PASSED",
+  "verified_commit": "1cece0e907c8dc14e1f322f51b66ef42cccf3bec",
+  "utc": "2026-11-18T11:52:04.482741+00:00",
+  "modules": {
+    "hai": {
+      "manifest": "evidence/hai-complete-v1/MANIFEST.json",
+      "manifest_sha256": "762277d68bd73580cb95a150a08b083edb3cd96de03d5b205b833746285645b4",
+      "verified_git_blobs": 766
+    },
+    "gdn": {
+      "manifest": "gdn_evidence_v1/completed/MANIFEST.json",
+      "manifest_sha256": "1ee25fb52ba235c245051e0d1bcf3ef5a3d43ba4aa9900aef92bcc9c23f6e529",
+      "verified_git_blobs": 205
+    },
+    "partner": {
+      "manifest": "evidence/partner-v1/archive_inventory.json",
+      "manifest_sha256": "938e27bd7170a56a28aede7b44613f88a57ecd6fd2f6106302ec9cefb80d10ef",
+      "verified_git_blobs": 871
+    },
+    "copy_prior": {
+      "manifest": "evidence/copy-prior-v2/completed/MANIFEST.json",
+      "manifest_sha256": "1e93faa35aac6c446db9a21b2cefaaecb9e17b9a339cc6a452ee5eb3dbe73d20",
+      "verified_git_blobs": 1873
+    }
+  },
+  "total_original_files": 3715,
+  "method": "Read the four source manifests and every listed original as a blob from the named Git commit; independently check byte length and SHA256."
+}
