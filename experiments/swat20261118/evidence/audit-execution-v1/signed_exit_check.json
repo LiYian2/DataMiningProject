@@ -1,0 +1,36 @@
+{
+  "status": "PASSED",
+  "scope": "archived_wrapper_and_live_signed_tsp_metadata_check",
+  "checked_utc": "2026-11-18T16:14:18.330114+00:00",
+  "live_observed_utc": "2026-11-18T16:12:11.031887+00:00",
+  "live_capture": {
+    "path": "experiments/swat20261118/evidence/audit-execution-v1/signed_exit_live.json",
+    "sha256": "cb1ebd5f3a4e7574caca889e68a271aafa02cebe6cd64a95e3176ec4e386b9ae"
+  },
+  "probe": {
+    "path": "experiments/swat20261118/evidence/audit-execution-v1/signed_exit_probe.py",
+    "sha256": "4fd35c578250dfae4de972a6ddae83453113ebb2ea4d2eb77ff5ff806a4b344b"
+  },
+  "archived_wrappers": [
+    {
+      "path": "experiments/swat20261118/evidence/execution/bridge-v1-superseded/jobs/swat-bridge-label-strict-current-2021-v1/receipt.json",
+      "sha256": "e88c17fa553f326e1632858d8eeef77754b5480db2389fdc9880876ea27cb660",
+      "name": "swat-bridge-label-strict-current-2021-v1",
+      "gpu": "0",
+      "exit_code": -15
+    },
+    {
+      "path": "experiments/swat20261118/evidence/execution/bridge-v1-superseded/jobs/swat-bridge-label-released-current-3021-v1/receipt.json",
+      "sha256": "88d555016296aa6ea133a2a100b844ee35b60066885aff0fabe43409f29de771",
+      "name": "swat-bridge-label-released-current-3021-v1",
+      "gpu": "1",
+      "exit_code": -15
+    }
+  ],
+  "raw_signed_e_levels_retained": true,
+  "comparison": "tsp E-Level modulo 256 equals wrapper exit modulo 256",
+  "outcome": "GPU 0 ID 364 and GPU 1 ID 387 both report native E-Level -15; normalized value is 241.",
+  "read_only": true,
+  "queue_or_process_mutations": false,
+  "model_or_array_values_read": false
+}

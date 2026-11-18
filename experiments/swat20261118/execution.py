@@ -1,8 +1,11 @@
-"""Close the SWaT execution ledger from native tsp submissions and wrapper receipts."""
+"""Close the SWaT wrapper-resource ledger; never submit or mutate tsp jobs."""
 import argparse
 import csv
+import fcntl
 import hashlib
+import io
 import json
+import math
 import os
 import subprocess
 from collections import Counter
@@ -12,101 +15,269 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 WRAPPERS = ROOT / "results/redesign20261118"
 OUT = ROOT / "results/swat20261118"
+SOCKETS = {key: f"/tmp/catch-redesign-20261118-{key}.sock" for key in ("cpu", "gpu0", "gpu1")}
+
+
+def require(ok, message):
+    if not ok:
+        raise ValueError(message)
 
 
 def sha(path):
-    with path.open("rb") as stream:
+    with Path(path).open("rb") as stream:
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
 def read(path):
-    return json.loads(path.read_text())
+    return json.loads(Path(path).read_text())
+
+
+def descriptor(path):
+    path = Path(path).resolve()
+    return dict(path=str(path), sha256=sha(path))
+
+
+def bound(item):
+    path = Path(item.get("path", item.get("receipt_path"))).resolve()
+    if "sha256" in item:
+        require(sha(path) == item["sha256"], f"Bound receipt changed: {path}")
+    return path
+
+
+def check_outputs(value, folder):
+    # Recheck small audit/summary outputs. Scientific bulk manifests remain bound
+    # through their completed receipts; this is not another neural-result audit.
+    outputs = value.get("output_sha256", value.get("artifacts"))
+    require(bool(outputs), f"Missing summary/audit outputs: {folder}")
+    if isinstance(outputs, dict):
+        for name, digest in outputs.items():
+            require(not Path(name).is_absolute() and ".." not in Path(name).parts, "Unsafe relative output")
+            require(sha(folder / name) == digest, f"Output changed: {folder/name}")
+    else:
+        for item in outputs:
+            bound(item)
+
+
+def complete_outer(item, module, stage):
+    path = bound(item)
+    value = read(path)
+    require(value.get("status") == "COMPLETED" and value.get("exit_code") == 0 and value.get("threads") == 2,
+            f"Critical outer job is incomplete: {path}")
+    require(all(value.get(k) == v for k, v in item.get("identity", {}).items()), "Outer identity changed")
+    command = value.get("command", [])
+    require(any(command[i:i+3] == ["-m", "experiments.swat20261118."+module, stage]
+                for i in range(len(command)-2)), "Critical outer command belongs to another stage")
+    if "name" in item:
+        require(value["name"] == item["name"], "Outer name mismatch")
+    return value["name"], descriptor(path)
+
+
+def completed_packages(paths):
+    """The actual final producers are calibration/package and bridge/summary."""
+    require(len(paths) == 4 and len({Path(p).resolve() for p in paths}) == 4, "Supply four distinct final receipts")
+    roles = {}; bodies = {}; required_jobs = {}
+    for path in paths:
+        path = Path(path).resolve(); value = read(path)
+        require(value.get("status") == "COMPLETED" and not value.get("fixture", False), f"Unfinished/nonformal receipt: {path}")
+        scope = value.get("scope")
+        if scope == "complete_swat_independent_calibration_package":
+            role = "calibration_package"
+            require(value.get("final_calibration_package") is True and value.get("formal_fits") == 6, "Wrong calibration package scope")
+            expected = {f"calibration-{p}-{s}" for p in ("score", "label") for s in (2021, 3021, 4021)}
+            require(len(value["cells"]) == 6 and {c["id"] for c in value["cells"]} == expected, "Incomplete six-fit package")
+            item = value["complete_job"]; command_identity = ("calibration_summary", "complete")
+        elif scope == "swat_label_implementation_bridge":
+            role = "bridge_summary"
+            require((value.get("identities"), value.get("new_fits"), value.get("reused_released_label"), value.get("new_evaluations")) == (12,9,3,9), "Wrong bridge summary scope")
+            item = value["parent_job"]; command_identity = ("bridge", "summarize")
+            check_outputs(value, path.parent)
+        elif scope == "swat_independent_numeric_audit" and value.get("module") in ("calibration", "bridge"):
+            role = value["module"] + "_audit"
+            require(value.get("independent_arithmetic_passed") is True, "Independent arithmetic did not pass")
+            item = value["job"]; command_identity = ("audit", value["module"])
+            check_outputs(value, path.parent)
+            for name, digest in value["source_sha256"].items():
+                source = Path(name) if Path(name).is_absolute() else ROOT / name
+                require(sha(source) == digest, "Auditor source differs from the accepted receipt")
+        else:
+            raise ValueError(f"Unexpected completed receipt scope: {path}")
+        require(role not in roles, "Duplicate scientific/audit role")
+        name, job = complete_outer(item, *command_identity); required_jobs[name] = job
+        roles[role] = descriptor(path); bodies[role] = value
+    require(set(roles) == {"calibration_package", "bridge_summary", "calibration_audit", "bridge_audit"}, "Missing scientific/audit role")
+    cal, ca = bodies["calibration_package"], bodies["calibration_audit"]
+    require(descriptor(bound(cal["independent_audit"])) == roles["calibration_audit"], "Calibration package binds another audit")
+    cal_freeze, cal_summary = bound(cal["producer_freeze"]), bound(cal["summary_receipt"])
+    require(ca["producer_freeze_sha256"] == sha(cal_freeze) and ca["summary_receipt_sha256"] == sha(cal_summary), "Calibration audit belongs to another producer")
+    summary = read(cal_summary)
+    require(summary.get("status") == "COMPLETED" and summary.get("scope") == "swat_independent_normal_calibration_summary"
+            and summary["producer_freeze_sha256"] == sha(cal_freeze), "Calibration summary identity differs")
+    check_outputs(summary, cal_summary.parent)
+    name, job = complete_outer(summary["job"], "calibration_summary", "summarize"); required_jobs[name] = job
+    require(ca["counts"] == dict(fits=6,point_rows=24,event_rows=420,full_label_runs=35,normal_operating_points=12), "Incomplete calibration audit")
+    bridge, ba = bodies["bridge_summary"], bodies["bridge_audit"]
+    bridge_freeze = bound(bridge["checkpoint_freeze"])
+    require(ba["producer_freeze_sha256"] == sha(bridge_freeze) and ba["summary_receipt_sha256"] == roles["bridge_summary"]["sha256"], "Bridge audit belongs to another producer")
+    require(ba["counts"] == dict(identities=12,new_fits=9,reused_originals=3,new_thresholds_verified=9,full_label_runs=35), "Incomplete bridge audit")
+    return roles, required_jobs
 
 
 def intervals(rows):
-    events = sorted((datetime.fromisoformat(r[key]), change)
-                    for r in rows for key, change in (("start", 1), ("end", -1)))
-    active = peak = 0
-    union = 0.0
-    previous = None
-    for stamp, change in events:
+    changes = Counter()
+    seconds = 0.
+    for row in rows:
+        start, end = (datetime.fromisoformat(row[k]) for k in ("start", "end"))
+        require(start.tzinfo is not None and end.tzinfo is not None and start <= end, "Invalid wrapper UTC interval")
+        require(math.isfinite(row["seconds"]) and row["seconds"] >= 0, "Invalid elapsed runtime")
+        seconds += row["seconds"]
+        if start < end:
+            changes[start] += 1; changes[end] -= 1
+    active = peak = 0; union = 0.; previous = None
+    for stamp, change in sorted(changes.items()):
         if active:
             union += (stamp - previous).total_seconds()
         active += change
-        peak = max(peak, active)
-        previous = stamp
-    if active:
-        raise ValueError("Unclosed wrapper interval")
-    return dict(peak_concurrent_workers=peak, interval_union_hours=union / 3600,
-                summed_worker_hours=sum(r["seconds"] for r in rows) / 3600)
+        require(active >= 0, "Negative concurrent worker count")
+        peak = max(peak, active); previous = stamp
+    require(active == 0, "Unclosed wrapper interval")
+    return dict(peak_concurrent_workers=peak, interval_union_hours=union/3600, summed_worker_hours=seconds/3600)
 
 
 def job_rows():
-    rows = []
+    """Discover late stable retries from their real immutable submission records."""
+    rows = []; names = set(); queue_ids = set()
     for path in sorted((WRAPPERS / "submissions").glob("*.json")):
         submission = read(path)
         if not isinstance(submission, dict):
             continue
         argv = submission.get("command", [])
-        if not any("experiments.swat20261118." in arg for arg in argv):
+        if not any(isinstance(arg, str) and arg.startswith("experiments.swat20261118.") for arg in argv):
             continue
-        name = submission["name"]
-        receipt = WRAPPERS / "jobs" / name / "receipt.json"
-        job = read(receipt)
-        if (job["command"] != argv or str(submission["gpu"]) != str(job["gpu"])
-                or job["name"] != name or job["status"] not in ("FAILED", "COMPLETED")
-                or (job["status"] == "COMPLETED") != (job["exit_code"] == 0)):
-            raise ValueError(f"Pending or inconsistent native job {name}")
-        rows.append(dict(name=name, gpu=job["gpu"], id=submission["tsp_id"], socket=submission["socket"],
-                         start=job["started_utc"], end=job["ended_utc"], seconds=job["seconds"],
-                         status=job["status"], exit_code=job["exit_code"], host=job["hostname"],
-                         submitted_revision=submission["source_commit"], executed_revision=job["parent_commit"],
-                         submission_sha256=sha(path), receipt_sha256=sha(receipt), command=json.dumps(argv)))
+        name = submission["name"]; receipt = WRAPPERS / "jobs" / name / "receipt.json"; job = read(receipt)
+        gpu = str(job["gpu"])
+        require(gpu in ("0", "1", "cpu"), "Unexpected SWaT tsp resource")
+        require(path.stem == name and name not in names, "Duplicate/misnamed submission")
+        key = (submission["socket"], submission["tsp_id"])
+        require(key not in queue_ids, "Two names claim the same tsp task")
+        expected_socket = SOCKETS["cpu" if gpu == "cpu" else "gpu"+gpu]
+        require(submission["socket"] == expected_socket, "Submission uses another queue socket")
+        require(job["command"] == argv and str(submission["gpu"]) == gpu and job["name"] == name
+                and job.get("threads") == 2 and job["status"] in ("FAILED", "COMPLETED")
+                and (job["status"] == "COMPLETED") == (job["exit_code"] == 0), f"Pending/inconsistent native job {name}")
+        names.add(name); queue_ids.add(key)
+        rows.append(dict(name=name, gpu=gpu, id=int(submission["tsp_id"]), socket=submission["socket"],
+            start=job["started_utc"], end=job["ended_utc"], seconds=job["seconds"], status=job["status"],
+            exit_code=job["exit_code"], host=job["hostname"], submitted_revision=submission["source_commit"],
+            executed_revision=job["parent_commit"], submission_path=str(path.resolve()), submission_sha256=sha(path),
+            receipt_path=str(receipt.resolve()), receipt_sha256=sha(receipt), command=json.dumps(argv)))
+    require(rows, "No SWaT wrappers found")
     return rows
 
 
-def terminal_queues():
-    queues = {}
-    for key in ("cpu", "gpu0", "gpu1"):
-        socket = f"/tmp/catch-redesign-20261118-{key}.sock"
-        listing = subprocess.check_output(["tsp", "-l"], env=dict(os.environ, TS_SOCKET=socket), text=True)
-        lines = listing.splitlines()
-        states = dict(Counter(line.split()[1] for line in lines[1:] if line.strip()))
-        if set(states) - {"finished", "skipped"}:
-            raise ValueError(f"Nonterminal {key} queue: {states}")
-        queues[key] = dict(header=lines[0], states=states, listing_sha256=hashlib.sha256(listing.encode()).hexdigest())
-    return queues
+def terminal_queues(rows):
+    snapshots = {}; listings = {}
+    for key, socket in SOCKETS.items():
+        listing = subprocess.check_output(["tsp", "-l"], env=dict(os.environ, TS_SOCKET=socket), text=True, timeout=30)
+        lines = listing.splitlines(); require(bool(lines), "Empty tsp listing")
+        parsed = {}
+        for line in lines[1:]:
+            if not line.strip(): continue
+            fields = line.split(maxsplit=5)
+            require(len(fields) >= 2 and fields[0].isdigit(), "Unrecognized tsp listing row")
+            task_id = int(fields[0]); require(task_id not in parsed, "Duplicate tsp ID in snapshot")
+            parsed[task_id] = (fields, line)
+        snapshots[key] = dict(header=lines[0], states=dict(Counter(v[0][1] for v in parsed.values())),
+            listing_file=f"execution-queue-{key}.txt", listing_sha256=hashlib.sha256(listing.encode()).hexdigest())
+        listings[f"execution-queue-{key}.txt"] = listing
+        for row in [r for r in rows if r["socket"] == socket]:
+            require(row["id"] in parsed, f"Campaign task absent from retained tsp history: {row['name']}")
+            fields, original = parsed[row["id"]]
+            state = subprocess.check_output(["tsp", "-s", str(row["id"])], env=dict(os.environ, TS_SOCKET=socket), text=True, timeout=30).strip()
+            require(fields[1] == state == "finished" and len(fields) == 6, f"Campaign tsp task is not terminal: {row['name']}")
+            require(fields[3].lstrip("-").isdigit(), "Invalid tsp E-Level")
+            exit_code = int(fields[3])
+            # This server can retain a signed E-Level (observed -15). Preserve
+            # it verbatim; signed -15 and unsigned 241 compare equally modulo 256.
+            require(exit_code % 256 == int(row["exit_code"]) % 256, f"Wrapper/tsp exit differs: {row['name']}")
+            require(f"--name {row['name']} " in original, "tsp ID now names another task")
+            row.update(tsp_state=state, tsp_exit_code=exit_code, tsp_exit_code_mod256=exit_code % 256,
+                tsp_line_sha256=hashlib.sha256(original.encode()).hexdigest())
+    # Full queues are preserved, but unrelated running/queued work does not change
+    # whether this campaign's explicitly bound task IDs are terminal.
+    return snapshots, listings
+
+
+def csv_text(rows):
+    stream = io.StringIO(newline="")
+    writer = csv.DictWriter(stream, fieldnames=list(rows[0])); writer.writeheader(); writer.writerows(rows)
+    return stream.getvalue()
+
+
+def json_bytes(value):
+    return (json.dumps(value, indent=2, sort_keys=True, allow_nan=False) + "\n").encode()
+
+
+def write_exact(path, payload):
+    """Resume only byte-identical outputs; never overwrite conflicting evidence."""
+    if path.exists():
+        require(path.read_bytes() == payload, f"Conflicting existing output: {path}")
+        return
+    temporary = path.with_name(path.name + f".{os.getpid()}.tmp")
+    with temporary.open("wb") as stream:
+        stream.write(payload); stream.flush(); os.fsync(stream.fileno())
+    os.replace(temporary, path)
+
+
+def finish(paths, out):
+    roles, required_jobs = completed_packages(paths)
+    rows = job_rows(); indexed = {r["name"]: r for r in rows}
+    for name, item in required_jobs.items():
+        require(name in indexed and indexed[name]["receipt_sha256"] == item["sha256"], "Critical predecessor is missing from the resource ledger")
+    queues, listings = terminal_queues(rows)
+    identity = dict(packages=roles, jobs=rows, execution_source_sha256=sha(__file__))
+    identity_sha = hashlib.sha256(json_bytes(identity)).hexdigest()
+    checkpoint = out / "execution-checkpoint.json"
+    if checkpoint.exists():
+        prepared = read(checkpoint)
+        require(prepared["status"] == "PREPARED" and prepared["identity_sha256"] == identity_sha,
+                "Prepared ledger inputs changed; preserve it and use a distinct output directory after review")
+        require(prepared["payloads"].get("execution-jobs.csv") == csv_text(rows), "Prepared job table differs from authenticated jobs")
+        report = prepared["report"]
+        require(report["packages"] == roles and report["identity_sha256"] == identity_sha
+                and report["status_counts"] == dict(Counter(r["status"] for r in rows))
+                and report["resources"] == {g:intervals([r for r in rows if r["gpu"] == g]) for g in ("0","1","cpu")},
+                "Prepared resource summary no longer matches authenticated inputs")
+    else:
+        require(not (out / "execution-complete.json").exists(), "Existing completion has no matching resumable checkpoint")
+        payloads = {"execution-jobs.csv": csv_text(rows), **listings}
+        report = dict(status="COMPLETED", utc=datetime.now(timezone.utc).isoformat(), packages=roles,
+            scope="All SWaT task wrappers, including failed/superseded attempts and late stable retries. Queue wait, historical training and controller daemons are excluded.",
+            status_counts=dict(Counter(r["status"] for r in rows)), failed=[r["name"] for r in rows if r["status"] == "FAILED"],
+            queues=queues, resources={g:intervals([r for r in rows if r["gpu"] == g]) for g in ("0","1","cpu")},
+            identity_sha256=identity_sha, execution_source_sha256=identity["execution_source_sha256"],
+            scientific_bulk_artifacts_rehashed=False, closure_run_directly_not_through_tsp=True,
+            output_sha256={name:hashlib.sha256(text.encode()).hexdigest() for name,text in payloads.items()})
+        report["job_table_sha256"] = report["output_sha256"]["execution-jobs.csv"]
+        prepared = dict(status="PREPARED", identity_sha256=identity_sha, report=report, payloads=payloads)
+        # Check for an old CSV-only interruption before recording our checkpoint.
+        for name,text in payloads.items():
+            if (out/name).exists(): require((out/name).read_bytes() == text.encode(), "Existing interrupted output has different content")
+        write_exact(checkpoint, json_bytes(prepared))
+    for name,text in prepared["payloads"].items():
+        write_exact(out/name, text.encode())
+        require(sha(out/name) == prepared["report"]["output_sha256"][name], "Written artifact hash differs")
+    write_exact(out/"execution-complete.json", json_bytes(prepared["report"]))
+    return prepared["report"]
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--completed-receipt", action="append", type=Path, required=True)
-    args = parser.parse_args()
-    if len(set(p.resolve() for p in args.completed_receipt)) != 4:
-        parser.error("Supply both science packages and their two independent audit receipts.")
-    packages = {}
-    for path in args.completed_receipt:
-        if read(path).get("status") not in ("COMPLETED", "PASSED"):
-            raise ValueError(f"Unfinished package {path}")
-        packages[str(path.resolve().relative_to(ROOT))] = sha(path)
-    rows = job_rows()
-    if not rows:
-        raise ValueError("No SWaT jobs found")
-    queues = terminal_queues()
-    report = dict(status="COMPLETED", utc=datetime.now(timezone.utc).isoformat(), packages=packages,
-                  scope="All native SWaT task wrappers, including failed attempts. Queue waits and historical training are excluded.",
-                  status_counts=dict(Counter(r["status"] for r in rows)), failed=[r["name"] for r in rows if r["status"] == "FAILED"],
-                  queues=queues, resources={g: intervals([r for r in rows if r["gpu"] == g]) for g in ("0","1","cpu")})
-    table = OUT / "execution-jobs.csv"
-    with table.open("x", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
-        writer.writeheader()
-        writer.writerows(rows)
-    report["job_table_sha256"] = sha(table)
-    with (OUT / "execution-complete.json").open("x") as stream:
-        json.dump(report, stream, indent=2)
-        stream.write("\n")
-    print(json.dumps(report))
+    parser.add_argument("--out-dir", type=Path, default=OUT)
+    args = parser.parse_args(); args.out_dir.mkdir(parents=True, exist_ok=True)
+    with (args.out_dir/"execution.lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        print(json.dumps(finish(args.completed_receipt, args.out_dir), indent=2))
 
 
 if __name__ == "__main__":

@@ -1,0 +1,58 @@
+{
+  "status": "PASSED",
+  "scope": "two_preserved_swat_bridge_exit_metadata_checks",
+  "observed_utc": "2026-11-18T16:12:11.031887+00:00",
+  "rows": [
+    {
+      "name": "swat-bridge-label-strict-current-2021-v1",
+      "gpu": "0",
+      "tsp_id": 364,
+      "socket": "/tmp/catch-redesign-20261118-gpu0.sock",
+      "wrapper": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-strict-current-2021-v1/receipt.json",
+        "sha256": "e88c17fa553f326e1632858d8eeef77754b5480db2389fdc9880876ea27cb660",
+        "status": "FAILED",
+        "exit_code": -15
+      },
+      "submission": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-label-strict-current-2021-v1.json",
+        "sha256": "d1ebac8572c61ad7939e6ef6e606ab88998efafd6def6e8d3609efc3b0e1dc85"
+      },
+      "listing_header": "ID   State      Output               E-Level  Times(r/u/s)   Command [run=3/2]",
+      "listing_sha256": "acbd4877b2b210483410f148676c909a23b127507ddfab48cd0e4838cbc95bb9",
+      "native_tsp_line": "364  finished   /tmp/ts-out.Q3XdCT   -15      347.19/364.62/10.86 [swat-bridge-label-strict-current-2021-v1]/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python -m experiments.redesign20261118.job --name swat-bridge-label-strict-current-2021-v1 --gpu 0 --threads 2 -- /hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python -m experiments.swat20261118.bridge_core fit --plan /hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v1/plan.json --id label-strict-current-2021 --threads 2",
+      "native_tsp_state": "finished\n",
+      "native_tsp_info": "Exit status: died with exit code -15\nCommand: /hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python -m experiments.redesign20261118.job --name swat-bridge-label-strict-current-2021-v1 --gpu 0 --threads 2 -- /hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python -m experiments.swat20261118.bridge_core fit --plan /hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v1/plan.json --id label-strict-current-2021 --threads 2\nSlots required: 1\nEnqueue time: Wed Nov 18 20:51:14 2026\nStart time: Wed Nov 18 20:51:14 2026\nEnd time: Wed Nov 18 20:57:01 2026\nTime run: 347.192841s\n",
+      "native_signed_e_level": -15,
+      "normalized_e_level": 241,
+      "normalized_wrapper_exit": 241
+    },
+    {
+      "name": "swat-bridge-label-released-current-3021-v1",
+      "gpu": "1",
+      "tsp_id": 387,
+      "socket": "/tmp/catch-redesign-20261118-gpu1.sock",
+      "wrapper": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-released-current-3021-v1/receipt.json",
+        "sha256": "88d555016296aa6ea133a2a100b844ee35b60066885aff0fabe43409f29de771",
+        "status": "FAILED",
+        "exit_code": -15
+      },
+      "submission": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-label-released-current-3021-v1.json",
+        "sha256": "f1fcbc3686e798d15ed53121b569c6b5b3e8841f1d9f4987290c537227706547"
+      },
+      "listing_header": "ID   State      Output               E-Level  Times(r/u/s)   Command [run=3/2]",
+      "listing_sha256": "843882f58d5d92606665fdcd446dcdd6c597c3ea4eea7dc35234bccdfc00a2b5",
+      "native_tsp_line": "387  finished   /tmp/ts-out.e6Gjuc   -15      347.25/364.65/11.43 [swat-bridge-label-released-current-3021-v1]/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python -m experiments.redesign20261118.job --name swat-bridge-label-released-current-3021-v1 --gpu 1 --threads 2 -- /hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python -m experiments.swat20261118.bridge_core fit --plan /hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v1/plan.json --id label-released-current-3021 --threads 2",
+      "native_tsp_state": "finished\n",
+      "native_tsp_info": "Exit status: died with exit code -15\nCommand: /hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python -m experiments.redesign20261118.job --name swat-bridge-label-released-current-3021-v1 --gpu 1 --threads 2 -- /hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python -m experiments.swat20261118.bridge_core fit --plan /hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v1/plan.json --id label-released-current-3021 --threads 2\nSlots required: 1\nEnqueue time: Wed Nov 18 20:51:14 2026\nStart time: Wed Nov 18 20:51:14 2026\nEnd time: Wed Nov 18 20:57:02 2026\nTime run: 347.251190s\n",
+      "native_signed_e_level": -15,
+      "normalized_e_level": 241,
+      "normalized_wrapper_exit": 241
+    }
+  ],
+  "read_only": true,
+  "queue_mutations": false,
+  "model_or_array_reads": false
+}
