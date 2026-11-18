@@ -1,0 +1,56 @@
+test_direct_child_guard_rejects_shell_or_wrong_parent (__main__.ContractChecks.test_direct_child_guard_rejects_shell_or_wrong_parent) ... ok
+test_incomplete_model_registry_rejected (__main__.ContractChecks.test_incomplete_model_registry_rejected) ... ok
+test_input_tamper_rejected_despite_same_metadata (__main__.ContractChecks.test_input_tamper_rejected_despite_same_metadata) ... ok
+test_native_output_tamper_and_foreign_freeze_rejected (__main__.ContractChecks.test_native_output_tamper_and_foreign_freeze_rejected) ... ok
+test_only_final_main_receipt_passes_semantic_gate (__main__.ContractChecks.test_only_final_main_receipt_passes_semantic_gate) ... ok
+test_quantiles_linear_strict_and_ties (__main__.ContractChecks.test_quantiles_linear_strict_and_ties) ... ok
+test_role_boundaries_and_nonoverlap_support (__main__.ContractChecks.test_role_boundaries_and_nonoverlap_support) ... ok
+test_six_identities_and_released_profile_differences (__main__.ContractChecks.test_six_identities_and_released_profile_differences) ... ok
+test_tail_positive_population_is_not_truncated (__main__.ContractChecks.test_tail_positive_population_is_not_truncated) ... ok
+test_wrapper_running_failed_rejected (__main__.ContractChecks.test_wrapper_running_failed_rejected) ... ok
+setUpClass (__main__.NativeNormalChecks) ... ERROR
+
+======================================================================
+ERROR: setUpClass (__main__.NativeNormalChecks)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/leo/.codex/worktrees/catch-redesign-20261118/DataMiningProject/experiments/swat20261118/calibration_checks.py", line 113, in setUpClass
+    cls.module=official.module_for('released')
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/home/leo/.codex/worktrees/catch-redesign-20261118/DataMiningProject/experiments/redesign20261118/official.py", line 49, in module_for
+    module = importlib.import_module("ts_benchmark.baselines.catch.CATCH")
+  File "/home/leo/.local/share/uv/python/cpython-3.13.13-linux-x86_64-gnu/lib/python3.13/importlib/__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1395, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1310, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1395, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1023, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/leo/.codex/worktrees/catch-redesign-20261118/DataMiningProject/CATCH/ts_benchmark/baselines/catch/__init__.py", line 6, in <module>
+    from ts_benchmark.baselines.catch.CATCH import CATCH
+  File "/home/leo/.codex/worktrees/catch-redesign-20261118/DataMiningProject/CATCH/ts_benchmark/baselines/catch/CATCH.py", line 13, in <module>
+    from ts_benchmark.baselines.utils import anomaly_detection_data_provider
+  File "/home/leo/.codex/worktrees/catch-redesign-20261118/DataMiningProject/CATCH/ts_benchmark/baselines/utils.py", line 9, in <module>
+    from ts_benchmark.baselines.time_series_library.utils.timefeatures import (
+        time_features,
+    )
+  File "/home/leo/.codex/worktrees/catch-redesign-20261118/DataMiningProject/CATCH/ts_benchmark/baselines/time_series_library/__init__.py", line 27, in <module>
+    from ts_benchmark.baselines.time_series_library.models.Crossformer import Crossformer
+  File "/home/leo/.codex/worktrees/catch-redesign-20261118/DataMiningProject/CATCH/ts_benchmark/baselines/time_series_library/models/Crossformer.py", line 7, in <module>
+    from ..layers.Crossformer_EncDec import scale_block, Encoder, Decoder, DecoderLayer
+  File "/home/leo/.codex/worktrees/catch-redesign-20261118/DataMiningProject/CATCH/ts_benchmark/baselines/time_series_library/layers/Crossformer_EncDec.py", line 4, in <module>
+    from .SelfAttention_Family import TwoStageAttentionLayer
+  File "/home/leo/.codex/worktrees/catch-redesign-20261118/DataMiningProject/CATCH/ts_benchmark/baselines/time_series_library/layers/SelfAttention_Family.py", line 6, in <module>
+    from reformer_pytorch import LSHSelfAttention
+ModuleNotFoundError: No module named 'reformer_pytorch'
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.720s
+
+FAILED (errors=1)

@@ -1,0 +1,54 @@
+test_direct_child_guard_rejects_shell_or_wrong_parent (__main__.ContractChecks.test_direct_child_guard_rejects_shell_or_wrong_parent) ... ok
+test_float32_neighbor_quantile_comparison_promotes_to_float64 (__main__.ContractChecks.test_float32_neighbor_quantile_comparison_promotes_to_float64) ... ok
+test_incomplete_model_registry_rejected (__main__.ContractChecks.test_incomplete_model_registry_rejected) ... ok
+test_input_tamper_rejected_despite_same_metadata (__main__.ContractChecks.test_input_tamper_rejected_despite_same_metadata) ... ok
+test_native_output_tamper_and_foreign_freeze_rejected (__main__.ContractChecks.test_native_output_tamper_and_foreign_freeze_rejected) ... ok
+test_only_final_main_receipt_passes_semantic_gate (__main__.ContractChecks.test_only_final_main_receipt_passes_semantic_gate) ... ok
+test_quantiles_linear_strict_and_ties (__main__.ContractChecks.test_quantiles_linear_strict_and_ties) ... ok
+test_role_boundaries_and_nonoverlap_support (__main__.ContractChecks.test_role_boundaries_and_nonoverlap_support) ... ok
+test_six_identities_and_released_profile_differences (__main__.ContractChecks.test_six_identities_and_released_profile_differences) ... ok
+test_tail_positive_population_is_not_truncated (__main__.ContractChecks.test_tail_positive_population_is_not_truncated) ... ok
+test_wrapper_running_failed_rejected (__main__.ContractChecks.test_wrapper_running_failed_rejected) ... ok
+test_adapter_restores_module_after_failure_and_excludes_gap (__main__.NativeNormalChecks.test_adapter_restores_module_after_failure_and_excludes_gap) ... ok
+test_last_exact_tie_matches_released_early_stopping (__main__.NativeNormalChecks.test_last_exact_tie_matches_released_early_stopping) ... ok
+test_point_metrics_use_saved_threshold_and_no_adjustment (__main__.NativeNormalChecks.test_point_metrics_use_saved_threshold_and_no_adjustment) ... ERROR
+test_real_normal_loop_adapter_preserves_weights_rng_and_fit_scaler (__main__.NativeNormalChecks.test_real_normal_loop_adapter_preserves_weights_rng_and_fit_scaler) ... /home/leo/.vens/py_313/lib/python3.13/site-packages/torch/nn/modules/loss.py:44: UserWarning: size_average and reduce args will be deprecated, please use reduction='none' instead.
+  self.reduction: str = _Reduction.legacy_get_string(size_average, reduce)
+/home/leo/.vens/py_313/lib/python3.13/site-packages/torch/nn/modules/loss.py:44: UserWarning: size_average and reduce args will be deprecated, please use reduction='none' instead.
+  self.reduction: str = _Reduction.legacy_get_string(size_average, reduce)
+ok
+
+======================================================================
+ERROR: test_point_metrics_use_saved_threshold_and_no_adjustment (__main__.NativeNormalChecks.test_point_metrics_use_saved_threshold_and_no_adjustment)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/leo/.codex/worktrees/catch-redesign-20261118/DataMiningProject/experiments/swat20261118/calibration_checks.py", line 191, in test_point_metrics_use_saved_threshold_and_no_adjustment
+    rows=r.metric_rows(labels,scores,op,dict(id='fixture'),4)
+  File "/home/leo/.codex/worktrees/catch-redesign-20261118/DataMiningProject/experiments/swat20261118/calibration_run.py", line 355, in metric_rows
+    from ts_benchmark.evaluation.metrics.classification_metrics_label import affiliation_f
+  File "/home/leo/.codex/worktrees/catch-redesign-20261118/DataMiningProject/CATCH/ts_benchmark/evaluation/metrics/__init__.py", line 3, in <module>
+    from ts_benchmark.evaluation.metrics import classification_metrics_score
+  File "/home/leo/.codex/worktrees/catch-redesign-20261118/DataMiningProject/CATCH/ts_benchmark/evaluation/metrics/classification_metrics_score.py", line 6, in <module>
+    from ts_benchmark.evaluation.metrics.utils import get_list_anomaly, find_length
+  File "/home/leo/.codex/worktrees/catch-redesign-20261118/DataMiningProject/CATCH/ts_benchmark/evaluation/metrics/utils.py", line 18, in <module>
+    from statsmodels.tsa.stattools import acf
+ModuleNotFoundError: No module named 'statsmodels'
+
+----------------------------------------------------------------------
+Ran 15 tests in 2.045s
+
+FAILED (errors=1)
+Total trainable parameters: 36800
+Epoch: 1 cost time: 0.42188310623168945
+Epoch: 1, Steps: 33 | Train Loss: 1.0086778 Vali Loss: 0.9159617
+Validation loss decreased (inf --> 0.915962).  Saving model ...
+Updating learning rate to 0.0001
+Total trainable parameters: 36800
+Epoch: 1 cost time: 0.14721369743347168
+Epoch: 1, Steps: 33 | Train Loss: 1.0086778 Vali Loss: 0.9159617
+Validation loss decreased (inf --> 0.915962).  Saving model ...
+Updating learning rate to 0.0001
+	 testing time loss: [1.3156257  0.20503023 0.7994976  0.603992   0.48696634] | 
+ testing fre loss: [2.256916  2.2108045 2.256837  2.281797  2.287516 ]
+	 testing time loss: [1.3156257  0.20503023 0.7994976  0.603992   0.48696634] | 
+ testing fre loss: [2.256916  2.2108045 2.256837  2.281797  2.287516 ]
