@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/tmp/catch-copyprior-controller-v2.py", line 102, in <module>
+    wait('source-freeze',[submit_source()])
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/catch-copyprior-controller-v2.py", line 76, in wait
+    event('failure',stage=stage,jobs=bad);raise RuntimeError(f'{stage}: native job failure or vanished wrapper')
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: source-freeze: native job failure or vanished wrapper

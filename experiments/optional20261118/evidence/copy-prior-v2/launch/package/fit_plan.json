@@ -1,0 +1,329 @@
+{
+  "jobs": [
+    {
+      "candidate": "copy-copy_lc_pc-frequency-2021",
+      "gpu": "0",
+      "job_name": "opt-copyprior-fit-copy-copy_lc_pc-frequency-2021-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.optional20261118.copy_prior",
+        "train",
+        "--freeze",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/copy-prior-v2/source_freeze.json",
+        "--candidate",
+        "copy-copy_lc_pc-frequency-2021",
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "candidate": "copy-copy_lc_pc-frequency-3021",
+      "gpu": "1",
+      "job_name": "opt-copyprior-fit-copy-copy_lc_pc-frequency-3021-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.optional20261118.copy_prior",
+        "train",
+        "--freeze",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/copy-prior-v2/source_freeze.json",
+        "--candidate",
+        "copy-copy_lc_pc-frequency-3021",
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "candidate": "copy-copy_lc_pc-frequency-4021",
+      "gpu": "0",
+      "job_name": "opt-copyprior-fit-copy-copy_lc_pc-frequency-4021-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.optional20261118.copy_prior",
+        "train",
+        "--freeze",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/copy-prior-v2/source_freeze.json",
+        "--candidate",
+        "copy-copy_lc_pc-frequency-4021",
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "candidate": "copy-copy_lc_pc-shared-2021",
+      "gpu": "1",
+      "job_name": "opt-copyprior-fit-copy-copy_lc_pc-shared-2021-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.optional20261118.copy_prior",
+        "train",
+        "--freeze",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/copy-prior-v2/source_freeze.json",
+        "--candidate",
+        "copy-copy_lc_pc-shared-2021",
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "candidate": "copy-copy_lc_pc-shared-3021",
+      "gpu": "0",
+      "job_name": "opt-copyprior-fit-copy-copy_lc_pc-shared-3021-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.optional20261118.copy_prior",
+        "train",
+        "--freeze",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/copy-prior-v2/source_freeze.json",
+        "--candidate",
+        "copy-copy_lc_pc-shared-3021",
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "candidate": "copy-copy_lc_pc-shared-4021",
+      "gpu": "1",
+      "job_name": "opt-copyprior-fit-copy-copy_lc_pc-shared-4021-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.optional20261118.copy_prior",
+        "train",
+        "--freeze",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/copy-prior-v2/source_freeze.json",
+        "--candidate",
+        "copy-copy_lc_pc-shared-4021",
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "candidate": "copy-copy_cross_loop-frequency-2021",
+      "gpu": "0",
+      "job_name": "opt-copyprior-fit-copy-copy_cross_loop-frequency-2021-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.optional20261118.copy_prior",
+        "train",
+        "--freeze",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/copy-prior-v2/source_freeze.json",
+        "--candidate",
+        "copy-copy_cross_loop-frequency-2021",
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "candidate": "copy-copy_cross_loop-frequency-3021",
+      "gpu": "1",
+      "job_name": "opt-copyprior-fit-copy-copy_cross_loop-frequency-3021-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.optional20261118.copy_prior",
+        "train",
+        "--freeze",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/copy-prior-v2/source_freeze.json",
+        "--candidate",
+        "copy-copy_cross_loop-frequency-3021",
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "candidate": "copy-copy_cross_loop-frequency-4021",
+      "gpu": "0",
+      "job_name": "opt-copyprior-fit-copy-copy_cross_loop-frequency-4021-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.optional20261118.copy_prior",
+        "train",
+        "--freeze",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/copy-prior-v2/source_freeze.json",
+        "--candidate",
+        "copy-copy_cross_loop-frequency-4021",
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "candidate": "copy-copy_cross_loop-shared-2021",
+      "gpu": "1",
+      "job_name": "opt-copyprior-fit-copy-copy_cross_loop-shared-2021-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.optional20261118.copy_prior",
+        "train",
+        "--freeze",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/copy-prior-v2/source_freeze.json",
+        "--candidate",
+        "copy-copy_cross_loop-shared-2021",
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "candidate": "copy-copy_cross_loop-shared-3021",
+      "gpu": "0",
+      "job_name": "opt-copyprior-fit-copy-copy_cross_loop-shared-3021-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.optional20261118.copy_prior",
+        "train",
+        "--freeze",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/copy-prior-v2/source_freeze.json",
+        "--candidate",
+        "copy-copy_cross_loop-shared-3021",
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "candidate": "copy-copy_cross_loop-shared-4021",
+      "gpu": "1",
+      "job_name": "opt-copyprior-fit-copy-copy_cross_loop-shared-4021-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.optional20261118.copy_prior",
+        "train",
+        "--freeze",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/copy-prior-v2/source_freeze.json",
+        "--candidate",
+        "copy-copy_cross_loop-shared-4021",
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "candidate": "prior-shuffle19018-2021",
+      "gpu": "0",
+      "job_name": "opt-copyprior-fit-prior-shuffle19018-2021-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.optional20261118.copy_prior",
+        "train",
+        "--freeze",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/copy-prior-v2/source_freeze.json",
+        "--candidate",
+        "prior-shuffle19018-2021",
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "candidate": "prior-shuffle19018-3021",
+      "gpu": "1",
+      "job_name": "opt-copyprior-fit-prior-shuffle19018-3021-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.optional20261118.copy_prior",
+        "train",
+        "--freeze",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/copy-prior-v2/source_freeze.json",
+        "--candidate",
+        "prior-shuffle19018-3021",
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "candidate": "prior-shuffle19018-4021",
+      "gpu": "0",
+      "job_name": "opt-copyprior-fit-prior-shuffle19018-4021-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.optional20261118.copy_prior",
+        "train",
+        "--freeze",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/copy-prior-v2/source_freeze.json",
+        "--candidate",
+        "prior-shuffle19018-4021",
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "candidate": "prior-shuffle19019-2021",
+      "gpu": "1",
+      "job_name": "opt-copyprior-fit-prior-shuffle19019-2021-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.optional20261118.copy_prior",
+        "train",
+        "--freeze",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/copy-prior-v2/source_freeze.json",
+        "--candidate",
+        "prior-shuffle19019-2021",
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "candidate": "prior-shuffle19019-3021",
+      "gpu": "0",
+      "job_name": "opt-copyprior-fit-prior-shuffle19019-3021-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.optional20261118.copy_prior",
+        "train",
+        "--freeze",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/copy-prior-v2/source_freeze.json",
+        "--candidate",
+        "prior-shuffle19019-3021",
+        "--device",
+        "cuda:0"
+      ]
+    },
+    {
+      "candidate": "prior-shuffle19019-4021",
+      "gpu": "1",
+      "job_name": "opt-copyprior-fit-prior-shuffle19019-4021-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.optional20261118.copy_prior",
+        "train",
+        "--freeze",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/copy-prior-v2/source_freeze.json",
+        "--candidate",
+        "prior-shuffle19019-4021",
+        "--device",
+        "cuda:0"
+      ]
+    }
+  ],
+  "submissions_made": false
+}

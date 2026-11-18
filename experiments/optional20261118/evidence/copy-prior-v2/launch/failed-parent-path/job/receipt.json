@@ -1,0 +1,31 @@
+{
+  "name": "opt-copyprior-source-freeze-v2",
+  "hostname": "f71de4630dd3",
+  "pid": 1401601,
+  "gpu": "cpu",
+  "cuda_visible_devices": "",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.optional20261118.copy_prior_evaluate",
+    "freeze",
+    "--package-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/copy-prior-v2",
+    "--data-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/prepared-v2",
+    "--main-receipt",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/main-package-receipt.json",
+    "--enhancement-receipt",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/enhancement-v2/enhancement-package-receipt.json"
+  ],
+  "threads": 2,
+  "parent_commit": "7e753e23908ba438f537eded19f083e10890952c",
+  "started_utc": "2026-11-18T10:33:07.911559+00:00",
+  "status": "FAILED",
+  "exit_code": 1,
+  "seconds": 59.24859199114144,
+  "ended_utc": "2026-11-18T10:34:07.160906+00:00",
+  "child_peak_rss_kib": 513436
+}
