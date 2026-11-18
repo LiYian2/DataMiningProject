@@ -1,0 +1,21 @@
+{
+  "ledger": {
+    "name": "optional-gdn-v1-freeze-attacks",
+    "gpu": "cpu",
+    "socket": "/tmp/catch-redesign-20261118-cpu.sock",
+    "tsp_id": 59,
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.optional20261118.gdn_control",
+      "freeze-attacks",
+      "--package",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/gdn-v1"
+    ],
+    "source_commit": "1a0b67516c344ebb5f7125a7a3d20390ad0a8187",
+    "submitted_utc": "2026-11-18T11:00:10.317750+00:00"
+  },
+  "intent_sha256": "6cb04b4455e21e32c9429542639efc0ad0d5eeadd9fc0ededbdf73161aeae813",
+  "ledger_sha256": "6c93746d32c1d278ac38ea0bdaa76e965e83b2d1904da09b5580af6f46f929c2"
+}

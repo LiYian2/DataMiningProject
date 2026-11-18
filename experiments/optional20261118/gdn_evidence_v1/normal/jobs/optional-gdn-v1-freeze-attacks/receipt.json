@@ -1,0 +1,25 @@
+{
+  "name": "optional-gdn-v1-freeze-attacks",
+  "hostname": "f71de4630dd3",
+  "pid": 1427932,
+  "gpu": "cpu",
+  "cuda_visible_devices": "",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.optional20261118.gdn_control",
+    "freeze-attacks",
+    "--package",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/gdn-v1"
+  ],
+  "threads": 2,
+  "parent_commit": "1a0b67516c344ebb5f7125a7a3d20390ad0a8187",
+  "started_utc": "2026-11-18T11:00:10.374382+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 61.08854565490037,
+  "ended_utc": "2026-11-18T11:01:11.463571+00:00",
+  "child_peak_rss_kib": 515796
+}

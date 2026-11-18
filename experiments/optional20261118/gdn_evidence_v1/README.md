@@ -16,3 +16,11 @@ before test input, then all six prediction jobs before label evaluation.
 
 Large checkpoints and prediction arrays remain remote. The completed package and
 independent arithmetic review will be archived separately after actual acceptance.
+
+`normal/` now authenticates all six completed15360-update fits, their ten normal
+validation points, both checkpoints' thresholds and the unified pre-test freeze.
+`NORMAL_REVIEW.json` independently rechecks original hashes, normal selection,
+paired input order,36 calibration identities,110370 common points and857/428
+complete report counts. It does not use test outcomes. All native fits and outer
+jobs completed successfully; the six test prediction jobs then entered the same
+existing FIFO queues. No failed GDN attempt or parameter rescue occurred.
