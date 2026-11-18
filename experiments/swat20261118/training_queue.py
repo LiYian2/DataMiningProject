@@ -46,7 +46,7 @@ def wait_all(names):
         time.sleep(20)
 
 
-def launch(module):
+def launch(module, leading_pair=False):
     package = SWAT / f"{module}-v1"
     name = f"swat-{module}-freeze-v1"
     if module == "calibration":
@@ -72,15 +72,21 @@ def launch(module):
     by_id = {t["id"]: t for t in tasks}
     if len(by_id) != len(tasks) or set(by_id) != expected:
         raise ValueError("The frozen fit identities differ from the 6+9 plan")
+    admitted_cards = set()
+    submitted = 0
     for identity, gpu in BINDINGS.items():
-        if identity in by_id:
+        if identity in by_id and (not leading_pair or gpu not in admitted_cards):
             task = by_id[identity]
             job = task.get("job_name", f"swat-bridge-{identity}-v1")
             checked_submit(job, gpu, task["command"])
-    print(f"{module}: all {len(tasks)} formal fits submitted", flush=True)
+            admitted_cards.add(gpu)
+            submitted += 1
+    print(f"{module}: {submitted}/{len(tasks)} formal fits submitted or recovered", flush=True)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("module", choices=("calibration", "bridge"))
-    launch(parser.parse_args().module)
+    parser.add_argument("--leading-pair", action="store_true", help="Start one fit per card while the other module freezes.")
+    args = parser.parse_args()
+    launch(args.module, args.leading_pair)
