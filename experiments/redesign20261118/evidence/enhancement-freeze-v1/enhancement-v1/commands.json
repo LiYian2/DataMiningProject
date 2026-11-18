@@ -1,0 +1,219 @@
+{
+  "stages": [
+    {
+      "stage": "physical-submit",
+      "resource": "metadata/submission",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.redesign20261118.secondary_control",
+        "physical-submit",
+        "--main-package-receipt",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/main-package-receipt.json"
+      ]
+    },
+    {
+      "stage": "physical-select",
+      "resource": "metadata/submission",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.redesign20261118.secondary_control",
+        "physical-select"
+      ]
+    },
+    {
+      "stage": "generic-submit",
+      "resource": "metadata/submission",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.redesign20261118.secondary_control",
+        "generic-submit"
+      ]
+    },
+    {
+      "stage": "physical-freeze",
+      "resource": "metadata/submission",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.redesign20261118.secondary_control",
+        "freeze"
+      ]
+    },
+    {
+      "stage": "formal-submit",
+      "resource": "metadata/submission",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.redesign20261118.secondary_control",
+        "formal-submit"
+      ]
+    },
+    {
+      "stage": "formal-audit",
+      "resource": "metadata/submission",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.redesign20261118.secondary_control",
+        "formal-audit"
+      ]
+    },
+    {
+      "stage": "prior-freeze",
+      "resource": "metadata/submission",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.redesign20261118.secondary_inference",
+        "freeze",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/enhancement-v1/prior",
+        "--data-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/prepared-v2",
+        "--main-package-receipt",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/main-package-receipt.json"
+      ]
+    },
+    {
+      "stage": "prior-normal",
+      "resource": "one GPU; two threads",
+      "command_source": "prior/worker_plan.json after prior-freeze; wrap each unique-checkpoint entry"
+    },
+    {
+      "stage": "prior-calibrate",
+      "resource": "CPU; two threads",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.redesign20261118.secondary_inference",
+        "calibrate",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/enhancement-v1/prior"
+      ]
+    },
+    {
+      "stage": "prior-freeze-attacks",
+      "resource": "metadata/submission",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.redesign20261118.secondary_inference",
+        "freeze-attacks",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/enhancement-v1/prior"
+      ]
+    },
+    {
+      "stage": "prior-attack",
+      "resource": "one GPU; two threads",
+      "command_source": "prior/worker_plan.json after prior-freeze; wrap each unique-checkpoint entry"
+    },
+    {
+      "stage": "prior-evaluate-best",
+      "resource": "CPU; two threads",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.redesign20261118.secondary_inference",
+        "evaluate",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/enhancement-v1/prior",
+        "--choice",
+        "best"
+      ]
+    },
+    {
+      "stage": "prior-evaluate-terminal",
+      "resource": "CPU; two threads",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.redesign20261118.secondary_inference",
+        "evaluate",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/enhancement-v1/prior",
+        "--choice",
+        "terminal"
+      ]
+    },
+    {
+      "stage": "prior-summarize",
+      "resource": "CPU; two threads",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.redesign20261118.secondary_inference",
+        "summarize",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/enhancement-v1/prior"
+      ]
+    },
+    {
+      "stage": "e-fit",
+      "resource": "CPU; two threads",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.redesign20261118.e_only_if",
+        "fit-normal",
+        "--data-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/prepared-v2",
+        "--out",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/enhancement-v1/e-only-fit",
+        "--threads",
+        "2"
+      ]
+    },
+    {
+      "stage": "e-attack",
+      "resource": "CPU; two threads",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.redesign20261118.e_only_if",
+        "attack",
+        "--data-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/prepared-v2",
+        "--fit-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/enhancement-v1/e-only-fit",
+        "--main-package-receipt",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/main-package-receipt.json",
+        "--out",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/enhancement-v1/e-only-results"
+      ]
+    },
+    {
+      "stage": "local-phase",
+      "resource": "one GPU; two threads",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/redesign20261118/synthetic_replay.py",
+        "--archive",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/synthetic-13911960",
+        "--out",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/enhancement-v1/local-phase-replay",
+        "--include-local-phase"
+      ]
+    }
+  ],
+  "submissions_made": false
+}
