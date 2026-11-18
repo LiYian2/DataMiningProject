@@ -195,8 +195,34 @@ for prefix,keys in (
     ('normal',('block','checkpoint_choice','variant','mask','metric','contrast'))):
     summary_check(rows(P/f'summary/paired_{prefix}_metrics.csv'),rows(P/f'summary/paired_{prefix}_summary.csv'),keys)
 
+# Recompute raw report/normal contrasts from their authenticated source rows,
+# rather than accepting a consistently altered difference plus its summary.
+normal=rows(P/'summary/normal_diagnostics.csv')
+for row in normal:
+    candidates={item['id']:item for item in catalogs[row['block'],row['checkpoint_choice']]['candidates']}
+    close(row['validation_mse'],candidates[row['id']]['normal_validation_mse'],'Normal MSE differs from frozen catalog')
+for prefix,source,keys in (
+        ('report',reports,('record','cadence','threshold_kind','quantile','primary')),
+        ('normal',normal,())):
+    source_index={tuple(row[k] for k in ('block','checkpoint_choice','seed',*keys,'variant','mask')):row for row in source}
+    need(len(source_index)==len(source),'Duplicate paired metric source')
+    for row in rows(P/f'summary/paired_{prefix}_metrics.csv'):
+        identity=tuple(row[k] for k in ('block','checkpoint_choice','seed',*keys))
+        metric=row['metric'];variant=row['variant'];mask=row['mask'];contrast=row['contrast']
+        def value(v,m='frequency'):return float(source_index[(*identity,v,m)][metric])
+        if row['block']=='prior':
+            need(contrast=='physical_minus_comparator','Unknown prior metric contrast')
+            comparator=statistics.mean(value(f'shuffle{s}') for s in (19017,19018,19019)) if variant=='mean_three_fixed_shuffles' else value(variant)
+            difference=value('physical')-comparator
+        elif contrast=='controller_minus_copy':difference=value('controller',mask)-value(variant,mask)
+        elif contrast=='copy_minus_B':difference=value(variant,mask)-value('B',mask)
+        else:
+            need(contrast=='mask_interaction','Unknown copy metric contrast')
+            difference=(value('controller','frequency')-value(variant,'frequency'))-(value('controller','shared')-value(variant,'shared'))
+        close(row['value'],difference,'Independent paired '+prefix+' difference differs')
+
 # Recompute every off-diagonal paired difference from authenticated normal graphs.
-normal=rows(P/'summary/normal_diagnostics.csv');matrices={}
+matrices={}
 for row in normal:
     if row['block']!='prior':continue
     path=Path(row['graph_path']);graph=read(bind(path,summary['input_sha256'][str(path)]))

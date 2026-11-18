@@ -70,6 +70,27 @@ def main():
             cp.write(proof,changed)
             rejected=run('reject-forged-AP');assert rejected.returncode!=0 and 'Independent paired AP difference differs' in rejected.stderr
         finally:path.write_bytes(before);proof.write_bytes(receipt)
+        for prefix in ('report','normal'):
+            path=package/f'summary/paired_{prefix}_metrics.csv';before=path.read_bytes();receipt=proof.read_bytes()
+            stats=package/f'summary/paired_{prefix}_summary.csv';stats_before=stats.read_bytes()
+            try:
+                with path.open() as f:reader=csv.DictReader(f);names=reader.fieldnames;values=list(reader)
+                with stats.open() as f:reader=csv.DictReader(f);stats_names=reader.fieldnames;statistics_rows=list(reader)
+                # Shift every seed equally and also update the corresponding
+                # mean/signs. A summary-only check would accept this forgery.
+                for row in values:row['value']=str(float(row['value'])+1)
+                for row in statistics_rows:
+                    row['mean']=str(float(row['mean'])+1)
+                    row['positive']='3';row['zero']='0';row['negative']='0'
+                for target,columns,entries in ((path,names,values),(stats,stats_names,statistics_rows)):
+                    with target.open('w',newline='') as f:writer=csv.DictWriter(f,fieldnames=columns);writer.writeheader();writer.writerows(entries)
+                changed=json.loads(receipt)
+                for item in changed['artifacts']:
+                    if item['path'] in (str(path),str(stats)):item['sha256']=cp.sha(Path(item['path']))
+                cp.write(proof,changed)
+                rejected=run('reject-forged-'+prefix)
+                assert rejected.returncode!=0 and 'Independent paired '+prefix+' difference differs' in rejected.stderr,rejected.stderr
+            finally:path.write_bytes(before);stats.write_bytes(stats_before);proof.write_bytes(receipt)
         path=jobs/'jobs/opt-copyprior-evaluate-copy-best-v2/receipt.json';before=path.read_bytes();receipt=proof.read_bytes()
         try:
             changed=json.loads(before);changed['started_utc']='2026-11-18T05:01:00+00:00';cp.write(path,changed)
@@ -77,7 +98,7 @@ def main():
             rejected=run('reject-early-evaluation');assert rejected.returncode!=0 and 'Stage barrier time order differs: attack->evaluate' in rejected.stderr
         finally:path.write_bytes(before);proof.write_bytes(receipt)
     print(json.dumps(dict(status='PASS',checks=['full_96_identity_native_consumer','rehashed_false_AP_contrast_refused',
-        'rehashed_prebarrier_evaluation_refused'],real_experiment_inputs_read=False),indent=2))
+        'consistently_rehashed_false_report_and_normal_contrasts_refused','rehashed_prebarrier_evaluation_refused'],real_experiment_inputs_read=False),indent=2))
 
 
 if __name__=='__main__':main()
