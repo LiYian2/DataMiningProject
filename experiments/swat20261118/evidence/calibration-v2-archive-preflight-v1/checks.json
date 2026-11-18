@@ -1,0 +1,41 @@
+{
+  "status": "PASSED",
+  "captured_utc": "2026-11-18T17:45:33.862391+00:00",
+  "command": [
+    "python3",
+    "-B",
+    "-m",
+    "experiments.swat20261118.calibration_v2_archive_checks"
+  ],
+  "checks": 5,
+  "exit_code": 0,
+  "source_sha256": {
+    "experiments/swat20261118/calibration_v2_archive.py": "5ebe30c4395f699e7f50fc0d07d168502c0a65af7a887a32ebeebe7693364365",
+    "experiments/swat20261118/calibration_v2_archive_checks.py": "aa72642dc5efcaf32bc938991b6c4794a26c3489db1b0aa183aecf5d4233edf1",
+    "experiments/swat20261118/calibration_v2_archive_protocol.md": "81b8498bd6545269876e824375e55c29f062d51229fa5375778cd241e8d953d3"
+  },
+  "unchanged_frozen_core": [
+    {
+      "path": "experiments/swat20261118/calibration_v2.py",
+      "sha256": "81c8d132a6cbbf471d11fb4a74f794a11d90c220329c87f4a24b62f497c6a672"
+    },
+    {
+      "path": "experiments/swat20261118/calibration_v2_checks.py",
+      "sha256": "361f3b9a37d11ee439a056bcdb2e9a0467637f182d3a4874a5f51155d782382d"
+    },
+    {
+      "path": "experiments/swat20261118/calibration_v2_protocol.md",
+      "sha256": "678dd81e1f8a75725325cd5eacfddf16be1993c0b8ccc7e22048cc2ab1e723d0"
+    }
+  ],
+  "unchanged_post_contract_sha256": "774e473580b923f614378214075ec22d9deea61264e64817b59de8f0c590dcd0",
+  "checks_scope": [
+    "No bulk/state read during lineage selection",
+    "Missing/foreign predecessor rejection",
+    "Literal false recovery admission",
+    "Tampered bytes and symlink rejection",
+    "Complete composed archive byte/hash roundtrip"
+  ],
+  "real_package_archive_executed": false,
+  "no_job_or_queue_changes": true
+}
