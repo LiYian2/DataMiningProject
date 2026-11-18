@@ -1,0 +1,25 @@
+{
+  "name": "swat-calibration-freeze-v2",
+  "gpu": "cpu",
+  "socket": "/tmp/catch-redesign-20261118-cpu.sock",
+  "tsp_id": 85,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.swat20261118.calibration_v2",
+    "freeze",
+    "--package-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+    "--previous-package",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1",
+    "--main-receipt",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/main-package-receipt.json",
+    "--job-name",
+    "swat-calibration-freeze-v2",
+    "--threads",
+    "2"
+  ],
+  "source_commit": "f30ad35695b6f1fa930c561e93ede490affa981d",
+  "submitted_utc": "2026-11-18T17:25:36.477254+00:00"
+}

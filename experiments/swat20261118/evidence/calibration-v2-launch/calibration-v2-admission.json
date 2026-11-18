@@ -1,0 +1,335 @@
+{
+  "before": {
+    "utc": "2026-11-18T17:26:51.419637+00:00",
+    "counts": {
+      "COMPLETED": 8,
+      "QUEUED": 13,
+      "FAILED": 10,
+      "RUNNING": 2,
+      "CANCELLED_BEFORE_START": 1
+    },
+    "in_progress": {
+      "swat-bridge-label-released-current-2021-v2": {
+        "gpu": 0,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-released-current-3021-v1": {
+        "gpu": 1,
+        "state": "FAILED"
+      },
+      "swat-bridge-label-released-current-3021-v2": {
+        "gpu": 1,
+        "state": "RUNNING",
+        "last_iter": 1500,
+        "epoch": 1,
+        "seconds_per_iter": 0.6562
+      },
+      "swat-bridge-label-released-current-4021-v2": {
+        "gpu": 1,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-strict-current-2021-v1": {
+        "gpu": 0,
+        "state": "FAILED"
+      },
+      "swat-bridge-label-strict-current-2021-v2": {
+        "gpu": 0,
+        "state": "RUNNING",
+        "last_iter": 4400,
+        "epoch": 2,
+        "seconds_per_iter": 0.5415
+      },
+      "swat-bridge-label-strict-current-3021-v2": {
+        "gpu": 0,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-strict-current-4021-v2": {
+        "gpu": 1,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-strict-released-2021-v2": {
+        "gpu": 0,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-strict-released-3021-v2": {
+        "gpu": 1,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-strict-released-4021-v2": {
+        "gpu": 0,
+        "state": "QUEUED"
+      },
+      "swat-calibration-label-2021-fit-v1": {
+        "gpu": 0,
+        "state": "FAILED"
+      },
+      "swat-calibration-label-2021-fit-v2": {
+        "gpu": 0,
+        "state": "QUEUED"
+      },
+      "swat-calibration-label-3021-fit-v1": {
+        "gpu": 1,
+        "state": "FAILED"
+      },
+      "swat-calibration-label-3021-fit-v2": {
+        "gpu": 1,
+        "state": "QUEUED"
+      },
+      "swat-calibration-label-4021-fit-v2": {
+        "gpu": 1,
+        "state": "QUEUED"
+      },
+      "swat-calibration-score-2021-fit-stable-v1": {
+        "gpu": 0,
+        "state": "FAILED"
+      },
+      "swat-calibration-score-2021-fit-stable-v2": {
+        "gpu": 0,
+        "state": "QUEUED"
+      },
+      "swat-calibration-score-2021-fit-v1": {
+        "gpu": 0,
+        "state": "FAILED"
+      },
+      "swat-calibration-score-3021-fit-stable-v1": {
+        "gpu": 1,
+        "state": "FAILED"
+      },
+      "swat-calibration-score-3021-fit-stable-v2": {
+        "gpu": 1,
+        "state": "QUEUED"
+      },
+      "swat-calibration-score-3021-fit-v1": {
+        "gpu": 1,
+        "state": "FAILED"
+      },
+      "swat-calibration-score-4021-fit-stable-v1": {
+        "gpu": 1,
+        "state": "FAILED"
+      },
+      "swat-calibration-score-4021-fit-stable-v2": {
+        "gpu": 1,
+        "state": "QUEUED"
+      },
+      "swat-calibration-score-4021-fit-v1": {
+        "gpu": 1,
+        "state": "FAILED"
+      }
+    },
+    "gpu": [
+      [
+        "0",
+        "17387",
+        "90",
+        "284.38"
+      ],
+      [
+        "1",
+        "14709",
+        "91",
+        "280.32"
+      ]
+    ],
+    "processes": [
+      [
+        "GPU-a9d66a06-acb4-f3a5-2f1a-d09810527397",
+        "1511109",
+        "17380"
+      ],
+      [
+        "GPU-bd399654-226a-ec8e-2c25-eec348c019ec",
+        "1657295",
+        "14702"
+      ]
+    ]
+  },
+  "smokes": [
+    {
+      "profile": "score",
+      "sha256": "315c01b3a5a80937619b450ab4381698e82cac752d321b3673ad7c8feb0304fa",
+      "wrapper_sha256": "f9fd0e348453910bc87e42f954f0c04d9f27b4eeea63c30e47f84cc1f68b86ae"
+    },
+    {
+      "profile": "label",
+      "sha256": "59481b727cabb7661b4bf74d9e6d3566bfd5d0e924b964117fc139d737e715e6",
+      "wrapper_sha256": "5ffb6a97c738ba32b63a9f657eebb44841e8789acbf91eef21baa33ce034b2f7"
+    }
+  ],
+  "freeze_sha256": "42ea4dfae96a0f85bea245e71e9fdf1633084d0510d6e45f6a53ddfc83cf8543",
+  "commands_sha256": "8b87f89bb10911f2ae917ca1e3ae7ea1f72c971696820361473ef534c3340db1",
+  "submissions": [
+    {
+      "sha256": "58e0c1b4aa09881a2dfa94f3b1bc594815fd64dcda423abad4151a4583128fc5",
+      "record": {
+        "name": "swat-calibration-score-2021-fit-stable-v2",
+        "gpu": 0,
+        "socket": "/tmp/catch-redesign-20261118-gpu0.sock",
+        "tsp_id": 376,
+        "command": [
+          "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+          "-B",
+          "-m",
+          "experiments.swat20261118.calibration_v2",
+          "fit",
+          "--package-dir",
+          "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+          "--id",
+          "calibration-score-2021",
+          "--job-name",
+          "swat-calibration-score-2021-fit-stable-v2",
+          "--threads",
+          "2",
+          "--mode",
+          "stable"
+        ],
+        "source_commit": "f30ad35695b6f1fa930c561e93ede490affa981d",
+        "submitted_utc": "2026-11-18T17:26:51.287003+00:00"
+      }
+    },
+    {
+      "sha256": "8a2fe49e4306b8a6b84971c25834f19bddf54a6a7013f23ce0c314515965c3ad",
+      "record": {
+        "name": "swat-calibration-score-3021-fit-stable-v2",
+        "gpu": 1,
+        "socket": "/tmp/catch-redesign-20261118-gpu1.sock",
+        "tsp_id": 402,
+        "command": [
+          "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+          "-B",
+          "-m",
+          "experiments.swat20261118.calibration_v2",
+          "fit",
+          "--package-dir",
+          "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+          "--id",
+          "calibration-score-3021",
+          "--job-name",
+          "swat-calibration-score-3021-fit-stable-v2",
+          "--threads",
+          "2",
+          "--mode",
+          "stable"
+        ],
+        "source_commit": "f30ad35695b6f1fa930c561e93ede490affa981d",
+        "submitted_utc": "2026-11-18T17:26:51.357044+00:00"
+      }
+    },
+    {
+      "sha256": "4a2d104be3fb1f4b3427c09eefe255a4a0cdd4f14ee8fc6baa371b5016b83f2a",
+      "record": {
+        "name": "swat-calibration-score-4021-fit-stable-v2",
+        "gpu": 1,
+        "socket": "/tmp/catch-redesign-20261118-gpu1.sock",
+        "tsp_id": 401,
+        "command": [
+          "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+          "-B",
+          "-m",
+          "experiments.swat20261118.calibration_v2",
+          "fit",
+          "--package-dir",
+          "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+          "--id",
+          "calibration-score-4021",
+          "--job-name",
+          "swat-calibration-score-4021-fit-stable-v2",
+          "--threads",
+          "2",
+          "--mode",
+          "stable"
+        ],
+        "source_commit": "f30ad35695b6f1fa930c561e93ede490affa981d",
+        "submitted_utc": "2026-11-18T17:26:51.339847+00:00"
+      }
+    },
+    {
+      "sha256": "b7cd5ae473c881ca29d7d073658a0bf30e9fbbd140c96be7f18f047a28f5cc92",
+      "record": {
+        "name": "swat-calibration-label-2021-fit-v2",
+        "gpu": 0,
+        "socket": "/tmp/catch-redesign-20261118-gpu0.sock",
+        "tsp_id": 375,
+        "command": [
+          "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+          "-B",
+          "-m",
+          "experiments.swat20261118.calibration_v2",
+          "fit",
+          "--package-dir",
+          "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+          "--id",
+          "calibration-label-2021",
+          "--job-name",
+          "swat-calibration-label-2021-fit-v2",
+          "--threads",
+          "2",
+          "--mode",
+          "released"
+        ],
+        "source_commit": "f30ad35695b6f1fa930c561e93ede490affa981d",
+        "submitted_utc": "2026-11-18T17:26:51.270362+00:00"
+      }
+    },
+    {
+      "sha256": "d17f6d4f572be6913379f6b647bbc639e0e1f4b89d43866bd90799da6d4b70cf",
+      "record": {
+        "name": "swat-calibration-label-3021-fit-v2",
+        "gpu": 1,
+        "socket": "/tmp/catch-redesign-20261118-gpu1.sock",
+        "tsp_id": 400,
+        "command": [
+          "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+          "-B",
+          "-m",
+          "experiments.swat20261118.calibration_v2",
+          "fit",
+          "--package-dir",
+          "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+          "--id",
+          "calibration-label-3021",
+          "--job-name",
+          "swat-calibration-label-3021-fit-v2",
+          "--threads",
+          "2",
+          "--mode",
+          "released"
+        ],
+        "source_commit": "f30ad35695b6f1fa930c561e93ede490affa981d",
+        "submitted_utc": "2026-11-18T17:26:51.322548+00:00"
+      }
+    },
+    {
+      "sha256": "9f692d0d7a3438a614930a07c4e14e6bb8a96a87376f517948986bfe7049b168",
+      "record": {
+        "name": "swat-calibration-label-4021-fit-v2",
+        "gpu": 1,
+        "socket": "/tmp/catch-redesign-20261118-gpu1.sock",
+        "tsp_id": 399,
+        "command": [
+          "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+          "-B",
+          "-m",
+          "experiments.swat20261118.calibration_v2",
+          "fit",
+          "--package-dir",
+          "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+          "--id",
+          "calibration-label-4021",
+          "--job-name",
+          "swat-calibration-label-4021-fit-v2",
+          "--threads",
+          "2",
+          "--mode",
+          "released"
+        ],
+        "source_commit": "f30ad35695b6f1fa930c561e93ede490affa981d",
+        "submitted_utc": "2026-11-18T17:26:51.304754+00:00"
+      }
+    }
+  ],
+  "utc": "2026-11-18T17:26:51.543863+00:00",
+  "slots": [
+    "2",
+    "2"
+  ]
+}

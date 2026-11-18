@@ -1,0 +1,169 @@
+{
+  "utc": "2026-11-18T17:25:34.786313+00:00",
+  "before": {
+    "utc": "2026-11-18T17:25:34.057260+00:00",
+    "counts": {
+      "COMPLETED": 5,
+      "QUEUED": 7,
+      "FAILED": 10,
+      "RUNNING": 2,
+      "CANCELLED_BEFORE_START": 1
+    },
+    "in_progress": {
+      "swat-bridge-label-released-current-2021-v2": {
+        "gpu": 0,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-released-current-3021-v1": {
+        "gpu": 1,
+        "state": "FAILED"
+      },
+      "swat-bridge-label-released-current-3021-v2": {
+        "gpu": 1,
+        "state": "RUNNING",
+        "last_iter": 1400,
+        "epoch": 1,
+        "seconds_per_iter": 0.4852
+      },
+      "swat-bridge-label-released-current-4021-v2": {
+        "gpu": 1,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-strict-current-2021-v1": {
+        "gpu": 0,
+        "state": "FAILED"
+      },
+      "swat-bridge-label-strict-current-2021-v2": {
+        "gpu": 0,
+        "state": "RUNNING",
+        "last_iter": 4300,
+        "epoch": 2,
+        "seconds_per_iter": 0.4978
+      },
+      "swat-bridge-label-strict-current-3021-v2": {
+        "gpu": 0,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-strict-current-4021-v2": {
+        "gpu": 1,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-strict-released-2021-v2": {
+        "gpu": 0,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-strict-released-3021-v2": {
+        "gpu": 1,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-strict-released-4021-v2": {
+        "gpu": 0,
+        "state": "QUEUED"
+      },
+      "swat-calibration-label-2021-fit-v1": {
+        "gpu": 0,
+        "state": "FAILED"
+      },
+      "swat-calibration-label-3021-fit-v1": {
+        "gpu": 1,
+        "state": "FAILED"
+      },
+      "swat-calibration-score-2021-fit-stable-v1": {
+        "gpu": 0,
+        "state": "FAILED"
+      },
+      "swat-calibration-score-2021-fit-v1": {
+        "gpu": 0,
+        "state": "FAILED"
+      },
+      "swat-calibration-score-3021-fit-stable-v1": {
+        "gpu": 1,
+        "state": "FAILED"
+      },
+      "swat-calibration-score-3021-fit-v1": {
+        "gpu": 1,
+        "state": "FAILED"
+      },
+      "swat-calibration-score-4021-fit-stable-v1": {
+        "gpu": 1,
+        "state": "FAILED"
+      },
+      "swat-calibration-score-4021-fit-v1": {
+        "gpu": 1,
+        "state": "FAILED"
+      }
+    },
+    "gpu": [
+      [
+        "0",
+        "17387",
+        "90",
+        "278.89"
+      ],
+      [
+        "1",
+        "14709",
+        "98",
+        "277.18"
+      ]
+    ],
+    "processes": [
+      [
+        "GPU-a9d66a06-acb4-f3a5-2f1a-d09810527397",
+        "1511109",
+        "17380"
+      ],
+      [
+        "GPU-bd399654-226a-ec8e-2c25-eec348c019ec",
+        "1657295",
+        "14702"
+      ]
+    ]
+  },
+  "submissions": [
+    {
+      "name": "swat-calibration-v2-gpu-smoke-score-v1",
+      "gpu": 0,
+      "socket": "/tmp/catch-redesign-20261118-gpu0.sock",
+      "tsp_id": 374,
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.swat20261118.calibration_v2_gpu_smoke",
+        "--profile",
+        "score",
+        "--out",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2-gpu-smoke-score-v1",
+        "--job-name",
+        "swat-calibration-v2-gpu-smoke-score-v1",
+        "--threads",
+        "2"
+      ],
+      "source_commit": "f30ad35695b6f1fa930c561e93ede490affa981d",
+      "submitted_utc": "2026-11-18T17:25:34.293890+00:00"
+    },
+    {
+      "name": "swat-calibration-v2-gpu-smoke-label-v1",
+      "gpu": 1,
+      "socket": "/tmp/catch-redesign-20261118-gpu1.sock",
+      "tsp_id": 398,
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.swat20261118.calibration_v2_gpu_smoke",
+        "--profile",
+        "label",
+        "--out",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2-gpu-smoke-label-v1",
+        "--job-name",
+        "swat-calibration-v2-gpu-smoke-label-v1",
+        "--threads",
+        "2"
+      ],
+      "source_commit": "f30ad35695b6f1fa930c561e93ede490affa981d",
+      "submitted_utc": "2026-11-18T17:25:34.364049+00:00"
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "freeze": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/freeze.json",
+    "sha256": "42ea4dfae96a0f85bea245e71e9fdf1633084d0510d6e45f6a53ddfc83cf8543"
+  },
+  "commands": [
+    {
+      "stage": "fit",
+      "id": "calibration-score-2021",
+      "job_name": "swat-calibration-score-2021-fit-stable-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.swat20261118.calibration_v2",
+        "fit",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+        "--id",
+        "calibration-score-2021",
+        "--job-name",
+        "swat-calibration-score-2021-fit-stable-v2",
+        "--threads",
+        "2",
+        "--mode",
+        "stable"
+      ],
+      "resource": "one assigned GPU and two CPU threads; root chooses concurrency/card",
+      "mode": "stable"
+    },
+    {
+      "stage": "fit",
+      "id": "calibration-score-3021",
+      "job_name": "swat-calibration-score-3021-fit-stable-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.swat20261118.calibration_v2",
+        "fit",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+        "--id",
+        "calibration-score-3021",
+        "--job-name",
+        "swat-calibration-score-3021-fit-stable-v2",
+        "--threads",
+        "2",
+        "--mode",
+        "stable"
+      ],
+      "resource": "one assigned GPU and two CPU threads; root chooses concurrency/card",
+      "mode": "stable"
+    },
+    {
+      "stage": "fit",
+      "id": "calibration-score-4021",
+      "job_name": "swat-calibration-score-4021-fit-stable-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.swat20261118.calibration_v2",
+        "fit",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+        "--id",
+        "calibration-score-4021",
+        "--job-name",
+        "swat-calibration-score-4021-fit-stable-v2",
+        "--threads",
+        "2",
+        "--mode",
+        "stable"
+      ],
+      "resource": "one assigned GPU and two CPU threads; root chooses concurrency/card",
+      "mode": "stable"
+    },
+    {
+      "stage": "fit",
+      "id": "calibration-label-2021",
+      "job_name": "swat-calibration-label-2021-fit-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.swat20261118.calibration_v2",
+        "fit",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+        "--id",
+        "calibration-label-2021",
+        "--job-name",
+        "swat-calibration-label-2021-fit-v2",
+        "--threads",
+        "2",
+        "--mode",
+        "released"
+      ],
+      "resource": "one assigned GPU and two CPU threads; root chooses concurrency/card",
+      "mode": "released"
+    },
+    {
+      "stage": "fit",
+      "id": "calibration-label-3021",
+      "job_name": "swat-calibration-label-3021-fit-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.swat20261118.calibration_v2",
+        "fit",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+        "--id",
+        "calibration-label-3021",
+        "--job-name",
+        "swat-calibration-label-3021-fit-v2",
+        "--threads",
+        "2",
+        "--mode",
+        "released"
+      ],
+      "resource": "one assigned GPU and two CPU threads; root chooses concurrency/card",
+      "mode": "released"
+    },
+    {
+      "stage": "fit",
+      "id": "calibration-label-4021",
+      "job_name": "swat-calibration-label-4021-fit-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.swat20261118.calibration_v2",
+        "fit",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+        "--id",
+        "calibration-label-4021",
+        "--job-name",
+        "swat-calibration-label-4021-fit-v2",
+        "--threads",
+        "2",
+        "--mode",
+        "released"
+      ],
+      "resource": "one assigned GPU and two CPU threads; root chooses concurrency/card",
+      "mode": "released"
+    },
+    {
+      "stage": "calibrate",
+      "id": "calibration-score-2021",
+      "job_name": "swat-calibration-score-2021-calibrate-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.swat20261118.calibration_v2",
+        "calibrate",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+        "--id",
+        "calibration-score-2021",
+        "--job-name",
+        "swat-calibration-score-2021-calibrate-v2",
+        "--threads",
+        "2"
+      ],
+      "resource": "one assigned GPU and two CPU threads; root chooses concurrency/card"
+    },
+    {
+      "stage": "calibrate",
+      "id": "calibration-score-3021",
+      "job_name": "swat-calibration-score-3021-calibrate-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.swat20261118.calibration_v2",
+        "calibrate",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+        "--id",
+        "calibration-score-3021",
+        "--job-name",
+        "swat-calibration-score-3021-calibrate-v2",
+        "--threads",
+        "2"
+      ],
+      "resource": "one assigned GPU and two CPU threads; root chooses concurrency/card"
+    },
+    {
+      "stage": "calibrate",
+      "id": "calibration-score-4021",
+      "job_name": "swat-calibration-score-4021-calibrate-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.swat20261118.calibration_v2",
+        "calibrate",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+        "--id",
+        "calibration-score-4021",
+        "--job-name",
+        "swat-calibration-score-4021-calibrate-v2",
+        "--threads",
+        "2"
+      ],
+      "resource": "one assigned GPU and two CPU threads; root chooses concurrency/card"
+    },
+    {
+      "stage": "calibrate",
+      "id": "calibration-label-2021",
+      "job_name": "swat-calibration-label-2021-calibrate-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.swat20261118.calibration_v2",
+        "calibrate",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+        "--id",
+        "calibration-label-2021",
+        "--job-name",
+        "swat-calibration-label-2021-calibrate-v2",
+        "--threads",
+        "2"
+      ],
+      "resource": "one assigned GPU and two CPU threads; root chooses concurrency/card"
+    },
+    {
+      "stage": "calibrate",
+      "id": "calibration-label-3021",
+      "job_name": "swat-calibration-label-3021-calibrate-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.swat20261118.calibration_v2",
+        "calibrate",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+        "--id",
+        "calibration-label-3021",
+        "--job-name",
+        "swat-calibration-label-3021-calibrate-v2",
+        "--threads",
+        "2"
+      ],
+      "resource": "one assigned GPU and two CPU threads; root chooses concurrency/card"
+    },
+    {
+      "stage": "calibrate",
+      "id": "calibration-label-4021",
+      "job_name": "swat-calibration-label-4021-calibrate-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.swat20261118.calibration_v2",
+        "calibrate",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+        "--id",
+        "calibration-label-4021",
+        "--job-name",
+        "swat-calibration-label-4021-calibrate-v2",
+        "--threads",
+        "2"
+      ],
+      "resource": "one assigned GPU and two CPU threads; root chooses concurrency/card"
+    },
+    {
+      "stage": "evaluate",
+      "id": "calibration-score-2021",
+      "job_name": "swat-calibration-score-2021-evaluate-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.swat20261118.calibration_v2",
+        "evaluate",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+        "--id",
+        "calibration-score-2021",
+        "--job-name",
+        "swat-calibration-score-2021-evaluate-v2",
+        "--threads",
+        "2"
+      ],
+      "resource": "one assigned GPU and two CPU threads; root chooses concurrency/card"
+    },
+    {
+      "stage": "evaluate",
+      "id": "calibration-score-3021",
+      "job_name": "swat-calibration-score-3021-evaluate-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.swat20261118.calibration_v2",
+        "evaluate",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+        "--id",
+        "calibration-score-3021",
+        "--job-name",
+        "swat-calibration-score-3021-evaluate-v2",
+        "--threads",
+        "2"
+      ],
+      "resource": "one assigned GPU and two CPU threads; root chooses concurrency/card"
+    },
+    {
+      "stage": "evaluate",
+      "id": "calibration-score-4021",
+      "job_name": "swat-calibration-score-4021-evaluate-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.swat20261118.calibration_v2",
+        "evaluate",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+        "--id",
+        "calibration-score-4021",
+        "--job-name",
+        "swat-calibration-score-4021-evaluate-v2",
+        "--threads",
+        "2"
+      ],
+      "resource": "one assigned GPU and two CPU threads; root chooses concurrency/card"
+    },
+    {
+      "stage": "evaluate",
+      "id": "calibration-label-2021",
+      "job_name": "swat-calibration-label-2021-evaluate-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.swat20261118.calibration_v2",
+        "evaluate",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+        "--id",
+        "calibration-label-2021",
+        "--job-name",
+        "swat-calibration-label-2021-evaluate-v2",
+        "--threads",
+        "2"
+      ],
+      "resource": "one assigned GPU and two CPU threads; root chooses concurrency/card"
+    },
+    {
+      "stage": "evaluate",
+      "id": "calibration-label-3021",
+      "job_name": "swat-calibration-label-3021-evaluate-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.swat20261118.calibration_v2",
+        "evaluate",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+        "--id",
+        "calibration-label-3021",
+        "--job-name",
+        "swat-calibration-label-3021-evaluate-v2",
+        "--threads",
+        "2"
+      ],
+      "resource": "one assigned GPU and two CPU threads; root chooses concurrency/card"
+    },
+    {
+      "stage": "evaluate",
+      "id": "calibration-label-4021",
+      "job_name": "swat-calibration-label-4021-evaluate-v2",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.swat20261118.calibration_v2",
+        "evaluate",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+        "--id",
+        "calibration-label-4021",
+        "--job-name",
+        "swat-calibration-label-4021-evaluate-v2",
+        "--threads",
+        "2"
+      ],
+      "resource": "one assigned GPU and two CPU threads; root chooses concurrency/card"
+    },
+    {
+      "stage": "freeze-models",
+      "job_name": "swat-calibration-freeze-models-v2",
+      "resource": "CPU; two threads",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.swat20261118.calibration_v2",
+        "freeze-models",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+        "--job-name",
+        "swat-calibration-freeze-models-v2",
+        "--threads",
+        "2"
+      ]
+    },
+    {
+      "stage": "freeze-tests",
+      "job_name": "swat-calibration-freeze-tests-v2",
+      "resource": "CPU; two threads",
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-B",
+        "-m",
+        "experiments.swat20261118.calibration_v2",
+        "freeze-tests",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+        "--job-name",
+        "swat-calibration-freeze-tests-v2",
+        "--threads",
+        "2"
+      ]
+    }
+  ],
+  "scheduling": "No submissions here. Require every predecessor native+outer job COMPLETED/exit0.",
+  "fallback": "Prior v1 numerical-failure admission for score only; no automatic retry or local failure placeholder",
+  "version": 2
+}
