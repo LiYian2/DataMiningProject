@@ -1,0 +1,43 @@
+{
+  "status": "VERIFIED_METADATA_ONLY",
+  "utc": "2026-11-18T12:44:09.494043+00:00",
+  "root": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118",
+  "official_freeze_sha256": "199ae2d06e8aa67b2c62ece928c38b667fde6781bd612ec99fcd7b62f84d5254",
+  "cache_manifest_sha256": "9231d303f4fe61b965900a79c1d99e8a546ae3209a0cf6b77370ff6e844a3317",
+  "raw": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/dataset/anomaly_detect/data/SWAT.csv",
+    "exists": true,
+    "bytes": 976006181,
+    "pinned_sha256": "a8bad2c5f770dbd04e7ad44f58f565caf1c4fe1a68ab62d2d8625adb4d4cdceb",
+    "rehash_performed": false
+  },
+  "arrays": {
+    "features.npy": {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.cache/swat/features.npy",
+      "bytes": 385527080,
+      "shape": [
+        944919,
+        51
+      ],
+      "dtype": "float64",
+      "pinned_sha256": "e032d674daa9c15c76a59e1819b5d342ec4c802b7311bf2491ec311e88bd4475",
+      "bulk_rehash_performed": false
+    },
+    "labels.npy": {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.cache/swat/labels.npy",
+      "bytes": 945047,
+      "shape": [
+        944919
+      ],
+      "dtype": "uint8",
+      "pinned_sha256": "58473d5d67df6f21649a0a9b182d790503bcface9ad265d6d033cd0a5c357e1e",
+      "bulk_rehash_performed": false
+    }
+  },
+  "new_model_forward": false,
+  "array_values_read": false,
+  "queue_changed": false,
+  "official_sources_unchanged": true,
+  "normal_rows": 495000,
+  "test_rows": 449919
+}
