@@ -1,0 +1,27 @@
+{
+  "state": "SUBMITTED",
+  "intent_sha256": "108d29c2fbb4322b1c9cb29fd0ec83120fe20bfb44775319e1632522045d1399",
+  "ledger": {
+    "name": "enhance-prior-physical-submit-v1",
+    "gpu": "cpu",
+    "socket": "/tmp/catch-redesign-20261118-cpu.sock",
+    "tsp_id": 34,
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.redesign20261118.enhancement_control",
+      "run",
+      "--package-dir",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/enhancement-v1",
+      "--stage",
+      "physical-submit",
+      "--job-name",
+      "enhance-prior-physical-submit-v1"
+    ],
+    "source_commit": "1b618a8f8d2f857e80643c88654790ffa84d06e1",
+    "submitted_utc": "2026-11-18T07:56:16.672845+00:00"
+  },
+  "ledger_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/enhance-prior-physical-submit-v1.json",
+  "ledger_sha256": "70f2e21f1bd7c46949672a57325c631c1ee66fceb4f3aedf1d475b0f2def479f"
+}

@@ -1,0 +1,29 @@
+{
+  "state": "INTENT",
+  "name": "enhance-prior-physical-freeze-v1",
+  "stage": "physical-freeze",
+  "candidate": null,
+  "choice": null,
+  "gpu": "cpu",
+  "threads": 2,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.redesign20261118.enhancement_control",
+    "run",
+    "--package-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/enhancement-v1",
+    "--stage",
+    "physical-freeze",
+    "--job-name",
+    "enhance-prior-physical-freeze-v1"
+  ],
+  "main_package_sha256": "92ec410c60994cccdc1fd46adff4ad93c7f2818c5f2340165ea6833a1f512523",
+  "freeze_sha256": "1582d9f4283de38f9b406df69fc2436858ad6b8019af9b7c7b86142ba2313fd4",
+  "commands_sha256": "525f2e831f09d52e29eec432a02b924b1f11136c83b535504ab20a0eebe3f56d",
+  "queue_socket": "/tmp/catch-redesign-20261118-cpu.sock",
+  "configured_queue_capacity": 2,
+  "source_commit": "872f615bc0deac0c003bab2f5649e049c169d40e",
+  "prepared_utc": "2026-11-18T08:07:32.613407+00:00"
+}

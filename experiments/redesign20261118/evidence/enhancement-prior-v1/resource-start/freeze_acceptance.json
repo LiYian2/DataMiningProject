@@ -1,0 +1,96 @@
+{
+  "job": {
+    "name": "enhancement-freeze-v1",
+    "hostname": "f71de4630dd3",
+    "pid": 1307611,
+    "gpu": "cpu",
+    "cuda_visible_devices": "",
+    "slurm_job_id": null,
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.redesign20261118.enhancement_control",
+      "freeze",
+      "--main-package-receipt",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/main-package-receipt.json",
+      "--package-dir",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/enhancement-v1"
+    ],
+    "threads": 2,
+    "parent_commit": "1b618a8f8d2f857e80643c88654790ffa84d06e1",
+    "started_utc": "2026-11-18T07:52:37.451999+00:00",
+    "status": "COMPLETED",
+    "exit_code": 0,
+    "seconds": 56.15209921635687,
+    "ended_utc": "2026-11-18T07:53:33.605096+00:00",
+    "child_peak_rss_kib": 26748
+  },
+  "job_sha256": "854a9720454cb668a6804012ce7f18e1cb4341c3b9d2b2ebd778977adf08d2ef",
+  "main_sha256": "92ec410c60994cccdc1fd46adff4ad93c7f2818c5f2340165ea6833a1f512523",
+  "freeze_present": true,
+  "commands_present": true,
+  "source_head": "1b618a8f8d2f857e80643c88654790ffa84d06e1",
+  "freeze_sha256": "1582d9f4283de38f9b406df69fc2436858ad6b8019af9b7c7b86142ba2313fd4",
+  "commands_sha256": "525f2e831f09d52e29eec432a02b924b1f11136c83b535504ab20a0eebe3f56d",
+  "common": {
+    "length": 256,
+    "batch_size": 32,
+    "updates": 8000,
+    "draws": 8,
+    "data_manifest_sha256": "f603b177523bb82ee710fe97a395cd6c595a5f7f40265b6c0eab295fb50efe3f"
+  },
+  "expected": {
+    "physical_pilots": 8,
+    "pilot_updates": 2000,
+    "new_prior_fits": 9,
+    "reused_main_fits": 3,
+    "choices": [
+      "best",
+      "terminal"
+    ],
+    "e_only_seeds": [
+      2021,
+      3021,
+      4021
+    ],
+    "phase_angles": [
+      45,
+      180
+    ],
+    "phase_durations": [
+      32,
+      128
+    ],
+    "phase_primary_neural_cells": 72
+  },
+  "allocated_container_hosts": [
+    "f71de4630dd3"
+  ],
+  "source_members": 23,
+  "command_stages": [
+    "physical-submit",
+    "physical-select",
+    "generic-submit",
+    "physical-freeze",
+    "formal-submit",
+    "formal-audit",
+    "prior-freeze",
+    "prior-normal",
+    "prior-calibrate",
+    "prior-freeze-attacks",
+    "prior-attack",
+    "prior-evaluate-best",
+    "prior-evaluate-terminal",
+    "prior-summarize",
+    "e-fit",
+    "e-attack",
+    "local-phase"
+  ],
+  "gate": "PASSED",
+  "queue_capacities": {
+    "gpu0": 4,
+    "gpu1": 4,
+    "cpu": 2
+  }
+}
