@@ -1,0 +1,9 @@
+# V2 calibration downstream controller launch
+
+The unique administrative controller started on the allocated A40 container at **2026-11-18 17:37:21 UTC**, PID **1679419**, with committed downstream source `481a45a`. Independent process enumeration found exactly one instance. The captured status is `RUNNING / WAIT_FITS`: score2021 and score3021 running, the other four formal identities pending; no completed model or attack result is claimed. stderr was empty. Root had already submitted all six v2 fits; the controller does not submit fits or change queue capacity.
+
+`immutable/` holds the launch intent, launch receipt, source/freeze contract and 17-task downstream plan. The plan has no fit tasks; every downstream identity is unique and ends `-v2`. Every pinned downstream source SHA was independently compared with local committed bytes. The v2 producer freeze SHA is `42ea4dfae96a0f85bea245e71e9fdf1633084d0510d6e45f6a53ddfc83cf8543`; controller contract SHA is `774e473580b923f614378214075ec22d9deea61264e64817b59de8f0c590dcd0`; downstream plan SHA is `54cab0486e8bcb04a91491a55356021dd106443870dc3c359edb6fc455b4ff1c`.
+
+`observed/` holds timed byte snapshots of live status, journal and controller logs. `capture_inventory.json` records their remote paths, byte hashes and observation time, plus the singleton process observation. The live remote files will change; these archived snapshots remain historical observations. Final native, outer-job and controller completion acceptance will be archived separately after the actual work completes.
+
+Remote control directory: `/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2-post-control`. The original failed v1 controller remains preserved and stopped. No arrays, checkpoints, serialized scalers or test performance were read for this launch evidence.

@@ -1,0 +1,352 @@
+[
+  {
+    "stage": "freeze-models",
+    "id": null,
+    "name": "swat-calibration-freeze-models-v2",
+    "gpu": "cpu",
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.swat20261118.calibration_v2",
+      "freeze-models",
+      "--package-dir",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+      "--job-name",
+      "swat-calibration-freeze-models-v2",
+      "--threads",
+      "2"
+    ]
+  },
+  {
+    "stage": "calibrate",
+    "id": "calibration-score-2021",
+    "name": "swat-calibration-score-2021-calibrate-v2",
+    "gpu": "0",
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.swat20261118.calibration_v2",
+      "calibrate",
+      "--package-dir",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+      "--id",
+      "calibration-score-2021",
+      "--job-name",
+      "swat-calibration-score-2021-calibrate-v2",
+      "--threads",
+      "2"
+    ]
+  },
+  {
+    "stage": "calibrate",
+    "id": "calibration-score-3021",
+    "name": "swat-calibration-score-3021-calibrate-v2",
+    "gpu": "1",
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.swat20261118.calibration_v2",
+      "calibrate",
+      "--package-dir",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+      "--id",
+      "calibration-score-3021",
+      "--job-name",
+      "swat-calibration-score-3021-calibrate-v2",
+      "--threads",
+      "2"
+    ]
+  },
+  {
+    "stage": "calibrate",
+    "id": "calibration-score-4021",
+    "name": "swat-calibration-score-4021-calibrate-v2",
+    "gpu": "0",
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.swat20261118.calibration_v2",
+      "calibrate",
+      "--package-dir",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+      "--id",
+      "calibration-score-4021",
+      "--job-name",
+      "swat-calibration-score-4021-calibrate-v2",
+      "--threads",
+      "2"
+    ]
+  },
+  {
+    "stage": "calibrate",
+    "id": "calibration-label-2021",
+    "name": "swat-calibration-label-2021-calibrate-v2",
+    "gpu": "1",
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.swat20261118.calibration_v2",
+      "calibrate",
+      "--package-dir",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+      "--id",
+      "calibration-label-2021",
+      "--job-name",
+      "swat-calibration-label-2021-calibrate-v2",
+      "--threads",
+      "2"
+    ]
+  },
+  {
+    "stage": "calibrate",
+    "id": "calibration-label-3021",
+    "name": "swat-calibration-label-3021-calibrate-v2",
+    "gpu": "0",
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.swat20261118.calibration_v2",
+      "calibrate",
+      "--package-dir",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+      "--id",
+      "calibration-label-3021",
+      "--job-name",
+      "swat-calibration-label-3021-calibrate-v2",
+      "--threads",
+      "2"
+    ]
+  },
+  {
+    "stage": "calibrate",
+    "id": "calibration-label-4021",
+    "name": "swat-calibration-label-4021-calibrate-v2",
+    "gpu": "1",
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.swat20261118.calibration_v2",
+      "calibrate",
+      "--package-dir",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+      "--id",
+      "calibration-label-4021",
+      "--job-name",
+      "swat-calibration-label-4021-calibrate-v2",
+      "--threads",
+      "2"
+    ]
+  },
+  {
+    "stage": "freeze-tests",
+    "id": null,
+    "name": "swat-calibration-freeze-tests-v2",
+    "gpu": "cpu",
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.swat20261118.calibration_v2",
+      "freeze-tests",
+      "--package-dir",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+      "--job-name",
+      "swat-calibration-freeze-tests-v2",
+      "--threads",
+      "2"
+    ]
+  },
+  {
+    "stage": "evaluate",
+    "id": "calibration-score-2021",
+    "name": "swat-calibration-score-2021-evaluate-v2",
+    "gpu": "0",
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.swat20261118.calibration_v2",
+      "evaluate",
+      "--package-dir",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+      "--id",
+      "calibration-score-2021",
+      "--job-name",
+      "swat-calibration-score-2021-evaluate-v2",
+      "--threads",
+      "2"
+    ]
+  },
+  {
+    "stage": "evaluate",
+    "id": "calibration-score-3021",
+    "name": "swat-calibration-score-3021-evaluate-v2",
+    "gpu": "1",
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.swat20261118.calibration_v2",
+      "evaluate",
+      "--package-dir",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+      "--id",
+      "calibration-score-3021",
+      "--job-name",
+      "swat-calibration-score-3021-evaluate-v2",
+      "--threads",
+      "2"
+    ]
+  },
+  {
+    "stage": "evaluate",
+    "id": "calibration-score-4021",
+    "name": "swat-calibration-score-4021-evaluate-v2",
+    "gpu": "0",
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.swat20261118.calibration_v2",
+      "evaluate",
+      "--package-dir",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+      "--id",
+      "calibration-score-4021",
+      "--job-name",
+      "swat-calibration-score-4021-evaluate-v2",
+      "--threads",
+      "2"
+    ]
+  },
+  {
+    "stage": "evaluate",
+    "id": "calibration-label-2021",
+    "name": "swat-calibration-label-2021-evaluate-v2",
+    "gpu": "1",
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.swat20261118.calibration_v2",
+      "evaluate",
+      "--package-dir",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+      "--id",
+      "calibration-label-2021",
+      "--job-name",
+      "swat-calibration-label-2021-evaluate-v2",
+      "--threads",
+      "2"
+    ]
+  },
+  {
+    "stage": "evaluate",
+    "id": "calibration-label-3021",
+    "name": "swat-calibration-label-3021-evaluate-v2",
+    "gpu": "0",
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.swat20261118.calibration_v2",
+      "evaluate",
+      "--package-dir",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+      "--id",
+      "calibration-label-3021",
+      "--job-name",
+      "swat-calibration-label-3021-evaluate-v2",
+      "--threads",
+      "2"
+    ]
+  },
+  {
+    "stage": "evaluate",
+    "id": "calibration-label-4021",
+    "name": "swat-calibration-label-4021-evaluate-v2",
+    "gpu": "1",
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.swat20261118.calibration_v2",
+      "evaluate",
+      "--package-dir",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+      "--id",
+      "calibration-label-4021",
+      "--job-name",
+      "swat-calibration-label-4021-evaluate-v2",
+      "--threads",
+      "2"
+    ]
+  },
+  {
+    "stage": "summarize",
+    "id": null,
+    "name": "swat-calibration-summarize-v2",
+    "gpu": "cpu",
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.swat20261118.calibration_v2_summary",
+      "summarize",
+      "--package-dir",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+      "--job-name",
+      "swat-calibration-summarize-v2",
+      "--threads",
+      "2"
+    ]
+  },
+  {
+    "stage": "audit",
+    "id": null,
+    "name": "swat-calibration-independent-audit-v2",
+    "gpu": "cpu",
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.swat20261118.audit_calibration_v2",
+      "--package-dir",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+      "--job-name",
+      "swat-calibration-independent-audit-v2",
+      "--threads",
+      "2",
+      "--out",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/independent-audit"
+    ]
+  },
+  {
+    "stage": "complete",
+    "id": null,
+    "name": "swat-calibration-complete-v2",
+    "gpu": "cpu",
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.swat20261118.calibration_v2_summary",
+      "complete",
+      "--package-dir",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+      "--job-name",
+      "swat-calibration-complete-v2",
+      "--threads",
+      "2",
+      "--audit-receipt",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/independent-audit/receipt.json"
+    ]
+  }
+]
