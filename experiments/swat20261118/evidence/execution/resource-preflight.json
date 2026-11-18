@@ -1,0 +1,47 @@
+{
+  "utc": "2026-11-18T12:38:52.676670+00:00",
+  "host": "f71de4630dd3",
+  "parent": "528e1e6fac1d17f70c54cbbde3ab94ee1c6ee453",
+  "catch": "26ca0ae58905d133d53476fdd3f53172e8cdabf2",
+  "queues": {
+    "gpu0": {
+      "before": "ID   State      Output               E-Level  Times(r/u/s)   Command [run=0/4]",
+      "after": "ID   State      Output               E-Level  Times(r/u/s)   Command [run=0/2]"
+    },
+    "gpu1": {
+      "before": "ID   State      Output               E-Level  Times(r/u/s)   Command [run=0/4]",
+      "after": "ID   State      Output               E-Level  Times(r/u/s)   Command [run=0/2]"
+    },
+    "cpu": {
+      "before": "ID   State      Output               E-Level  Times(r/u/s)   Command [run=0/2]",
+      "after": "ID   State      Output               E-Level  Times(r/u/s)   Command [run=0/2]"
+    }
+  },
+  "gpus": [
+    "index, name, uuid, memory.total [MiB], memory.used [MiB], utilization.gpu [%]",
+    "0, NVIDIA A40, GPU-a9d66a06-acb4-f3a5-2f1a-d09810527397, 49140 MiB, 443 MiB, 35 %",
+    "1, NVIDIA A40, GPU-bd399654-226a-ec8e-2c25-eec348c019ec, 49140 MiB, 443 MiB, 36 %"
+  ],
+  "active": [
+    "pid, used_gpu_memory [MiB]",
+    "1465577, 436 MiB",
+    "1465576, 436 MiB"
+  ],
+  "cpu_quota": "1600000",
+  "cpu_period": "100000",
+  "uv_python": "Python 3.13.16",
+  "data": {
+    "shape": [
+      944919,
+      51
+    ],
+    "source": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/dataset/anomaly_detect/data/SWAT.csv",
+    "sha256": "a8bad2c5f770dbd04e7ad44f58f565caf1c4fe1a68ab62d2d8625adb4d4cdceb",
+    "source_bytes": 976006181
+  },
+  "cache": {
+    "features.npy": "e032d674daa9c15c76a59e1819b5d342ec4c802b7311bf2491ec311e88bd4475",
+    "labels.npy": "58473d5d67df6f21649a0a9b182d790503bcface9ad265d6d033cd0a5c357e1e",
+    "manifest.json": "9231d303f4fe61b965900a79c1d99e8a546ae3209a0cf6b77370ff6e844a3317"
+  }
+}
