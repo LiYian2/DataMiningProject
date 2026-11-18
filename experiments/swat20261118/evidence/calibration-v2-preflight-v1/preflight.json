@@ -1,0 +1,39 @@
+{
+  "status": "PASSED_NORMAL_SOFTWARE_CHECKS_ONLY",
+  "utc": "2026-11-18T17:24:27.321248+00:00",
+  "command": [
+    "/home/leo/.vens/py_313/bin/python3",
+    "-B",
+    "-m",
+    "experiments.swat20261118.calibration_v2_checks"
+  ],
+  "checks": 7,
+  "source_sha256": {
+    "experiments/swat20261118/calibration_v2.py": "81c8d132a6cbbf471d11fb4a74f794a11d90c220329c87f4a24b62f497c6a672",
+    "experiments/swat20261118/calibration_v2_checks.py": "361f3b9a37d11ee439a056bcdb2e9a0467637f182d3a4874a5f51155d782382d",
+    "experiments/swat20261118/calibration_v2_protocol.md": "678dd81e1f8a75725325cd5eacfddf16be1993c0b8ccc7e22048cc2ab1e723d0"
+  },
+  "original_frozen_sources_unchanged": 1079,
+  "patch": {
+    "function": "training_adapter",
+    "before": "selected = self.best_score is None or -float(val_loss) >= self.best_score + self.delta",
+    "after": "selected = bool(self.best_score is None or -float(val_loss) >= self.best_score + self.delta)",
+    "original_source_sha256": "dd937631c65a09a1d2839e953847d4c30f3bbd68996c569f1f5c85d04ac8371c",
+    "patched_source_sha256": "88e4f0d24d126152c08c72782a69ad1160a310496ef055872ba52d5c5882849d"
+  },
+  "native_training_comparison": {
+    "epochs": 3,
+    "updates_per_run": 99,
+    "seed": 999,
+    "channels": 4,
+    "length": 32,
+    "batch": 4,
+    "terminal_weights": "bitwise equal",
+    "best_weights": "bitwise equal",
+    "cpu_rng": "bitwise equal",
+    "fit_scaler_rows": 160
+  },
+  "real_swat_values_read": false,
+  "formal_fits": 0,
+  "gpu_used": false
+}
