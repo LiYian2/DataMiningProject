@@ -1,0 +1,31 @@
+{
+  "state": "SUBMITTED",
+  "intent_sha256": "f35f090a54136df1ecbba5be733b39dbbc2986d525efe5b6be8bdab4ca421c50",
+  "ledger": {
+    "name": "enhance-prior-attack-shuffled-4021-terminal-v1",
+    "gpu": "1",
+    "socket": "/tmp/catch-redesign-20261118-gpu1.sock",
+    "tsp_id": 230,
+    "command": [
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+      "-B",
+      "-m",
+      "experiments.redesign20261118.enhancement_control",
+      "run",
+      "--package-dir",
+      "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/enhancement-v1",
+      "--stage",
+      "prior-attack",
+      "--job-name",
+      "enhance-prior-attack-shuffled-4021-terminal-v1",
+      "--candidate",
+      "prior-shuffled-4021",
+      "--choice",
+      "terminal"
+    ],
+    "source_commit": "8157f5ee16a938bc5239989680d405b2ecbde7d5",
+    "submitted_utc": "2026-11-18T08:54:59.475995+00:00"
+  },
+  "ledger_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/enhance-prior-attack-shuffled-4021-terminal-v1.json",
+  "ledger_sha256": "f1ec1da102c4681fa01db1a57517394f67393887f1e52129a6d641d77183b478"
+}

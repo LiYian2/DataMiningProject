@@ -1,0 +1,99 @@
+{
+  "state": "PLANNED",
+  "worker_plan_sha256": "43f1d651c9ac5f8f17cb2966df840b2b5a99ed11839341b15e4bf90c2c031f24",
+  "prerequisite_adapter_sha256": "0a889f036a05b04b32daf70e82fb3ee2dd96ddd96f122a94909397815bb69cee",
+  "gpu_assignment": "deterministic alternating physical cards in frozen worker-plan order",
+  "workers": [
+    {
+      "stage": "prior-attack",
+      "id": "prior-physical-2021",
+      "choice": "best",
+      "gpu": "0"
+    },
+    {
+      "stage": "prior-attack",
+      "id": "prior-shuffled-2021",
+      "choice": "best",
+      "gpu": "1"
+    },
+    {
+      "stage": "prior-attack",
+      "id": "prior-generic-2021",
+      "choice": "best",
+      "gpu": "0"
+    },
+    {
+      "stage": "prior-attack",
+      "id": "prior-physical-3021",
+      "choice": "best",
+      "gpu": "1"
+    },
+    {
+      "stage": "prior-attack",
+      "id": "prior-shuffled-3021",
+      "choice": "best",
+      "gpu": "0"
+    },
+    {
+      "stage": "prior-attack",
+      "id": "prior-generic-3021",
+      "choice": "best",
+      "gpu": "1"
+    },
+    {
+      "stage": "prior-attack",
+      "id": "prior-physical-4021",
+      "choice": "best",
+      "gpu": "0"
+    },
+    {
+      "stage": "prior-attack",
+      "id": "prior-shuffled-4021",
+      "choice": "best",
+      "gpu": "1"
+    },
+    {
+      "stage": "prior-attack",
+      "id": "prior-generic-4021",
+      "choice": "best",
+      "gpu": "0"
+    },
+    {
+      "stage": "prior-attack",
+      "id": "prior-physical-2021",
+      "choice": "terminal",
+      "gpu": "1"
+    },
+    {
+      "stage": "prior-attack",
+      "id": "prior-shuffled-2021",
+      "choice": "terminal",
+      "gpu": "0"
+    },
+    {
+      "stage": "prior-attack",
+      "id": "prior-generic-2021",
+      "choice": "terminal",
+      "gpu": "1"
+    },
+    {
+      "stage": "prior-attack",
+      "id": "prior-physical-4021",
+      "choice": "terminal",
+      "gpu": "0"
+    },
+    {
+      "stage": "prior-attack",
+      "id": "prior-shuffled-4021",
+      "choice": "terminal",
+      "gpu": "1"
+    },
+    {
+      "stage": "prior-attack",
+      "id": "prior-generic-4021",
+      "choice": "terminal",
+      "gpu": "0"
+    }
+  ],
+  "prepared_utc": "2026-11-18T08:54:58.924763+00:00"
+}

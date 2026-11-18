@@ -1,0 +1,33 @@
+{
+  "state": "INTENT",
+  "name": "enhance-prior-attack-generic-3021-best-v1",
+  "stage": "prior-attack",
+  "candidate": "prior-generic-3021",
+  "choice": "best",
+  "gpu": "1",
+  "threads": 2,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.redesign20261118.enhancement_control",
+    "run",
+    "--package-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/enhancement-v1",
+    "--stage",
+    "prior-attack",
+    "--job-name",
+    "enhance-prior-attack-generic-3021-best-v1",
+    "--candidate",
+    "prior-generic-3021",
+    "--choice",
+    "best"
+  ],
+  "main_package_sha256": "92ec410c60994cccdc1fd46adff4ad93c7f2818c5f2340165ea6833a1f512523",
+  "freeze_sha256": "1582d9f4283de38f9b406df69fc2436858ad6b8019af9b7c7b86142ba2313fd4",
+  "commands_sha256": "525f2e831f09d52e29eec432a02b924b1f11136c83b535504ab20a0eebe3f56d",
+  "queue_socket": "/tmp/catch-redesign-20261118-gpu1.sock",
+  "configured_queue_capacity": 4,
+  "source_commit": "8157f5ee16a938bc5239989680d405b2ecbde7d5",
+  "prepared_utc": "2026-11-18T08:54:59.126220+00:00"
+}
