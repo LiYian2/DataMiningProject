@@ -135,6 +135,8 @@ def integration_checks():
             save(prior/f'catalog-{choice}.json',dict(length=256,candidates=prior_catalogs[choice]))
         save(inference/'checkpoint_freeze.json',dict(common=common))
         bound={**files_at(main),**files_at(prepared)}
+        # Real main receipts bind full normal history, not unused per-step logs.
+        bound={p:v for p,v in bound.items() if not p.endswith('/steps.jsonl')}
         main_receipt=save(root/'main.json',dict(status='COMPLETED',scope='complete_main_package',final_main_package=True,
             artifacts=[dict(path=p,sha256=v) for p,v in bound.items()]))
         enhanced=save(root/'enhancement.json',dict(status='COMPLETED',scope='complete_enhancement_package',final_enhancement_package=True,
@@ -146,6 +148,8 @@ def integration_checks():
             assert len(frozen['references'])==30 and len(frozen['new_candidates'])==18
             assert len(frozen['new_candidates'][0]['fit_dir'])>0
             passed.append('real_reference_catalog_schema_without_fit_dir_or_normal_MSE')
+            assert not any(p.endswith('/steps.jsonl') for p in frozen['binding_sha256'])
+            passed.append('unused_reference_steps_not_required_but_fit_and_full_history_remain_authenticated')
             def job(stage,identifier=None,choice=None,block=None):
                 name=ev.job_name(stage,identifier,choice,block)
                 save(root/'results/redesign20261118/jobs'/name/'receipt.json',dict(name=name,status='COMPLETED',exit_code=0,threads=2,

@@ -90,7 +90,7 @@ their physical device mapping through the existing `job.py` wrapper. Do not
 launch a payload directly alongside its submitted job.
 
 ```bash
-P=results/optional20261118/copy-prior-v1
+P=results/optional20261118/copy-prior-v2
 R=results/redesign20261118
 PY=.venv/bin/python
 M=experiments.optional20261118.copy_prior_evaluate
@@ -156,7 +156,7 @@ done
 "$PY" -B -m "$M" submit --submit-stage summarize --package-dir "$P" --gpu cpu
 ```
 
-Submission names are deterministic `opt-copyprior-STAGE[-BLOCK][-ID][-CHOICE]-v1`.
+Submission names are deterministic `opt-copyprior-STAGE[-BLOCK][-ID][-CHOICE]-v2`.
 Repeat submission returns the identical recorded job; another command/GPU under
 that name is refused. `job.py` receipts remain under `$R/jobs`, with original
 submission ledgers under `$R/submissions` and copies under `$P/submissions`.
@@ -180,3 +180,10 @@ The source freeze, fit/prediction plans, calibration and attack freezes, native
 and outer job receipts, full evaluator CSVs, normal graphs, paired summary and
 `summary/receipt.json` form the follow-up audit trail. Bulk arrays/checkpoints stay
 outside Git; commit only source, protocol, ledgers and small verified evidence.
+
+The v1 source-freeze attempt failed before creating any new fit: it unnecessarily
+required unused reference `steps.jsonl` logs to be direct final-package members.
+The completed packages authenticate every consumed reference fit/status/config
+and full normal history. The v2 reader uses those bindings and does not read
+reference step logs. The original failed receipt and controller journal remain;
+no scientific setting changed and v2 uses a new package and job-name suffix.

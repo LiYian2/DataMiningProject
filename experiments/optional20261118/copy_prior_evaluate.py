@@ -84,10 +84,12 @@ def reference_rows(catalogs,block,members):
             out=result.setdefault(identifier,dict(id=identifier,block=block,variant=variant,input=row['input'],
                 mask=row['mask'],access='ordinary',seed=row['seed'],reused=True,fit_dir=str(folder),choices={}))
             require(out['fit_dir']==str(folder) and choice not in out['choices'],'Reference identity changes across choices')
-            for name in ('fit.json','status.json','config.json','history.json','steps.jsonl'):
+            # Reference minibatch steps are not consumed. Paired order/state
+            # identities come from fit.json, and diagnostics from the bound
+            # full history.json. Do not require an unused bulk log to be packaged.
+            for name in ('fit.json','status.json','config.json','history.json'):
                 path=folder/name
-                if name.endswith('.json'):member(path,members)
-                else:require(str(path.resolve()) in members and sha(path)==members[str(path.resolve())],'Reference history is not bound')
+                member(path,members)
             fit=read(folder/'fit.json');history=read(folder/'history.json')
             require(fit['normal_only'] is True and fit['attack_arrays_read'] is False and
                     read(folder/'status.json').get('status')=='COMPLETED','Reference fit is incomplete/non-normal')
@@ -157,7 +159,7 @@ def freeze(package,data_dir,main_receipt,enhancement_receipt):
             path=locate(members,f'{prefix}/catalog-{choice}.json');catalogs[choice]=member(path,members);bindings[str(path)]=sha(path)
         reference+=reference_rows(catalogs,block,members)
     for row in reference:
-        for name in ('fit.json','status.json','config.json','history.json','steps.jsonl'):
+        for name in ('fit.json','status.json','config.json','history.json'):
             path=Path(row['fit_dir'])/name;bindings[str(path)]=sha(path)
         require(read(Path(row['fit_dir'])/'fit.json')['contract']['data_manifest_sha256']==common['data_manifest_sha256'],
                 'Reference fit uses another prepared manifest')
@@ -207,7 +209,7 @@ def load(package):
 def job_name(stage,identifier=None,choice=None,block=None):
     values=['opt-copyprior',stage]
     values += [x for x in (block,identifier,choice) if x]
-    return '-'.join(values)+'-v1'
+    return '-'.join(values)+'-v2'
 
 
 def worker_command(package,stage,identifier=None,choice=None,block=None):
