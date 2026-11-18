@@ -1,0 +1,31 @@
+{
+  "name": "opt-copyprior-attack-copy-copy_cross_loop-frequency-2021-best-v2",
+  "hostname": "f71de4630dd3",
+  "pid": 1462956,
+  "gpu": "0",
+  "cuda_visible_devices": "0",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.optional20261118.copy_prior_evaluate",
+    "attack",
+    "--package-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/copy-prior-v2",
+    "--candidate",
+    "copy-copy_cross_loop-frequency-2021",
+    "--choice",
+    "best",
+    "--device",
+    "cuda:0"
+  ],
+  "threads": 2,
+  "parent_commit": "4724e6de2f077e159ff9ce6fdef9e146c687d97a",
+  "started_utc": "2026-11-18T11:35:48.372248+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 16.43888825364411,
+  "ended_utc": "2026-11-18T11:36:04.812329+00:00",
+  "child_peak_rss_kib": 1556584
+}

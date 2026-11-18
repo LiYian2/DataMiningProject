@@ -1,0 +1,23 @@
+{
+  "name": "opt-copyprior-normal-prior-shuffle19018-3021-best-v2",
+  "gpu": "1",
+  "socket": "/tmp/catch-redesign-20261118-gpu1.sock",
+  "tsp_id": 367,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.optional20261118.copy_prior_evaluate",
+    "normal",
+    "--package-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/copy-prior-v2",
+    "--candidate",
+    "prior-shuffle19018-3021",
+    "--choice",
+    "best",
+    "--device",
+    "cuda:0"
+  ],
+  "source_commit": "4724e6de2f077e159ff9ce6fdef9e146c687d97a",
+  "submitted_utc": "2026-11-18T11:27:33.429204+00:00"
+}

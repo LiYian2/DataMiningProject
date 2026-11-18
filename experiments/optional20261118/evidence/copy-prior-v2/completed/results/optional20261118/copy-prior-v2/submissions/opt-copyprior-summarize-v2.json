@@ -1,0 +1,17 @@
+{
+  "name": "opt-copyprior-summarize-v2",
+  "gpu": "cpu",
+  "socket": "/tmp/catch-redesign-20261118-cpu.sock",
+  "tsp_id": 80,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.optional20261118.copy_prior_evaluate",
+    "summarize",
+    "--package-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/copy-prior-v2"
+  ],
+  "source_commit": "d1b12a5ab80c672841f39e5139d053d7e48faf3d",
+  "submitted_utc": "2026-11-18T11:40:10.481621+00:00"
+}

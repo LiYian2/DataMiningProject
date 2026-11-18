@@ -1,0 +1,25 @@
+{
+  "name": "opt-copyprior-freeze-attacks-v2",
+  "hostname": "f71de4630dd3",
+  "pid": 1462167,
+  "gpu": "cpu",
+  "cuda_visible_devices": "",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.optional20261118.copy_prior_evaluate",
+    "freeze-attacks",
+    "--package-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/copy-prior-v2"
+  ],
+  "threads": 2,
+  "parent_commit": "4724e6de2f077e159ff9ce6fdef9e146c687d97a",
+  "started_utc": "2026-11-18T11:34:41.353358+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 43.359206326305866,
+  "ended_utc": "2026-11-18T11:35:24.713298+00:00",
+  "child_peak_rss_kib": 524376
+}

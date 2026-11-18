@@ -1,0 +1,25 @@
+{
+  "name": "opt-copyprior-calibrate-v2",
+  "hostname": "f71de4630dd3",
+  "pid": 1460963,
+  "gpu": "cpu",
+  "cuda_visible_devices": "",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.optional20261118.copy_prior_evaluate",
+    "calibrate",
+    "--package-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/copy-prior-v2"
+  ],
+  "threads": 2,
+  "parent_commit": "4724e6de2f077e159ff9ce6fdef9e146c687d97a",
+  "started_utc": "2026-11-18T11:32:41.275138+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 88.74482791032642,
+  "ended_utc": "2026-11-18T11:34:10.020626+00:00",
+  "child_peak_rss_kib": 699740
+}

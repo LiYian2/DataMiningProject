@@ -1,0 +1,1468 @@
+{
+  "schema_version": 1,
+  "upstream_hai_commit": "2a814cebc9a66b06c9e5cd545e2d72e65d383737",
+  "raw_root": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/dataset",
+  "raw_manifest_sha256": "d2e6b0afe512e348f24b4890b17e91bef9215621eceae512a53ee1bbeb7f7ee7",
+  "raw_sha256": {
+    "hai-23.05/hai-train1.csv": "53007b0ba604fbf338e7ac2e08cd81d874b5d1388f3aecb213ddcba5bf2bec4a",
+    "haiend-23.05/end-train1.csv": "112ab5a553e53b14f48e6fc7c8b81a844ee82c2bf3284cc422345e129b3af476",
+    "hai-23.05/hai-train2.csv": "0e520e82bf78a661ab19ce4967f3c766bd809820f457a9c90c365102d4534c56",
+    "haiend-23.05/end-train2.csv": "7f2367efabbb2fa5a65ef1e95c06b687c47836577f7b2e7fbee6238e00e41855",
+    "hai-23.05/hai-train3.csv": "bfcec2dc05adea103e7491546b0e28268faaa26d3cc717d10f4595c94b81e85d",
+    "haiend-23.05/end-train3.csv": "92dbb6a92a4f05cbd5cf9d6d9747a9e9938d544ef7fe1edb1954cabce52a4c08",
+    "hai-23.05/hai-train4.csv": "56658c83657d42a65db982b864362e0d0ffeb96d1f7b357d5e76e3a5c522d940",
+    "haiend-23.05/end-train4.csv": "b995dabac6321a34e5b69bdd01abec08f7f844dbdc489bdb5f9935a8da0b2038",
+    "hai-23.05/hai-test1.csv": "78c7f1d4de1f2ab9ccc2f8c719f80f831033543adb0c81d0d78f84f40838d4be",
+    "haiend-23.05/end-test1.csv": "e1929829ce3437281eddb97f549121ebc4676384a390136c2b052ce649eb8d58",
+    "hai-23.05/hai-test2.csv": "b2b8dd295aefd87e39260fe43cb4c73ee86d6264b0ac4b0761e7efb0c2b545c3",
+    "haiend-23.05/end-test2.csv": "587dc7a73eb92dd119dc7e3f902d2fa308b8af47352d1aa388ea5ef9da63390c",
+    "hai-23.05/label-test1.csv": "eaf69edb9c5834bc393afd7bf658b5e408d34fd7bfc3261f80516765fb818fbc",
+    "hai-23.05/label-test2.csv": "8090c44981176e39b0f01a7126a80248ac0b93355c00f9db4d4e2f2106452b92"
+  },
+  "raw_files": {
+    "hai-23.05/hai-train1.csv": {
+      "sha256": "53007b0ba604fbf338e7ac2e08cd81d874b5d1388f3aecb213ddcba5bf2bec4a",
+      "bytes": 162418984
+    },
+    "haiend-23.05/end-train1.csv": {
+      "sha256": "112ab5a553e53b14f48e6fc7c8b81a844ee82c2bf3284cc422345e129b3af476",
+      "bytes": 256552242
+    },
+    "hai-23.05/hai-train2.csv": {
+      "sha256": "0e520e82bf78a661ab19ce4967f3c766bd809820f457a9c90c365102d4534c56",
+      "bytes": 169121615
+    },
+    "haiend-23.05/end-train2.csv": {
+      "sha256": "7f2367efabbb2fa5a65ef1e95c06b687c47836577f7b2e7fbee6238e00e41855",
+      "bytes": 266924893
+    },
+    "hai-23.05/hai-train3.csv": {
+      "sha256": "bfcec2dc05adea103e7491546b0e28268faaa26d3cc717d10f4595c94b81e85d",
+      "bytes": 72774793
+    },
+    "haiend-23.05/end-train3.csv": {
+      "sha256": "92dbb6a92a4f05cbd5cf9d6d9747a9e9938d544ef7fe1edb1954cabce52a4c08",
+      "bytes": 115378733
+    },
+    "hai-23.05/hai-train4.csv": {
+      "sha256": "56658c83657d42a65db982b864362e0d0ffeb96d1f7b357d5e76e3a5c522d940",
+      "bytes": 114494940
+    },
+    "haiend-23.05/end-train4.csv": {
+      "sha256": "b995dabac6321a34e5b69bdd01abec08f7f844dbdc489bdb5f9935a8da0b2038",
+      "bytes": 180186249
+    },
+    "hai-23.05/hai-test1.csv": {
+      "sha256": "78c7f1d4de1f2ab9ccc2f8c719f80f831033543adb0c81d0d78f84f40838d4be",
+      "bytes": 31255559
+    },
+    "haiend-23.05/end-test1.csv": {
+      "sha256": "e1929829ce3437281eddb97f549121ebc4676384a390136c2b052ce649eb8d58",
+      "bytes": 49351620
+    },
+    "hai-23.05/hai-test2.csv": {
+      "sha256": "b2b8dd295aefd87e39260fe43cb4c73ee86d6264b0ac4b0761e7efb0c2b545c3",
+      "bytes": 132946575
+    },
+    "haiend-23.05/end-test2.csv": {
+      "sha256": "587dc7a73eb92dd119dc7e3f902d2fa308b8af47352d1aa388ea5ef9da63390c",
+      "bytes": 209737755
+    },
+    "hai-23.05/label-test1.csv": {
+      "sha256": "eaf69edb9c5834bc393afd7bf658b5e408d34fd7bfc3261f80516765fb818fbc",
+      "bytes": 1242017
+    },
+    "hai-23.05/label-test2.csv": {
+      "sha256": "8090c44981176e39b0f01a7126a80248ac0b93355c00f9db4d4e2f2106452b92",
+      "bytes": 4500018
+    }
+  },
+  "array_sha256": {
+    "test1/B.npy": "5a422e9ccb52c347a935e7da36e1857091cc75a652bf4763be0fa6ca0e7042ff",
+    "test1/controller.npy": "33c67d02b43cbf3439cdcc629c0b516f7c3f64d70b836ef86626cfd5d0588d08",
+    "test1/copy.npy": "3ddcb76ba6d1d987a71eb62b76c8aa091c6bf09dfe4c09b335684e45857c13df",
+    "test1/end_row_indices.npy": "95927afee8b0f37a8adfa28c69661938f19efac6212e0b6e7dcfe6dcca9ca921",
+    "test1/hai_row_indices.npy": "d3d8fd040cae4aad64cbae2f42cfb38c6ed86bde18420bd53afa70ffbfcf97a4",
+    "test1/labels.npy": "90dc37c0dd5c8a69727e41938c25863121ec12c9d5e19cbacfa9250c4f8a7181",
+    "test1/segments.npy": "fb5f2223f2753db4468bd997951eab3e09935539a1fccd0604750fd0779720f1",
+    "test1/timestamps.npy": "0c7b2a6891d278f72a19e2b2928161a320cd21cfcf72888dd3fcbd4c815abe25",
+    "test2/B.npy": "d9f39eca7a8f8c5d074091a14957c1ac52bf56f0a050ade5cc1acc2650e97f16",
+    "test2/controller.npy": "01e876dab6d3c07c86c28f234f9f50efcfaf10e22eab14c070f93d17695f59b8",
+    "test2/copy.npy": "9d58087910951c0607cffc4f4298cf7f15abff528023363b845e9cc1910d5852",
+    "test2/end_row_indices.npy": "6c4799299ebd088a07b0654742c0d0e41462656b7472755409654eaaa4afb9c4",
+    "test2/hai_row_indices.npy": "848fc5a2f82201b014dfa69b7d8e249821e2fbc5c06670bbcd16ccd222afa622",
+    "test2/labels.npy": "e803c50569472cae3a4c758291a4e6ecc1efebdf1c6b098963f18d69c38154c1",
+    "test2/segments.npy": "dcb4b7fc1c234e7535712e8c3c2192c3ff00678481de1b22ecae96e94c156629",
+    "test2/timestamps.npy": "e54fa01586653235f10f45cf4346739122f5cbcb5f965e58fa747bc53f2732e9",
+    "train1/B.npy": "21f99122c262824f645e4ce91a40c59f8c620046b338b32b8844683abb4dd464",
+    "train1/controller.npy": "d83df00474ecd1896f646d439aa9acff9d3d75723d6fb4dce3e80d4b30bf5bfa",
+    "train1/copy.npy": "299a727464a6bb7408b8ad5b87204a986351c9ca1664b31139b54da8738a58fe",
+    "train1/end_row_indices.npy": "2e9579f9dd6fc69638ed8d818538e6292f85863e9a85a264b374266a08590190",
+    "train1/hai_row_indices.npy": "54949cbf248bc14a0abcedeeecd5ca49828d4a39420f135602409dc1c7a4d144",
+    "train1/segments.npy": "1693dd939d766d5d4db0751f4a588cf595223648d5077aa01e59d4e9bffa3ffb",
+    "train1/timestamps.npy": "f2989be853319e0428196aceea9ce1346d2ba99f29ee3a2ed95002026d884055",
+    "train2/B.npy": "2883ad698191331f00d257daec98498a47ea1b5b9a55b413918debdd108d51da",
+    "train2/controller.npy": "43fc483110833f5cedef03b652dfe9942d8bd8d79d8a1672287529b0adf7ff3a",
+    "train2/copy.npy": "c58ea6df3b4413456e46e448f599196b0645bf665a8a6154eb3e325337a03789",
+    "train2/end_row_indices.npy": "3fb51b8538465c2116b9ffbfbd80de71d99d63c530db2476450b56b8e2adb424",
+    "train2/hai_row_indices.npy": "b01c50f2ba857cd9f34097966c17588f9e7becfe1c9e10f0880d96481cd5543f",
+    "train2/segments.npy": "5ea4550aada4ffce97a7426af45f4d4a55505f37547676de6a3499c30399e588",
+    "train2/timestamps.npy": "79d32cdc4e9535789d66901548f6a1d271c1e32e29e6602f53293219f3b83225",
+    "train3/B.npy": "0edfec9455b8b95d147edc3bab8cb1f956679835f6bdfd97a8ffc7f62558b07f",
+    "train3/controller.npy": "808541a4c315347954512e0f0a366a3bc061fe78434ac45fd486e16a5bed97ce",
+    "train3/copy.npy": "e857d580359c04f4d835fd03f7f4645932df4f601411a633d8dcbd61502012ff",
+    "train3/end_row_indices.npy": "efd6f9ed69d63d721b550513fae024cffbc7fe85d8791244923c6a397218ef06",
+    "train3/hai_row_indices.npy": "7a5e851c5aaa88d6527f268e777f458f968cd98cd7c9e887a527977297909117",
+    "train3/segments.npy": "0a28d91fd1fd94ff0f9f37af056d968a433372f9d7a5a6f6d1b2ff0025f24dfc",
+    "train3/timestamps.npy": "99efd2086af826fece69625e1a870814694f9dc57c0bc8bb92ffad7610d42073",
+    "train4/B.npy": "68071f3b5d8d91143dd2d66649cac3a00c81eae64148f81262f5509d41e67b33",
+    "train4/controller.npy": "737b26c50e85713350a2bc0297e7fcaf2af1e883636914f27be993197843f1bc",
+    "train4/copy.npy": "e2a70af0cdb5cc1ede4bd7caea9e269133b8848604b7eaa3c3c558f7ed6bf100",
+    "train4/end_row_indices.npy": "38081a11aa4e8ca810dce29e108bc49989ac15322f3e987380fc85229fa5a5cd",
+    "train4/hai_row_indices.npy": "77af231ba1abae0397607a96744bc4a8e1f92e741fb7c302ffea46ec28096f86",
+    "train4/segments.npy": "c35b766180a50fcdd7dd5f4247ba25ef2a4fac393b8fd655b7344fce430e98bf",
+    "train4/timestamps.npy": "d78b5ff817d19c8480405258a7cb0c13ab863f3e632c749169e808f02c18299c",
+    "scaler_state.npz": "19ba4a84b482370fd9ef9b65f2a8739ae65693e60164bdb99da1770a2d28fa48",
+    "events.csv": "23d9cd9f8273b2592ec5228038dcbbf8692681b2da56809344b745ad5e272650",
+    "events.json": "1ee00b7dfa0c92b8bfde6c0a364445ae64938112c5fe70473275f8d7640884c1"
+  },
+  "columns_by_view": {
+    "B": [
+      "P1_FCV01Z",
+      "P1_FCV02Z",
+      "P1_FCV03Z",
+      "P1_FT01Z",
+      "P1_FT02Z",
+      "P1_FT03Z",
+      "P1_LCV01Z",
+      "P1_LIT01",
+      "P1_PCV01Z",
+      "P1_PCV02Z",
+      "P1_PIT01",
+      "P1_PIT02",
+      "P1_TIT01",
+      "P1_TIT02",
+      "P1_TIT03",
+      "x1001_05_SETPOINT_OUT",
+      "x1001_15_ASSIGN_OUT",
+      "x1002_07_SETPOINT_OUT",
+      "x1002_08_SETPOINT_OUT",
+      "x1003_10_SETPOINT_OUT",
+      "x1003_18_SETPOINT_OUT",
+      "x1003_24_SUM_OUT",
+      "P1_FCV01D",
+      "P1_FCV02D",
+      "P1_FCV03D",
+      "P1_LCV01D",
+      "P1_PCV01D",
+      "P1_PCV02D",
+      "P1_PP04SP"
+    ],
+    "controller": [
+      "P1_FCV01Z",
+      "P1_FCV02Z",
+      "P1_FCV03Z",
+      "P1_FT01Z",
+      "P1_FT02Z",
+      "P1_FT03Z",
+      "P1_LCV01Z",
+      "P1_LIT01",
+      "P1_PCV01Z",
+      "P1_PCV02Z",
+      "P1_PIT01",
+      "P1_PIT02",
+      "P1_TIT01",
+      "P1_TIT02",
+      "P1_TIT03",
+      "x1001_05_SETPOINT_OUT",
+      "x1001_15_ASSIGN_OUT",
+      "x1002_07_SETPOINT_OUT",
+      "x1002_08_SETPOINT_OUT",
+      "x1003_10_SETPOINT_OUT",
+      "x1003_18_SETPOINT_OUT",
+      "x1003_24_SUM_OUT",
+      "P1_FCV01D",
+      "P1_FCV02D",
+      "P1_FCV03D",
+      "P1_LCV01D",
+      "P1_PCV01D",
+      "P1_PCV02D",
+      "P1_PP04SP",
+      "DM-PWIT-03",
+      "DM-HT01-D",
+      "DM-TWIT-04"
+    ],
+    "copy": [
+      "P1_FCV01Z",
+      "P1_FCV02Z",
+      "P1_FCV03Z",
+      "P1_FT01Z",
+      "P1_FT02Z",
+      "P1_FT03Z",
+      "P1_LCV01Z",
+      "P1_LIT01",
+      "P1_PCV01Z",
+      "P1_PCV02Z",
+      "P1_PIT01",
+      "P1_PIT02",
+      "P1_TIT01",
+      "P1_TIT02",
+      "P1_TIT03",
+      "x1001_05_SETPOINT_OUT",
+      "x1001_15_ASSIGN_OUT",
+      "x1002_07_SETPOINT_OUT",
+      "x1002_08_SETPOINT_OUT",
+      "x1003_10_SETPOINT_OUT",
+      "x1003_18_SETPOINT_OUT",
+      "x1003_24_SUM_OUT",
+      "P1_FCV01D",
+      "P1_FCV02D",
+      "P1_FCV03D",
+      "P1_LCV01D",
+      "P1_PCV01D",
+      "P1_PCV02D",
+      "P1_PP04SP",
+      "copy::P1_FCV01D",
+      "copy::P1_FCV02D",
+      "copy::P1_FCV03D"
+    ]
+  },
+  "targets": [
+    "P1_FCV01Z",
+    "P1_FCV02Z",
+    "P1_FCV03Z",
+    "P1_FT01Z",
+    "P1_FT02Z",
+    "P1_FT03Z",
+    "P1_LCV01Z",
+    "P1_LIT01",
+    "P1_PCV01Z",
+    "P1_PCV02Z",
+    "P1_PIT01",
+    "P1_PIT02",
+    "P1_TIT01",
+    "P1_TIT02",
+    "P1_TIT03"
+  ],
+  "target_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "copy_sources": [
+    "P1_FCV01D",
+    "P1_FCV02D",
+    "P1_FCV03D"
+  ],
+  "copy_source_indices": [
+    22,
+    23,
+    24
+  ],
+  "copy_scaler_rule": "copy source mean/variance/scale; append exact fit-standardized float32 source values",
+  "scaler": {
+    "fit_records": [
+      "train1",
+      "train2"
+    ],
+    "fit_rows": 343438,
+    "ddof": 0,
+    "zero_variance_columns": [],
+    "safe_scale_rule": "sklearn StandardScaler; exact and numerically constant features use scale 1; raw variance saved"
+  },
+  "split_rule": {
+    "fractions": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "gap_seconds": 2047,
+    "basis": "elapsed seconds on paired run bounds before windowing"
+  },
+  "records": {
+    "train1": {
+      "rows": 280799,
+      "first": "2022-08-04 18:00:01",
+      "last": "2022-08-07 23:59:59",
+      "source_views": {
+        "hai": {
+          "rows": 280800,
+          "columns": 86,
+          "duplicate_timestamps": 0,
+          "first": "2022-08-04 18:00:01",
+          "last": "2022-08-08 00:00:00",
+          "segments": [
+            [
+              0,
+              280800
+            ]
+          ],
+          "missing_seconds": 0,
+          "nonfinite_selected_by_column": {
+            "P1_FCV01Z": 0,
+            "P1_FCV02Z": 0,
+            "P1_FCV03Z": 0,
+            "P1_FT01Z": 0,
+            "P1_FT02Z": 0,
+            "P1_FT03Z": 0,
+            "P1_LCV01Z": 0,
+            "P1_LIT01": 0,
+            "P1_PCV01Z": 0,
+            "P1_PCV02Z": 0,
+            "P1_PIT01": 0,
+            "P1_PIT02": 0,
+            "P1_TIT01": 0,
+            "P1_TIT02": 0,
+            "P1_TIT03": 0,
+            "x1001_05_SETPOINT_OUT": 0,
+            "x1001_15_ASSIGN_OUT": 0,
+            "x1002_07_SETPOINT_OUT": 0,
+            "x1002_08_SETPOINT_OUT": 0,
+            "x1003_10_SETPOINT_OUT": 0,
+            "x1003_18_SETPOINT_OUT": 0,
+            "x1003_24_SUM_OUT": 0,
+            "P1_FCV01D": 0,
+            "P1_FCV02D": 0,
+            "P1_FCV03D": 0,
+            "P1_LCV01D": 0,
+            "P1_PCV01D": 0,
+            "P1_PCV02D": 0,
+            "P1_PP04SP": 0
+          }
+        },
+        "end": {
+          "rows": 280800,
+          "columns": 225,
+          "duplicate_timestamps": 0,
+          "first": "2022-08-04 18:00:00",
+          "last": "2022-08-07 23:59:59",
+          "segments": [
+            [
+              0,
+              280800
+            ]
+          ],
+          "missing_seconds": 0,
+          "nonfinite_selected_by_column": {
+            "DM-PWIT-03": 0,
+            "DM-HT01-D": 0,
+            "DM-TWIT-04": 0
+          }
+        }
+      },
+      "alignment": "unique (record, second timestamp) inner join, then shared finite-row support",
+      "hai_unmatched_timestamps": [
+        "2022-08-08 00:00:00"
+      ],
+      "end_unmatched_timestamps": [
+        "2022-08-04 18:00:00"
+      ],
+      "removed_nonfinite_timestamps": [],
+      "segments": [
+        [
+          0,
+          280799
+        ]
+      ],
+      "paired_clock_ns_bounds_inclusive": [
+        1659636001000000000,
+        1659916799000000000
+      ],
+      "heater_raw_unique_values": [
+        0.0,
+        1.0
+      ],
+      "splits": {
+        "all": {
+          "segments": [
+            [
+              0,
+              280799
+            ]
+          ],
+          "rows": 280799,
+          "elapsed_seconds_bounds": [
+            0,
+            280799
+          ],
+          "timestamp_ns_bounds": [
+            1659636001000000000,
+            1659916800000000000
+          ]
+        },
+        "fit": {
+          "segments": [
+            [
+              0,
+              168479
+            ]
+          ],
+          "rows": 168479,
+          "elapsed_seconds_bounds": [
+            0,
+            168479
+          ],
+          "timestamp_ns_bounds": [
+            1659636001000000000,
+            1659804480000000000
+          ]
+        },
+        "validation": {
+          "segments": [
+            [
+              170526,
+              224639
+            ]
+          ],
+          "rows": 54113,
+          "elapsed_seconds_bounds": [
+            170526,
+            224639
+          ],
+          "timestamp_ns_bounds": [
+            1659806527000000000,
+            1659860640000000000
+          ]
+        },
+        "calibration": {
+          "segments": [
+            [
+              226686,
+              280799
+            ]
+          ],
+          "rows": 54113,
+          "elapsed_seconds_bounds": [
+            226686,
+            280799
+          ],
+          "timestamp_ns_bounds": [
+            1659862687000000000,
+            1659916800000000000
+          ]
+        }
+      },
+      "support": {
+        "256": {
+          "offline_segments": [
+            [
+              0,
+              280799
+            ]
+          ],
+          "report_common_segments": [
+            [
+              255,
+              280799
+            ]
+          ],
+          "short_segments": []
+        },
+        "512": {
+          "offline_segments": [
+            [
+              0,
+              280799
+            ]
+          ],
+          "report_common_segments": [
+            [
+              511,
+              280799
+            ]
+          ],
+          "short_segments": []
+        },
+        "2048": {
+          "offline_segments": [
+            [
+              0,
+              280799
+            ]
+          ],
+          "report_common_segments": [
+            [
+              2047,
+              280799
+            ]
+          ],
+          "short_segments": []
+        }
+      }
+    },
+    "train2": {
+      "rows": 291599,
+      "first": "2022-08-13 07:00:01",
+      "last": "2022-08-16 15:59:59",
+      "source_views": {
+        "hai": {
+          "rows": 291600,
+          "columns": 86,
+          "duplicate_timestamps": 0,
+          "first": "2022-08-13 07:00:01",
+          "last": "2022-08-16 16:00:00",
+          "segments": [
+            [
+              0,
+              291600
+            ]
+          ],
+          "missing_seconds": 0,
+          "nonfinite_selected_by_column": {
+            "P1_FCV01Z": 0,
+            "P1_FCV02Z": 0,
+            "P1_FCV03Z": 0,
+            "P1_FT01Z": 0,
+            "P1_FT02Z": 0,
+            "P1_FT03Z": 0,
+            "P1_LCV01Z": 0,
+            "P1_LIT01": 0,
+            "P1_PCV01Z": 0,
+            "P1_PCV02Z": 0,
+            "P1_PIT01": 0,
+            "P1_PIT02": 0,
+            "P1_TIT01": 0,
+            "P1_TIT02": 0,
+            "P1_TIT03": 0,
+            "x1001_05_SETPOINT_OUT": 0,
+            "x1001_15_ASSIGN_OUT": 0,
+            "x1002_07_SETPOINT_OUT": 0,
+            "x1002_08_SETPOINT_OUT": 0,
+            "x1003_10_SETPOINT_OUT": 0,
+            "x1003_18_SETPOINT_OUT": 0,
+            "x1003_24_SUM_OUT": 0,
+            "P1_FCV01D": 0,
+            "P1_FCV02D": 0,
+            "P1_FCV03D": 0,
+            "P1_LCV01D": 0,
+            "P1_PCV01D": 0,
+            "P1_PCV02D": 0,
+            "P1_PP04SP": 0
+          }
+        },
+        "end": {
+          "rows": 291600,
+          "columns": 225,
+          "duplicate_timestamps": 0,
+          "first": "2022-08-13 07:00:00",
+          "last": "2022-08-16 15:59:59",
+          "segments": [
+            [
+              0,
+              291600
+            ]
+          ],
+          "missing_seconds": 0,
+          "nonfinite_selected_by_column": {
+            "DM-PWIT-03": 0,
+            "DM-HT01-D": 0,
+            "DM-TWIT-04": 0
+          }
+        }
+      },
+      "alignment": "unique (record, second timestamp) inner join, then shared finite-row support",
+      "hai_unmatched_timestamps": [
+        "2022-08-16 16:00:00"
+      ],
+      "end_unmatched_timestamps": [
+        "2022-08-13 07:00:00"
+      ],
+      "removed_nonfinite_timestamps": [],
+      "segments": [
+        [
+          0,
+          291599
+        ]
+      ],
+      "paired_clock_ns_bounds_inclusive": [
+        1660374001000000000,
+        1660665599000000000
+      ],
+      "heater_raw_unique_values": [
+        0.0,
+        1.0
+      ],
+      "splits": {
+        "all": {
+          "segments": [
+            [
+              0,
+              291599
+            ]
+          ],
+          "rows": 291599,
+          "elapsed_seconds_bounds": [
+            0,
+            291599
+          ],
+          "timestamp_ns_bounds": [
+            1660374001000000000,
+            1660665600000000000
+          ]
+        },
+        "fit": {
+          "segments": [
+            [
+              0,
+              174959
+            ]
+          ],
+          "rows": 174959,
+          "elapsed_seconds_bounds": [
+            0,
+            174959
+          ],
+          "timestamp_ns_bounds": [
+            1660374001000000000,
+            1660548960000000000
+          ]
+        },
+        "validation": {
+          "segments": [
+            [
+              177006,
+              233279
+            ]
+          ],
+          "rows": 56273,
+          "elapsed_seconds_bounds": [
+            177006,
+            233279
+          ],
+          "timestamp_ns_bounds": [
+            1660551007000000000,
+            1660607280000000000
+          ]
+        },
+        "calibration": {
+          "segments": [
+            [
+              235326,
+              291599
+            ]
+          ],
+          "rows": 56273,
+          "elapsed_seconds_bounds": [
+            235326,
+            291599
+          ],
+          "timestamp_ns_bounds": [
+            1660609327000000000,
+            1660665600000000000
+          ]
+        }
+      },
+      "support": {
+        "256": {
+          "offline_segments": [
+            [
+              0,
+              291599
+            ]
+          ],
+          "report_common_segments": [
+            [
+              255,
+              291599
+            ]
+          ],
+          "short_segments": []
+        },
+        "512": {
+          "offline_segments": [
+            [
+              0,
+              291599
+            ]
+          ],
+          "report_common_segments": [
+            [
+              511,
+              291599
+            ]
+          ],
+          "short_segments": []
+        },
+        "2048": {
+          "offline_segments": [
+            [
+              0,
+              291599
+            ]
+          ],
+          "report_common_segments": [
+            [
+              2047,
+              291599
+            ]
+          ],
+          "short_segments": []
+        }
+      }
+    },
+    "train3": {
+      "rows": 125999,
+      "first": "2022-08-19 16:00:01",
+      "last": "2022-08-21 02:59:59",
+      "source_views": {
+        "hai": {
+          "rows": 126000,
+          "columns": 86,
+          "duplicate_timestamps": 0,
+          "first": "2022-08-19 16:00:01",
+          "last": "2022-08-21 03:00:00",
+          "segments": [
+            [
+              0,
+              126000
+            ]
+          ],
+          "missing_seconds": 0,
+          "nonfinite_selected_by_column": {
+            "P1_FCV01Z": 0,
+            "P1_FCV02Z": 0,
+            "P1_FCV03Z": 0,
+            "P1_FT01Z": 0,
+            "P1_FT02Z": 0,
+            "P1_FT03Z": 0,
+            "P1_LCV01Z": 0,
+            "P1_LIT01": 0,
+            "P1_PCV01Z": 0,
+            "P1_PCV02Z": 0,
+            "P1_PIT01": 0,
+            "P1_PIT02": 0,
+            "P1_TIT01": 0,
+            "P1_TIT02": 0,
+            "P1_TIT03": 0,
+            "x1001_05_SETPOINT_OUT": 0,
+            "x1001_15_ASSIGN_OUT": 0,
+            "x1002_07_SETPOINT_OUT": 0,
+            "x1002_08_SETPOINT_OUT": 0,
+            "x1003_10_SETPOINT_OUT": 0,
+            "x1003_18_SETPOINT_OUT": 0,
+            "x1003_24_SUM_OUT": 0,
+            "P1_FCV01D": 0,
+            "P1_FCV02D": 0,
+            "P1_FCV03D": 0,
+            "P1_LCV01D": 0,
+            "P1_PCV01D": 0,
+            "P1_PCV02D": 0,
+            "P1_PP04SP": 0
+          }
+        },
+        "end": {
+          "rows": 126000,
+          "columns": 225,
+          "duplicate_timestamps": 0,
+          "first": "2022-08-19 16:00:00",
+          "last": "2022-08-21 02:59:59",
+          "segments": [
+            [
+              0,
+              126000
+            ]
+          ],
+          "missing_seconds": 0,
+          "nonfinite_selected_by_column": {
+            "DM-PWIT-03": 0,
+            "DM-HT01-D": 0,
+            "DM-TWIT-04": 0
+          }
+        }
+      },
+      "alignment": "unique (record, second timestamp) inner join, then shared finite-row support",
+      "hai_unmatched_timestamps": [
+        "2022-08-21 03:00:00"
+      ],
+      "end_unmatched_timestamps": [
+        "2022-08-19 16:00:00"
+      ],
+      "removed_nonfinite_timestamps": [],
+      "segments": [
+        [
+          0,
+          125999
+        ]
+      ],
+      "paired_clock_ns_bounds_inclusive": [
+        1660924801000000000,
+        1661050799000000000
+      ],
+      "heater_raw_unique_values": [
+        0.0,
+        1.0
+      ],
+      "splits": {
+        "all": {
+          "segments": [
+            [
+              0,
+              125999
+            ]
+          ],
+          "rows": 125999,
+          "elapsed_seconds_bounds": [
+            0,
+            125999
+          ],
+          "timestamp_ns_bounds": [
+            1660924801000000000,
+            1661050800000000000
+          ]
+        },
+        "evaluation": {
+          "segments": [
+            [
+              0,
+              125999
+            ]
+          ],
+          "rows": 125999,
+          "elapsed_seconds_bounds": [
+            0,
+            125999
+          ],
+          "timestamp_ns_bounds": [
+            1660924801000000000,
+            1661050800000000000
+          ]
+        }
+      },
+      "support": {
+        "256": {
+          "offline_segments": [
+            [
+              0,
+              125999
+            ]
+          ],
+          "report_common_segments": [
+            [
+              255,
+              125999
+            ]
+          ],
+          "short_segments": []
+        },
+        "512": {
+          "offline_segments": [
+            [
+              0,
+              125999
+            ]
+          ],
+          "report_common_segments": [
+            [
+              511,
+              125999
+            ]
+          ],
+          "short_segments": []
+        },
+        "2048": {
+          "offline_segments": [
+            [
+              0,
+              125999
+            ]
+          ],
+          "report_common_segments": [
+            [
+              2047,
+              125999
+            ]
+          ],
+          "short_segments": []
+        }
+      }
+    },
+    "train4": {
+      "rows": 197999,
+      "first": "2022-08-22 17:00:01",
+      "last": "2022-08-24 23:59:59",
+      "source_views": {
+        "hai": {
+          "rows": 198000,
+          "columns": 86,
+          "duplicate_timestamps": 0,
+          "first": "2022-08-22 17:00:01",
+          "last": "2022-08-25 00:00:00",
+          "segments": [
+            [
+              0,
+              198000
+            ]
+          ],
+          "missing_seconds": 0,
+          "nonfinite_selected_by_column": {
+            "P1_FCV01Z": 0,
+            "P1_FCV02Z": 0,
+            "P1_FCV03Z": 0,
+            "P1_FT01Z": 0,
+            "P1_FT02Z": 0,
+            "P1_FT03Z": 0,
+            "P1_LCV01Z": 0,
+            "P1_LIT01": 0,
+            "P1_PCV01Z": 0,
+            "P1_PCV02Z": 0,
+            "P1_PIT01": 0,
+            "P1_PIT02": 0,
+            "P1_TIT01": 0,
+            "P1_TIT02": 0,
+            "P1_TIT03": 0,
+            "x1001_05_SETPOINT_OUT": 0,
+            "x1001_15_ASSIGN_OUT": 0,
+            "x1002_07_SETPOINT_OUT": 0,
+            "x1002_08_SETPOINT_OUT": 0,
+            "x1003_10_SETPOINT_OUT": 0,
+            "x1003_18_SETPOINT_OUT": 0,
+            "x1003_24_SUM_OUT": 0,
+            "P1_FCV01D": 0,
+            "P1_FCV02D": 0,
+            "P1_FCV03D": 0,
+            "P1_LCV01D": 0,
+            "P1_PCV01D": 0,
+            "P1_PCV02D": 0,
+            "P1_PP04SP": 0
+          }
+        },
+        "end": {
+          "rows": 198000,
+          "columns": 225,
+          "duplicate_timestamps": 0,
+          "first": "2022-08-22 17:00:00",
+          "last": "2022-08-24 23:59:59",
+          "segments": [
+            [
+              0,
+              198000
+            ]
+          ],
+          "missing_seconds": 0,
+          "nonfinite_selected_by_column": {
+            "DM-PWIT-03": 0,
+            "DM-HT01-D": 0,
+            "DM-TWIT-04": 0
+          }
+        }
+      },
+      "alignment": "unique (record, second timestamp) inner join, then shared finite-row support",
+      "hai_unmatched_timestamps": [
+        "2022-08-25 00:00:00"
+      ],
+      "end_unmatched_timestamps": [
+        "2022-08-22 17:00:00"
+      ],
+      "removed_nonfinite_timestamps": [],
+      "segments": [
+        [
+          0,
+          197999
+        ]
+      ],
+      "paired_clock_ns_bounds_inclusive": [
+        1661187601000000000,
+        1661385599000000000
+      ],
+      "heater_raw_unique_values": [
+        0.0,
+        1.0
+      ],
+      "splits": {
+        "all": {
+          "segments": [
+            [
+              0,
+              197999
+            ]
+          ],
+          "rows": 197999,
+          "elapsed_seconds_bounds": [
+            0,
+            197999
+          ],
+          "timestamp_ns_bounds": [
+            1661187601000000000,
+            1661385600000000000
+          ]
+        },
+        "evaluation": {
+          "segments": [
+            [
+              0,
+              197999
+            ]
+          ],
+          "rows": 197999,
+          "elapsed_seconds_bounds": [
+            0,
+            197999
+          ],
+          "timestamp_ns_bounds": [
+            1661187601000000000,
+            1661385600000000000
+          ]
+        }
+      },
+      "support": {
+        "256": {
+          "offline_segments": [
+            [
+              0,
+              197999
+            ]
+          ],
+          "report_common_segments": [
+            [
+              255,
+              197999
+            ]
+          ],
+          "short_segments": []
+        },
+        "512": {
+          "offline_segments": [
+            [
+              0,
+              197999
+            ]
+          ],
+          "report_common_segments": [
+            [
+              511,
+              197999
+            ]
+          ],
+          "short_segments": []
+        },
+        "2048": {
+          "offline_segments": [
+            [
+              0,
+              197999
+            ]
+          ],
+          "report_common_segments": [
+            [
+              2047,
+              197999
+            ]
+          ],
+          "short_segments": []
+        }
+      }
+    },
+    "test1": {
+      "rows": 53999,
+      "first": "2022-08-12 16:00:01",
+      "last": "2022-08-13 06:59:59",
+      "source_views": {
+        "hai": {
+          "rows": 54000,
+          "columns": 86,
+          "duplicate_timestamps": 0,
+          "first": "2022-08-12 16:00:01",
+          "last": "2022-08-13 07:00:00",
+          "segments": [
+            [
+              0,
+              54000
+            ]
+          ],
+          "missing_seconds": 0,
+          "nonfinite_selected_by_column": {
+            "P1_FCV01Z": 0,
+            "P1_FCV02Z": 0,
+            "P1_FCV03Z": 0,
+            "P1_FT01Z": 0,
+            "P1_FT02Z": 0,
+            "P1_FT03Z": 0,
+            "P1_LCV01Z": 0,
+            "P1_LIT01": 0,
+            "P1_PCV01Z": 0,
+            "P1_PCV02Z": 0,
+            "P1_PIT01": 0,
+            "P1_PIT02": 0,
+            "P1_TIT01": 0,
+            "P1_TIT02": 0,
+            "P1_TIT03": 0,
+            "x1001_05_SETPOINT_OUT": 0,
+            "x1001_15_ASSIGN_OUT": 0,
+            "x1002_07_SETPOINT_OUT": 0,
+            "x1002_08_SETPOINT_OUT": 0,
+            "x1003_10_SETPOINT_OUT": 0,
+            "x1003_18_SETPOINT_OUT": 0,
+            "x1003_24_SUM_OUT": 0,
+            "P1_FCV01D": 0,
+            "P1_FCV02D": 0,
+            "P1_FCV03D": 0,
+            "P1_LCV01D": 0,
+            "P1_PCV01D": 0,
+            "P1_PCV02D": 0,
+            "P1_PP04SP": 0
+          }
+        },
+        "end": {
+          "rows": 54000,
+          "columns": 225,
+          "duplicate_timestamps": 0,
+          "first": "2022-08-12 16:00:00",
+          "last": "2022-08-13 06:59:59",
+          "segments": [
+            [
+              0,
+              54000
+            ]
+          ],
+          "missing_seconds": 0,
+          "nonfinite_selected_by_column": {
+            "DM-PWIT-03": 0,
+            "DM-HT01-D": 0,
+            "DM-TWIT-04": 0
+          }
+        }
+      },
+      "alignment": "unique (record, second timestamp) inner join, then shared finite-row support",
+      "hai_unmatched_timestamps": [
+        "2022-08-13 07:00:00"
+      ],
+      "end_unmatched_timestamps": [
+        "2022-08-12 16:00:00"
+      ],
+      "removed_nonfinite_timestamps": [],
+      "segments": [
+        [
+          0,
+          53999
+        ]
+      ],
+      "paired_clock_ns_bounds_inclusive": [
+        1660320001000000000,
+        1660373999000000000
+      ],
+      "heater_raw_unique_values": [
+        0.0,
+        1.0
+      ],
+      "splits": {
+        "all": {
+          "segments": [
+            [
+              0,
+              53999
+            ]
+          ],
+          "rows": 53999,
+          "elapsed_seconds_bounds": [
+            0,
+            53999
+          ],
+          "timestamp_ns_bounds": [
+            1660320001000000000,
+            1660374000000000000
+          ]
+        },
+        "evaluation": {
+          "segments": [
+            [
+              0,
+              53999
+            ]
+          ],
+          "rows": 53999,
+          "elapsed_seconds_bounds": [
+            0,
+            53999
+          ],
+          "timestamp_ns_bounds": [
+            1660320001000000000,
+            1660374000000000000
+          ]
+        }
+      },
+      "support": {
+        "256": {
+          "offline_segments": [
+            [
+              0,
+              53999
+            ]
+          ],
+          "report_common_segments": [
+            [
+              255,
+              53999
+            ]
+          ],
+          "short_segments": []
+        },
+        "512": {
+          "offline_segments": [
+            [
+              0,
+              53999
+            ]
+          ],
+          "report_common_segments": [
+            [
+              511,
+              53999
+            ]
+          ],
+          "short_segments": []
+        },
+        "2048": {
+          "offline_segments": [
+            [
+              0,
+              53999
+            ]
+          ],
+          "report_common_segments": [
+            [
+              2047,
+              53999
+            ]
+          ],
+          "short_segments": []
+        }
+      },
+      "label_alignment": {
+        "rule": "exact_seconds",
+        "raw_rows": 54000,
+        "aligned_before_feature_intersection": true,
+        "test2_subminute_order_independently_certified": null
+      }
+    },
+    "test2": {
+      "rows": 230399,
+      "first": "2022-08-17 00:00:01",
+      "last": "2022-08-19 15:59:59",
+      "source_views": {
+        "hai": {
+          "rows": 230400,
+          "columns": 86,
+          "duplicate_timestamps": 0,
+          "first": "2022-08-17 00:00:01",
+          "last": "2022-08-19 16:00:00",
+          "segments": [
+            [
+              0,
+              230400
+            ]
+          ],
+          "missing_seconds": 0,
+          "nonfinite_selected_by_column": {
+            "P1_FCV01Z": 0,
+            "P1_FCV02Z": 0,
+            "P1_FCV03Z": 0,
+            "P1_FT01Z": 0,
+            "P1_FT02Z": 0,
+            "P1_FT03Z": 0,
+            "P1_LCV01Z": 0,
+            "P1_LIT01": 0,
+            "P1_PCV01Z": 0,
+            "P1_PCV02Z": 0,
+            "P1_PIT01": 0,
+            "P1_PIT02": 0,
+            "P1_TIT01": 0,
+            "P1_TIT02": 0,
+            "P1_TIT03": 0,
+            "x1001_05_SETPOINT_OUT": 0,
+            "x1001_15_ASSIGN_OUT": 0,
+            "x1002_07_SETPOINT_OUT": 0,
+            "x1002_08_SETPOINT_OUT": 0,
+            "x1003_10_SETPOINT_OUT": 0,
+            "x1003_18_SETPOINT_OUT": 0,
+            "x1003_24_SUM_OUT": 0,
+            "P1_FCV01D": 0,
+            "P1_FCV02D": 0,
+            "P1_FCV03D": 0,
+            "P1_LCV01D": 0,
+            "P1_PCV01D": 0,
+            "P1_PCV02D": 0,
+            "P1_PP04SP": 0
+          }
+        },
+        "end": {
+          "rows": 230400,
+          "columns": 225,
+          "duplicate_timestamps": 0,
+          "first": "2022-08-17 00:00:00",
+          "last": "2022-08-19 15:59:59",
+          "segments": [
+            [
+              0,
+              230400
+            ]
+          ],
+          "missing_seconds": 0,
+          "nonfinite_selected_by_column": {
+            "DM-PWIT-03": 0,
+            "DM-HT01-D": 0,
+            "DM-TWIT-04": 0
+          }
+        }
+      },
+      "alignment": "unique (record, second timestamp) inner join, then shared finite-row support",
+      "hai_unmatched_timestamps": [
+        "2022-08-19 16:00:00"
+      ],
+      "end_unmatched_timestamps": [
+        "2022-08-17 00:00:00"
+      ],
+      "removed_nonfinite_timestamps": [],
+      "segments": [
+        [
+          0,
+          230399
+        ]
+      ],
+      "paired_clock_ns_bounds_inclusive": [
+        1660694401000000000,
+        1660924799000000000
+      ],
+      "heater_raw_unique_values": [
+        0.0,
+        1.0
+      ],
+      "splits": {
+        "all": {
+          "segments": [
+            [
+              0,
+              230399
+            ]
+          ],
+          "rows": 230399,
+          "elapsed_seconds_bounds": [
+            0,
+            230399
+          ],
+          "timestamp_ns_bounds": [
+            1660694401000000000,
+            1660924800000000000
+          ]
+        },
+        "evaluation": {
+          "segments": [
+            [
+              0,
+              230399
+            ]
+          ],
+          "rows": 230399,
+          "elapsed_seconds_bounds": [
+            0,
+            230399
+          ],
+          "timestamp_ns_bounds": [
+            1660694401000000000,
+            1660924800000000000
+          ]
+        }
+      },
+      "support": {
+        "256": {
+          "offline_segments": [
+            [
+              0,
+              230399
+            ]
+          ],
+          "report_common_segments": [
+            [
+              255,
+              230399
+            ]
+          ],
+          "short_segments": []
+        },
+        "512": {
+          "offline_segments": [
+            [
+              0,
+              230399
+            ]
+          ],
+          "report_common_segments": [
+            [
+              511,
+              230399
+            ]
+          ],
+          "short_segments": []
+        },
+        "2048": {
+          "offline_segments": [
+            [
+              0,
+              230399
+            ]
+          ],
+          "report_common_segments": [
+            [
+              2047,
+              230399
+            ]
+          ],
+          "short_segments": []
+        }
+      },
+      "label_alignment": {
+        "rule": "original_row_order_all_rows_equal_feature_floor_minute",
+        "raw_rows": 230400,
+        "aligned_before_feature_intersection": true,
+        "test2_subminute_order_independently_certified": false
+      }
+    }
+  },
+  "events": {
+    "count": 52,
+    "direct_eligible": 13,
+    "by_record": {
+      "test1": [
+        14,
+        4
+      ],
+      "test2": [
+        38,
+        9
+      ]
+    },
+    "catalog_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/context/attack_catalog.csv",
+    "catalog_sha256": "c55235355f0799eb7d125b416de7ba35c740a13c9cd469ef5275c5f13ce3d5cb",
+    "P1_scope_counts": {
+      "in_scope": 52,
+      "out_of_scope": 0,
+      "unknown": 0
+    },
+    "mixed_process_events": 6,
+    "eligibility_rule": "exact official named-target intersection; no command-position, converted-signal or unresolved alias substitution"
+  },
+  "source_sha256": {
+    "data.py": "b12f86a347293c767dc28c25cc18c29bd229ed24b89b91127a5e56ce5d23392b",
+    "data_checks.py": "5c9e970e98309e21fe970cd1efdb833042e538148221edf2f629234303d96bde",
+    "DATA_CONTRACT.md": "0c39ab08cb34aa23bd193a0ee1c42d4512fa1b1707ea262a8e54efe4ece2216c"
+  },
+  "versions": {
+    "python": "3.13.16",
+    "numpy": "2.5.4",
+    "pandas": "2.3.3"
+  },
+  "model_predictions_read": false,
+  "attack_performance_computed": false,
+  "elapsed_seconds": 14.640066814608872
+}
