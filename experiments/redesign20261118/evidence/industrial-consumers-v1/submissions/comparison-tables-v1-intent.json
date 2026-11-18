@@ -1,0 +1,37 @@
+{
+  "status": "SUBMISSION_INTENT",
+  "name": "comparison-tables-v1",
+  "created_utc": "2026-11-18T04:16:32.287533+00:00",
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.redesign20261118.comparison_tables",
+    "--package-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/comparison-tables"
+  ],
+  "package_receipt_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/package_receipt.json",
+  "package_receipt_sha256": "c3b3530e984dccf443a2beeaf9a427a19e857b948fce6e6a547a2c4c170b3766",
+  "source_sha256": {
+    "experiments/redesign20261118/comparison_tables.py": "2a298e37cf0becaf602c37f5f8ebd2ab256d17f082cb9f785112a52fdd396aab",
+    "experiments/redesign20261118/diagnostics_summary.py": "da08e27bb61695f1a494c2253b52f9798dc453f990da43e6f914c4e1b83b8733",
+    "experiments/redesign20261118/diagnostics_checks.py": "ae47903ffbe9cf51c66b750703dd71ac93731c23cf43dcfa445d4400cb3e8051",
+    "experiments/redesign20261118/event_sensitivity.py": "043401fa6e9de7c79895ad24d8d0e21b261232671a7dcab1cee6f662626546aa",
+    "experiments/redesign20261118/campaign.py": "a4dbc6493994eb66421a54bd7f3fd319ce394d4b87ecf972e5c522769e028a83",
+    "experiments/redesign20261118/job.py": "735c8831ba1b39c46e1c5a1bdcd62cfd4733ba7251f62f757176afce7877fd81"
+  },
+  "threads": 2,
+  "gpu": "cpu",
+  "new_training": false,
+  "new_inference": false,
+  "artifact_verification": "existing authenticated producer validates relevant package/member identities before reading saved results",
+  "cpu_observation": {
+    "source": "/sys/fs/cgroup/cpu,cpuacct/cpuacct.usage",
+    "seconds": 1.000281810760498,
+    "cores": 2.443562776715569,
+    "quota_cores": 16.0,
+    "cpu_tsp_slots": 2
+  }
+}

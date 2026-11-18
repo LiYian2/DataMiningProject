@@ -1,0 +1,28 @@
+{
+  "name": "event-sensitivity-best-v1",
+  "hostname": "f71de4630dd3",
+  "pid": 1221638,
+  "gpu": "cpu",
+  "cuda_visible_devices": "",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.redesign20261118.event_sensitivity",
+    "--package-receipt",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/package_receipt.json",
+    "--checkpoint-choice",
+    "best",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/event-sensitivity-best"
+  ],
+  "threads": 2,
+  "parent_commit": "fe64fadf91acfd32d83bb73513ff64bb2db5fbba",
+  "started_utc": "2026-11-18T04:17:12.768653+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 1.991860643029213,
+  "ended_utc": "2026-11-18T04:17:14.761362+00:00",
+  "child_peak_rss_kib": 135716
+}

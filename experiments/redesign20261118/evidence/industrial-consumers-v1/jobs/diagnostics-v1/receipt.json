@@ -1,0 +1,26 @@
+{
+  "name": "diagnostics-v1",
+  "hostname": "f71de4630dd3",
+  "pid": 1220317,
+  "gpu": "cpu",
+  "cuda_visible_devices": "",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.redesign20261118.diagnostics_summary",
+    "--package-receipt",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/package_receipt.json",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/diagnostics"
+  ],
+  "threads": 2,
+  "parent_commit": "bb5984ae6f8e9f24c2d7ef21e1a386ec2592bd5c",
+  "started_utc": "2026-11-18T04:16:32.368727+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 40.3085815301165,
+  "ended_utc": "2026-11-18T04:17:12.678891+00:00",
+  "child_peak_rss_kib": 279704
+}

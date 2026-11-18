@@ -1,0 +1,1 @@
+Access models are fitted separately from the main mask factorial. Test1/test2 AP receive equal weight within each seed. Δaccess = AP(controller)−AP(copy); interaction = Δhidden−Δvisible. All three seeds, negative values, and zero effects remain. Diamonds/whiskers show mean ± sample SD across three seeds; no significance claim is implied.

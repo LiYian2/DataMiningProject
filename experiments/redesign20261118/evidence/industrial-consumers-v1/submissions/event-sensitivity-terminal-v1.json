@@ -1,0 +1,20 @@
+{
+  "name": "event-sensitivity-terminal-v1",
+  "gpu": "cpu",
+  "socket": "/tmp/catch-redesign-20261118-cpu.sock",
+  "tsp_id": 21,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.redesign20261118.event_sensitivity",
+    "--package-receipt",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/package_receipt.json",
+    "--checkpoint-choice",
+    "terminal",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/event-sensitivity-terminal"
+  ],
+  "source_commit": "bb5984ae6f8e9f24c2d7ef21e1a386ec2592bd5c",
+  "submitted_utc": "2026-11-18T04:16:32.335729+00:00"
+}

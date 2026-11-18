@@ -1,0 +1,31 @@
+{
+  "name": "summary-terminal-v1",
+  "hostname": "f71de4630dd3",
+  "pid": 1221674,
+  "gpu": "cpu",
+  "cuda_visible_devices": "",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.results_summary",
+    "--evaluation",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/evaluation-terminal",
+    "--block",
+    "all",
+    "--synthetic-replay",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/synthetic-replay-v1",
+    "--normal-diagnostics",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/data-checks-v1/normal_representation.json",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/summary-terminal"
+  ],
+  "threads": 2,
+  "parent_commit": "fe64fadf91acfd32d83bb73513ff64bb2db5fbba",
+  "started_utc": "2026-11-18T04:17:18.011173+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 1.0007690778002143,
+  "ended_utc": "2026-11-18T04:17:19.012694+00:00",
+  "child_peak_rss_kib": 93516
+}

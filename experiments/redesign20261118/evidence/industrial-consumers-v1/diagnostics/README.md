@@ -1,0 +1,7 @@
+# Saved-score and training diagnostics
+
+Each of30 fits retains both selected-best/terminal choices and all six records. Train1/2 are normal calibration, train3/4 normal heldout, and test1/2 whole attack records, which also contain normal points; no labels are loaded or segmented. There is no cross-record or cross-seed performance selection.
+
+TIME is the mean squared error over draws. Its saved decomposition is squared error of the mean prediction plus population prediction variance (denominator D). Variance fraction is the ratio of summed components, not the mean of pointwise ratios; zero total TIME is NA. More draws stabilize estimates and do not remove the stochastic variance term from expected squared error. Saved-float32 identity uses rtol5e-7/atol1e-7 from normal_acceptance.py; the tighter internal float64 test precedes storage.
+
+The full stored history is retained. Mask density, row degrees and patch standard deviation describe sparse sampled training minibatches: update1 and200 in the first interval, then its ending update in each later interval. Gradient norms and training loss are interval means over every training step. Degrees include the fixed self edge; reported min/max average minibatch extrema. These forwards precede their optimizer steps; the named checkpoint contains post-step weights. A best/terminal-associated row is not a forward of that saved checkpoint and is not a full-normal-validation graph estimate. Validation MSE remains the separate full fixed-window, equal-run estimate.
