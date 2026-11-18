@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/optional20261118/copy_prior_evaluate.py", line 868, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/optional20261118/copy_prior_evaluate.py", line 857, in main
+    result=freeze(a.package_dir,a.data_dir,a.main_receipt,a.enhancement_receipt)
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/optional20261118/copy_prior_evaluate.py", line 158, in freeze
+    reference+=reference_rows(catalogs,block,members)
+               ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/optional20261118/copy_prior_evaluate.py", line 90, in reference_rows
+    else:require(str(path.resolve()) in members and sha(path)==members[str(path.resolve())],'Reference history is not bound')
+         ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/optional20261118/copy_prior.py", line 40, in require
+    raise ValueError(message)
+ValueError: Reference history is not bound

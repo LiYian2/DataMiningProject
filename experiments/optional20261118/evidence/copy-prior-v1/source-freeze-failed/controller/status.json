@@ -1,0 +1,8 @@
+{
+  "status": "FAILED",
+  "traceback": "Traceback (most recent call last):\n  File \"/tmp/catch-copyprior-controller-v1.py\", line 102, in <module>\n    wait('source-freeze',[submit_source()])\n    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/catch-copyprior-controller-v1.py\", line 76, in wait\n    event('failure',stage=stage,jobs=bad);raise RuntimeError(f'{stage}: native job failure or vanished wrapper')\n                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: source-freeze: native job failure or vanished wrapper\n",
+  "utc": "2026-11-18T10:26:46.254619+00:00",
+  "pid": 1390651,
+  "controller_sha256": "58ce4a920ba7055d6a2edc388988fdf7a03171e92f7cd332c0676eff16d23564",
+  "package_dir": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/optional20261118/copy-prior-v1"
+}
