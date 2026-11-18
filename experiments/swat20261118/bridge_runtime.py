@@ -195,6 +195,7 @@ class TrainingAudit:
                     extra_mask_forward_backward_seconds=self.mask_forward_seconds,
                     validation_seconds=self.validation_seconds, epochs=self.epochs,
                     initial_state_sha256=self.initial_state_sha256, parameters=self.parameters,
+                    global_bindings=self.global_bindings,
                     phase_trace=self.trace,
                     zero_grad_calls=dict(backbone=self.model_updates + (self.mask_updates if self.update == "current" else 0),
                                          mask=self.mask_updates * (2 if self.update == "current" else 1)),
@@ -277,6 +278,18 @@ def patched_native(module, attention, update, sampler, audit):
         module.CATCH.detect_validate = detect_validate
         if attention == "strict":
             c_Attention.forward = strict_forward
+        # The compiled function owns a COPY of native globals. Bind its constructor
+        # explicitly after installing BridgeModel; changing module.CATCHModel alone
+        # would not alter that copied dictionary. Other globals, including the
+        # caller's RecordedStopping class, must remain the active native bindings.
+        fit_method.__globals__["CATCHModel"] = BridgeModel
+        used_globals = sorted(name for name in fit_method.__code__.co_names if name in native_fit.__globals__)
+        for name in used_globals:
+            if fit_method.__globals__[name] is not native_fit.__globals__[name]:
+                raise RuntimeError(f"compiled detect_fit global is stale: {name}")
+        audit.global_bindings = dict(checked_constructor=fit_method.__globals__["CATCHModel"] is BridgeModel,
+                                    early_stopping=fit_method.__globals__["EarlyStopping"].__qualname__,
+                                    current_native_globals=used_globals)
         yield source
     finally:
         module.CATCHModel, module.CATCH.detect_fit, module.CATCH.detect_validate = native_model, native_fit, native_validate

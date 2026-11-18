@@ -7,6 +7,7 @@ import io
 import json
 from pathlib import Path
 import time
+import tempfile
 from types import SimpleNamespace
 from unittest.mock import patch
 
@@ -61,6 +62,8 @@ def native_loop_checks():
         return model, audit, torch.get_rng_state().clone()
     base, _, base_rng = run()
     instrumented, released, actual_rng = run("released")
+    assert type(instrumented.model).__name__ == "BridgeModel"
+    assert released.global_bindings["checked_constructor"] is True
     compare_trees(base.model.state_dict(), instrumented.model.state_dict())
     compare_trees(base.optimizer.state_dict(), instrumented.optimizer.state_dict())
     compare_trees(base.optimizerM.state_dict(), instrumented.optimizerM.state_dict())
@@ -189,6 +192,61 @@ def identity_checks():
                 missing_duplicate_relabelled_seed_rejected=True)
 
 
+def constructor_and_fallback_checks():
+    module = native()
+    from ts_benchmark.baselines.catch.layers.channel_mask import channel_mask_generator
+    data = pd.DataFrame(np.random.default_rng(111).normal(size=(336,3)), columns=list("abc"))
+    def nonfinite_sampler(self, values):
+        return torch.full((values.shape[0],self.n_vars,self.n_vars), float("nan"),device=values.device)
+    original_stopping = module.EarlyStopping
+    from experiments.swat import stable_mask
+    temporary = tempfile.TemporaryDirectory(prefix="bridge-constructor-check-")
+    checkpoint = Path(temporary.name)/"actual-recorded-checkpoint.pt"
+    stopping_calls = []
+    class RecordedStoppingFixture(original_stopping):
+        def __call__(self, value, model):
+            stopping_calls.append(float(value))
+            return super().__call__(value,model)
+        def save_checkpoint(self, value, model):
+            super().save_checkpoint(value,model)
+            torch.save(self.check_point,checkpoint)
+    with patch.object(module, "EarlyStopping", RecordedStoppingFixture), \
+            patch.object(channel_mask_generator, "forward", nonfinite_sampler), \
+            patch.object(stable_mask, "install_stable_mask", wraps=stable_mask.install_stable_mask) as installed:
+        audit = runtime.TrainingAudit("current")
+        with redirect_stdout(io.StringIO()):
+            torch.manual_seed(111)
+            with runtime.patched_native(module, "strict", "current", "released", audit):
+                owner = module.CATCH(**tiny_config())
+                try:
+                    owner.detect_fit(data,None)
+                except runtime.MaskSamplerNonfinite:
+                    assert type(owner.model).__name__ == "BridgeModel"
+                    assert not stopping_calls
+                else:
+                    raise AssertionError("real detect_fit bypassed its checked constructor")
+            stable_audit = runtime.TrainingAudit("current")
+            torch.manual_seed(113)
+            with runtime.patched_native(module, "strict", "current", "stable", stable_audit):
+                stable = module.CATCH(**tiny_config())
+                stable.detect_fit(data,None)
+                assert type(stable.model).__name__ == "BridgeModel"
+                assert "RecordedStoppingFixture" in stable_audit.global_bindings["early_stopping"]
+                assert len(stopping_calls) == 2
+                assert stable_audit.model_updates == 64
+                assert all(torch.isfinite(p).all() for p in stable.model.parameters())
+                assert installed.call_count == 1 and checkpoint.is_file()
+                compare_trees(torch.load(checkpoint,weights_only=True), stable.early_stopping.check_point)
+    temporary.cleanup()
+    assert module.EarlyStopping is original_stopping
+    return dict(real_detect_fit_constructs_checked_model=True,
+                injected_native_sampler_nonfinite_rejected_as_MaskSamplerNonfinite=True,
+                stable_sampler_override_completes_two_normal_epochs=True,
+                caller_recorded_stopping_binding_exercised_twice=True,
+                recorded_best_checkpoint_written_and_exact=True, stable_installed_exactly_once=True,
+                all_used_native_globals_identity_checked=True, process_patches_restored=True)
+
+
 def wrapper_checks():
     import os
     identity = "label-strict-current-2021"
@@ -272,7 +330,7 @@ def main():
     torch.set_num_threads(2)
     if args.device == "cpu":
         with patch("torch.cuda.is_available", return_value=False):
-            checks = dict(identities=identity_checks(), wrapper=wrapper_checks(), strict=strict_checks(),
+            checks = dict(identities=identity_checks(), wrapper=wrapper_checks(), constructor=constructor_and_fallback_checks(), strict=strict_checks(),
                           phases=phase_isolation(), native_loop=native_loop_checks())
     else:
         checks = dict(gpu=gpu_smoke())
