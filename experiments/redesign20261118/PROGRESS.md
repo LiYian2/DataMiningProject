@@ -116,13 +116,13 @@ main/access fits were submitted at2026-11-17T19:53:44Z (November18 03:53:44
 China time), with distinct identities and no pilot resume. Their ledger is
 `evidence/formal-submissions/`; queued is not completed. Finish all fits, then
 freeze checkpoints/calibration before attack inference.
-By2026-11-18T00:26Z, all eighteen ordinary-target fits and all eight access fits
-for seeds2021/3021 were complete, with successful job receipts, full40-point
-normal histories and authenticated selected/terminal checkpoints. Their small
-evidence is in `evidence/fits/`. The final four access fits for seed4021 are
-running through the same queue, with no formal fit still pending admission.
-This timestamped26/30 snapshot is not a completion claim for the thirty-fit
-block; no new attack prediction has been evaluated.
+By2026-11-18T01:44Z, all thirty formal HAI fits were complete, with successful
+native/job receipts, full40-point normal validation histories, consistent
+source/data identities and authenticated selected/terminal checkpoints.
+The final all-fit audit passed without a failed formal fit. Their small evidence
+is in `evidence/fits/` and `evidence/jobs/`. Checkpoint freezing and normal
+prediction/calibration follow this completed training block; no new attack
+prediction has been evaluated at this timestamp.
 Both original SWaT2021 fits are now ADMITTED: exact source/config/data/cache
 identity, transfer SHA, saved metric arithmetic and repeated normal CPU forwards
 passed. Their new duplicate fits were superseded after about one hour each;
