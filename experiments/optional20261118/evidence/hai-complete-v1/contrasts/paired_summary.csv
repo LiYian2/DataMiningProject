@@ -1,0 +1,109 @@
+choice,contrast,record,mean_delta,sample_sd,positive,zero,negative
+best,RevIN off minus on/B,test1,0.10395082389635486,0.012490121887705855,3,0,0
+best,RevIN off minus on/B,test2,0.011498082211178429,0.009083180126897444,3,0,0
+best,RevIN off minus on/B,equal_test_records,0.057724453053766646,0.007601641531909208,3,0,0
+best,CD minus learned/B,test1,-0.0054123007394353455,0.006546585965767533,0,0,3
+best,CD minus learned/B,test2,-0.005792455043037899,0.007811023777638294,0,0,3
+best,CD minus learned/B,equal_test_records,-0.005602377891236622,0.007147450412416862,0,0,3
+best,RevIN off minus on/controller,test1,0.10691378790079405,0.017113207896687934,3,0,0
+best,RevIN off minus on/controller,test2,0.017029470273639102,0.010943803980142641,3,0,0
+best,RevIN off minus on/controller,equal_test_records,0.061971629087216575,0.012774595940129726,3,0,0
+best,CD minus learned/controller,test1,-0.0019574328017190426,0.0016180314847869916,0,0,3
+best,CD minus learned/controller,test2,-0.0004950212079519178,0.0005641858494291542,1,0,2
+best,CD minus learned/controller,equal_test_records,-0.0012262270048354802,0.0005277461422845137,0,0,3
+best,CI minus learned/B,test1,-0.005528681281729508,0.003675222140220372,0,0,3
+best,CI minus learned/B,test2,-0.006029762760554058,0.008680978277101164,0,0,3
+best,CI minus learned/B,equal_test_records,-0.005779222021141783,0.006021434441785342,0,0,3
+best,CD minus CI/B,test1,0.00011638054229416254,0.0033177299017025153,2,0,1
+best,CD minus CI/B,test2,0.000237307717516159,0.000913099128392824,2,0,1
+best,CD minus CI/B,equal_test_records,0.00017684412990516077,0.001282040799509389,2,0,1
+best,CD controller minus B,test1,0.00043222443481196377,0.00278815976763033,1,0,2
+best,CD controller minus B,test2,-0.00024863525998484554,0.0007226432182234882,1,0,2
+best,CD controller minus B,equal_test_records,9.179458741355913e-05,0.0010712597254793142,1,0,2
+best,released controller minus copy,test1,0.002401006825273777,0.007579845950868392,1,0,2
+best,released controller minus copy,test2,0.004099280862514043,0.008332349115424693,1,0,2
+best,released controller minus copy,equal_test_records,0.00325014384389391,0.007945646624430569,1,0,2
+best,study controller minus copy,test1,0.00010223874754209754,0.0009892911453054053,1,0,2
+best,study controller minus copy,test2,6.84957646658324e-05,0.0006952018716694865,1,0,2
+best,study controller minus copy,equal_test_records,8.536725610396496e-05,0.0008334505776129777,1,0,2
+best,released minus study controller increment,test1,0.0022987680777316797,0.006590911431349785,1,0,2
+best,released minus study controller increment,test2,0.004030785097848211,0.0076475874341488045,1,0,2
+best,released minus study controller increment,equal_test_records,0.003164776587789945,0.007113029059770285,1,0,2
+best,wide minus main-B/frequency,test1,0.000414101081768629,0.005788656527768652,2,0,1
+best,wide minus main-B/frequency,test2,0.0009953542128885255,0.011259884719544528,1,0,2
+best,wide minus main-B/frequency,equal_test_records,0.0007047276473285772,0.007324089185006382,1,0,2
+best,wide minus wide-widecopy/frequency,test1,0.0003425629782572807,0.0006615244675492627,2,0,1
+best,wide minus wide-widecopy/frequency,test2,0.00019627275061401273,0.00011533415043117104,3,0,0
+best,wide minus wide-widecopy/frequency,equal_test_records,0.0002694178644356467,0.00036975748331078713,2,0,1
+best,wide minus main-controller/frequency,test1,0.0034367445846729683,0.009120093922192773,2,0,1
+best,wide minus main-controller/frequency,test2,0.006541423307959353,0.010224377878533503,2,0,1
+best,wide minus main-controller/frequency,equal_test_records,0.00498908394631616,0.008846287240107567,2,0,1
+best,donor minus synchronous/frequency,test1,-0.0012489762773062647,0.0011326937499963445,1,0,2
+best,donor minus synchronous/frequency,test2,0.0006522157432664414,0.0008205467912167376,2,0,1
+best,donor minus synchronous/frequency,equal_test_records,-0.00029838026701991166,0.0008008567926180909,1,0,2
+best,wide minus main-B/shared,test1,0.003928971439153957,0.011149347814707587,2,0,1
+best,wide minus main-B/shared,test2,0.006597843295518139,0.010349519080587115,2,0,1
+best,wide minus main-B/shared,equal_test_records,0.005263407367336048,0.009860046802869808,2,0,1
+best,wide minus wide-widecopy/shared,test1,0.00045349265941241335,0.0006805216033854048,2,0,1
+best,wide minus wide-widecopy/shared,test2,0.0009262511709264473,0.001531155371327854,2,0,1
+best,wide minus wide-widecopy/shared,equal_test_records,0.0006898719151694303,0.001105784018601789,2,0,1
+best,wide minus main-controller/shared,test1,0.0031177569813589288,0.011529992102602204,2,0,1
+best,wide minus main-controller/shared,test2,0.006456164581902309,0.010063337368896141,2,0,1
+best,wide minus main-controller/shared,equal_test_records,0.0047869607816306186,0.009930333631249937,2,0,1
+best,donor minus synchronous/shared,test1,-0.0013854783972723956,0.0025169464050908592,1,0,2
+best,donor minus synchronous/shared,test2,-0.0002757852804784096,0.0007876587183258583,1,0,2
+best,donor minus synchronous/shared,equal_test_records,-0.0008306318388754027,0.001342184559091768,1,0,2
+terminal,RevIN off minus on/B,test1,0.1138009510074685,0.007816094959548424,3,0,0
+terminal,RevIN off minus on/B,test2,-0.05066251213994231,0.006272528382008627,0,0,3
+terminal,RevIN off minus on/B,equal_test_records,0.03156921943376309,0.006785940412636698,3,0,0
+terminal,CD minus learned/B,test1,-0.0014501653981619882,0.003503387714529865,1,0,2
+terminal,CD minus learned/B,test2,-0.0007514409112015508,0.0003610383093653584,0,0,3
+terminal,CD minus learned/B,equal_test_records,-0.0011008031546817694,0.0018423560993234868,1,0,2
+terminal,RevIN off minus on/controller,test1,0.11364015002730253,0.007085514216008264,3,0,0
+terminal,RevIN off minus on/controller,test2,-0.04948338895290453,0.0064583066403747285,0,0,3
+terminal,RevIN off minus on/controller,equal_test_records,0.032078380537199,0.006743579498240542,3,0,0
+terminal,CD minus learned/controller,test1,-0.0010308619481163201,0.0034357704186096204,1,0,2
+terminal,CD minus learned/controller,test2,6.660849477883406e-05,0.0005579680186947507,2,0,1
+terminal,CD minus learned/controller,equal_test_records,-0.00048212672666874307,0.0015053521217690716,1,0,2
+terminal,CI minus learned/B,test1,-0.003739701307842569,0.0015105604146257192,0,0,3
+terminal,CI minus learned/B,test2,-0.00038145186662661795,0.0013661106606940162,1,0,2
+terminal,CI minus learned/B,equal_test_records,-0.0020605765872345936,0.001254836965397526,0,0,3
+terminal,CD minus CI/B,test1,0.002289535909680581,0.003342525377194012,2,0,1
+terminal,CD minus CI/B,test2,-0.0003699890445749328,0.0012729671579851363,2,0,1
+terminal,CD minus CI/B,equal_test_records,0.000959773432552824,0.002301431775098501,2,0,1
+terminal,CD controller minus B,test1,0.00038585921322966305,0.003105879871464021,1,0,2
+terminal,CD controller minus B,test2,-0.0002176501600139602,0.0007814321504829,1,0,2
+terminal,CD controller minus B,equal_test_records,8.410452660785143e-05,0.0015974716509055782,1,0,2
+terminal,released controller minus copy,test1,-0.00046839552495471964,0.0016972526123569935,1,0,2
+terminal,released controller minus copy,test2,-0.00010176435217980802,0.0008438611545472321,2,0,1
+terminal,released controller minus copy,equal_test_records,-0.0002850799385672638,0.0011413984038481314,1,0,2
+terminal,study controller minus copy,test1,0.0014701937303945127,0.002765962300042015,2,0,1
+terminal,study controller minus copy,test2,0.000113528065103304,0.000570920042762001,2,0,1
+terminal,study controller minus copy,equal_test_records,0.0007918608977489083,0.0016431464750933959,2,0,1
+terminal,released minus study controller increment,test1,-0.0019385892553492323,0.0010741169223508653,0,0,3
+terminal,released minus study controller increment,test2,-0.00021529241728311202,0.00041582050147462383,1,0,2
+terminal,released minus study controller increment,equal_test_records,-0.001076940836316172,0.000560280042401856,0,0,3
+terminal,wide minus main-B/frequency,test1,-0.006606989181184612,0.008441134540786455,1,0,2
+terminal,wide minus main-B/frequency,test2,-0.002785371273072712,0.002468983076725407,0,0,3
+terminal,wide minus main-B/frequency,equal_test_records,-0.004696180227128662,0.004464981791603044,1,0,2
+terminal,wide minus wide-widecopy/frequency,test1,0.000861126018417091,0.0027986693463034726,2,0,1
+terminal,wide minus wide-widecopy/frequency,test2,0.0004938534548461678,0.00025075305717406576,3,0,0
+terminal,wide minus wide-widecopy/frequency,equal_test_records,0.0006774897366316294,0.0013012709058873395,2,0,1
+terminal,wide minus main-controller/frequency,test1,-0.006573544944368607,0.010118654848481097,1,0,2
+terminal,wide minus main-controller/frequency,test2,-0.001749671707078367,0.0026622759842465722,0,0,3
+terminal,wide minus main-controller/frequency,equal_test_records,-0.004161608325723487,0.005155952463262485,1,0,2
+terminal,donor minus synchronous/frequency,test1,-0.0001734239269808313,0.0003579274547716566,2,0,1
+terminal,donor minus synchronous/frequency,test2,0.0004887723400981795,0.0006618721165663369,2,0,1
+terminal,donor minus synchronous/frequency,equal_test_records,0.00015767420655867412,0.0004913368594625008,2,0,1
+terminal,wide minus main-B/shared,test1,-0.006204334964073244,0.008530691386845961,1,0,2
+terminal,wide minus main-B/shared,test2,-0.0023878957774501886,0.002500079864179351,0,0,3
+terminal,wide minus main-B/shared,equal_test_records,-0.004296115370761716,0.0045906101019791675,1,0,2
+terminal,wide minus wide-widecopy/shared,test1,5.402526006583382e-05,0.0005585671611681524,2,0,1
+terminal,wide minus wide-widecopy/shared,test2,0.0006877310437683101,0.0006902704641173125,2,0,1
+terminal,wide minus wide-widecopy/shared,equal_test_records,0.0003708781519170719,0.000476319746870528,3,0,0
+terminal,wide minus main-controller/shared,test1,-0.007039804837303765,0.008710844309346646,1,0,2
+terminal,wide minus main-controller/shared,test2,-0.002361319692557503,0.0023499322569910503,0,0,3
+terminal,wide minus main-controller/shared,equal_test_records,-0.004700562264930634,0.004863604474193803,1,0,2
+terminal,donor minus synchronous/shared,test1,-4.25243405751304e-06,0.0031508763515934383,2,0,1
+terminal,donor minus synchronous/shared,test2,-0.00042035805093060263,0.0008306532710856739,1,0,2
+terminal,donor minus synchronous/shared,equal_test_records,-0.00021230524249405783,0.0017141346243054556,2,0,1
