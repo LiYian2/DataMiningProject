@@ -1,0 +1,21 @@
+{
+  "status": "CANCELLED_BEFORE_START",
+  "name": "swat-calibration-label-4021-fit-v1",
+  "gpu": "1",
+  "id": 391,
+  "socket": "/tmp/catch-redesign-20261118-gpu1.sock",
+  "submission_sha256": "b81ed652494f80cd030dbe28c3d89b1791ec96f3aa8de38ea85580cd19f50b88",
+  "observed_utc": "2026-11-18T17:13:55.873957+00:00",
+  "prior_row": "391  queued     (file)                                       [swat-calibration-label-4021-fit-v1]/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python -m experiments.redesign20261118.job --name swat-calibration-label-4021-fit-v1 --gpu 1 --threads 2 -- /hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python -B -m experiments.swat20261118.calibration_run fit --package-dir /hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1 --id calibration-label-4021 --job-name swat-calibration-label-4021-fit-v1 --threads 2",
+  "prior_state": "queued",
+  "removal_stdout": "",
+  "removal_stderr": "",
+  "removal_exit": 0,
+  "absent_after_removal": true,
+  "post_state": "",
+  "post_stderr": "Error in the request: The job 391 cannot be stated.\n",
+  "post_exit": 255,
+  "wrapper_exists": false,
+  "charged_worker_seconds": 0,
+  "reason": "The second NumPy scalar validation selection cannot be serialized in the frozen validation recorder; the same epoch-two defect was observed for two original label workers. No optimizer/RNG continuation was saved. Retire the affected v1 calibration processes while their frozen artifacts remain intact. Bridge work continues."
+}

@@ -1,0 +1,25 @@
+{
+  "name": "swat-calibration-score-2021-fit-stable-v1",
+  "gpu": 0,
+  "socket": "/tmp/catch-redesign-20261118-gpu0.sock",
+  "tsp_id": 373,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.swat20261118.calibration_run",
+    "fit",
+    "--package-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1",
+    "--id",
+    "calibration-score-2021",
+    "--mode",
+    "stable",
+    "--job-name",
+    "swat-calibration-score-2021-fit-stable-v1",
+    "--threads",
+    "2"
+  ],
+  "source_commit": "bfe378a1f458f7c47d231ca070a728aca6ae7f69",
+  "submitted_utc": "2026-11-18T15:55:31.671855+00:00"
+}

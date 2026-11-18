@@ -1,0 +1,146 @@
+{
+  "utc": "2026-11-18T17:13:55.853132+00:00",
+  "reason": "The second NumPy scalar validation selection cannot be serialized in the frozen validation recorder; the same epoch-two defect was observed for two original label workers. No optimizer/RNG continuation was saved. Retire the affected v1 calibration processes while their frozen artifacts remain intact. Bridge work continues.",
+  "jobs": [
+    {
+      "name": "swat-calibration-score-2021-fit-stable-v1",
+      "identity": "calibration-score-2021",
+      "gpu": 0,
+      "tsp_id": 373,
+      "pid": 1610997,
+      "parent": 1610995,
+      "running_row": "373  running    /tmp/ts-out.ELOweo                           [swat-calibration-score-2021-fit-stable-v1]/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python -m experiments.redesign20261118.job --name swat-calibration-score-2021-fit-stable-v1 --gpu 0 --threads 2 -- /hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python -B -m experiments.swat20261118.calibration_run fit --package-dir /hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1 --id calibration-score-2021 --mode stable --job-name swat-calibration-score-2021-fit-stable-v1 --threads 2",
+      "native_receipt": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1/fits/calibration-score-2021/stable/receipt.json",
+      "native_sha256": "91fb0ce6dad64953fd4a244c6451ceb5aa508eddff977adbdeca4d4e81d055d7",
+      "running_wrapper": {
+        "name": "swat-calibration-score-2021-fit-stable-v1",
+        "hostname": "f71de4630dd3",
+        "pid": 1610995,
+        "gpu": "0",
+        "cuda_visible_devices": "0",
+        "slurm_job_id": null,
+        "command": [
+          "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+          "-B",
+          "-m",
+          "experiments.swat20261118.calibration_run",
+          "fit",
+          "--package-dir",
+          "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1",
+          "--id",
+          "calibration-score-2021",
+          "--mode",
+          "stable",
+          "--job-name",
+          "swat-calibration-score-2021-fit-stable-v1",
+          "--threads",
+          "2"
+        ],
+        "threads": 2,
+        "parent_commit": "bfe378a1f458f7c47d231ca070a728aca6ae7f69",
+        "started_utc": "2026-11-18T15:55:31.782923+00:00",
+        "status": "RUNNING"
+      },
+      "submission_sha256": "9d0f156e4696c16b323111285cabba3b79c5242ca4be13a6db27343272fbebee"
+    },
+    {
+      "name": "swat-calibration-score-3021-fit-stable-v1",
+      "identity": "calibration-score-3021",
+      "gpu": 1,
+      "tsp_id": 396,
+      "pid": 1613125,
+      "parent": 1613123,
+      "running_row": "396  running    /tmp/ts-out.76honZ                           [swat-calibration-score-3021-fit-stable-v1]/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python -m experiments.redesign20261118.job --name swat-calibration-score-3021-fit-stable-v1 --gpu 1 --threads 2 -- /hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python -B -m experiments.swat20261118.calibration_run fit --package-dir /hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1 --id calibration-score-3021 --mode stable --job-name swat-calibration-score-3021-fit-stable-v1 --threads 2",
+      "native_receipt": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1/fits/calibration-score-3021/stable/receipt.json",
+      "native_sha256": "94e0863e61bf27824a91f9e0ecc5ab5ae231b1885be3f3ae5f1d8dcb2ee0e7c8",
+      "running_wrapper": {
+        "name": "swat-calibration-score-3021-fit-stable-v1",
+        "hostname": "f71de4630dd3",
+        "pid": 1613123,
+        "gpu": "1",
+        "cuda_visible_devices": "1",
+        "slurm_job_id": null,
+        "command": [
+          "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+          "-B",
+          "-m",
+          "experiments.swat20261118.calibration_run",
+          "fit",
+          "--package-dir",
+          "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1",
+          "--id",
+          "calibration-score-3021",
+          "--mode",
+          "stable",
+          "--job-name",
+          "swat-calibration-score-3021-fit-stable-v1",
+          "--threads",
+          "2"
+        ],
+        "threads": 2,
+        "parent_commit": "b2e877100e574f5c0ee1821d8f80c987d19ea75f",
+        "started_utc": "2026-11-18T15:57:04.564570+00:00",
+        "status": "RUNNING"
+      },
+      "submission_sha256": "55a21d9b367d6431e96fa61a6aa8cdb069f1ced25a77749e1e4b6d296090d3ea"
+    },
+    {
+      "name": "swat-calibration-score-4021-fit-stable-v1",
+      "identity": "calibration-score-4021",
+      "gpu": 1,
+      "tsp_id": 397,
+      "pid": 1619036,
+      "parent": 1619034,
+      "running_row": "397  running    /tmp/ts-out.YVajGS                           [swat-calibration-score-4021-fit-stable-v1]/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python -m experiments.redesign20261118.job --name swat-calibration-score-4021-fit-stable-v1 --gpu 1 --threads 2 -- /hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python -B -m experiments.swat20261118.calibration_run fit --package-dir /hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1 --id calibration-score-4021 --mode stable --job-name swat-calibration-score-4021-fit-stable-v1 --threads 2",
+      "native_receipt": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1/fits/calibration-score-4021/stable/receipt.json",
+      "native_sha256": "9f3b868980655c58e0f75cdded8dd65993b7f2d990299478698b3da4f97c2c4e",
+      "running_wrapper": {
+        "name": "swat-calibration-score-4021-fit-stable-v1",
+        "hostname": "f71de4630dd3",
+        "pid": 1619034,
+        "gpu": "1",
+        "cuda_visible_devices": "1",
+        "slurm_job_id": null,
+        "command": [
+          "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+          "-B",
+          "-m",
+          "experiments.swat20261118.calibration_run",
+          "fit",
+          "--package-dir",
+          "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1",
+          "--id",
+          "calibration-score-4021",
+          "--mode",
+          "stable",
+          "--job-name",
+          "swat-calibration-score-4021-fit-stable-v1",
+          "--threads",
+          "2"
+        ],
+        "threads": 2,
+        "parent_commit": "b2e877100e574f5c0ee1821d8f80c987d19ea75f",
+        "started_utc": "2026-11-18T16:05:56.844776+00:00",
+        "status": "RUNNING"
+      },
+      "submission_sha256": "bfc5bea6e08aca1952edc141c02cc82cd5c9df422e24f767e4c8208910a55c38"
+    }
+  ],
+  "cancel": {
+    "name": "swat-calibration-label-4021-fit-v1",
+    "gpu": 1,
+    "tsp_id": 391,
+    "submission_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-label-4021-fit-v1.json",
+    "submission_sha256": "b81ed652494f80cd030dbe28c3d89b1791ec96f3aa8de38ea85580cd19f50b88",
+    "row": "391  queued     (file)                                       [swat-calibration-label-4021-fit-v1]/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python -m experiments.redesign20261118.job --name swat-calibration-label-4021-fit-v1 --gpu 1 --threads 2 -- /hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python -B -m experiments.swat20261118.calibration_run fit --package-dir /hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1 --id calibration-label-4021 --job-name swat-calibration-label-4021-fit-v1 --threads 2",
+    "tsp_state": "queued"
+  },
+  "original_slots": [
+    2,
+    2
+  ],
+  "temporary_slots": [
+    1,
+    1
+  ]
+}
