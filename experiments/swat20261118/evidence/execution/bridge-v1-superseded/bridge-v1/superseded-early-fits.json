@@ -1,0 +1,91 @@
+{
+  "utc": "2026-11-18T12:57:01.724045+00:00",
+  "status": "SUPERSEDED_BEFORE_FIRST_EPOCH",
+  "formal_completion_credit": 0,
+  "reason": "A copied detect_fit function had captured the original CATCHModel constructor, bypassing the bridge sampler and nonfinite guard inside the training path. Replace both partial attempts with nine uniformly fixed fits in a separate package.",
+  "plan_sha256": "cc8243f46e96ab2b66ea4cfc5901dd3bf2eae34b7b0b28010db16d31ac9630e0",
+  "jobs": [
+    {
+      "name": "swat-bridge-label-strict-current-2021-v1",
+      "identity": "label-strict-current-2021",
+      "pid": 1501442,
+      "live_wrapper": {
+        "name": "swat-bridge-label-strict-current-2021-v1",
+        "hostname": "f71de4630dd3",
+        "pid": 1501432,
+        "gpu": "0",
+        "cuda_visible_devices": "0",
+        "slurm_job_id": null,
+        "command": [
+          "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+          "-m",
+          "experiments.swat20261118.bridge_core",
+          "fit",
+          "--plan",
+          "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v1/plan.json",
+          "--id",
+          "label-strict-current-2021",
+          "--threads",
+          "2"
+        ],
+        "threads": 2,
+        "parent_commit": "311e01d8fc471075b9da469775807e19fac3c5bd",
+        "started_utc": "2026-11-18T12:51:14.867388+00:00",
+        "status": "RUNNING"
+      },
+      "stdout_tail": [
+        "\titers: 500, epoch: 1 | training time loss: 0.0186663 | training fre loss: 5.7261324 | training dc loss: 0.9210246",
+        "\tspeed: 0.5033s/iter; left time: 15314.3450s",
+        "\titers: 600, epoch: 1 | training time loss: 0.0183087 | training fre loss: 5.7132878 | training dc loss: 0.9171180",
+        "\tspeed: 0.8222s/iter; left time: 24935.5433s"
+      ],
+      "terminal_status": "FAILED",
+      "exit_code": -15,
+      "wrapper_seconds": 347.11157358810306,
+      "terminal_wrapper_sha256": "e88c17fa553f326e1632858d8eeef77754b5480db2389fdc9880876ea27cb660",
+      "stdout_sha256": "c6a162eeb852a3de9e2271e7278ade6d14b97fea826e6aac470f3d9e612de49e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "swat-bridge-label-released-current-3021-v1",
+      "identity": "label-released-current-3021",
+      "pid": 1501444,
+      "live_wrapper": {
+        "name": "swat-bridge-label-released-current-3021-v1",
+        "hostname": "f71de4630dd3",
+        "pid": 1501439,
+        "gpu": "1",
+        "cuda_visible_devices": "1",
+        "slurm_job_id": null,
+        "command": [
+          "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+          "-m",
+          "experiments.swat20261118.bridge_core",
+          "fit",
+          "--plan",
+          "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v1/plan.json",
+          "--id",
+          "label-released-current-3021",
+          "--threads",
+          "2"
+        ],
+        "threads": 2,
+        "parent_commit": "311e01d8fc471075b9da469775807e19fac3c5bd",
+        "started_utc": "2026-11-18T12:51:14.878518+00:00",
+        "status": "RUNNING"
+      },
+      "stdout_tail": [
+        "\titers: 500, epoch: 1 | training time loss: 0.0069875 | training fre loss: 5.6980920 | training dc loss: 0.9200928",
+        "\tspeed: 0.4835s/iter; left time: 14709.7443s",
+        "\titers: 600, epoch: 1 | training time loss: 0.0117558 | training fre loss: 5.7903576 | training dc loss: 0.9145693",
+        "\tspeed: 0.6774s/iter; left time: 20544.0897s"
+      ],
+      "terminal_status": "FAILED",
+      "exit_code": -15,
+      "wrapper_seconds": 347.17190300952643,
+      "terminal_wrapper_sha256": "88d555016296aa6ea133a2a100b844ee35b60066885aff0fabe43409f29de771",
+      "stdout_sha256": "522c7d338088a4e9cea8177e1caa4ba2f7541d040c91c542a157e2e4869d5eff",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

@@ -11,15 +11,15 @@ from .training_queue import BINDINGS, OLD, SWAT
 
 def main(path):
     files = {}
-    for name in ("bridge-v1/plan.json", "bridge-v1/fit_commands.json", "bridge-gpu-smoke-v1.json",
+    for name in ("bridge-v2/plan.json", "bridge-v2/fit_commands.json", "bridge-gpu-smoke-v2.json",
                  "calibration-v1/freeze.json", "calibration-v1/commands.json"):
         files[name] = SWAT / name
-    for name in ("swat-bridge-gpu-smoke-v1", "swat-calibration-freeze-v1", "swat-bridge-freeze-v1"):
+    for name in ("swat-bridge-gpu-smoke-v2", "swat-calibration-freeze-v1", "swat-bridge-freeze-v2"):
         files[f"receipts/{name}.json"] = OLD / "jobs" / name / "receipt.json"
         if json.loads(files[f"receipts/{name}.json"].read_text())["status"] != "COMPLETED":
             raise ValueError(f"Preflight did not finish: {name}")
     for cell, device in BINDINGS.items():
-        job = f"swat-{cell}-fit-v1" if cell.startswith("calibration-") else f"swat-bridge-{cell}-v1"
+        job = f"swat-{cell}-fit-v1" if cell.startswith("calibration-") else f"swat-bridge-{cell}-v2"
         native = OLD / "submissions" / f"{job}.json"
         data = json.loads(native.read_text())
         if data["name"] != job or str(data["gpu"]) != str(device) or cell not in data["command"]:

@@ -47,8 +47,9 @@ def wait_all(names):
 
 
 def launch(module, leading_pair=False):
-    package = SWAT / f"{module}-v1"
-    name = f"swat-{module}-freeze-v1"
+    version = "v2" if module == "bridge" else "v1"
+    package = SWAT / f"{module}-{version}"
+    name = f"swat-{module}-freeze-{version}"
     if module == "calibration":
         cmd = [PYTHON, "-B", "-m", CAL, "freeze", "--package-dir", str(package),
                "--job-name", name, "--threads", "2", "--main-receipt", str(OLD / "main-package-receipt.json")]
@@ -77,7 +78,7 @@ def launch(module, leading_pair=False):
     for identity, gpu in BINDINGS.items():
         if identity in by_id and (not leading_pair or gpu not in admitted_cards):
             task = by_id[identity]
-            job = task.get("job_name", f"swat-bridge-{identity}-v1")
+            job = task.get("job_name", f"swat-bridge-{identity}-{version}")
             checked_submit(job, gpu, task["command"])
             admitted_cards.add(gpu)
             submitted += 1
