@@ -39,6 +39,8 @@ def recent_progress(path):
 
 def sample():
     jobs = {}
+    cancellation = OUT / "calibration-v1-recorder-retirement/cancelled-before-start.json"
+    cancelled = read_json(cancellation) if cancellation.is_file() else {}
     for path in sorted((WRAPPERS / "submissions").glob("*.json")):
         entry = read_json(path)
         if not isinstance(entry, dict) or not any(
@@ -47,6 +49,10 @@ def sample():
         folder = WRAPPERS / "jobs" / entry["name"]
         receipt = read_json(folder / "receipt.json") if (folder / "receipt.json").exists() else {}
         state = receipt.get("status", "QUEUED")
+        if (not receipt and cancelled.get("status") == "CANCELLED_BEFORE_START"
+                and cancelled.get("name") == entry["name"]
+                and cancelled.get("socket") == entry["socket"] and cancelled.get("id") == entry["tsp_id"]):
+            state = "CANCELLED_BEFORE_START"
         job = dict(gpu=entry["gpu"], state=state)
         if state == "RUNNING":
             job.update(recent_progress(folder / "stdout.log"))
