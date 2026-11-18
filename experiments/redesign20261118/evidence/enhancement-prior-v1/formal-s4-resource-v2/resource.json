@@ -1,0 +1,247 @@
+{
+  "status": "OBSERVED",
+  "scope": "formal_prior_S4_passive_container_aggregate",
+  "source_sha256": null,
+  "start": {
+    "utc": "2026-11-18T08:24:33.643922+00:00",
+    "monotonic": 8107960.212101849,
+    "raw": {
+      "cpu.stat": "nr_periods 1961013\nnr_throttled 471\nthrottled_time 949096723789\n",
+      "cpuacct.usage": "423815564341733\n",
+      "cpu.cfs_quota_us": "1600000\n",
+      "cpu.cfs_period_us": "100000\n"
+    },
+    "stat": {
+      "nr_periods": 1961013,
+      "nr_throttled": 471,
+      "throttled_time": 949096723789
+    }
+  },
+  "end": {
+    "utc": "2026-11-18T08:24:38.771990+00:00",
+    "monotonic": 8107965.340175482,
+    "raw": {
+      "cpu.stat": "nr_periods 1961064\nnr_throttled 471\nthrottled_time 949096723789\n",
+      "cpuacct.usage": "423856899235183\n",
+      "cpu.cfs_quota_us": "1600000\n",
+      "cpu.cfs_period_us": "100000\n"
+    },
+    "stat": {
+      "nr_periods": 1961064,
+      "nr_throttled": 471,
+      "throttled_time": 949096723789
+    }
+  },
+  "elapsed_seconds": 5.128073633648455,
+  "cpu_quota_cores": 16.0,
+  "used_cpu_seconds": 41.33489345,
+  "used_cpu_cores": 8.060510905845085,
+  "throttled_periods": 0,
+  "throttled_seconds": 0.0,
+  "gpu_start": {
+    "started_utc": "2026-11-18T08:24:33.645034+00:00",
+    "ended_utc": "2026-11-18T08:24:33.696702+00:00",
+    "command": [
+      "nvidia-smi",
+      "--query-gpu=index,uuid,name,memory.used,memory.total,utilization.gpu,utilization.memory,power.draw,power.limit",
+      "--format=csv,noheader,nounits"
+    ],
+    "stdout": "0, GPU-a9d66a06-acb4-f3a5-2f1a-d09810527397, NVIDIA A40, 3402, 49140, 100, 44, 230.06, 300.00\n1, GPU-bd399654-226a-ec8e-2c25-eec348c019ec, NVIDIA A40, 3402, 49140, 100, 48, 237.01, 300.00\n",
+    "stderr": "",
+    "returncode": 0
+  },
+  "gpu_end": {
+    "started_utc": "2026-11-18T08:24:38.696810+00:00",
+    "ended_utc": "2026-11-18T08:24:38.767590+00:00",
+    "command": [
+      "nvidia-smi",
+      "--query-gpu=index,uuid,name,memory.used,memory.total,utilization.gpu,utilization.memory,power.draw,power.limit",
+      "--format=csv,noheader,nounits"
+    ],
+    "stdout": "0, GPU-a9d66a06-acb4-f3a5-2f1a-d09810527397, NVIDIA A40, 3402, 49140, 99, 49, 234.71, 300.00\n1, GPU-bd399654-226a-ec8e-2c25-eec348c019ec, NVIDIA A40, 3402, 49140, 99, 41, 234.21, 300.00\n",
+    "stderr": "",
+    "returncode": 0
+  },
+  "own_start": {
+    "utc": "2026-11-18T08:24:33.645012+00:00",
+    "jobs": [
+      {
+        "name": "secondary-fit-generic-2021",
+        "gpu": "0",
+        "job_status": "RUNNING",
+        "pid": 1322172,
+        "own_wrapper_pid_exists": true,
+        "native_status": "RUNNING",
+        "update": 7200,
+        "started_utc": "2026-11-18T08:15:18.497231+00:00"
+      },
+      {
+        "name": "secondary-fit-generic-3021",
+        "gpu": "1",
+        "job_status": "RUNNING",
+        "pid": 1322186,
+        "own_wrapper_pid_exists": true,
+        "native_status": "RUNNING",
+        "update": 7200,
+        "started_utc": "2026-11-18T08:15:18.498032+00:00"
+      },
+      {
+        "name": "secondary-fit-physical-2021",
+        "gpu": "0",
+        "job_status": "RUNNING",
+        "pid": 1322162,
+        "own_wrapper_pid_exists": true,
+        "native_status": "RUNNING",
+        "update": 7200,
+        "started_utc": "2026-11-18T08:15:18.498250+00:00"
+      },
+      {
+        "name": "secondary-fit-physical-3021",
+        "gpu": "1",
+        "job_status": "RUNNING",
+        "pid": 1322177,
+        "own_wrapper_pid_exists": true,
+        "native_status": "RUNNING",
+        "update": 7200,
+        "started_utc": "2026-11-18T08:15:18.496563+00:00"
+      },
+      {
+        "name": "secondary-fit-physical-4021",
+        "gpu": "0",
+        "job_status": "RUNNING",
+        "pid": 1322191,
+        "own_wrapper_pid_exists": true,
+        "native_status": "RUNNING",
+        "update": 7200,
+        "started_utc": "2026-11-18T08:15:18.500970+00:00"
+      },
+      {
+        "name": "secondary-fit-shuffled-2021",
+        "gpu": "1",
+        "job_status": "RUNNING",
+        "pid": 1322167,
+        "own_wrapper_pid_exists": true,
+        "native_status": "RUNNING",
+        "update": 7200,
+        "started_utc": "2026-11-18T08:15:18.497559+00:00"
+      },
+      {
+        "name": "secondary-fit-shuffled-3021",
+        "gpu": "0",
+        "job_status": "RUNNING",
+        "pid": 1322182,
+        "own_wrapper_pid_exists": true,
+        "native_status": "RUNNING",
+        "update": 7200,
+        "started_utc": "2026-11-18T08:15:18.496830+00:00"
+      },
+      {
+        "name": "secondary-fit-shuffled-4021",
+        "gpu": "1",
+        "job_status": "RUNNING",
+        "pid": 1322201,
+        "own_wrapper_pid_exists": true,
+        "native_status": "RUNNING",
+        "update": 7200,
+        "started_utc": "2026-11-18T08:15:18.514704+00:00"
+      }
+    ],
+    "active_by_gpu": {
+      "0": 4,
+      "1": 4
+    }
+  },
+  "own_end": {
+    "utc": "2026-11-18T08:24:38.771542+00:00",
+    "jobs": [
+      {
+        "name": "secondary-fit-generic-2021",
+        "gpu": "0",
+        "job_status": "RUNNING",
+        "pid": 1322172,
+        "own_wrapper_pid_exists": true,
+        "native_status": "RUNNING",
+        "update": 7200,
+        "started_utc": "2026-11-18T08:15:18.497231+00:00"
+      },
+      {
+        "name": "secondary-fit-generic-3021",
+        "gpu": "1",
+        "job_status": "RUNNING",
+        "pid": 1322186,
+        "own_wrapper_pid_exists": true,
+        "native_status": "RUNNING",
+        "update": 7200,
+        "started_utc": "2026-11-18T08:15:18.498032+00:00"
+      },
+      {
+        "name": "secondary-fit-physical-2021",
+        "gpu": "0",
+        "job_status": "RUNNING",
+        "pid": 1322162,
+        "own_wrapper_pid_exists": true,
+        "native_status": "RUNNING",
+        "update": 7400,
+        "started_utc": "2026-11-18T08:15:18.498250+00:00"
+      },
+      {
+        "name": "secondary-fit-physical-3021",
+        "gpu": "1",
+        "job_status": "RUNNING",
+        "pid": 1322177,
+        "own_wrapper_pid_exists": true,
+        "native_status": "RUNNING",
+        "update": 7200,
+        "started_utc": "2026-11-18T08:15:18.496563+00:00"
+      },
+      {
+        "name": "secondary-fit-physical-4021",
+        "gpu": "0",
+        "job_status": "RUNNING",
+        "pid": 1322191,
+        "own_wrapper_pid_exists": true,
+        "native_status": "RUNNING",
+        "update": 7200,
+        "started_utc": "2026-11-18T08:15:18.500970+00:00"
+      },
+      {
+        "name": "secondary-fit-shuffled-2021",
+        "gpu": "1",
+        "job_status": "RUNNING",
+        "pid": 1322167,
+        "own_wrapper_pid_exists": true,
+        "native_status": "RUNNING",
+        "update": 7200,
+        "started_utc": "2026-11-18T08:15:18.497559+00:00"
+      },
+      {
+        "name": "secondary-fit-shuffled-3021",
+        "gpu": "0",
+        "job_status": "RUNNING",
+        "pid": 1322182,
+        "own_wrapper_pid_exists": true,
+        "native_status": "RUNNING",
+        "update": 7200,
+        "started_utc": "2026-11-18T08:15:18.496830+00:00"
+      },
+      {
+        "name": "secondary-fit-shuffled-4021",
+        "gpu": "1",
+        "job_status": "RUNNING",
+        "pid": 1322201,
+        "own_wrapper_pid_exists": true,
+        "native_status": "RUNNING",
+        "update": 7400,
+        "started_utc": "2026-11-18T08:15:18.514704+00:00"
+      }
+    ],
+    "active_by_gpu": {
+      "0": 4,
+      "1": 4
+    }
+  },
+  "unrelated_process_commands_or_files_read": false,
+  "workload_or_performance_probe_added": false,
+  "queue_capacity_changed": false,
+  "interpretation_limit": "Bounded passive samples do not establish full-interval utilization or future headroom; OS thread count is not CPU core consumption."
+}
