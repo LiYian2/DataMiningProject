@@ -1,0 +1,72 @@
+{
+  "status": "SOFTWARE_CHECKS_PASSED",
+  "scope": "independent_swat_6_plus_9_pre_result_audit",
+  "created_utc": "2026-11-18T13:12:48.662210+00:00",
+  "observed_head": "085bcc4f1ca00f29e3ce00fc40e717c774f59363",
+  "source_sha256": {
+    "experiments/swat20261118/audit.py": "f083f4f334f7a1d75535df6e738d7842a9bf560ed52bacec135f1f3f594d7b07",
+    "experiments/swat20261118/audit_checks.py": "30db63321bc8fabf8c09d400dcacde9251599bf0d1df15f738a3b541cb65f2c6",
+    "experiments/swat20261118/audit_PROTOCOL.md": "9e8a5fbf4c920dfa52c0638d8ef4d555d14d8de0e9d26afb3bb332d3a0bc4ed4",
+    "experiments/swat20261118/calibration_common.py": "780c1c058f974d784e387da934131bfb89887b0bc8f7a79eb3171cfab130a5bd",
+    "experiments/swat20261118/calibration_run.py": "8557a60f3b139ddd8cc236eadaed971571438f37ede8ed247202a2b618066b58",
+    "experiments/swat20261118/calibration_checks.py": "d969d24b38b77d12d14994cd4bf9f8b85074adbbdc68a2ef80c98d220db0c7a8",
+    "experiments/swat20261118/calibration_protocol.md": "2ff6725a6cefc7aa3a015dda86e9ee78f432493c00af3ec2d189421907327eef",
+    "experiments/swat20261118/calibration_summary.py": "e81b902cf8f2d5de947804d16a4eb6319b66e8f1ddc240a88ae4b60bcf114741",
+    "experiments/swat20261118/bridge_core.py": "649c78d218949d9a1688e35d0996b57a00e8164ce6046ea349560724577b4c62",
+    "experiments/swat20261118/bridge_runtime.py": "2b3b0960f3efdbc989613c3a86f3939cef59b58a2e2ad6f2e4aa44019e2e0213",
+    "experiments/swat20261118/bridge_PROTOCOL.md": "cfa4e48f48bbd0b9aab64961f3873add50a518c66b84d1201815c734d26423e4",
+    "experiments/swat20261118/bridge_checks.py": "9d84e20c25979f0da7b8facb6766630c050d290924fbd489835e5aeb8980e432",
+    "experiments/swat20261118/bridge.py": "64df17af130a2651170bac18de756fcc800154c2a8dc7e449eb0c7d30133813f",
+    "experiments/swat20261118/bridge_evaluation_checks.py": "be514b7e55ef51b182c1dceb53e43b757a827550654176f477f87888ef720f2e"
+  },
+  "audit_fixture": {
+    "checks": 8,
+    "full_calibration_schema": true,
+    "full_size_synthetic_labels": true,
+    "identities": 6,
+    "point_rows": 24,
+    "event_rows": 420,
+    "point_summary_rows": 88,
+    "event_summary_rows": 20,
+    "all_temporary_files_removed": true
+  },
+  "calibration_fixture": {
+    "checks": 15,
+    "all_passed": true,
+    "native_weights_best_rng_equal": true,
+    "fit_only_scaler": true,
+    "float32_threshold_neighbor_regression": true
+  },
+  "bridge_fixture": {
+    "runtime_commit": "abd436b493ae196e12023270bb4fac31a838d7ac",
+    "actual_checked_constructor": true,
+    "stable_install_and_failure_injection": true,
+    "recorded_stopping_saved_checkpoint": true,
+    "native_released_weights_optimizers_rng_pending_gradients_equal": true,
+    "phase_isolation": true,
+    "three_pass_capture_and_rng_equal": true
+  },
+  "resolved_findings": [
+    {
+      "finding": "NumPy2 float32 scores compared with Python float quantile can round the threshold",
+      "found_by": "independent_auditor",
+      "fix": "explicit float64 comparisons in new independent-calibration module; native official/bridge semantics preserved"
+    },
+    {
+      "finding": "compiled detect_fit copied CATCHModel before the checked/stable constructor was installed",
+      "found_by": "bridge_author",
+      "fix": "explicit constructor binding and all-used-global identity checks in abd436b; new actual-construction fixture independently rerun",
+      "limitation": "earlier released parity fixture alone did not cover checked/stable construction; v1 attempts remain separate and superseded"
+    }
+  ],
+  "real_new_attack_arrays_read": false,
+  "real_training_or_inference_run": false,
+  "neural_jobs_submitted": false,
+  "independent_final_numeric_audit": "PENDING until each six/twelve-identity summary and its native/outer predecessors complete",
+  "output_sha256": {
+    "bridge_evaluation_checks.json": "7fd26afa36d3b7eba9e876c7b9d196661e2426c9027f207471031c85576f2329",
+    "bridge_training_checks.json": "74a1b93026b1d065b3777887629313491b76a325041b9763e26ce459b398b2d8",
+    "calibration_checks.log": "80ecb946fbc9d965dad2027ddc4910abc8035d2f800bf916c458595a5f7ed809",
+    "audit_checks.log": "3534fc83edc680bc3190969a9ace8c36fc6c98ad9b8035f042dd02a514fe26e6"
+  }
+}

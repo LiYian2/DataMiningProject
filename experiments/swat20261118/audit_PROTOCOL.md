@@ -50,3 +50,22 @@ Root确认current版本K=100跨epoch连续计数：周期开始清mask梯度，�
 历史A40实际wrapper耗时：score7.44–7.60h/fit、label10.95–11.30h/fit；peak allocated分别8.7406/13.3791GiB，host peak RSS约68.4–68.9/7.39–7.45GiB。label原生推断三进程共载时resident约5.57GB/进程，cgroup约4.04CPU、无新增throttle。这些是旧混合共载测量，不是exclusive GPU-hour或新strict/current性能保证。S4槽数不保证能同时容纳4个label训练；root按新payload预检峰值安排，保持已授权队列和2threads，不干预其他项目。
 
 人类clean-checkout独立重放仍属于人类工作；AI源审查和数值复核不冒充该交付。
+
+## 独立结果消费者与已完成的软件验收
+
+`audit.py`的两个CPU入口分别产生自己的收据，不要求另一个模块完成，也不要求尚待审计才能组装的final package存在：
+
+```bash
+python -B -m experiments.swat20261118.audit calibration --package-dir results/swat20261118/calibration-v1 --out results/swat20261118/calibration-v1/independent-audit --job-name swat-calibration-independent-audit-v1 --threads 2
+python -B -m experiments.swat20261118.audit bridge --package-dir results/swat20261118/bridge-v2 --out results/swat20261118/bridge-v2/independent-audit --job-name swat-bridge-independent-audit-v2 --threads 2
+```
+
+以上路径是当前冻结科学包；命令由父调度器通过既有CPU `job.py` wrapper执行，审计器本身不提交任务。要求direct-child PID、CPU/2threads、精确argv以及对应RUNNING outer receipt。每个out必须新建；失败保留FAILED收据，不能覆盖成功或失败记录。
+
+消费者先认证完整6或12身份、所有前驱native/outer终态、source/input/output SHA和阶段先后，再加载保存的分数/标签。只读取认证缓存与保存产物，不导入训练producer的评分或聚合函数，不构造模型、不重新推断。校准阈值由排序后的两个次序统计量重新插值，严格比较使用float64；桥接保留原`np.percentile`返回scalar的dtype和原生比较语义，不能经过Python float引入NumPy2 weak-scalar舍入。阈值和逐点决策要求精确一致；指标数值默认绝对差≤1e-12，大数量级派生均值/SD额外允许8个float64 ULP以容纳等价求和顺序，整数计数/身份仍精确。此容差在读取新科学结果前冻结，不按结果调整。
+
+校准审计核对24行原始指标、420行完整label-runs、88行point汇总、12套正常工作点、正常训练历史、12行event counts及20行event汇总。桥接核对12个原始身份、9个新原生阈值与补零decisions、8个cell汇总、30个逐seed对比和20个主/来源敏感性汇总；三个历史baseline缺失的前两pass仍记为无法重算阈值。所有结果和原输入SHA进入独立收据，不据审计结果选择模型或工作点。
+
+输出`receipt.json`为`status=COMPLETED`、`scope=swat_independent_numeric_audit`，`module`分别为calibration/bridge；绑定`producer_freeze_sha256`、`summary_receipt_sha256`、审计源SHA、所有消费输入和独立CSV/REVIEW产物SHA。两个科学包的final assembler均需该native收据及其outer job COMPLETED/exit0。跨包资源账本直接引用两份，不新增一个重复合并审计。
+
+已独立重跑正常合成fixture：校准15项全部通过；bridge v2覆盖真实`detect_fit`构造器、限定nonfinite fallback、实际RecordedStopping落盘和原生released逐位一致。此前校准float32对Python float阈值降精度问题已修复；bridge作者发现的编译函数globals复制过早问题在`abd436b`修复，并由本审计独立验收。早期只检查released parity的fixture不能证明checked/stable构造路径正确；旧v1尝试保留并与v2重新训练分开。软件fixture通过不等于真实实验或最终数值审计完成。
