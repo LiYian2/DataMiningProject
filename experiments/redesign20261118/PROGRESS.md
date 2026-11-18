@@ -1,8 +1,12 @@
 # Execution evidence — 2026-11-18
 
-The campaign is in progress. All thirty HAI fits, normal calibration, attack
-predictions and industrial evaluations are complete. The official SWaT label
-fits, complete main-package assembly and predeclared enhancements remain.
+The 36-identity MAIN package is complete: thirty HAI fits and both checkpoint
+evaluations, six official SWaT identities, all required tables, costs, figures
+and the three predeclared cases. Its final receipt authenticates 3,257 artifacts
+and is retained in `evidence/main-final-v1/`; the reviewed main results are
+`evidence/main-final-v1/RESULTS.md`. The predeclared enhancement package remains.
+Two historical official GPU replays completed with numerical `DISCREPANCY`,
+fully retained rather than described as exact agreement.
 The selected normal-only window is **L256**, batch32. All ten continuous pilot
 trajectories completed8000 updates, and the common budget is **U8000**, the
 predeclared maximum. Six ordinary-target cells still improved1.66–2.41% over
@@ -111,7 +115,7 @@ one-window processing comparison; native baseline scores are contemporary.
 The original LOO fit duration was unavailable and is not reconstructed.
 The authenticated receipts and method table are in `evidence/baseline-cost-debug-v1/`.
 
-## Remaining required work
+## Formal execution and main-package completion
 
 The completed normal selections were committed as `cc2a793`. All30 formal
 main/access fits were submitted at2026-11-17T19:53:44Z (November18 03:53:44
@@ -148,11 +152,19 @@ identity, transfer SHA, saved metric arithmetic and repeated normal CPU forwards
 passed. Their new duplicate fits were superseded after about one hour each;
 all partial artifacts and explicit supersession records are preserved. They
 are not completed new fits. Both new score fits completed in released mode
-without a numerical fallback at02:01/02:36 UTC on November18. The two new label
-fits continue their independent five-epoch native schedules. Intermediate
-normal-validation snapshots are not completed fit receipts.
-No new SWaT test forward occurs before all six checkpoint identities freeze.
-The later A40 replay verdict remains separate from the original archive status.
+without a numerical fallback at02:01/02:36 UTC on November18. Both new label
+fits also completed their full five-epoch schedules without fallback, at
+05:43/06:06 UTC. All six checkpoint identities froze at06:08 before new SWaT
+test forwards. Four fresh evaluations and two full historical replays finished
+by07:36; their native/job receipts and full artifact checks passed.
+Both historical replays have `DISCREPANCY` numerical verdicts under the unchanged
+tolerances. The label replay changes1,237 padded decisions. Original admitted
+2021 metrics remain primary; neither a tolerance nor a historical metric was
+replaced. The complete evidence is `evidence/official-complete-v1/`.
+Official three-run mean/sampleSD are ROC-AUC0.342604/0.002605,
+AP0.154035/0.007863, affiliationF1 0.747942/0.007268 andF1 0.087078/0.003039.
+These mix historical/current hardware and runtime; they do not isolate seed
+variance or establish a hardware cause of replay drift.
 
 Slurm normal-prediction acceptance13989730 also passed:861 validation windows,
 all six saved score components, actual availability/timestamps and float64
@@ -160,11 +172,24 @@ aggregates agreed under the correctedR=L replay contract. Bulk arrays remain
 remote; the small acceptance evidence is committed. That pre-attack acceptance
 read no HAI attack output.
 
-Complete or independently verify all six official SWaT profile/seed identities.
-The baseline, fixed-alarm localization, timing, terminal-checkpoint and
-scoring-sensitivity tables and figures are complete. Finish official Table2/A7,
-the predeclared case plots, reviewed main results and final main receipt.
-The declared physics, local phase and E-only IF enhancements follow that
-complete main package. Preserve all failures,
-including the initial data-event serialization attempt; human team replay is a
-separate deliverable and is not claimed by these automated checks.
+Table2/A7 and all three predeclared case plots are complete. Their original
+PNG/PDF/SVG exports, receipts and automated visual review are in
+`evidence/main-cases-v1/`; A102, A233 and the train3 heater switch were not
+reselected. The final main assembler completed with36 identities,34 fresh fits,
+two historical fits, and two separately recorded superseded duplicate attempts.
+The final receipt SHA256 is
+`92ec410c60994cccdc1fd46adff4ad93c7f2818c5f2340165ea6833a1f512523`;
+the reviewed main RESULTS.md SHA256 is
+`e6843d146e853566d745e40a34ab7c2ea1555113728f122672d82769b8482a82`.
+Both the original report and every bound main artifact are now immutable inputs
+to the enhancement adapter.
+
+## Remaining enhancements
+
+Run the declared physical priors, local phase and E-only IF through the final-main
+adapter, preserving both checkpoint choices and all negative/null outcomes.
+Only their complete final package brings the formal identity count to45.
+Afterward produce the execution resource ledger and a separate final campaign
+report without editing the bound main results. Preserve all failures, including
+the initial data-event serialization attempt. Human team replay is a separate
+deliverable and is not claimed by these automated checks.
