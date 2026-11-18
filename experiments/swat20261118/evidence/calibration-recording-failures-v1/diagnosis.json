@@ -1,0 +1,47 @@
+{
+  "status": "CONFIRMED_RECORDING_LAYER_FAILURE",
+  "attempts": [
+    {
+      "seed": 2021,
+      "native_end": "2026-11-18T17:09:56.156321+00:00",
+      "outer_end": "2026-11-18T17:09:58.240330+00:00",
+      "native_seconds": 15171.721585858613,
+      "outer_seconds": 15176.175986750051,
+      "error": "TypeError('Object of type bool is not JSON serializable')",
+      "native_sha256": "2e655c51a729b473922f0393ee11527e9d02eb3ad1529c91e6b0e879ecbd4f49",
+      "outer_sha256": "a9d6c9a56e2d0e33e84cff961939e5a747eabffb23c59924e70c380ff5582899",
+      "recorded_validation_rows": 1,
+      "best_checkpoint": [
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1/fits/calibration-label-2021/released/best.pt",
+          "sha256": "c9c922f2f87ae896b6f8a89bfa1c50e95237d2df4d2362543fad82b4f9f44a83",
+          "size": 920455467
+        }
+      ]
+    },
+    {
+      "seed": 3021,
+      "native_end": "2026-11-18T17:10:42.570407+00:00",
+      "outer_end": "2026-11-18T17:10:44.605677+00:00",
+      "native_seconds": 15218.08475453034,
+      "outer_seconds": 15222.474104521796,
+      "error": "TypeError('Object of type bool is not JSON serializable')",
+      "native_sha256": "9665431f2e906e5db19e6ff1959bef241958b96d09adb31466e15d13663678ed",
+      "outer_sha256": "e429cc30847e936201bc4ef08c1778abeda7db0eda2aabb718277431d40ee488",
+      "recorded_validation_rows": 1,
+      "best_checkpoint": [
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1/fits/calibration-label-3021/released/best.pt",
+          "sha256": "e1b10d3b5b4bb67cbe182e5aa4a8eeca0479c75db587455795aeed3605d5fd90",
+          "size": 920455467
+        }
+      ]
+    }
+  ],
+  "code": "calibration_run.py:142,151",
+  "dtype": "numpy.bool_",
+  "formal_updates_completed_per_attempt": 9276,
+  "full_resume_state_available": false,
+  "old_outputs_changed": false,
+  "new_test_values_read": false
+}
