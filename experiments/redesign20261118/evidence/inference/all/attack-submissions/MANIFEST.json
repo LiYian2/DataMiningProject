@@ -1,0 +1,1611 @@
+{
+  "phase": "inference/all/attack-submissions",
+  "remote_root": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118",
+  "summary": {
+    "stage": "attack-submissions",
+    "captured_utc": "2026-11-18T03:16:16.548044+00:00",
+    "remote_head": "c1f5256ea558abfe373e18bf78082b892da8681e",
+    "checkpoint_freeze_sha256": "89a4c4f7792a6b6e2a85b34aafe5b4384e497e0a703217c6a280df7145beedee",
+    "block": "all",
+    "formal_fits": 30,
+    "task_count": 105,
+    "tasks": [
+      {
+        "name": "inference-baseline-predict-90b171934649b963aa94",
+        "kind": "baseline-predict",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/baselines-v1/baseline_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-0187bda9f349b67fbe05",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-copy-visible-3021/28833e4f0b90d755/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-020af00c1f7eef217062",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-controller-visible-2021/1252a4be1c95b8ba/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-0351223e2801d4848f6a",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-controller-frequency-4021/fda68d821608b517/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-052eef6da5fbfaf65a01",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-controller-frequency-2021/f9a31fca1b1134fe/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-079fa272f5a243db1fa6",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-B-frequency-2021/97995167ca6dd57b/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-0c8c16468c8b160afe53",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-copy-shared-4021/4f849c9c5a507e48/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-0f02cdc83b1af0e91796",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-copy-visible-2021/67d274ae9af56161/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-0f364d86955f7fbe6e28",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-copy-shared-3021/621da21210da65be/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-0f522ecd8834bb407e3f",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-B-frequency-2021/54893f8147855784/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-0fb676d855749cbe645f",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-controller-shared-2021/5a2604a024218e43/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-132e4e06672d48d67441",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-controller-visible-4021/f79889f68d3c1157/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-1461058b62a78d254d17",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-controller-hidden-2021/99c89cc9bfc3729b/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-17c2554baf7694648161",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-B-frequency-4021/04dec6fbe38807c4/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-19004fcfd0b6a03cac95",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-controller-shared-4021/4fd931b653735771/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-1cdbefca6196d2c57efc",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-controller-frequency-4021/5134e5eae73241fb/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-1f44b97f079ba884c0f6",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-copy-hidden-2021/a398e081d1dabf64/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-2136f928b5e3236e7551",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-copy-frequency-4021/23efd08c6febbf2f/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-2406334981fca762b0d0",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-copy-shared-4021/4f849c9c5a507e48/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-27aa2903d9a4fdbbbc48",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-copy-frequency-4021/d5c0c5867e93c6c5/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-28c859e75beff1c85d96",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-copy-visible-4021/9ea9f6d2aeebcfcd/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-29554f3395741c9df581",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-copy-shared-2021/96c94f9f530f7a1a/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-2b3501e89bb3009d2722",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-copy-visible-2021/67d274ae9af56161/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-2deb7468676d24d55315",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-B-frequency-2021/97995167ca6dd57b/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-3322b744fc4e832581e1",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-copy-frequency-4021/d5c0c5867e93c6c5/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-358828ac38fb0c878255",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-controller-frequency-4021/5134e5eae73241fb/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-376b1ae6b55d51c6408a",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-copy-visible-4021/b5cf1d50e69ecb39/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-3e0f84ac5aa089846b42",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-controller-shared-2021/5a2604a024218e43/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-41f6b8635c70f1f45d3e",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-controller-hidden-4021/924c54591eb60b62/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-48507d16f08f29a6019c",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-copy-visible-2021/948d6c21191552b8/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-4b49949f14e13a611682",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-controller-shared-3021/665ccedbf65b8d75/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-4bb63f34415bb941a105",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-controller-frequency-2021/f9a31fca1b1134fe/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-4c9e5253b5c56f242d90",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-copy-visible-3021/c5385c923112c877/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-4f277ce325223382d34e",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-B-shared-2021/a66214fb33350c2a/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-53d557ab72f79a597a6c",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-B-shared-2021/16b12f5148ef9e72/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-57f3256582cc3a35f382",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-copy-hidden-4021/c283eb964bc2c6c0/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-5abbd363788ed4a6cb92",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-controller-hidden-2021/2b606a3fc20774c7/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-5b4dbaf0d1e101483d32",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-controller-frequency-4021/fda68d821608b517/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-5c1a0e1965582da707e2",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-controller-visible-4021/08d60402769ea301/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-5fe813f376d38c878ba5",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-controller-visible-4021/f79889f68d3c1157/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-608c7789a31b09d55229",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-controller-hidden-4021/307a4ba30ff2eda4/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-6159055cc03ff2e04c45",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-controller-frequency-2021/ba0c433c59e4b699/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-63aefe601ab8bb4492dd",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-B-frequency-3021/95662e91a3f82f0c/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-66bf26ee6940d994a837",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-controller-visible-2021/8a863b9a112f10dc/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-6a4efb45c8e167a9ece3",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-B-shared-3021/5c5cf50666e7ad66/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-6abf173f6e22f10533b7",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-copy-hidden-2021/a398e081d1dabf64/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-6dc83bd4110164736880",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-controller-shared-4021/c2a440cc93bf72d5/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-6f85455991dcfba9b60c",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-controller-visible-2021/8a863b9a112f10dc/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-7089d0f9e4272bf97ab7",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-controller-hidden-4021/924c54591eb60b62/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-74faad369b07bdf35705",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-B-frequency-4021/04dec6fbe38807c4/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-7b707447618f03411807",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-controller-visible-3021/1ae5b46a4a9b0ec0/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-7bdf88c84f8f4870d838",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-copy-frequency-3021/c5e7f3fea34bf198/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-7c0602be32d98a197351",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-controller-shared-4021/4fd931b653735771/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-7e859885c2c11625ce2e",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-B-shared-2021/16b12f5148ef9e72/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-7efc62da4668600354f1",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-controller-shared-4021/c2a440cc93bf72d5/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-806c002a387277fe1430",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-controller-hidden-3021/0903514f667e8847/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-8240ec4a4d1be9faf76c",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-controller-visible-3021/75d6d433330d68e2/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-84c1ea0d097774a7850e",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-copy-shared-4021/c307fe601350ccf6/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-8523bbeede99e94401e8",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-copy-hidden-3021/a21e7669489f693d/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-88a09d963a181e28f8fa",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-copy-hidden-3021/a21e7669489f693d/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-89a1f1551fd1b034f18a",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-copy-hidden-2021/6d209be2414e119a/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-8ce8b55f686995bf8edf",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-controller-visible-2021/1252a4be1c95b8ba/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-8cffe9aaa6d9c8f01362",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-copy-frequency-2021/6079a9cfd145b581/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-8f533fc8362df8ffc876",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-copy-frequency-4021/23efd08c6febbf2f/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-9400f75705c9b81e6ca1",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-copy-hidden-4021/c283eb964bc2c6c0/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-941dc123a5cf4f35a203",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-B-shared-4021/cdea3590d48474b5/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-97603186adf1b087e6a6",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-copy-shared-3021/621da21210da65be/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-9aa5d728b213dc2c9fea",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-copy-visible-3021/28833e4f0b90d755/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-a35ceb6d94c1a40e7b6c",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-B-shared-4021/2380a5d291038756/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-a4e60f9676ee74c19aca",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-copy-shared-2021/5ccd509c5064248a/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-ac229b094e0db897c9e3",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-B-frequency-3021/95662e91a3f82f0c/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-ae6065ad7bf588269b63",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-controller-visible-3021/1ae5b46a4a9b0ec0/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-b19952c6459a7d20cfde",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-B-shared-2021/a66214fb33350c2a/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-b1acf4d17ca11bb119ab",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-controller-hidden-2021/2b606a3fc20774c7/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-b2abb4dfe5572c84297d",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-copy-frequency-2021/c0e72f583c2ca984/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-b42a241c9a47c5e584b1",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-B-shared-4021/cdea3590d48474b5/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-b8ffbf644a9391d1fe67",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-controller-shared-2021/45b6b7a30a06f5ba/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-bdda98dd1e181ee8eebc",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-B-frequency-4021/97c79e54b5ba98db/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-c017aadccd2f64d78b5f",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-controller-shared-3021/665ccedbf65b8d75/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-c3aad394c2252cbfbd4a",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-copy-shared-2021/96c94f9f530f7a1a/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-c41554c1bb23485328fa",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-B-shared-4021/2380a5d291038756/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-c5ff6e04a617cc9c3872",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-controller-hidden-4021/307a4ba30ff2eda4/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-c7919e3b48ce7803b5b6",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-copy-frequency-2021/6079a9cfd145b581/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-c7e410d6ac8a6cdd9dc4",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-controller-frequency-3021/4f6a0bc040ec6e72/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-c82103e81b36f7dab566",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-B-frequency-4021/97c79e54b5ba98db/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-c9f87e5cc612d3f330e8",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-controller-hidden-2021/99c89cc9bfc3729b/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-ceedee1b4515307d56d1",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-copy-hidden-4021/a0e5e299a94e6dd9/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-d023d78f8642290e3ed4",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-copy-shared-4021/c307fe601350ccf6/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-d1ad5d0924791b56ff5f",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-copy-frequency-3021/c5e7f3fea34bf198/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-d47751b3d1ed89b28758",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-B-frequency-2021/54893f8147855784/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-d523c0b966bada6be592",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-copy-shared-2021/5ccd509c5064248a/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-d71b283242e901e058e5",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-copy-hidden-2021/6d209be2414e119a/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-de629287041a9d47b872",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-controller-visible-4021/08d60402769ea301/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-de65f2cfba9d898f8afb",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-copy-visible-2021/948d6c21191552b8/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-e08fdc7153ca9edab163",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-copy-visible-3021/c5385c923112c877/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-e4c98b1b71bbf158c1a6",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-controller-hidden-3021/0903514f667e8847/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-e4c9d3762295de597615",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-copy-frequency-2021/c0e72f583c2ca984/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-e6d163d57829b4a62718",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-controller-frequency-2021/ba0c433c59e4b699/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-e7734e3ddad2a7a87ff8",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-copy-visible-4021/b5cf1d50e69ecb39/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-e8abaf97ac7fd3ec854e",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-copy-hidden-4021/a0e5e299a94e6dd9/test2_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-eac23ea47b378231e0e9",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-controller-visible-3021/75d6d433330d68e2/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-ef60121e6d34f72a5d96",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-controller-frequency-3021/4f6a0bc040ec6e72/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-f21d25476bf976dfd82b",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-controller-shared-2021/45b6b7a30a06f5ba/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-f3f2a99a40708732958d",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/access-copy-visible-4021/9ea9f6d2aeebcfcd/test1_evaluation_prediction_manifest.json"
+      },
+      {
+        "name": "inference-prediction-faa99fc8ee210b66020d",
+        "kind": "prediction",
+        "anchor": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/predictions/main-B-shared-3021/5c5cf50666e7ad66/test2_evaluation_prediction_manifest.json"
+      }
+    ],
+    "small_artifacts_only": true,
+    "prediction_arrays_transferred": false,
+    "original_byte_hashes_verified": true,
+    "scientific_or_execution_settings_changed": false
+  },
+  "inventory": {
+    "inference/all/attack-submissions/attack_freeze.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/attack_freeze.json",
+      "sha256": "fd251b7c3c2f0b42acd57a754e250acfc1597decdc4b642a50cc0b38ca4886e8",
+      "bytes": 367703
+    },
+    "inference/all/attack-submissions/evaluation-freeze-best.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/evaluation-freeze-best.json",
+      "sha256": "c767c2200274b7c77376101a2ca1026870179207ef743124905c366af7d0dd72",
+      "bytes": 4188
+    },
+    "inference/all/attack-submissions/evaluation-freeze-terminal.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/evaluation-freeze-terminal.json",
+      "sha256": "cd68280cde3fce17d6f5f483cfdd3059c0553d9101a5c6daf657b62fde7607e6",
+      "bytes": 4188
+    },
+    "inference/all/attack-submissions/tasks/inference-baseline-predict-90b171934649b963aa94.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-baseline-predict-90b171934649b963aa94.json",
+      "sha256": "972ebc1ade2ea9823ecb2422cd23b771dc3381d530941872d85db53adb33fc51",
+      "bytes": 366779
+    },
+    "inference/all/attack-submissions/submissions/inference-baseline-predict-90b171934649b963aa94.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-baseline-predict-90b171934649b963aa94.json",
+      "sha256": "0aa40173151c578a4b4021e0c32c2c5ff92f0bc7b0c146863d5d7d31a1f2451b",
+      "bytes": 840
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-0187bda9f349b67fbe05.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-0187bda9f349b67fbe05.json",
+      "sha256": "3b1aa5b196a27c75ee1bc1d5ce0df11be3c64b74033d98e94e6c9b7979a4907a",
+      "bytes": 7413
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-0187bda9f349b67fbe05.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-0187bda9f349b67fbe05.json",
+      "sha256": "23d32883e034e8903a0e28d2f92f7c1ee2f730889ab6a2238f81c208d01007bb",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-020af00c1f7eef217062.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-020af00c1f7eef217062.json",
+      "sha256": "93b9abb41c40e6921e91566670916471c6134c24879960314fdaac98de85d1f8",
+      "bytes": 7467
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-020af00c1f7eef217062.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-020af00c1f7eef217062.json",
+      "sha256": "1cad7bde9326741e02d9382765e940f149c7fe19f5a875822db81308a242b589",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-0351223e2801d4848f6a.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-0351223e2801d4848f6a.json",
+      "sha256": "5812b9210b63e1eb61ad2407d08da265e492aa7c4e5108ca908013d01f9cca8d",
+      "bytes": 7468
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-0351223e2801d4848f6a.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-0351223e2801d4848f6a.json",
+      "sha256": "660a6d04491a1f1dd49de9307c03722a369f2bb5e4e0cd84414d472d85810f61",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-052eef6da5fbfaf65a01.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-052eef6da5fbfaf65a01.json",
+      "sha256": "8e0773942d362e3f313759e371786870b1d97611b4f2a97ff8edeebc84349d9d",
+      "bytes": 7468
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-052eef6da5fbfaf65a01.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-052eef6da5fbfaf65a01.json",
+      "sha256": "20f3faa2a9fd758893b43d5cd37709a4caaaf0b4d19a443944389d4229d7f02b",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-079fa272f5a243db1fa6.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-079fa272f5a243db1fa6.json",
+      "sha256": "20c5e50199149d124cad8c5eb67b04ee488294ce50af9be713c0ce9a005d6f48",
+      "bytes": 7387
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-079fa272f5a243db1fa6.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-079fa272f5a243db1fa6.json",
+      "sha256": "249dbab0b0dcfcce99f7288bc6031444cb11f45c615e7b5c9eb88f517a0f7dc7",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-0c8c16468c8b160afe53.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-0c8c16468c8b160afe53.json",
+      "sha256": "ca5943e24703505b58f6db075c9de41af71b8bdd7dd221a0ec9692aded58ab1e",
+      "bytes": 7396
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-0c8c16468c8b160afe53.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-0c8c16468c8b160afe53.json",
+      "sha256": "64336709e5e09f40afc5fc5a8a8dd17f9aa208cda7adf8939923232793efc479",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-0f02cdc83b1af0e91796.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-0f02cdc83b1af0e91796.json",
+      "sha256": "c76889b8646883c7cc03bfd69703b2fde90608040d628ef770fc8b5d389b8d99",
+      "bytes": 7413
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-0f02cdc83b1af0e91796.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-0f02cdc83b1af0e91796.json",
+      "sha256": "5dd2abf3e921a9345f21c762bb96a88e2d2b92f0d8ef241db21cde979c5bf5d6",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-0f364d86955f7fbe6e28.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-0f364d86955f7fbe6e28.json",
+      "sha256": "de475f1509382c261a7c4fc365d9211684ea9893ddf74383225590844d63d536",
+      "bytes": 7396
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-0f364d86955f7fbe6e28.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-0f364d86955f7fbe6e28.json",
+      "sha256": "0f2a555997dec4084c9b57811806d057f6101d09a2a8a00c16c9873bd342edfd",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-0f522ecd8834bb407e3f.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-0f522ecd8834bb407e3f.json",
+      "sha256": "fdc0ca4cf9ce392040d7988c7b090ea25995edc9bdc29b062bb6dd5955a40c25",
+      "bytes": 7387
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-0f522ecd8834bb407e3f.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-0f522ecd8834bb407e3f.json",
+      "sha256": "3c23f334f2d786253d98f96157b711b157002da0a052f100100d242044831157",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-0fb676d855749cbe645f.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-0fb676d855749cbe645f.json",
+      "sha256": "77275a4cfd6d45363f1b8fece61b6ba921dc0ea0a0f713925faf5d1d19be07ef",
+      "bytes": 7450
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-0fb676d855749cbe645f.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-0fb676d855749cbe645f.json",
+      "sha256": "74f0db5dd6ca4d5cf92aeff2d554bfeda6882b03289be2af65c1468011e96ae4",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-132e4e06672d48d67441.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-132e4e06672d48d67441.json",
+      "sha256": "54c6d742006068f4da95b05d105b9ec72cacec439f2dd2b74d895543a4625972",
+      "bytes": 7467
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-132e4e06672d48d67441.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-132e4e06672d48d67441.json",
+      "sha256": "e7d57604bfbdfa47528dd85f1ba37201dbdf011c540becf42d87402dc7bafc5e",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-1461058b62a78d254d17.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-1461058b62a78d254d17.json",
+      "sha256": "c63dd4d3eeef739676455527abc3722eaf56df7e30b2bf0c6f514eed48358e2d",
+      "bytes": 7461
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-1461058b62a78d254d17.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-1461058b62a78d254d17.json",
+      "sha256": "2553d2930ef5e32b5e2882fc8b81ea6781d418afb9ab1697296a37c8bba7082b",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-17c2554baf7694648161.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-17c2554baf7694648161.json",
+      "sha256": "6cd8139d904b205274ec535e79601762559d2fae3263f201eec0ef686a67ea97",
+      "bytes": 7387
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-17c2554baf7694648161.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-17c2554baf7694648161.json",
+      "sha256": "b879658193c8726bd9e232e36121aef93ee0c73a5268c05b9e4b757276f1b09b",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-19004fcfd0b6a03cac95.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-19004fcfd0b6a03cac95.json",
+      "sha256": "f8688bfc59417ea3760a3a98f83eff7d4ba5b3852ed3f10d8353f99a9950240f",
+      "bytes": 7450
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-19004fcfd0b6a03cac95.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-19004fcfd0b6a03cac95.json",
+      "sha256": "ed7179bb632834094ea922720949899258b302c258f37883999127de7672ac5f",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-1cdbefca6196d2c57efc.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-1cdbefca6196d2c57efc.json",
+      "sha256": "97ac5eaf622ed6dba40a0841a65a6a4e51172c36a7264f3dacfd945491d80cd9",
+      "bytes": 7468
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-1cdbefca6196d2c57efc.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-1cdbefca6196d2c57efc.json",
+      "sha256": "215d07a72f53df30b03a13ae8dcee5636acc3af1e302d46ab05670e942ec2456",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-1f44b97f079ba884c0f6.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-1f44b97f079ba884c0f6.json",
+      "sha256": "86401220e295de38cbbe7b5261eabef7579414a13f5ce77388dc0337f0c69c69",
+      "bytes": 7407
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-1f44b97f079ba884c0f6.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-1f44b97f079ba884c0f6.json",
+      "sha256": "9b1e287089b373b1a18e69ad4a25d4368af38ded053d75204001b67d4c8aa7b6",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-2136f928b5e3236e7551.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-2136f928b5e3236e7551.json",
+      "sha256": "6630590ab58f9b88d28f00135bb5b0094bb4eb61e607a8c61547a245e6cc6259",
+      "bytes": 7414
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-2136f928b5e3236e7551.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-2136f928b5e3236e7551.json",
+      "sha256": "9914b4e7790cf2cd62df76128cf7fda09157caf7b46cf4937e48fefcd6f10c3c",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-2406334981fca762b0d0.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-2406334981fca762b0d0.json",
+      "sha256": "4da23eabc2b0327c869df4b94c91ff32d6d9fed025ad4dd554e65545b64d51d1",
+      "bytes": 7396
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-2406334981fca762b0d0.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-2406334981fca762b0d0.json",
+      "sha256": "1ff0dab664508b516ccd0a2bbb6536cd02c868b322130e122139d8d11b63e6ff",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-27aa2903d9a4fdbbbc48.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-27aa2903d9a4fdbbbc48.json",
+      "sha256": "0b80432eb3af1273dd3c6f10c42ff8222768abcef16f1ac036ea4001d64e1855",
+      "bytes": 7414
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-27aa2903d9a4fdbbbc48.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-27aa2903d9a4fdbbbc48.json",
+      "sha256": "4c02118c1324b282cb99990a449fbdb096f9fdf2ebdcbdcdadbf89c830d95ea6",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-28c859e75beff1c85d96.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-28c859e75beff1c85d96.json",
+      "sha256": "a5a5ec7d109fef3b2a246ea9e76dfff3f2bc50f3d59c03363ae809f23a9c73ae",
+      "bytes": 7413
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-28c859e75beff1c85d96.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-28c859e75beff1c85d96.json",
+      "sha256": "f843cda6426048b6fc24764f7ef6cf49f406aff5b82b224da03014d9811eabff",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-29554f3395741c9df581.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-29554f3395741c9df581.json",
+      "sha256": "791f8e017f803ea36672e0dc8aa32ad83681df1f2213394c36152ca010ef5d6e",
+      "bytes": 7396
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-29554f3395741c9df581.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-29554f3395741c9df581.json",
+      "sha256": "810643542fd00da0679a32887a945000edfcc7375fcebb991b921b558ab41bbb",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-2b3501e89bb3009d2722.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-2b3501e89bb3009d2722.json",
+      "sha256": "cd2f73423e8afd29772cc8f31fca4e8fdf78903711a596a5d62d79a8a9a5c752",
+      "bytes": 7413
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-2b3501e89bb3009d2722.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-2b3501e89bb3009d2722.json",
+      "sha256": "437e23903f58ab5949e8785a747d60cfa3f5b231cecc22bb3c8ef6ae08e7126d",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-2deb7468676d24d55315.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-2deb7468676d24d55315.json",
+      "sha256": "a1b4aa04f56df294d4f0587e6a1599ff06b8500f3455fb10182c6c94ff7805b6",
+      "bytes": 7387
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-2deb7468676d24d55315.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-2deb7468676d24d55315.json",
+      "sha256": "b81bd65230ac37745124f17279e02523c1ee4263955a1e1b91bf00620b7cc6b1",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-3322b744fc4e832581e1.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-3322b744fc4e832581e1.json",
+      "sha256": "e2355e3e7e89ebd76e5fcd8c21a25b302a20c4221622bfaa52e92bffce70b6ce",
+      "bytes": 7414
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-3322b744fc4e832581e1.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-3322b744fc4e832581e1.json",
+      "sha256": "9837d880ab78fc7d32ef364bd022575500c517444079ecad44828e629a8efda5",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-358828ac38fb0c878255.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-358828ac38fb0c878255.json",
+      "sha256": "831fc577931b385c036aea4dc4c5be9a6e120d33b3313911cc202b4922a10940",
+      "bytes": 7468
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-358828ac38fb0c878255.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-358828ac38fb0c878255.json",
+      "sha256": "f24ff3c3b223bd14b944b351f6cc435d9750c5b3942edc7d9880a6e2530b8ae7",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-376b1ae6b55d51c6408a.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-376b1ae6b55d51c6408a.json",
+      "sha256": "db3edf788f97b94aac366f399031cadec7adc0773231f404ff20de0e33c8c93a",
+      "bytes": 7413
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-376b1ae6b55d51c6408a.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-376b1ae6b55d51c6408a.json",
+      "sha256": "0e922bec8c9c0a78bfe4738e87a3b79cd88dff6d97759797b56db861d1827fba",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-3e0f84ac5aa089846b42.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-3e0f84ac5aa089846b42.json",
+      "sha256": "8b1a4fe97639d1ef002d3541aaf519fdfe6365908746109a9328789f86b4e48e",
+      "bytes": 7450
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-3e0f84ac5aa089846b42.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-3e0f84ac5aa089846b42.json",
+      "sha256": "fa9ce0a7cbcf99c419c3207b9fb3c1202e63a9396ce6b692ef0e44e387b73edf",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-41f6b8635c70f1f45d3e.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-41f6b8635c70f1f45d3e.json",
+      "sha256": "58a1ac60937976050f3b48be2b2db13545373c1530fe393f07cc58f67317ac8e",
+      "bytes": 7461
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-41f6b8635c70f1f45d3e.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-41f6b8635c70f1f45d3e.json",
+      "sha256": "3b77730aca47ea4e4f920cbcd19056ed0f442832946ddf1b26f44d445d32a2a0",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-48507d16f08f29a6019c.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-48507d16f08f29a6019c.json",
+      "sha256": "c3852f69f550f6869205ec0337622b1685153f47bf833325e23dd5ee3d35e35e",
+      "bytes": 7413
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-48507d16f08f29a6019c.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-48507d16f08f29a6019c.json",
+      "sha256": "c99dc4d7cedddec5a93c92373c2f5beb11420b7d5e2a0cbab4b1c1d36a5eb7f6",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-4b49949f14e13a611682.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-4b49949f14e13a611682.json",
+      "sha256": "4dc1fdc19789a7992d2145f0a83659af8ed8f7bcd56a8cf8c6326a53c215ff4b",
+      "bytes": 7450
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-4b49949f14e13a611682.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-4b49949f14e13a611682.json",
+      "sha256": "d993f2242461fb90eab23a2f248d5499b6b2a8c9a6ac8db28816828878225f47",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-4bb63f34415bb941a105.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-4bb63f34415bb941a105.json",
+      "sha256": "ee7b2fa00b6d261b8d0ff74853de3acac3aaf1aac5a630051f70375558f0dd1a",
+      "bytes": 7468
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-4bb63f34415bb941a105.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-4bb63f34415bb941a105.json",
+      "sha256": "2383c8406d328a0f1a188a7d6aa6986f2f32696448268e4c43c914f7515ff770",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-4c9e5253b5c56f242d90.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-4c9e5253b5c56f242d90.json",
+      "sha256": "3d62539cc1bbdee86608f89aace5e89a088fbb79cc1e48fa9f662b655aa86274",
+      "bytes": 7413
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-4c9e5253b5c56f242d90.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-4c9e5253b5c56f242d90.json",
+      "sha256": "bfd0daf7b0d73fe7cd65a14acb7c47d910ee5666796865f54241eddb8878e75c",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-4f277ce325223382d34e.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-4f277ce325223382d34e.json",
+      "sha256": "e1ea504c92f99084e7ab485f6b4e2d60d1288ec1c3ee40335b33649533cc0857",
+      "bytes": 7369
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-4f277ce325223382d34e.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-4f277ce325223382d34e.json",
+      "sha256": "a4b0eb9b3a6dc63ac699b1f8e4968bb53996586420589b19d810b93b404f461f",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-53d557ab72f79a597a6c.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-53d557ab72f79a597a6c.json",
+      "sha256": "46f2c8fe4a047b2ec9b34f1262b6b12c0cb8f04acd75378c7170bf48204198cd",
+      "bytes": 7369
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-53d557ab72f79a597a6c.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-53d557ab72f79a597a6c.json",
+      "sha256": "12f86c645fc621c7c9f37629f3ff2a3bbf93f8f49f9b339b6b04eb93a81dc5a5",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-57f3256582cc3a35f382.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-57f3256582cc3a35f382.json",
+      "sha256": "d144b54b5ff76e10db4c8f2604a77331fedd14005441eedc48955dc764b8e4fc",
+      "bytes": 7407
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-57f3256582cc3a35f382.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-57f3256582cc3a35f382.json",
+      "sha256": "3c1baa13dd3aac196708e12100417bbbbd010f5a3dc90ea5f9bbb8dc83bc5fb4",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-5abbd363788ed4a6cb92.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-5abbd363788ed4a6cb92.json",
+      "sha256": "b0b093f70447825d7a87820e48bfbea91847a65fe6c319b2c79af8d365fbf849",
+      "bytes": 7461
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-5abbd363788ed4a6cb92.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-5abbd363788ed4a6cb92.json",
+      "sha256": "6d81428e4711ad833e16a8f5fab570bd862387e73aa5c6be7da588f8a7810595",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-5b4dbaf0d1e101483d32.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-5b4dbaf0d1e101483d32.json",
+      "sha256": "35b2a26e4d0482ee146ecff0bb615935b15846b51283fcbf91309ae4bb855e0f",
+      "bytes": 7468
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-5b4dbaf0d1e101483d32.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-5b4dbaf0d1e101483d32.json",
+      "sha256": "88b3a58aa2c20d3da6e3cdd17d42633bdf3dd6521456762a53130df1ef41a066",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-5c1a0e1965582da707e2.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-5c1a0e1965582da707e2.json",
+      "sha256": "d1f3e5b9916ff9f6f42d87cadb0ecb1304c489ae8d20dc9576303b50a98ccbd5",
+      "bytes": 7467
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-5c1a0e1965582da707e2.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-5c1a0e1965582da707e2.json",
+      "sha256": "ecd0767b2e426818cfc7b7c06529dd5def8c18e4c541b9f1824843269bf7f162",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-5fe813f376d38c878ba5.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-5fe813f376d38c878ba5.json",
+      "sha256": "7a11c1c6eeb432270dd1bc1c55e1d9818e4d18cf7033aa3dc05e830d97eeb26f",
+      "bytes": 7467
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-5fe813f376d38c878ba5.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-5fe813f376d38c878ba5.json",
+      "sha256": "f59551fa7f0e329b4d8312aa064ea663b80d186a68bb69ed21def7a3734395e9",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-608c7789a31b09d55229.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-608c7789a31b09d55229.json",
+      "sha256": "f2e2b2dcfae7d0309a4b130536bc795383d31b3455efe4fdce825839455a6327",
+      "bytes": 7461
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-608c7789a31b09d55229.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-608c7789a31b09d55229.json",
+      "sha256": "4e37d22841877614520970e8249e6609367f9a93ae2028decc9caeeec2c9c865",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-6159055cc03ff2e04c45.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-6159055cc03ff2e04c45.json",
+      "sha256": "16afa44294656cc555afaa4b038a763f323c961054ed5c262df72539931294c8",
+      "bytes": 7468
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-6159055cc03ff2e04c45.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-6159055cc03ff2e04c45.json",
+      "sha256": "3d3ad6f76c499c7189d44f79cd85e841b11faa07998700d85a5037c28f45ec50",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-63aefe601ab8bb4492dd.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-63aefe601ab8bb4492dd.json",
+      "sha256": "d28967d5baffefbeb8e6ed42daa4e4d1bb0efc1703c64d81e5d0c7c924a3aaa7",
+      "bytes": 7387
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-63aefe601ab8bb4492dd.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-63aefe601ab8bb4492dd.json",
+      "sha256": "e615d90f0a298607ef61c5a8b4247a0dcc37a89089c0acd2167668d2325b9858",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-66bf26ee6940d994a837.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-66bf26ee6940d994a837.json",
+      "sha256": "0f46489e0f25becd18d10b58c984c53e7ab4718d5e45e2b5e2316613ad89eda0",
+      "bytes": 7467
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-66bf26ee6940d994a837.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-66bf26ee6940d994a837.json",
+      "sha256": "9d6703400d86cd6c219fdff9c26dc3933213c6566c4e64432143df198bc30f51",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-6a4efb45c8e167a9ece3.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-6a4efb45c8e167a9ece3.json",
+      "sha256": "dc7c7a4aa102ab7407cbe17d4945774db6ac1604914dc7c1d54d038718617de8",
+      "bytes": 7369
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-6a4efb45c8e167a9ece3.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-6a4efb45c8e167a9ece3.json",
+      "sha256": "80c19569b5a12d88737ab498a0eea520475d8fb184e0ab8a92240f2a0e79c800",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-6abf173f6e22f10533b7.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-6abf173f6e22f10533b7.json",
+      "sha256": "3f8bba3a3e0fa4ba5ca603d5ef5171dfd94114e8760131eb9d8489b1d98401a8",
+      "bytes": 7407
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-6abf173f6e22f10533b7.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-6abf173f6e22f10533b7.json",
+      "sha256": "d6decd6c440b4729336579ba888feb44f4d5bd3644c6c74b40c9404b2f51623c",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-6dc83bd4110164736880.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-6dc83bd4110164736880.json",
+      "sha256": "0e11dc807c360250da1a9f6e38142473bcf399075874e3ac10965269f90d5f42",
+      "bytes": 7450
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-6dc83bd4110164736880.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-6dc83bd4110164736880.json",
+      "sha256": "7d611f266348c7bd64dc93def217b18f779369dc4e15554797a5eec2e5d4459a",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-6f85455991dcfba9b60c.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-6f85455991dcfba9b60c.json",
+      "sha256": "023c38adc3ec7f4644d8e058234151348752779fa816d06ffc41f0d0703603ac",
+      "bytes": 7467
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-6f85455991dcfba9b60c.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-6f85455991dcfba9b60c.json",
+      "sha256": "5d014f34a0fd41884d400606664f2662c5543e97c1cb9eec10a55436eaba7e7b",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-7089d0f9e4272bf97ab7.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-7089d0f9e4272bf97ab7.json",
+      "sha256": "0e7961ea226de1c035abccbc8d9b3fce0491f4a65fd9530a28eaf8543a6f4944",
+      "bytes": 7461
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-7089d0f9e4272bf97ab7.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-7089d0f9e4272bf97ab7.json",
+      "sha256": "694bf58ce96492ba9ccddcd5f0fe64cda8c33f58d83f47add5545b059d4ab436",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-74faad369b07bdf35705.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-74faad369b07bdf35705.json",
+      "sha256": "29fcaad54677b30bbced58e671e4c1acf0b0deacc632d0987bbf924148c3248e",
+      "bytes": 7387
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-74faad369b07bdf35705.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-74faad369b07bdf35705.json",
+      "sha256": "aa5d7763330b729dd78685a95e0097f40d560fd905dd979ec63042bba8676f2f",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-7b707447618f03411807.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-7b707447618f03411807.json",
+      "sha256": "3ab2671242a8733dbbbfcd1a558f698dfc378f9020f5452f3ac093ccc6f87b0c",
+      "bytes": 7467
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-7b707447618f03411807.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-7b707447618f03411807.json",
+      "sha256": "aa50b8472430abb28612aae3681d4dfa076f5aed99d9d85dc44bdb0551c8836d",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-7bdf88c84f8f4870d838.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-7bdf88c84f8f4870d838.json",
+      "sha256": "d2ac682debeb92ec286e030a773ea085089953aceac630ccba7f3b294c0274d2",
+      "bytes": 7414
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-7bdf88c84f8f4870d838.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-7bdf88c84f8f4870d838.json",
+      "sha256": "16394fe8139e8c760a06a503b1d054bd6a01a254d6a40244ecb098d5714dcd81",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-7c0602be32d98a197351.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-7c0602be32d98a197351.json",
+      "sha256": "8e8829b4ec7668d22e3bb02a77e8bcfef4d6baa018f4342e399cf67a16da9cd2",
+      "bytes": 7450
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-7c0602be32d98a197351.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-7c0602be32d98a197351.json",
+      "sha256": "d07cd9ca5fb404b29d722309669b08b5a0a802ac2d7e52ff819858d02cbdec5b",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-7e859885c2c11625ce2e.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-7e859885c2c11625ce2e.json",
+      "sha256": "e996ebcdd8c51f087b6433496439e503b968343c2ff2a9e02d59473c56d33909",
+      "bytes": 7369
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-7e859885c2c11625ce2e.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-7e859885c2c11625ce2e.json",
+      "sha256": "6784f244f21f4a9535130eb741fc74eae8ac83eb28dd902d1e08770527535b41",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-7efc62da4668600354f1.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-7efc62da4668600354f1.json",
+      "sha256": "47feb68e950f95f804eb18536af54ccb14cfae2d817b75704877674f00767a59",
+      "bytes": 7450
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-7efc62da4668600354f1.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-7efc62da4668600354f1.json",
+      "sha256": "00318763ce67db7437a4bbfefa6217a77112dba9798611a4282f43e3cc16095d",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-806c002a387277fe1430.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-806c002a387277fe1430.json",
+      "sha256": "68c4855ce136f0b6507209547ed48d360c735e82134de8207625c344e8c12735",
+      "bytes": 7461
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-806c002a387277fe1430.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-806c002a387277fe1430.json",
+      "sha256": "bf1b14d2b53c0fa994c8988743ed6fb46e0a11d462343d27575546e6c057c867",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-8240ec4a4d1be9faf76c.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-8240ec4a4d1be9faf76c.json",
+      "sha256": "e8c453b429f93872346ac8e79de19b0992063155b8aa7a778ffce77ba94a411f",
+      "bytes": 7467
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-8240ec4a4d1be9faf76c.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-8240ec4a4d1be9faf76c.json",
+      "sha256": "333e1706314efa9df0b643804ed79e72fc8d4709f701d20f2db580ba6955119b",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-84c1ea0d097774a7850e.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-84c1ea0d097774a7850e.json",
+      "sha256": "9ba9db3be4c247cd815e07ba08a50f360432bd75124b02fd4e2c1bdbbdc5c423",
+      "bytes": 7396
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-84c1ea0d097774a7850e.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-84c1ea0d097774a7850e.json",
+      "sha256": "9ad75b01a6acace30cff2d41afd4a0f5c75664aecb8f95ca70f29bd26e35b18b",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-8523bbeede99e94401e8.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-8523bbeede99e94401e8.json",
+      "sha256": "9fecf9453ae46767aa5b8489b93f88f860f4463e109612e654edb1bab5ce2c84",
+      "bytes": 7407
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-8523bbeede99e94401e8.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-8523bbeede99e94401e8.json",
+      "sha256": "80928331a4eba48f81fbfd55ca4af4181179f9995f5a6f7d27b31ec61f815e44",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-88a09d963a181e28f8fa.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-88a09d963a181e28f8fa.json",
+      "sha256": "cc9b6189d1b6a725d2a06aabec22a6dabd35de580ece720e67611cdbdb5adf43",
+      "bytes": 7407
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-88a09d963a181e28f8fa.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-88a09d963a181e28f8fa.json",
+      "sha256": "0186a8e925633518954c6dbc9a89ce6dedda5291923edfe05b7ffb4dcdddd13b",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-89a1f1551fd1b034f18a.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-89a1f1551fd1b034f18a.json",
+      "sha256": "a4643b37c2f8d0e00d67769df955b80277bb00a1ca495f905aa35f6ae7048e04",
+      "bytes": 7407
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-89a1f1551fd1b034f18a.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-89a1f1551fd1b034f18a.json",
+      "sha256": "9534c76b0f5d5b508ed16d1571a21eec719d65832e41aea66efeb5325b1899bb",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-8ce8b55f686995bf8edf.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-8ce8b55f686995bf8edf.json",
+      "sha256": "a7e9438d2c4efb5662bc7be0792f6f2acad1105f3d89f60b673d01a0b3d91dc7",
+      "bytes": 7467
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-8ce8b55f686995bf8edf.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-8ce8b55f686995bf8edf.json",
+      "sha256": "fbc776daa20ce1d5c57a4b5b4c5d4ed4573e780d1923fce3bb806ec0f18dea2c",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-8cffe9aaa6d9c8f01362.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-8cffe9aaa6d9c8f01362.json",
+      "sha256": "93ce6466b5908e364c0fbee9f838acf870568c1e5e0cabc9426783e53561d485",
+      "bytes": 7414
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-8cffe9aaa6d9c8f01362.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-8cffe9aaa6d9c8f01362.json",
+      "sha256": "cdd755bb2b7a994741f88f38b8acee738b9ea58fc1064dafd4337ece4d52daee",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-8f533fc8362df8ffc876.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-8f533fc8362df8ffc876.json",
+      "sha256": "5b1f210192f1e70ecc94f81196ae6ec90278d846a0944508a257b1952f8779a7",
+      "bytes": 7414
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-8f533fc8362df8ffc876.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-8f533fc8362df8ffc876.json",
+      "sha256": "550a3cbe0a498c4d7e8dab7648509b6c8db7877adb0ecf178ccdc611b9765f16",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-9400f75705c9b81e6ca1.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-9400f75705c9b81e6ca1.json",
+      "sha256": "82be9c0f92ebec7daf9ee9cb646313eeda88f7bb1e4ed42d6a7a0fb57c53f818",
+      "bytes": 7407
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-9400f75705c9b81e6ca1.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-9400f75705c9b81e6ca1.json",
+      "sha256": "fe8a50a41a17dbccbaa11cdb41072cb75301fd5e3fc9bf733c41f684ce212c45",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-941dc123a5cf4f35a203.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-941dc123a5cf4f35a203.json",
+      "sha256": "299abf55453534c3cf847b8e5c453549e5794cc9ababdf927f2f77e517a592c0",
+      "bytes": 7369
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-941dc123a5cf4f35a203.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-941dc123a5cf4f35a203.json",
+      "sha256": "776681bcbd550e8d3fea54ae06b22b50b52fdca8fad06939872f81726c3da71f",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-97603186adf1b087e6a6.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-97603186adf1b087e6a6.json",
+      "sha256": "bdeebf402a689736d6b9b26e73871e6d406000a57f26fe37825804a3dece40e8",
+      "bytes": 7396
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-97603186adf1b087e6a6.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-97603186adf1b087e6a6.json",
+      "sha256": "47642cbb714c2b51a8ec6012e5ff23a2385e832a587faed9ef1a56d3ec2736e1",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-9aa5d728b213dc2c9fea.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-9aa5d728b213dc2c9fea.json",
+      "sha256": "c792df614bd6fd26d543a7d3438a30b4ae68ba164086df395c6cc670f1bb8081",
+      "bytes": 7413
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-9aa5d728b213dc2c9fea.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-9aa5d728b213dc2c9fea.json",
+      "sha256": "12d39fccecd34385a3c1669efb2c1c1b95fbb44e371ab30114cb1c39c44286cf",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-a35ceb6d94c1a40e7b6c.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-a35ceb6d94c1a40e7b6c.json",
+      "sha256": "7450f643b8b66478757f88d226a3c8bf523bab9d8f9a4717892e93048af54f3d",
+      "bytes": 7369
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-a35ceb6d94c1a40e7b6c.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-a35ceb6d94c1a40e7b6c.json",
+      "sha256": "a8f0657ab9662a47de66bb3ea50b7b7b0e8a6081e1f38c9acddb66c46e62485d",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-a4e60f9676ee74c19aca.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-a4e60f9676ee74c19aca.json",
+      "sha256": "c993071d2c6e0b3b10e9b308dd1a25ff00f484b918899ac977955053eca6ae33",
+      "bytes": 7396
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-a4e60f9676ee74c19aca.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-a4e60f9676ee74c19aca.json",
+      "sha256": "b6a618c7a807a55335fcf5f32b0d950aa15e1735c172d11fb7804e7294186266",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-ac229b094e0db897c9e3.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-ac229b094e0db897c9e3.json",
+      "sha256": "cdcbf3fbd88aaa3c67a51a800e7710eb0dc6d9536a867b3110f800c1154b4ab1",
+      "bytes": 7387
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-ac229b094e0db897c9e3.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-ac229b094e0db897c9e3.json",
+      "sha256": "c097eb2fdf3b147c49ac6f790235df27c855da052d82cf7dcbf2a7f4452ed4bf",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-ae6065ad7bf588269b63.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-ae6065ad7bf588269b63.json",
+      "sha256": "cff2aadf00131d7846d8fe386c9940a592857f91822fc83ddb95d10bcc601fdf",
+      "bytes": 7467
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-ae6065ad7bf588269b63.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-ae6065ad7bf588269b63.json",
+      "sha256": "1953afe0520878a36480003ee5b3405fc9521fbad4ab20636b8e53dfd961061f",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-b19952c6459a7d20cfde.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-b19952c6459a7d20cfde.json",
+      "sha256": "ab9be4c10b31a086c17105b8d8b17670a3ffd1df8bfafe16d14f3532ba9e31db",
+      "bytes": 7369
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-b19952c6459a7d20cfde.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-b19952c6459a7d20cfde.json",
+      "sha256": "782d34af15abafb654934f261c92cf842c011181ba8847233ab8911ea3f5eb2b",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-b1acf4d17ca11bb119ab.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-b1acf4d17ca11bb119ab.json",
+      "sha256": "1c30893266d5de72e991c72386fd6da47d0dc8610d5bc64c495f89271f6fe448",
+      "bytes": 7461
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-b1acf4d17ca11bb119ab.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-b1acf4d17ca11bb119ab.json",
+      "sha256": "62bed26d4f8163502237919226605a9113d8a61e41b6b510e46ddee25d1648e6",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-b2abb4dfe5572c84297d.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-b2abb4dfe5572c84297d.json",
+      "sha256": "cd551538c997f619b35e9b01514e8d4bdd4c6c974b60c77791180acfc0716dde",
+      "bytes": 7414
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-b2abb4dfe5572c84297d.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-b2abb4dfe5572c84297d.json",
+      "sha256": "de1405dff5aba59243dc582f0aabf33218e52c668375630ab82cc8bc8d804a06",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-b42a241c9a47c5e584b1.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-b42a241c9a47c5e584b1.json",
+      "sha256": "1381802739c6e73b1736f2416d76d0de195442a667b3f9bbb98572981b7d72b6",
+      "bytes": 7369
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-b42a241c9a47c5e584b1.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-b42a241c9a47c5e584b1.json",
+      "sha256": "06dc9542924ede6f56c0f4e81e1b887800ff46da1064aed5179864ae823b0973",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-b8ffbf644a9391d1fe67.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-b8ffbf644a9391d1fe67.json",
+      "sha256": "57825234b8f717ede283551f0126a034fc2f17a44ff5af1b69c1fd9585354cdb",
+      "bytes": 7450
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-b8ffbf644a9391d1fe67.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-b8ffbf644a9391d1fe67.json",
+      "sha256": "a30d1ebfce060bd3d72e5cf0829dd8a23199c192594ff905b36f127c0bb5bf60",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-bdda98dd1e181ee8eebc.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-bdda98dd1e181ee8eebc.json",
+      "sha256": "f228b5b12969ea2ab741306e176ad89aca89078b30edc81e1e31ea6d215c2e2b",
+      "bytes": 7387
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-bdda98dd1e181ee8eebc.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-bdda98dd1e181ee8eebc.json",
+      "sha256": "a1a55bf929e2e859c91769e4face4b11b6ceb12ed637e655d4610a2184bf55f0",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-c017aadccd2f64d78b5f.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-c017aadccd2f64d78b5f.json",
+      "sha256": "b939820090c53d2eed6017e712450f7ec56b1f725b1cae4dae646f9dcec1b090",
+      "bytes": 7450
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-c017aadccd2f64d78b5f.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-c017aadccd2f64d78b5f.json",
+      "sha256": "36e0d154ebd6c1209e32dd7fbb5878049400758611ebc515991a5195cf24222d",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-c3aad394c2252cbfbd4a.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-c3aad394c2252cbfbd4a.json",
+      "sha256": "178d9f66a412365e0f1522afe671610cf3c2ec26cdb080e4b5ec755c3e4286a0",
+      "bytes": 7396
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-c3aad394c2252cbfbd4a.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-c3aad394c2252cbfbd4a.json",
+      "sha256": "98ee8818440f0ee27f2ad7aa01154a362f4717b2f83bb78d3687a13bdd54f23f",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-c41554c1bb23485328fa.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-c41554c1bb23485328fa.json",
+      "sha256": "6b7bcf2c467633f2c96e4ad9ccb7f0a7cf39babc85ef0f12b30f264e649b99d7",
+      "bytes": 7369
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-c41554c1bb23485328fa.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-c41554c1bb23485328fa.json",
+      "sha256": "c8e8164f68622de1fd7fdade8749cb2c8b950ab82af4b0eff7b9d3226a741195",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-c5ff6e04a617cc9c3872.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-c5ff6e04a617cc9c3872.json",
+      "sha256": "35ea092f34ff9939494036ff1a0470d856f825b4899c9fc249fe6fae18ed0f1c",
+      "bytes": 7461
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-c5ff6e04a617cc9c3872.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-c5ff6e04a617cc9c3872.json",
+      "sha256": "3e8f34a4d69d5551af57062e05d1a84fee1c215005461ef6d1c5c152e715c9fa",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-c7919e3b48ce7803b5b6.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-c7919e3b48ce7803b5b6.json",
+      "sha256": "f98e16d48b3ba1a569873b6f770e9c93ebd8afc20016ab5f2993022cfb392696",
+      "bytes": 7414
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-c7919e3b48ce7803b5b6.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-c7919e3b48ce7803b5b6.json",
+      "sha256": "b572bb468d7e4b3fa4dc928cd9f04ab7cd4aa865051bef32b596fdd63a2c0369",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-c7e410d6ac8a6cdd9dc4.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-c7e410d6ac8a6cdd9dc4.json",
+      "sha256": "1587bd4b531b97d42f6c176fbfea02298f20bee19a403cd1ca8aad60e94a1522",
+      "bytes": 7468
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-c7e410d6ac8a6cdd9dc4.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-c7e410d6ac8a6cdd9dc4.json",
+      "sha256": "1a051d38ec79a59dbca9d8db4cf63aeb84969a81bb854f7652ce79d64352cebd",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-c82103e81b36f7dab566.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-c82103e81b36f7dab566.json",
+      "sha256": "e3d5ff0a06d493dc19dd57f597ddb1a97d932e89371cfd159721c88bb77de0db",
+      "bytes": 7387
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-c82103e81b36f7dab566.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-c82103e81b36f7dab566.json",
+      "sha256": "952634e7cae400407880489d1a36ce1282774bb68de28bbdadceeeab8d8c067d",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-c9f87e5cc612d3f330e8.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-c9f87e5cc612d3f330e8.json",
+      "sha256": "d079715a9854f6a595b8b709bd0371c58514a7185b32cfc9b9a0e1f76e7c101f",
+      "bytes": 7461
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-c9f87e5cc612d3f330e8.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-c9f87e5cc612d3f330e8.json",
+      "sha256": "b6b73163f52fb10579806817004ddbfbef49daa81a45513748bb340ef8f6e848",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-ceedee1b4515307d56d1.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-ceedee1b4515307d56d1.json",
+      "sha256": "f6f29631358cb6752bbd958c373e0325cfae7818820beb58e0a8f4947483ca9e",
+      "bytes": 7407
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-ceedee1b4515307d56d1.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-ceedee1b4515307d56d1.json",
+      "sha256": "d1bf455b3914e1662e631e42b221399fe72434dab8cbb9e805416b261198d8f3",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-d023d78f8642290e3ed4.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-d023d78f8642290e3ed4.json",
+      "sha256": "f82d44ef977751c198aa65f5ca9ca4b20836980e764bc3e0f79367ab9ac64be1",
+      "bytes": 7396
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-d023d78f8642290e3ed4.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-d023d78f8642290e3ed4.json",
+      "sha256": "3abb22e50fe26f011c267c0833ddc856e2c72755e4b18348c8628f5527b9110a",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-d1ad5d0924791b56ff5f.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-d1ad5d0924791b56ff5f.json",
+      "sha256": "b8c56c09ab4c3135d5c5971ee170897c6fa6a02edbe0e284aedc2e634c5d0fd4",
+      "bytes": 7414
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-d1ad5d0924791b56ff5f.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-d1ad5d0924791b56ff5f.json",
+      "sha256": "494c9320805ccd4bde65ec57d03dba958a4d4af2baa9578c7f46c1193a0034d2",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-d47751b3d1ed89b28758.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-d47751b3d1ed89b28758.json",
+      "sha256": "2697e6fae1c1eb0b12701e97c80fc6e79ea641409a4d93589471ed5c501abdd6",
+      "bytes": 7387
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-d47751b3d1ed89b28758.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-d47751b3d1ed89b28758.json",
+      "sha256": "8b698cbe1eb94cf654ad6d64ceb72ba7f2cce1064cb5d4f91677b364b7205529",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-d523c0b966bada6be592.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-d523c0b966bada6be592.json",
+      "sha256": "801c60ec8821c8221f608935dc57709ffb9b68cd71e24ebe1de7a7d10c5b03f8",
+      "bytes": 7396
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-d523c0b966bada6be592.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-d523c0b966bada6be592.json",
+      "sha256": "f4f78837146f84ba0d0d6655cda53bbd6840a68be91cb8b80bbde3e63c19f19a",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-d71b283242e901e058e5.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-d71b283242e901e058e5.json",
+      "sha256": "6751b436e3a68c596b4ee5fe49649394d07cfa74982ec0adca73e5b56f864a81",
+      "bytes": 7407
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-d71b283242e901e058e5.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-d71b283242e901e058e5.json",
+      "sha256": "9c08da117cd8e11eb7b6afc274413f72d17651a62d1f08129e9e57e3104b73c0",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-de629287041a9d47b872.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-de629287041a9d47b872.json",
+      "sha256": "afbce623c5ab8930894344baafbcfd1d448da0f774e91ab9efbadd2c5570e2b2",
+      "bytes": 7467
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-de629287041a9d47b872.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-de629287041a9d47b872.json",
+      "sha256": "26b7031065104fc72849a9b73be1d16bd8cc337e1f181e84dca1d49d3262c27b",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-de65f2cfba9d898f8afb.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-de65f2cfba9d898f8afb.json",
+      "sha256": "89150ffce569a01fd6d04e1981040ce3d8933543bed3d4c5a3741fcaef1c52f7",
+      "bytes": 7413
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-de65f2cfba9d898f8afb.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-de65f2cfba9d898f8afb.json",
+      "sha256": "8a202e1767ba9ed0cf0cba6d068a0a0e080758ad8e967d7f408cad33ebd4e7bc",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-e08fdc7153ca9edab163.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-e08fdc7153ca9edab163.json",
+      "sha256": "5071197e639f1e9ece27d2c0a18264aec394ad7980002b8fb292c6ada41af442",
+      "bytes": 7413
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-e08fdc7153ca9edab163.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-e08fdc7153ca9edab163.json",
+      "sha256": "7438aa8df2a392ef333fec025d789b91e14b90d817c933133df40fe76486f97b",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-e4c98b1b71bbf158c1a6.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-e4c98b1b71bbf158c1a6.json",
+      "sha256": "22fd25b078b2569c1dbfc9dec5aae655ea09b49a2da405fe944246c920c0cfaf",
+      "bytes": 7461
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-e4c98b1b71bbf158c1a6.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-e4c98b1b71bbf158c1a6.json",
+      "sha256": "2380cb1b03a06832c28261443d399b98e2805994c9c3dcb008aac4817200cbd5",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-e4c9d3762295de597615.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-e4c9d3762295de597615.json",
+      "sha256": "94bfcd3031b0c14dcaf27eaba3776f0a41f81053485e12e144beabc534fa1c82",
+      "bytes": 7414
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-e4c9d3762295de597615.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-e4c9d3762295de597615.json",
+      "sha256": "3950df656716482477631e2bb36a5ce0b3c96a601baf5b3ad5e2be8a4701bfca",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-e6d163d57829b4a62718.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-e6d163d57829b4a62718.json",
+      "sha256": "0e197dae6c96ef221fe0d81e958a01a380525c7d3b8595b9473fe5487d3a54e2",
+      "bytes": 7468
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-e6d163d57829b4a62718.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-e6d163d57829b4a62718.json",
+      "sha256": "f22a54f05d4a1e0e5c6f6b97e295e2c59424c2892b0fadd02788aac44770800f",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-e7734e3ddad2a7a87ff8.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-e7734e3ddad2a7a87ff8.json",
+      "sha256": "2ce4da2fe97346caba6ec4143b54f850ee63bca4cf8b32c383d1847cd93cad8e",
+      "bytes": 7413
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-e7734e3ddad2a7a87ff8.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-e7734e3ddad2a7a87ff8.json",
+      "sha256": "e1d4645118f63d3aa344ed228e715953d8cb2adcfac469738ec38c25a0d2d1ba",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-e8abaf97ac7fd3ec854e.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-e8abaf97ac7fd3ec854e.json",
+      "sha256": "0fce19aea8f05c71ff8ca27e693d7932154f26a232f060db2765898f1b105a7e",
+      "bytes": 7407
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-e8abaf97ac7fd3ec854e.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-e8abaf97ac7fd3ec854e.json",
+      "sha256": "aa2dece3d990c716cd6f37e6b1e18c8f88f391078f2d744bb44081b916d4ddf4",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-eac23ea47b378231e0e9.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-eac23ea47b378231e0e9.json",
+      "sha256": "9cc6c7c21275d443cfe3f63dc95932d26dd9c5b3d3ca5af5cf7f587f13121f7b",
+      "bytes": 7467
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-eac23ea47b378231e0e9.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-eac23ea47b378231e0e9.json",
+      "sha256": "49762e52ea3a8ceb1d173c31f7383ccedc5fcca9f51322a3952538f2063ceecf",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-ef60121e6d34f72a5d96.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-ef60121e6d34f72a5d96.json",
+      "sha256": "4f4fd687daccaf399116753f7ea07892494ceca125730017a1f074cebaf1a18b",
+      "bytes": 7468
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-ef60121e6d34f72a5d96.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-ef60121e6d34f72a5d96.json",
+      "sha256": "f4361ffe2ea138856c7ca6b722f29d8a68b823786ed305c123c707a3a58df71f",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-f21d25476bf976dfd82b.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-f21d25476bf976dfd82b.json",
+      "sha256": "35d991f08aebdb6cb8021c15108d552289bb6d06f430f0db4cdea290f0561bac",
+      "bytes": 7450
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-f21d25476bf976dfd82b.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-f21d25476bf976dfd82b.json",
+      "sha256": "67606bbda54db7f63aa14f9e2ade4aeacfc2ad94eb8388a3250a679a4e6710e1",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-f3f2a99a40708732958d.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-f3f2a99a40708732958d.json",
+      "sha256": "90d5cead7c37994d7d66cea2340aaa69a894ea042a96ce32c42e46f15fc82a2e",
+      "bytes": 7413
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-f3f2a99a40708732958d.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-f3f2a99a40708732958d.json",
+      "sha256": "7bc5e30ee170dfe81c5df28c4448bc7da89b5b78c554c03446f89ecc005c21c4",
+      "bytes": 828
+    },
+    "inference/all/attack-submissions/tasks/inference-prediction-faa99fc8ee210b66020d.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/tasks/inference-prediction-faa99fc8ee210b66020d.json",
+      "sha256": "8bb05341cd3a40cd5b52cd03dca8e4da482f9bb4424b4e9eaddb7d9e40f5ee36",
+      "bytes": 7369
+    },
+    "inference/all/attack-submissions/submissions/inference-prediction-faa99fc8ee210b66020d.json": {
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/submissions/inference-prediction-faa99fc8ee210b66020d.json",
+      "sha256": "bdb40e5b80547bbaae35007491517f0f26851f34190fa863763df0dbb9b8356b",
+      "bytes": 828
+    }
+  }
+}

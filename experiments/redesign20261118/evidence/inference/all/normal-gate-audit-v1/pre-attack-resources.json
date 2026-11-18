@@ -1,0 +1,69 @@
+{
+  "status": "OBSERVED",
+  "scope": "pre_attack_passive_container_aggregate",
+  "source_sha256": null,
+  "start": {
+    "utc": "2026-11-18T03:13:30.668194+00:00",
+    "monotonic": 8089297.236373217,
+    "raw": {
+      "cpu.stat": "nr_periods 1775243\nnr_throttled 442\nthrottled_time 886666574814\n",
+      "cpuacct.usage": "361389442413721\n",
+      "cpu.cfs_quota_us": "1600000\n",
+      "cpu.cfs_period_us": "100000\n"
+    },
+    "stat": {
+      "nr_periods": 1775243,
+      "nr_throttled": 442,
+      "throttled_time": 886666574814
+    }
+  },
+  "end": {
+    "utc": "2026-11-18T03:13:35.813720+00:00",
+    "monotonic": 8089302.381907528,
+    "raw": {
+      "cpu.stat": "nr_periods 1775294\nnr_throttled 442\nthrottled_time 886666574814\n",
+      "cpuacct.usage": "361402701176583\n",
+      "cpu.cfs_quota_us": "1600000\n",
+      "cpu.cfs_period_us": "100000\n"
+    },
+    "stat": {
+      "nr_periods": 1775294,
+      "nr_throttled": 442,
+      "throttled_time": 886666574814
+    }
+  },
+  "elapsed_seconds": 5.1455343114212155,
+  "cpu_quota_cores": 16.0,
+  "used_cpu_seconds": 13.258762862,
+  "used_cpu_cores": 2.5767514235733238,
+  "throttled_periods": 0,
+  "throttled_seconds": 0.0,
+  "gpu_start": {
+    "started_utc": "2026-11-18T03:13:30.668212+00:00",
+    "ended_utc": "2026-11-18T03:13:30.737993+00:00",
+    "command": [
+      "nvidia-smi",
+      "--query-gpu=index,uuid,name,memory.used,memory.total,utilization.gpu,utilization.memory,power.draw,power.limit",
+      "--format=csv,noheader,nounits"
+    ],
+    "stdout": "0, GPU-a9d66a06-acb4-f3a5-2f1a-d09810527397, NVIDIA A40, 443, 49140, 34, 12, 144.83, 300.00\n1, GPU-bd399654-226a-ec8e-2c25-eec348c019ec, NVIDIA A40, 33403, 49140, 100, 83, 297.91, 300.00\n",
+    "stderr": "",
+    "returncode": 0
+  },
+  "gpu_end": {
+    "started_utc": "2026-11-18T03:13:35.738128+00:00",
+    "ended_utc": "2026-11-18T03:13:35.813130+00:00",
+    "command": [
+      "nvidia-smi",
+      "--query-gpu=index,uuid,name,memory.used,memory.total,utilization.gpu,utilization.memory,power.draw,power.limit",
+      "--format=csv,noheader,nounits"
+    ],
+    "stdout": "0, GPU-a9d66a06-acb4-f3a5-2f1a-d09810527397, NVIDIA A40, 443, 49140, 35, 12, 147.02, 300.00\n1, GPU-bd399654-226a-ec8e-2c25-eec348c019ec, NVIDIA A40, 33403, 49140, 100, 26, 283.92, 300.00\n",
+    "stderr": "",
+    "returncode": 0
+  },
+  "unrelated_process_commands_or_files_read": false,
+  "workload_or_performance_probe_added": false,
+  "queue_capacity_changed": false,
+  "interpretation_limit": "Bounded passive samples do not establish full-interval utilization or future headroom; OS thread count is not CPU core consumption."
+}
