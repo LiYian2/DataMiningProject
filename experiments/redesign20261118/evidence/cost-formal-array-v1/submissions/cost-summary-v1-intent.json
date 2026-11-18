@@ -1,0 +1,23 @@
+{
+  "status": "SUBMISSION_INTENT",
+  "name": "cost-summary-v1",
+  "created_utc": "2026-11-18T01:56:24.659590+00:00",
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.cost_summary",
+    "--spec",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/redesign20261118/main_package_spec.json",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/cost-summary"
+  ],
+  "checkpoint_freeze_sha256": "89a4c4f7792a6b6e2a85b34aafe5b4384e497e0a703217c6a280df7145beedee",
+  "cost_acceptance_sha256": "aba8f293ff4372948c89fd8ab8cda6ac14e58dddb7d915431a911b5be7718d8c",
+  "spec_sha256": "24b8cf79c70f2f7623ba03711c1832c2297f13adc61bd2e3ce65a945217d634f",
+  "source_sha256": "0a1b2d57148c1f4179ef412b51dd86f82a4fd2cc68cb7ef49c42135cf64ce00e",
+  "threads": 2,
+  "gpu": "cpu",
+  "normal_only": true,
+  "new_inference": false,
+  "attack_arrays_read": false
+}

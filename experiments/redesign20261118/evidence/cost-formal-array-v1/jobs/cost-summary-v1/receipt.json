@@ -1,0 +1,25 @@
+{
+  "name": "cost-summary-v1",
+  "hostname": "f71de4630dd3",
+  "pid": 1160557,
+  "gpu": "cpu",
+  "cuda_visible_devices": "",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.cost_summary",
+    "--spec",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/redesign20261118/main_package_spec.json",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/cost-summary"
+  ],
+  "threads": 2,
+  "parent_commit": "e397d87e05c5695f1e47ac18ba9d5181828ff696",
+  "started_utc": "2026-11-18T01:56:24.729065+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 0.21194462478160858,
+  "ended_utc": "2026-11-18T01:56:24.941937+00:00",
+  "child_peak_rss_kib": 29704
+}

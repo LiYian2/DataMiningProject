@@ -1,0 +1,17 @@
+{
+  "name": "learning-curves-formal-v1",
+  "gpu": "cpu",
+  "socket": "/tmp/catch-redesign-20261118-cpu.sock",
+  "tsp_id": 10,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.learning_curves",
+    "--checkpoint-freeze",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/checkpoint_freeze.json",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/learning-curves-formal"
+  ],
+  "source_commit": "e397d87e05c5695f1e47ac18ba9d5181828ff696",
+  "submitted_utc": "2026-11-18T01:52:48.188559+00:00"
+}

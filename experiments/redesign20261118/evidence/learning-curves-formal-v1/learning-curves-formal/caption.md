@@ -1,0 +1,3 @@
+U is the common pilot-selected budget. Best stars use each fit's normal validation only; no seed is averaged away and no new model-selection rule is applied.
+
+Every normal validation checkpoint and seed is retained. Stars mark the original earliest minimum. Validation MSE averages train1/train2 equally using the full fixed windows and eight draws. Ordinary-T15 and selected-target access training differ; access validation evaluates all15 target views. Independent linear axes include zero; an explicitly labeled log axis is used only for a ≥100-fold positive range. The full CSV also retains each normal record's MSE and every original history field. This consumer reads completed normal metadata only and does not select or train another model.

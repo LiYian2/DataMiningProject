@@ -1,0 +1,129 @@
+{
+  "status": "VERIFIED",
+  "created_utc": "2026-11-18T01:55:52.559265+00:00",
+  "wave": 5,
+  "slurm_array_job_id": 13990953,
+  "freeze_sha256": "89a4c4f7792a6b6e2a85b34aafe5b4384e497e0a703217c6a280df7145beedee",
+  "normal_only": true,
+  "attack_arrays_read": false,
+  "sacct_fields": [
+    "JobIDRaw",
+    "JobID",
+    "State",
+    "ExitCode",
+    "ElapsedRaw",
+    "AllocCPUS",
+    "AllocTRES",
+    "NodeList"
+  ],
+  "sacct_raw": "13990954|13990953_8|COMPLETED|0:0|15|2|billing=2,cpu=2,gres/gpu:a40=1,gres/gpu=1,mem=16G,node=1|gpu3-9\n13990954.batch|13990953_8.batch|COMPLETED|0:0|15|2|cpu=2,gres/gpu:a40=1,gres/gpu=1,mem=16G,node=1|gpu3-9\n13990954.extern|13990953_8.extern|COMPLETED|0:0|15|2|billing=2,cpu=2,gres/gpu:a40=1,gres/gpu=1,mem=16G,node=1|gpu3-9\n13990953|13990953_9|COMPLETED|0:0|15|2|billing=2,cpu=2,gres/gpu:a40=1,gres/gpu=1,mem=16G,node=1|gpu3-9\n13990953.batch|13990953_9.batch|COMPLETED|0:0|15|2|cpu=2,gres/gpu:a40=1,gres/gpu=1,mem=16G,node=1|gpu3-9\n13990953.extern|13990953_9.extern|COMPLETED|0:0|15|2|billing=2,cpu=2,gres/gpu:a40=1,gres/gpu=1,mem=16G,node=1|gpu3-9\n",
+  "sacct_rows": [
+    {
+      "JobIDRaw": "13990954",
+      "JobID": "13990953_8",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "ElapsedRaw": "15",
+      "AllocCPUS": "2",
+      "AllocTRES": "billing=2,cpu=2,gres/gpu:a40=1,gres/gpu=1,mem=16G,node=1",
+      "NodeList": "gpu3-9"
+    },
+    {
+      "JobIDRaw": "13990954.batch",
+      "JobID": "13990953_8.batch",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "ElapsedRaw": "15",
+      "AllocCPUS": "2",
+      "AllocTRES": "cpu=2,gres/gpu:a40=1,gres/gpu=1,mem=16G,node=1",
+      "NodeList": "gpu3-9"
+    },
+    {
+      "JobIDRaw": "13990954.extern",
+      "JobID": "13990953_8.extern",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "ElapsedRaw": "15",
+      "AllocCPUS": "2",
+      "AllocTRES": "billing=2,cpu=2,gres/gpu:a40=1,gres/gpu=1,mem=16G,node=1",
+      "NodeList": "gpu3-9"
+    },
+    {
+      "JobIDRaw": "13990953",
+      "JobID": "13990953_9",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "ElapsedRaw": "15",
+      "AllocCPUS": "2",
+      "AllocTRES": "billing=2,cpu=2,gres/gpu:a40=1,gres/gpu=1,mem=16G,node=1",
+      "NodeList": "gpu3-9"
+    },
+    {
+      "JobIDRaw": "13990953.batch",
+      "JobID": "13990953_9.batch",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "ElapsedRaw": "15",
+      "AllocCPUS": "2",
+      "AllocTRES": "cpu=2,gres/gpu:a40=1,gres/gpu=1,mem=16G,node=1",
+      "NodeList": "gpu3-9"
+    },
+    {
+      "JobIDRaw": "13990953.extern",
+      "JobID": "13990953_9.extern",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "ElapsedRaw": "15",
+      "AllocCPUS": "2",
+      "AllocTRES": "billing=2,cpu=2,gres/gpu:a40=1,gres/gpu=1,mem=16G,node=1",
+      "NodeList": "gpu3-9"
+    }
+  ],
+  "checked": [
+    {
+      "index": 8,
+      "fit_id": "main-copy-frequency-2021",
+      "native_job_id": "13990954",
+      "slurm_array_id": "13990953_8",
+      "receipt_sha256": "7fac7e7a6d29f69e3d5a6ef13247602abeabb64a7d22a2797c7cfecdb18f3dff",
+      "job_receipt_sha256": "8c2e8b7623213987e27eadcdf4330ca475ed668192669c85ffb92021e49ebb12",
+      "physical_gpu_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+      "gpu_exclusivity_established": true,
+      "wrapper_seconds": 14.27592565305531,
+      "latency_ms": {
+        "median": 22.299483884125948,
+        "p95": 39.84551785979419,
+        "maximum": 45.92999257147312
+      }
+    },
+    {
+      "index": 9,
+      "fit_id": "main-copy-shared-2021",
+      "native_job_id": "13990953",
+      "slurm_array_id": "13990953_9",
+      "receipt_sha256": "b00dc34e74df678ac2c31798fd3c9508bba92a500ad7fed34d50065915d56c47",
+      "job_receipt_sha256": "d66cf96b3b5fbaa28cdae0a260b5454afd9f627116db565c14103f3b08a7fa7e",
+      "physical_gpu_uuid": "GPU-ed7383c6-631c-7307-8590-301a3b34a951",
+      "gpu_exclusivity_established": true,
+      "wrapper_seconds": 14.526832528412342,
+      "latency_ms": {
+        "median": 23.007863434031606,
+        "p95": 38.18240039981902,
+        "maximum": 45.86147516965866
+      }
+    }
+  ],
+  "input_sha256": {
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/cost-formal-array-v1-wave5.json": "f3292514d61659fcad58f5528866247da4fa72cd63415d269a18f9f237ed97a6",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/selection/cost-formal-array-v1-plan.json": "c200ff51ffb070a40db91d4f3c743331188126db8d0d06f1fc7303afd5a68e1a",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/checkpoint_freeze.json": "89a4c4f7792a6b6e2a85b34aafe5b4384e497e0a703217c6a280df7145beedee",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/cost-formal-main-copy-frequency-2021-v1/receipt.json": "8c2e8b7623213987e27eadcdf4330ca475ed668192669c85ffb92021e49ebb12",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/cost-formal-main-copy-frequency-2021-v1/receipt.json": "7fac7e7a6d29f69e3d5a6ef13247602abeabb64a7d22a2797c7cfecdb18f3dff",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/cost-formal-main-copy-frequency-2021-v1/measurements.csv": "9975b80f79623f16882834ab19f7513e4b38fce006f79e17152608352492b0b7",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/cost-formal-main-copy-frequency-2021-v1/stage_measurements.csv": "5361bcdebb238aae59344b5181e5886ab376b1417db694d473211f3c78bb8464",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/cost-formal-main-copy-shared-2021-v1/receipt.json": "d66cf96b3b5fbaa28cdae0a260b5454afd9f627116db565c14103f3b08a7fa7e",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/cost-formal-main-copy-shared-2021-v1/receipt.json": "b00dc34e74df678ac2c31798fd3c9508bba92a500ad7fed34d50065915d56c47",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/cost-formal-main-copy-shared-2021-v1/measurements.csv": "8b79b1c793ab148ecb8b1adcebcdb87bf644622bd1d380233c5319f956ac0cea",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/cost-formal-main-copy-shared-2021-v1/stage_measurements.csv": "b451791acbafb8544563fe46e4d9327d55ac6578a1f3bdac6db6a1c89248b764"
+  }
+}

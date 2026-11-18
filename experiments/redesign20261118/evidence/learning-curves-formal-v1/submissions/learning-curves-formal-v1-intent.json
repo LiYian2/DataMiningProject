@@ -1,0 +1,27 @@
+{
+  "status": "SUBMISSION_INTENT",
+  "name": "learning-curves-formal-v1",
+  "created_utc": "2026-11-18T01:52:48.176856+00:00",
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.redesign20261118.learning_curves",
+    "--checkpoint-freeze",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/checkpoint_freeze.json",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/learning-curves-formal"
+  ],
+  "freeze_sha256": "89a4c4f7792a6b6e2a85b34aafe5b4384e497e0a703217c6a280df7145beedee",
+  "source_sha256": "fb3ad252a3192246bc10cf576c47f1aba136073b43a461315cfbfd853498d4be",
+  "threads": 2,
+  "gpu": "cpu",
+  "normal_only": true,
+  "models_loaded": false,
+  "attack_arrays_read": false,
+  "cpu_observation": {
+    "sample_source": "/sys/fs/cgroup/cpu,cpuacct/cpuacct.usage",
+    "seconds": 1.0002798791974783,
+    "cores": 8.310364326901436,
+    "quota_cores": 16.0
+  }
+}

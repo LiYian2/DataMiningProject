@@ -1,0 +1,636 @@
+{
+  "normal_only": true,
+  "split": "validation",
+  "records": [
+    "train1",
+    "train2"
+  ],
+  "cpu_threads": 2,
+  "torch_cpu_threads": 2,
+  "output_sha256": {
+    "measurements.csv": "9975b80f79623f16882834ab19f7513e4b38fce006f79e17152608352492b0b7",
+    "stage_measurements.csv": "5361bcdebb238aae59344b5181e5886ab376b1417db694d473211f3c78bb8464"
+  },
+  "window_selection": "50 equally spaced indices of frozen full validation list",
+  "full_validation_window_count": 432,
+  "measured_windows": 50,
+  "warmups": 5,
+  "physical_window_batch_size": 1,
+  "model_example_batch_size": 32,
+  "draws": 8,
+  "access_views_per_window": 1,
+  "forward_examples_per_request": 8,
+  "cadence": 256,
+  "score_components": "time",
+  "input_stage": "raw",
+  "scope": "cached physical-unit window -> fitted scaling/view -> sampled inference -> host scores -> report/rank",
+  "excluded_setup": [
+    "CSV disk read",
+    "timestamp join",
+    "checkpoint loading",
+    "artifact writes",
+    "network/operator delay"
+  ],
+  "main_uninstrumented": {
+    "preprocessing_ms": {
+      "median": 0.06657419726252556,
+      "p95": 0.18413751386106014,
+      "maximum": 0.24418160319328308
+    },
+    "inference_including_transfer_and_scoring_ms": {
+      "median": 22.178092505782843,
+      "p95": 39.60404321551322,
+      "maximum": 45.61217129230499
+    },
+    "report_readout_ms": {
+      "median": 0.057907309383153915,
+      "p95": 0.06574459839612246,
+      "maximum": 0.07363967597484589
+    },
+    "total_ms": {
+      "median": 22.299483884125948,
+      "p95": 39.84551785979419,
+      "maximum": 45.92999257147312
+    },
+    "peak_gpu_allocated_bytes": {
+      "median": 38619648.0,
+      "p95": 38619648.0,
+      "maximum": 38619648.0
+    },
+    "peak_gpu_reserved_bytes": {
+      "median": 50331648.0,
+      "p95": 50331648.0,
+      "maximum": 50331648.0
+    }
+  },
+  "separate_stage_profile": {
+    "preprocessing_ms": {
+      "median": 0.06403843872249126,
+      "p95": 0.0726192258298397,
+      "maximum": 0.07654493674635887
+    },
+    "inference_including_transfer_and_scoring_ms": {
+      "median": 23.108353139832616,
+      "p95": 23.600999754853547,
+      "maximum": 25.748311076313257
+    },
+    "report_readout_ms": {
+      "median": 0.05831429734826088,
+      "p95": 0.06110451649874449,
+      "maximum": 0.06286101415753365
+    },
+    "total_ms": {
+      "median": 23.23214919306338,
+      "p95": 23.72126909904182,
+      "maximum": 25.876665022224188
+    },
+    "model_forward_ms": {
+      "median": 18.540856195613742,
+      "p95": 18.673438346013427,
+      "maximum": 20.410466473549604
+    },
+    "sampler_and_mask_transfer_ms": {
+      "median": 1.958594424650073,
+      "p95": 1.978205074556172,
+      "maximum": 4.560875240713358
+    },
+    "input_tensor_transfer_ms": {
+      "median": 0.33199205063283443,
+      "p95": 0.33977481070905924,
+      "maximum": 0.3414391539990902
+    },
+    "return_to_host_ms": {
+      "median": 0.24078343994915485,
+      "p95": 0.24714404717087746,
+      "maximum": 0.2790507860481739
+    },
+    "host_assembly_checks_and_score_aggregation_ms": {
+      "median": 2.0249211229383945,
+      "p95": 2.1597987040877342,
+      "maximum": 2.6340438053011894
+    },
+    "peak_gpu_allocated_bytes": {
+      "median": 38619648.0,
+      "p95": 38619648.0,
+      "maximum": 38619648.0
+    },
+    "peak_gpu_reserved_bytes": {
+      "median": 50331648.0,
+      "p95": 50331648.0,
+      "maximum": 50331648.0
+    }
+  },
+  "stage_instrumentation_median_overhead_ms": 0.9126565419137478,
+  "checkpoint_sha256": "6079a9cfd145b581211e37ae0aee7ad84de279d174d42b26fe37d0acaad8b4d5",
+  "model_config": {
+    "seq_len": 256,
+    "n_vars": 32,
+    "mask_mode": "frequency",
+    "access": "ordinary",
+    "target_count": 15,
+    "d_model": 16,
+    "cf_dim": 32,
+    "d_ff": 64,
+    "e_layers": 2,
+    "n_heads": 2,
+    "head_dim": 16,
+    "dropout": 0.2,
+    "head_dropout": 0.1,
+    "regular_lambda": 0.5,
+    "temperature": 0.07,
+    "revin_eps": 1e-05,
+    "channel_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ]
+  },
+  "parameters": 6572416,
+  "seed": 2021,
+  "input": "copy",
+  "data_manifest_sha256": "f603b177523bb82ee710fe97a395cd6c595a5f7f40265b6c0eab295fb50efe3f",
+  "input_sha256": {
+    "train1/copy.npy": "299a727464a6bb7408b8ad5b87204a986351c9ca1664b31139b54da8738a58fe",
+    "train1/timestamps.npy": "f2989be853319e0428196aceea9ce1346d2ba99f29ee3a2ed95002026d884055",
+    "train2/copy.npy": "c58ea6df3b4413456e46e448f599196b0645bf665a8a6154eb3e325337a03789",
+    "train2/timestamps.npy": "79d32cdc4e9535789d66901548f6a1d271c1e32e29e6602f53293219f3b83225",
+    "hai-23.05/hai-train1.csv": "53007b0ba604fbf338e7ac2e08cd81d874b5d1388f3aecb213ddcba5bf2bec4a",
+    "haiend-23.05/end-train1.csv": "112ab5a553e53b14f48e6fc7c8b81a844ee82c2bf3284cc422345e129b3af476",
+    "hai-23.05/hai-train2.csv": "0e520e82bf78a661ab19ce4967f3c766bd809820f457a9c90c365102d4534c56",
+    "haiend-23.05/end-train2.csv": "7f2367efabbb2fa5a65ef1e95c06b687c47836577f7b2e7fbee6238e00e41855",
+    "scaler_state.npz": "19ba4a84b482370fd9ef9b65f2a8739ae65693e60164bdb99da1770a2d28fa48"
+  },
+  "source_sha256": {
+    "cost.py": "aecf7307d5736d9891f299e0b472609c92adbbf1ba3e3923754368f65a51ebea",
+    "model.py": "781fe8f271e6ead2abf6d3374340ad70e1628a589eec3d35bf84a2c038cc29e7",
+    "inference.py": "344a0edd7f42b8c6afdbdda43868b497c6c0c3ec9292bc616b4a65925bc0c701",
+    "sampling_diagnostics.py": "7ff709debe8eff54e03f2dbf202eefc9b489da0256c83b20ba009cc31e71fddd",
+    "data.py": "b12f86a347293c767dc28c25cc18c29bd229ed24b89b91127a5e56ce5d23392b"
+  },
+  "selected_windows": [
+    {
+      "record": "train1",
+      "start": 170526
+    },
+    {
+      "record": "train1",
+      "start": 172574
+    },
+    {
+      "record": "train1",
+      "start": 174878
+    },
+    {
+      "record": "train1",
+      "start": 177182
+    },
+    {
+      "record": "train1",
+      "start": 179486
+    },
+    {
+      "record": "train1",
+      "start": 181534
+    },
+    {
+      "record": "train1",
+      "start": 183838
+    },
+    {
+      "record": "train1",
+      "start": 186142
+    },
+    {
+      "record": "train1",
+      "start": 188446
+    },
+    {
+      "record": "train1",
+      "start": 190750
+    },
+    {
+      "record": "train1",
+      "start": 192798
+    },
+    {
+      "record": "train1",
+      "start": 195102
+    },
+    {
+      "record": "train1",
+      "start": 197406
+    },
+    {
+      "record": "train1",
+      "start": 199710
+    },
+    {
+      "record": "train1",
+      "start": 202014
+    },
+    {
+      "record": "train1",
+      "start": 204062
+    },
+    {
+      "record": "train1",
+      "start": 206366
+    },
+    {
+      "record": "train1",
+      "start": 208670
+    },
+    {
+      "record": "train1",
+      "start": 210974
+    },
+    {
+      "record": "train1",
+      "start": 213278
+    },
+    {
+      "record": "train1",
+      "start": 215326
+    },
+    {
+      "record": "train1",
+      "start": 217630
+    },
+    {
+      "record": "train1",
+      "start": 219934
+    },
+    {
+      "record": "train1",
+      "start": 222238
+    },
+    {
+      "record": "train1",
+      "start": 224383
+    },
+    {
+      "record": "train2",
+      "start": 178798
+    },
+    {
+      "record": "train2",
+      "start": 181102
+    },
+    {
+      "record": "train2",
+      "start": 183406
+    },
+    {
+      "record": "train2",
+      "start": 185710
+    },
+    {
+      "record": "train2",
+      "start": 188014
+    },
+    {
+      "record": "train2",
+      "start": 190062
+    },
+    {
+      "record": "train2",
+      "start": 192366
+    },
+    {
+      "record": "train2",
+      "start": 194670
+    },
+    {
+      "record": "train2",
+      "start": 196974
+    },
+    {
+      "record": "train2",
+      "start": 199278
+    },
+    {
+      "record": "train2",
+      "start": 201326
+    },
+    {
+      "record": "train2",
+      "start": 203630
+    },
+    {
+      "record": "train2",
+      "start": 205934
+    },
+    {
+      "record": "train2",
+      "start": 208238
+    },
+    {
+      "record": "train2",
+      "start": 210542
+    },
+    {
+      "record": "train2",
+      "start": 212590
+    },
+    {
+      "record": "train2",
+      "start": 214894
+    },
+    {
+      "record": "train2",
+      "start": 217198
+    },
+    {
+      "record": "train2",
+      "start": 219502
+    },
+    {
+      "record": "train2",
+      "start": 221806
+    },
+    {
+      "record": "train2",
+      "start": 223854
+    },
+    {
+      "record": "train2",
+      "start": 226158
+    },
+    {
+      "record": "train2",
+      "start": 228462
+    },
+    {
+      "record": "train2",
+      "start": 230766
+    },
+    {
+      "record": "train2",
+      "start": 233023
+    }
+  ],
+  "gpu_snapshots": [
+    {
+      "time_ns": 1794966943013588016,
+      "physical_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+      "resolution": "torch device UUID",
+      "gpu": {
+        "index": "0",
+        "uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+        "pci.bus_id": "00000000:3D:00.0",
+        "name": "NVIDIA A40",
+        "memory.total": "49140",
+        "driver_version": "575.57.08"
+      },
+      "torch_device_name": "NVIDIA A40",
+      "torch_device_uuid": "24151bae-726f-3780-8243-e109d6267e03",
+      "compute_processes": [
+        {
+          "gpu_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+          "pid": "2722457",
+          "process_name": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+          "used_gpu_memory": "304"
+        }
+      ],
+      "other_compute_processes": [],
+      "own_pid_candidates": [
+        "2722457"
+      ],
+      "query_errors": {
+        "devices": null,
+        "processes": null
+      }
+    },
+    {
+      "time_ns": 1794966943973090563,
+      "physical_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+      "resolution": "previous snapshot",
+      "gpu": {
+        "index": "0",
+        "uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+        "pci.bus_id": "00000000:3D:00.0",
+        "name": "NVIDIA A40",
+        "memory.total": "49140",
+        "driver_version": "575.57.08"
+      },
+      "torch_device_name": "NVIDIA A40",
+      "torch_device_uuid": "24151bae-726f-3780-8243-e109d6267e03",
+      "compute_processes": [
+        {
+          "gpu_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+          "pid": "2722457",
+          "process_name": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+          "used_gpu_memory": "370"
+        }
+      ],
+      "other_compute_processes": [],
+      "own_pid_candidates": [
+        "2722457"
+      ],
+      "query_errors": {
+        "devices": null,
+        "processes": null
+      }
+    },
+    {
+      "time_ns": 1794966944546232862,
+      "physical_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+      "resolution": "previous snapshot",
+      "gpu": {
+        "index": "0",
+        "uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+        "pci.bus_id": "00000000:3D:00.0",
+        "name": "NVIDIA A40",
+        "memory.total": "49140",
+        "driver_version": "575.57.08"
+      },
+      "torch_device_name": "NVIDIA A40",
+      "torch_device_uuid": "24151bae-726f-3780-8243-e109d6267e03",
+      "compute_processes": [
+        {
+          "gpu_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+          "pid": "2722457",
+          "process_name": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+          "used_gpu_memory": "370"
+        }
+      ],
+      "other_compute_processes": [],
+      "own_pid_candidates": [
+        "2722457"
+      ],
+      "query_errors": {
+        "devices": null,
+        "processes": null
+      }
+    },
+    {
+      "time_ns": 1794966945103878814,
+      "physical_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+      "resolution": "previous snapshot",
+      "gpu": {
+        "index": "0",
+        "uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+        "pci.bus_id": "00000000:3D:00.0",
+        "name": "NVIDIA A40",
+        "memory.total": "49140",
+        "driver_version": "575.57.08"
+      },
+      "torch_device_name": "NVIDIA A40",
+      "torch_device_uuid": "24151bae-726f-3780-8243-e109d6267e03",
+      "compute_processes": [
+        {
+          "gpu_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+          "pid": "2722457",
+          "process_name": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+          "used_gpu_memory": "370"
+        }
+      ],
+      "other_compute_processes": [],
+      "own_pid_candidates": [
+        "2722457"
+      ],
+      "query_errors": {
+        "devices": null,
+        "processes": null
+      }
+    },
+    {
+      "time_ns": 1794966945680598492,
+      "physical_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+      "resolution": "previous snapshot",
+      "gpu": {
+        "index": "0",
+        "uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+        "pci.bus_id": "00000000:3D:00.0",
+        "name": "NVIDIA A40",
+        "memory.total": "49140",
+        "driver_version": "575.57.08"
+      },
+      "torch_device_name": "NVIDIA A40",
+      "torch_device_uuid": "24151bae-726f-3780-8243-e109d6267e03",
+      "compute_processes": [
+        {
+          "gpu_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+          "pid": "2722457",
+          "process_name": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+          "used_gpu_memory": "370"
+        }
+      ],
+      "other_compute_processes": [],
+      "own_pid_candidates": [
+        "2722457"
+      ],
+      "query_errors": {
+        "devices": null,
+        "processes": null
+      }
+    },
+    {
+      "time_ns": 1794966946257453841,
+      "physical_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+      "resolution": "previous snapshot",
+      "gpu": {
+        "index": "0",
+        "uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+        "pci.bus_id": "00000000:3D:00.0",
+        "name": "NVIDIA A40",
+        "memory.total": "49140",
+        "driver_version": "575.57.08"
+      },
+      "torch_device_name": "NVIDIA A40",
+      "torch_device_uuid": "24151bae-726f-3780-8243-e109d6267e03",
+      "compute_processes": [
+        {
+          "gpu_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+          "pid": "2722457",
+          "process_name": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+          "used_gpu_memory": "370"
+        }
+      ],
+      "other_compute_processes": [],
+      "own_pid_candidates": [
+        "2722457"
+      ],
+      "query_errors": {
+        "devices": null,
+        "processes": null
+      }
+    },
+    {
+      "time_ns": 1794966946828817234,
+      "physical_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+      "resolution": "previous snapshot",
+      "gpu": {
+        "index": "0",
+        "uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+        "pci.bus_id": "00000000:3D:00.0",
+        "name": "NVIDIA A40",
+        "memory.total": "49140",
+        "driver_version": "575.57.08"
+      },
+      "torch_device_name": "NVIDIA A40",
+      "torch_device_uuid": "24151bae-726f-3780-8243-e109d6267e03",
+      "compute_processes": [
+        {
+          "gpu_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+          "pid": "2722457",
+          "process_name": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+          "used_gpu_memory": "370"
+        }
+      ],
+      "other_compute_processes": [],
+      "own_pid_candidates": [
+        "2722457"
+      ],
+      "query_errors": {
+        "devices": null,
+        "processes": null
+      }
+    }
+  ],
+  "other_compute_processes_observed": [],
+  "gpu_exclusivity_established": true,
+  "hardware": {
+    "hostname": "gpu3-9",
+    "cpu": "x86_64",
+    "device": "cuda:0",
+    "cuda_visible_devices": "0"
+  },
+  "software": {
+    "python": "3.13.16",
+    "torch": "2.13.0+cu126",
+    "numpy": "2.5.4",
+    "cuda_runtime": "12.6",
+    "cudnn": 91002
+  },
+  "wall_clock_end_ns": 1794966946883567481
+}

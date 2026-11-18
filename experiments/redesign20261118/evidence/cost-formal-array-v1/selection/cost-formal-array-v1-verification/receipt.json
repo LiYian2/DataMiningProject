@@ -1,0 +1,204 @@
+{
+  "status": "COMPLETED",
+  "scope": "formal_normal_cost_scheduler_acceptance",
+  "created_utc": "2026-11-18T01:55:52.560829+00:00",
+  "freeze_sha256": "89a4c4f7792a6b6e2a85b34aafe5b4384e497e0a703217c6a280df7145beedee",
+  "formal_cells": 10,
+  "all_native_wrappers_completed": true,
+  "all_slurm_tasks_completed": true,
+  "all_gpu_exclusivity_established": true,
+  "normal_only": true,
+  "attack_arrays_read": false,
+  "checkpoint_models_loaded_by_monitor": false,
+  "slurm_array_job_ids": [
+    13990935,
+    13990939,
+    13990941,
+    13990943,
+    13990953
+  ],
+  "fits": [
+    {
+      "index": 0,
+      "fit_id": "access-controller-hidden-2021",
+      "native_job_id": "13990936",
+      "slurm_array_id": "13990935_0",
+      "receipt_sha256": "bc2960243df7e97e26edc58f578f3b39bd39a9bada4d20f56b37ce5ebd2d49d6",
+      "job_receipt_sha256": "cb04970d34cb11d745ff5b837ca9e339e02edbd4758b6a5df9d11b397848fafb",
+      "physical_gpu_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+      "gpu_exclusivity_established": true,
+      "wrapper_seconds": 17.745342598762363,
+      "latency_ms": {
+        "median": 39.07830500975251,
+        "p95": 54.36359588056801,
+        "maximum": 59.02506271377206
+      }
+    },
+    {
+      "index": 1,
+      "fit_id": "access-controller-visible-2021",
+      "native_job_id": "13990935",
+      "slurm_array_id": "13990935_1",
+      "receipt_sha256": "213368ee1bfca825c2ccc84ab50e00f6bd560ad04fd1cdd11d99126e21cb2866",
+      "job_receipt_sha256": "756141ae2b19ad48640588b0f0bcf0e39a44b9839bd544459610e2cb080592d9",
+      "physical_gpu_uuid": "GPU-ed7383c6-631c-7307-8590-301a3b34a951",
+      "gpu_exclusivity_established": true,
+      "wrapper_seconds": 17.78708536271006,
+      "latency_ms": {
+        "median": 39.59124535322189,
+        "p95": 53.22012365795672,
+        "maximum": 59.22926822677255
+      }
+    },
+    {
+      "index": 2,
+      "fit_id": "access-copy-hidden-2021",
+      "native_job_id": "13990940",
+      "slurm_array_id": "13990939_2",
+      "receipt_sha256": "947cf42abda1bb8fed49acfb8aa0b32a33c001165d1d8936aaac259a27b87c10",
+      "job_receipt_sha256": "4314c299fbffdf89c60982f80c4d88c5dd71208418a519cbfeadbebab04e6fd9",
+      "physical_gpu_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+      "gpu_exclusivity_established": true,
+      "wrapper_seconds": 15.743628894910216,
+      "latency_ms": {
+        "median": 39.23154529184103,
+        "p95": 53.70134843979031,
+        "maximum": 59.56288194283843
+      }
+    },
+    {
+      "index": 3,
+      "fit_id": "access-copy-visible-2021",
+      "native_job_id": "13990939",
+      "slurm_array_id": "13990939_3",
+      "receipt_sha256": "2930e64be1a3b4be581b0b78a3c6b231fbf6be178b0dd608d5cbdba3ff083003",
+      "job_receipt_sha256": "49d763967af745c5b814dd9e72780d4738f434f4970aacb5006bde05e04a0bbf",
+      "physical_gpu_uuid": "GPU-ed7383c6-631c-7307-8590-301a3b34a951",
+      "gpu_exclusivity_established": true,
+      "wrapper_seconds": 15.821731891017407,
+      "latency_ms": {
+        "median": 39.15047296322882,
+        "p95": 52.80392148997634,
+        "maximum": 54.87199779599905
+      }
+    },
+    {
+      "index": 4,
+      "fit_id": "main-B-frequency-2021",
+      "native_job_id": "13990942",
+      "slurm_array_id": "13990941_4",
+      "receipt_sha256": "92e4d0b76ac46c4220f4c931222d456d3204615651bc68cbdc5e23b39e7e9822",
+      "job_receipt_sha256": "68c925e6c91efbc05465331748211af7532f2ec05d7c124c1744ffe3b8cd7659",
+      "physical_gpu_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+      "gpu_exclusivity_established": true,
+      "wrapper_seconds": 14.841916779987514,
+      "latency_ms": {
+        "median": 22.659583017230034,
+        "p95": 35.69834320805967,
+        "maximum": 44.62339589372277
+      }
+    },
+    {
+      "index": 5,
+      "fit_id": "main-B-shared-2021",
+      "native_job_id": "13990941",
+      "slurm_array_id": "13990941_5",
+      "receipt_sha256": "26f6aa614c658f22ee10482fa064e28ab95ee5aafe92e35e92618f53a429cf10",
+      "job_receipt_sha256": "c1ac33482af43f7db170fbee5628f3962c2caeb5bfd084e68fdcf5d5917f7de4",
+      "physical_gpu_uuid": "GPU-ed7383c6-631c-7307-8590-301a3b34a951",
+      "gpu_exclusivity_established": true,
+      "wrapper_seconds": 14.65871834475547,
+      "latency_ms": {
+        "median": 22.803368512541056,
+        "p95": 38.98377616424112,
+        "maximum": 41.55107121914625
+      }
+    },
+    {
+      "index": 6,
+      "fit_id": "main-controller-frequency-2021",
+      "native_job_id": "13990944",
+      "slurm_array_id": "13990943_6",
+      "receipt_sha256": "f540fe2b7cd55a72915f7ce0f3cf913302b4a3e9ed23787478f470ba13a16739",
+      "job_receipt_sha256": "394bc24821c7fde4ea35c7a3a1685441effdcc84241ca98af7467799f720db15",
+      "physical_gpu_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+      "gpu_exclusivity_established": true,
+      "wrapper_seconds": 13.899023076053709,
+      "latency_ms": {
+        "median": 22.051587235182524,
+        "p95": 37.70133415237069,
+        "maximum": 39.95588095858693
+      }
+    },
+    {
+      "index": 7,
+      "fit_id": "main-controller-shared-2021",
+      "native_job_id": "13990943",
+      "slurm_array_id": "13990943_7",
+      "receipt_sha256": "68e85268f365061b9ca36a4e85a43f6f3c821ea665d8238d3d54289b1682fea4",
+      "job_receipt_sha256": "fe76cc7da0150f169efb049e4850915d35b33904493bfd575aaeedf0b7eff222",
+      "physical_gpu_uuid": "GPU-ed7383c6-631c-7307-8590-301a3b34a951",
+      "gpu_exclusivity_established": true,
+      "wrapper_seconds": 14.093414401169866,
+      "latency_ms": {
+        "median": 23.264846997335553,
+        "p95": 38.90897121746093,
+        "maximum": 46.364582143723965
+      }
+    },
+    {
+      "index": 8,
+      "fit_id": "main-copy-frequency-2021",
+      "native_job_id": "13990954",
+      "slurm_array_id": "13990953_8",
+      "receipt_sha256": "7fac7e7a6d29f69e3d5a6ef13247602abeabb64a7d22a2797c7cfecdb18f3dff",
+      "job_receipt_sha256": "8c2e8b7623213987e27eadcdf4330ca475ed668192669c85ffb92021e49ebb12",
+      "physical_gpu_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+      "gpu_exclusivity_established": true,
+      "wrapper_seconds": 14.27592565305531,
+      "latency_ms": {
+        "median": 22.299483884125948,
+        "p95": 39.84551785979419,
+        "maximum": 45.92999257147312
+      }
+    },
+    {
+      "index": 9,
+      "fit_id": "main-copy-shared-2021",
+      "native_job_id": "13990953",
+      "slurm_array_id": "13990953_9",
+      "receipt_sha256": "b00dc34e74df678ac2c31798fd3c9508bba92a500ad7fed34d50065915d56c47",
+      "job_receipt_sha256": "d66cf96b3b5fbaa28cdae0a260b5454afd9f627116db565c14103f3b08a7fa7e",
+      "physical_gpu_uuid": "GPU-ed7383c6-631c-7307-8590-301a3b34a951",
+      "gpu_exclusivity_established": true,
+      "wrapper_seconds": 14.526832528412342,
+      "latency_ms": {
+        "median": 23.007863434031606,
+        "p95": 38.18240039981902,
+        "maximum": 45.86147516965866
+      }
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/selection/cost-formal-array-v1-verification/wave1.json",
+      "sha256": "f3662bc42e108f1a803f44abf36494bc207f99fd5829f5e3b217aa943701dbe6"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/selection/cost-formal-array-v1-verification/wave2.json",
+      "sha256": "8e26b9cf86a19da11867c59bdd1dc7aa719c0cdcdc2900921f9e08dc5fdef16a"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/selection/cost-formal-array-v1-verification/wave3.json",
+      "sha256": "70f4cc69de6dae92892cc3abcbd4d87f208c694e98bd3e2856bf6232bf6d2f48"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/selection/cost-formal-array-v1-verification/wave4.json",
+      "sha256": "4ad43dea2914342dccda29135a149fa65398a9f914f5012d8cbf69fdc5c54238"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/selection/cost-formal-array-v1-verification/wave5.json",
+      "sha256": "c12c3efb2b0d9d3699c9d441280962f3a3c18770f0584b39fbae974f16fb9c91"
+    }
+  ]
+}

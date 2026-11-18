@@ -1,0 +1,129 @@
+{
+  "status": "VERIFIED",
+  "created_utc": "2026-11-18T01:54:35.888475+00:00",
+  "wave": 1,
+  "slurm_array_job_id": 13990935,
+  "freeze_sha256": "89a4c4f7792a6b6e2a85b34aafe5b4384e497e0a703217c6a280df7145beedee",
+  "normal_only": true,
+  "attack_arrays_read": false,
+  "sacct_fields": [
+    "JobIDRaw",
+    "JobID",
+    "State",
+    "ExitCode",
+    "ElapsedRaw",
+    "AllocCPUS",
+    "AllocTRES",
+    "NodeList"
+  ],
+  "sacct_raw": "13990936|13990935_0|COMPLETED|0:0|18|2|billing=2,cpu=2,gres/gpu:a40=1,gres/gpu=1,mem=16G,node=1|gpu3-9\n13990936.batch|13990935_0.batch|COMPLETED|0:0|18|2|cpu=2,gres/gpu:a40=1,gres/gpu=1,mem=16G,node=1|gpu3-9\n13990936.extern|13990935_0.extern|COMPLETED|0:0|18|2|billing=2,cpu=2,gres/gpu:a40=1,gres/gpu=1,mem=16G,node=1|gpu3-9\n13990935|13990935_1|COMPLETED|0:0|18|2|billing=2,cpu=2,gres/gpu:a40=1,gres/gpu=1,mem=16G,node=1|gpu3-9\n13990935.batch|13990935_1.batch|COMPLETED|0:0|18|2|cpu=2,gres/gpu:a40=1,gres/gpu=1,mem=16G,node=1|gpu3-9\n13990935.extern|13990935_1.extern|COMPLETED|0:0|18|2|billing=2,cpu=2,gres/gpu:a40=1,gres/gpu=1,mem=16G,node=1|gpu3-9\n",
+  "sacct_rows": [
+    {
+      "JobIDRaw": "13990936",
+      "JobID": "13990935_0",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "ElapsedRaw": "18",
+      "AllocCPUS": "2",
+      "AllocTRES": "billing=2,cpu=2,gres/gpu:a40=1,gres/gpu=1,mem=16G,node=1",
+      "NodeList": "gpu3-9"
+    },
+    {
+      "JobIDRaw": "13990936.batch",
+      "JobID": "13990935_0.batch",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "ElapsedRaw": "18",
+      "AllocCPUS": "2",
+      "AllocTRES": "cpu=2,gres/gpu:a40=1,gres/gpu=1,mem=16G,node=1",
+      "NodeList": "gpu3-9"
+    },
+    {
+      "JobIDRaw": "13990936.extern",
+      "JobID": "13990935_0.extern",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "ElapsedRaw": "18",
+      "AllocCPUS": "2",
+      "AllocTRES": "billing=2,cpu=2,gres/gpu:a40=1,gres/gpu=1,mem=16G,node=1",
+      "NodeList": "gpu3-9"
+    },
+    {
+      "JobIDRaw": "13990935",
+      "JobID": "13990935_1",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "ElapsedRaw": "18",
+      "AllocCPUS": "2",
+      "AllocTRES": "billing=2,cpu=2,gres/gpu:a40=1,gres/gpu=1,mem=16G,node=1",
+      "NodeList": "gpu3-9"
+    },
+    {
+      "JobIDRaw": "13990935.batch",
+      "JobID": "13990935_1.batch",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "ElapsedRaw": "18",
+      "AllocCPUS": "2",
+      "AllocTRES": "cpu=2,gres/gpu:a40=1,gres/gpu=1,mem=16G,node=1",
+      "NodeList": "gpu3-9"
+    },
+    {
+      "JobIDRaw": "13990935.extern",
+      "JobID": "13990935_1.extern",
+      "State": "COMPLETED",
+      "ExitCode": "0:0",
+      "ElapsedRaw": "18",
+      "AllocCPUS": "2",
+      "AllocTRES": "billing=2,cpu=2,gres/gpu:a40=1,gres/gpu=1,mem=16G,node=1",
+      "NodeList": "gpu3-9"
+    }
+  ],
+  "checked": [
+    {
+      "index": 0,
+      "fit_id": "access-controller-hidden-2021",
+      "native_job_id": "13990936",
+      "slurm_array_id": "13990935_0",
+      "receipt_sha256": "bc2960243df7e97e26edc58f578f3b39bd39a9bada4d20f56b37ce5ebd2d49d6",
+      "job_receipt_sha256": "cb04970d34cb11d745ff5b837ca9e339e02edbd4758b6a5df9d11b397848fafb",
+      "physical_gpu_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+      "gpu_exclusivity_established": true,
+      "wrapper_seconds": 17.745342598762363,
+      "latency_ms": {
+        "median": 39.07830500975251,
+        "p95": 54.36359588056801,
+        "maximum": 59.02506271377206
+      }
+    },
+    {
+      "index": 1,
+      "fit_id": "access-controller-visible-2021",
+      "native_job_id": "13990935",
+      "slurm_array_id": "13990935_1",
+      "receipt_sha256": "213368ee1bfca825c2ccc84ab50e00f6bd560ad04fd1cdd11d99126e21cb2866",
+      "job_receipt_sha256": "756141ae2b19ad48640588b0f0bcf0e39a44b9839bd544459610e2cb080592d9",
+      "physical_gpu_uuid": "GPU-ed7383c6-631c-7307-8590-301a3b34a951",
+      "gpu_exclusivity_established": true,
+      "wrapper_seconds": 17.78708536271006,
+      "latency_ms": {
+        "median": 39.59124535322189,
+        "p95": 53.22012365795672,
+        "maximum": 59.22926822677255
+      }
+    }
+  ],
+  "input_sha256": {
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/cost-formal-array-v1-wave1.json": "365071f696c69a3df6d2f62792d0db5eb68c12379ed626fbd6e23380615b72e3",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/selection/cost-formal-array-v1-plan.json": "c200ff51ffb070a40db91d4f3c743331188126db8d0d06f1fc7303afd5a68e1a",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/checkpoint_freeze.json": "89a4c4f7792a6b6e2a85b34aafe5b4384e497e0a703217c6a280df7145beedee",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/cost-formal-access-controller-hidden-2021-v1/receipt.json": "cb04970d34cb11d745ff5b837ca9e339e02edbd4758b6a5df9d11b397848fafb",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/cost-formal-access-controller-hidden-2021-v1/receipt.json": "bc2960243df7e97e26edc58f578f3b39bd39a9bada4d20f56b37ce5ebd2d49d6",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/cost-formal-access-controller-hidden-2021-v1/measurements.csv": "20daffdaf3cd22789e9ca7c9b0990159b2d15e69b18de30785bb448e18063cad",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/cost-formal-access-controller-hidden-2021-v1/stage_measurements.csv": "92f06564533ac876693d6efdc16ce47570b1273189594aedc769bd7eca4712da",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/cost-formal-access-controller-visible-2021-v1/receipt.json": "756141ae2b19ad48640588b0f0bcf0e39a44b9839bd544459610e2cb080592d9",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/cost-formal-access-controller-visible-2021-v1/receipt.json": "213368ee1bfca825c2ccc84ab50e00f6bd560ad04fd1cdd11d99126e21cb2866",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/cost-formal-access-controller-visible-2021-v1/measurements.csv": "5cb3082b836521163174c274db8921e7380a0a6f8c41e9317cecd04fe9b744c3",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/cost-formal-access-controller-visible-2021-v1/stage_measurements.csv": "65ef174288f9343dce91932bfa00b4b2d311c1ce12041f1e09eae7dfe4c08e4f"
+  }
+}

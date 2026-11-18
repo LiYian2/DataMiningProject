@@ -1,0 +1,48 @@
+{
+  "status": "SUBMISSION_INTENT",
+  "name": "cost-formal-array-v1-wave5",
+  "created_utc": "2026-11-18T01:55:32.274392+00:00",
+  "command": [
+    "/opt/slurm/bin/sbatch",
+    "--parsable",
+    "--partition=debug",
+    "--job-name=cost-formal-array-v1-wave5",
+    "--array=8,9%2",
+    "--nodes=1",
+    "--ntasks=1",
+    "--cpus-per-task=2",
+    "--gres=gpu:a40:1",
+    "--mem=16G",
+    "--time=00:20:00",
+    "--nodelist=gpu3-9",
+    "--chdir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118",
+    "--output",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/slurm/cost-formal-array-v1-wave5/stdout-%A_%a.log",
+    "--error",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/slurm/cost-formal-array-v1-wave5/stderr-%A_%a.log",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/redesign20261118/debug_cost_matrix.sbatch",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/inference/all/checkpoint_freeze.json"
+  ],
+  "source_commit": "0b2ba1e71dda979690b8ecb2e4c23fef9487e3bd",
+  "current_head": "e397d87e05c5695f1e47ac18ba9d5181828ff696",
+  "freeze_sha256": "89a4c4f7792a6b6e2a85b34aafe5b4384e497e0a703217c6a280df7145beedee",
+  "plan_sha256": "c200ff51ffb070a40db91d4f3c743331188126db8d0d06f1fc7303afd5a68e1a",
+  "wrapper_sha256": "967025390c28bdcf310d49b1e8dfb6ebd796e4736511daf4703f3b41cc8653fc",
+  "cost_source_sha256": "aecf7307d5736d9891f299e0b472609c92adbbf1ba3e3923754368f65a51ebea",
+  "fit_ids": [
+    "main-copy-frequency-2021",
+    "main-copy-shared-2021"
+  ],
+  "array_indices": [
+    8,
+    9
+  ],
+  "normal_only": true,
+  "attack_arrays_read": false,
+  "new_training": false,
+  "debug_qos_snapshot": "debug|8|10|cpu=16,gres/gpu=2",
+  "scheduler_adaptation": "Two-index sequential waves after rejected 10-index submission; unchanged scientific protocol",
+  "rejected_submission_sha256": "0fed97b5cc4577b8c80996c2ee1f9037dbb23311f36525dcfc9355517ba9690d",
+  "previous_verified_wave_sha256": "4ad43dea2914342dccda29135a149fa65398a9f914f5012d8cbf69fdc5c54238"
+}
