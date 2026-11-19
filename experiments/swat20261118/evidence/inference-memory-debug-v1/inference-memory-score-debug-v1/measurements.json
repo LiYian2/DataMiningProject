@@ -1,0 +1,324 @@
+{
+  "forwards": [
+    {
+      "shape": [
+        32,
+        2048,
+        51
+      ],
+      "dtype": "torch.float32",
+      "training": false,
+      "gradients_enabled": false
+    },
+    {
+      "shape": [
+        15,
+        2048,
+        51
+      ],
+      "dtype": "torch.float32",
+      "training": false,
+      "gradients_enabled": false
+    },
+    {
+      "shape": [
+        27,
+        2048,
+        51
+      ],
+      "dtype": "torch.float32",
+      "training": false,
+      "gradients_enabled": false
+    }
+  ],
+  "frequency_calls": [
+    {
+      "input_shape": [
+        32,
+        2048,
+        51
+      ],
+      "output_shape": [
+        32,
+        2048,
+        51
+      ]
+    },
+    {
+      "input_shape": [
+        15,
+        2048,
+        51
+      ],
+      "output_shape": [
+        15,
+        2048,
+        51
+      ]
+    },
+    {
+      "input_shape": [
+        27,
+        2048,
+        51
+      ],
+      "output_shape": [
+        27,
+        2048,
+        51
+      ]
+    }
+  ],
+  "memory": [
+    {
+      "where": "before_model",
+      "elapsed_seconds": 0.15687660919502378,
+      "allocated_bytes": 0,
+      "reserved_bytes": 0,
+      "peak_allocated_bytes": 0,
+      "peak_reserved_bytes": 0,
+      "device_free_bytes": 50616598528,
+      "device_total_bytes": 50899648512,
+      "nvidia": {
+        "pid": 3113562,
+        "process_samples": [
+          {
+            "pid": 3113562,
+            "gpu_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+            "used_memory_mib": 260
+          }
+        ],
+        "gpu_metadata": [
+          {
+            "uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+            "name": "NVIDIA A40",
+            "driver_version": "575.57.08",
+            "total_memory_mib": 49140
+          }
+        ],
+        "driver_versions": [
+          "575.57.08"
+        ],
+        "error": null
+      }
+    },
+    {
+      "where": "model_and_cpu_checkpoint_ready",
+      "elapsed_seconds": 7.634068728424609,
+      "allocated_bytes": 1546930176,
+      "reserved_bytes": 1558183936,
+      "peak_allocated_bytes": 1546930176,
+      "peak_reserved_bytes": 1558183936,
+      "device_free_bytes": 49058414592,
+      "device_total_bytes": 50899648512,
+      "nvidia": {
+        "pid": 3113562,
+        "process_samples": [
+          {
+            "pid": 3113562,
+            "gpu_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+            "used_memory_mib": 1746
+          }
+        ],
+        "gpu_metadata": [
+          {
+            "uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+            "name": "NVIDIA A40",
+            "driver_version": "575.57.08",
+            "total_memory_mib": 49140
+          }
+        ],
+        "driver_versions": [
+          "575.57.08"
+        ],
+        "error": null
+      }
+    },
+    {
+      "where": "frequency_batch_1_returned",
+      "elapsed_seconds": 9.03368627699092,
+      "allocated_bytes": 1595833856,
+      "reserved_bytes": 5469372416,
+      "peak_allocated_bytes": 4563860992,
+      "peak_reserved_bytes": 5469372416,
+      "device_free_bytes": 45082214400,
+      "device_total_bytes": 50899648512,
+      "nvidia": {
+        "pid": 3113562,
+        "process_samples": [
+          {
+            "pid": 3113562,
+            "gpu_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+            "used_memory_mib": 5538
+          }
+        ],
+        "gpu_metadata": [
+          {
+            "uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+            "name": "NVIDIA A40",
+            "driver_version": "575.57.08",
+            "total_memory_mib": 49140
+          }
+        ],
+        "driver_versions": [
+          "575.57.08"
+        ],
+        "error": null
+      }
+    },
+    {
+      "where": "frequency_batch_2_returned",
+      "elapsed_seconds": 9.365408543031663,
+      "allocated_bytes": 1575541248,
+      "reserved_bytes": 5469372416,
+      "peak_allocated_bytes": 4563860992,
+      "peak_reserved_bytes": 5469372416,
+      "device_free_bytes": 45082214400,
+      "device_total_bytes": 50899648512,
+      "nvidia": {
+        "pid": 3113562,
+        "process_samples": [
+          {
+            "pid": 3113562,
+            "gpu_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+            "used_memory_mib": 5538
+          }
+        ],
+        "gpu_metadata": [
+          {
+            "uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+            "name": "NVIDIA A40",
+            "driver_version": "575.57.08",
+            "total_memory_mib": 49140
+          }
+        ],
+        "driver_versions": [
+          "575.57.08"
+        ],
+        "error": null
+      }
+    },
+    {
+      "where": "native_score_call_1_complete",
+      "elapsed_seconds": 9.43166087102145,
+      "allocated_bytes": 1555456000,
+      "reserved_bytes": 5469372416,
+      "peak_allocated_bytes": 4563860992,
+      "peak_reserved_bytes": 5469372416,
+      "device_free_bytes": 45082214400,
+      "device_total_bytes": 50899648512,
+      "nvidia": {
+        "pid": 3113562,
+        "process_samples": [
+          {
+            "pid": 3113562,
+            "gpu_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+            "used_memory_mib": 5538
+          }
+        ],
+        "gpu_metadata": [
+          {
+            "uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+            "name": "NVIDIA A40",
+            "driver_version": "575.57.08",
+            "total_memory_mib": 49140
+          }
+        ],
+        "driver_versions": [
+          "575.57.08"
+        ],
+        "error": null
+      }
+    },
+    {
+      "where": "frequency_batch_3_returned",
+      "elapsed_seconds": 10.050167727284133,
+      "allocated_bytes": 1589523968,
+      "reserved_bytes": 5469372416,
+      "peak_allocated_bytes": 4563860992,
+      "peak_reserved_bytes": 5469372416,
+      "device_free_bytes": 45082214400,
+      "device_total_bytes": 50899648512,
+      "nvidia": {
+        "pid": 3113562,
+        "process_samples": [
+          {
+            "pid": 3113562,
+            "gpu_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+            "used_memory_mib": 5538
+          }
+        ],
+        "gpu_metadata": [
+          {
+            "uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+            "name": "NVIDIA A40",
+            "driver_version": "575.57.08",
+            "total_memory_mib": 49140
+          }
+        ],
+        "driver_versions": [
+          "575.57.08"
+        ],
+        "error": null
+      }
+    },
+    {
+      "where": "native_score_call_2_complete",
+      "elapsed_seconds": 10.113320884294808,
+      "allocated_bytes": 1555461120,
+      "reserved_bytes": 5469372416,
+      "peak_allocated_bytes": 4563860992,
+      "peak_reserved_bytes": 5469372416,
+      "device_free_bytes": 45082214400,
+      "device_total_bytes": 50899648512,
+      "nvidia": {
+        "pid": 3113562,
+        "process_samples": [
+          {
+            "pid": 3113562,
+            "gpu_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+            "used_memory_mib": 5538
+          }
+        ],
+        "gpu_metadata": [
+          {
+            "uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+            "name": "NVIDIA A40",
+            "driver_version": "575.57.08",
+            "total_memory_mib": 49140
+          }
+        ],
+        "driver_versions": [
+          "575.57.08"
+        ],
+        "error": null
+      }
+    }
+  ],
+  "native_detect_score_sha256": "2a9f4b7c56b3344291005751ab42fd768eb82b7c8595bd3afb618eeef8e9e661",
+  "native_function_unchanged": true,
+  "loader_unmodified": true,
+  "loader_batches_per_call": [
+    2,
+    1
+  ],
+  "weights_source": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2-gpu-smoke-score-v1/best.pt",
+    "sha256": "195fa373eec9dcc3db2c19a65695d1ffb6db9c52448d20922096c57ee2bdec70"
+  },
+  "scaler_samples": 2367,
+  "scaler_role": "synthetic smoke scaler, not the formal 297000-point SWaT scaler",
+  "allocator_note": "No empty_cache, allocator cap, autocast, compilation or scoring/loader rewrite.",
+  "peak_allocated_bytes": 4563860992,
+  "peak_reserved_bytes": 5469372416,
+  "own_pid_nvml_sample_high_water_bytes": 5807013888,
+  "nvml_note": "Synchronized own-PID samples are a lower bound on process high-water; PyTorch peaks cover this process allocator independently of other GPUs/jobs.",
+  "suggested_headroom": {
+    "measured_process_reference_bytes": 5807013888,
+    "process_allowance_bytes": 7258767360,
+    "co_load_margin_bytes": 2147483648,
+    "suggested_min_free_bytes": 9406251008,
+    "rule": "max(peak_reserved, own-PID NVML sample high-water) + max(1 GiB,25%) + 2 GiB co-load margin",
+    "limitations": "Three fixed batch shapes do not prove a global peak or safe future concurrency. Recheck current free memory and runtime/device compatibility; at most one short inference worker per card."
+  }
+}
