@@ -1,0 +1,72 @@
+{
+  "status": "READY_FOR_GPU_MEASUREMENT",
+  "scope": "bounded_synthetic_native_inference_resource_probe_source_review",
+  "local_checks": {
+    "passed": 4,
+    "real_cpu_native_profiles": [
+      "score",
+      "label"
+    ],
+    "batches_per_profile": 3,
+    "cpu_batch_sizes": [
+      2,
+      1,
+      1
+    ],
+    "full_shape_gpu_measurement_performed": false
+  },
+  "source_sha256": {
+    "experiments/swat20261118/calibration_inference_probe.py": "ec94127e3354053fbb70bdc9d786cda0142199d3314cf0f0f3f05f56670e8121",
+    "experiments/swat20261118/calibration_inference_probe_checks.py": "7b12fa54af37f2087a7078fb899a284784434b77c0767151c2226aed0866339a",
+    "experiments/swat20261118/calibration_inference_probe.md": "25eac17d266619218c0b78b2bcfbfe19748180228a2ed170cfae21f60f3d9b01"
+  },
+  "read_only_evidence": [
+    {
+      "path": "experiments/swat20261118/evidence/calibration-v2-gpu-smoke-v1/score/native/receipt.json",
+      "sha256": "315c01b3a5a80937619b450ab4381698e82cac752d321b3673ad7c8feb0304fa"
+    },
+    {
+      "path": "experiments/swat20261118/evidence/calibration-v2-gpu-smoke-v1/label/native/receipt.json",
+      "sha256": "59481b727cabb7661b4bf74d9e6d3566bfd5d0e924b964117fc139d737e715e6"
+    },
+    {
+      "path": "experiments/redesign20261118/evidence/official-complete-v1/selection/official-runtime-resource-20261118T065324Z.json",
+      "sha256": "9665b873de87ba43a8099b5f9a9403468146028615998c21680a07ef920c68d7"
+    }
+  ],
+  "existing_training_peaks": [
+    {
+      "profile": "score",
+      "stage": "synthetic training plus validation, not inference",
+      "peak_allocated_bytes": 9344616960,
+      "gpu": "NVIDIA A40"
+    },
+    {
+      "profile": "label",
+      "stage": "synthetic training plus validation, not inference",
+      "peak_allocated_bytes": 14364215808,
+      "gpu": "NVIDIA A40"
+    }
+  ],
+  "old_official_label_snapshot": {
+    "gpu_process_memory": "GPU-a9d66a06-acb4-f3a5-2f1a-d09810527397, 1266571, 5566\nGPU-bd399654-226a-ec8e-2c25-eec348c019ec, 1266569, 5568\nGPU-bd399654-226a-ec8e-2c25-eec348c019ec, 1266573, 5568",
+    "claim": "one-time runtime NVML samples from detect_label, not current detect_score peak"
+  },
+  "planned_gpu_shapes": {
+    "score": [
+      32,
+      15,
+      27
+    ],
+    "label": [
+      64,
+      56,
+      39
+    ]
+  },
+  "new_swat_arrays_read": false,
+  "new_scientific_results_generated": false,
+  "jobs_submitted": false,
+  "frozen_source_modified": false,
+  "planned_measurement": "one allocated A40; two distinct sequential profile processes; original native detect_score + full/calibration-tail/test-tail sizes; no allocator cap"
+}
