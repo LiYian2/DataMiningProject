@@ -1,0 +1,60 @@
+{
+  "cell": {
+    "id": "calibration-label-2021",
+    "profile": "label",
+    "seed": 2021
+  },
+  "checkpoint": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/fits/calibration-label-2021/released/best.pt",
+    "sha256": "7c497ac5dc8745e24afe57decaa4678048a0828cd1d503f3b6f0c2009fcb8312"
+  },
+  "support": {
+    "start": 398047,
+    "end_exclusive": 495000,
+    "length": 192,
+    "windows": 504,
+    "scored_points": 96768,
+    "scored_end_exclusive": 494815,
+    "unscored_tail_points": 185,
+    "stride": 192,
+    "padding": false
+  },
+  "score_lambda": 0.05,
+  "score": "native TIME+score_lambda*FREQ; mean over all51 channels",
+  "draws": 1,
+  "thresholds": [
+    {
+      "quantile": 0.99,
+      "primary": true,
+      "threshold": 0.009430822171270854,
+      "points": 96768,
+      "exceeded": 968,
+      "observed_fraction": 0.010003306878306879,
+      "comparison": "strict_greater",
+      "method": "linear"
+    },
+    {
+      "quantile": 0.97,
+      "primary": false,
+      "threshold": 0.0059044220997020586,
+      "points": 96768,
+      "exceeded": 2904,
+      "observed_fraction": 0.030009920634920636,
+      "comparison": "strict_greater",
+      "method": "linear"
+    }
+  ],
+  "scores": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/calibration/calibration-label-2021/scores.npy",
+    "sha256": "1f08275006d81c76b522c435eb19d0a3768952c5d75f4176e6fca985fec43eed"
+  },
+  "rng_before": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/calibration/calibration-label-2021/rng_before.pt",
+    "sha256": "1c63260d7b4999ed37f8230177a11da8e801f452709021c7b3fc06a5474c9aa1"
+  },
+  "rng_after": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/calibration/calibration-label-2021/rng_after.pt",
+    "sha256": "35d74cfbc91fac4f9ce65e687046811c75fa6c366d9a95fc3ae9a4e3eb207d26"
+  },
+  "new_test_values_read": false
+}

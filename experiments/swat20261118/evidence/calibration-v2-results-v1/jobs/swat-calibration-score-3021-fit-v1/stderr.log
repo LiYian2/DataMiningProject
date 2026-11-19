@@ -1,0 +1,32 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/calibration_run.py", line 468, in <module>
+    main()
+    ~~~~^^
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/calibration_run.py", line 461, in main
+    result = {"fit": fit, "calibrate": calibrate, "evaluate": evaluate}[args.stage](frozen, cell_for(frozen, args.id), args)
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/calibration_run.py", line 229, in fit
+    return stage(parent / args.mode, frozen, "fit", cell, args.job_name, "cuda",
+        [descriptor(Path(frozen["package"]) / "freeze.json")], body)
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/calibration_common.py", line 238, in stage
+    details = body(folder)
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/calibration_run.py", line 218, in body
+    model, info = train_model(module, frozen["configs"][cell["profile"]], train, folder,
+                  ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              SPEC["fit"], SPEC["validation"])
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/calibration_run.py", line 175, in train_model
+    model.detect_fit(train, None)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/baselines/catch/CATCH.py", line 233, in detect_fit
+    output, output_complex, dcloss = self.model(input)
+                                     ~~~~~~~~~~^^^^^^^
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/redesign20261118/official.py", line 60, in forward
+    raise FloatingPointError("Nonfinite published forward; preserve failed attempt")
+FloatingPointError: Nonfinite published forward; preserve failed attempt

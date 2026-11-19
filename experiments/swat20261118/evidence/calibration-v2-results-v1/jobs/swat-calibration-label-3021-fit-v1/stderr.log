@@ -1,0 +1,38 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/calibration_run.py", line 468, in <module>
+    main()
+    ~~~~^^
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/calibration_run.py", line 461, in main
+    result = {"fit": fit, "calibrate": calibrate, "evaluate": evaluate}[args.stage](frozen, cell_for(frozen, args.id), args)
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/calibration_run.py", line 229, in fit
+    return stage(parent / args.mode, frozen, "fit", cell, args.job_name, "cuda",
+        [descriptor(Path(frozen["package"]) / "freeze.json")], body)
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/calibration_common.py", line 238, in stage
+    details = body(folder)
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/calibration_run.py", line 218, in body
+    model, info = train_model(module, frozen["configs"][cell["profile"]], train, folder,
+                  ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                              SPEC["fit"], SPEC["validation"])
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/calibration_run.py", line 175, in train_model
+    model.detect_fit(train, None)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/baselines/catch/CATCH.py", line 280, in detect_fit
+    self.early_stopping(valid_loss, self.model)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/calibration_run.py", line 151, in __call__
+    stream.write(json.dumps(row, allow_nan=False) + "\n")
+                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/hpc2hdd/home/wchen330/.local/share/uv/python/cpython-3.13.16-linux-x86_64-gnu/lib/python3.13/json/__init__.py", line 242, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "/hpc2hdd/home/wchen330/.local/share/uv/python/cpython-3.13.16-linux-x86_64-gnu/lib/python3.13/json/encoder.py", line 202, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "/hpc2hdd/home/wchen330/.local/share/uv/python/cpython-3.13.16-linux-x86_64-gnu/lib/python3.13/json/encoder.py", line 263, in iterencode
+    return _iterencode(o, 0)
+  File "/hpc2hdd/home/wchen330/.local/share/uv/python/cpython-3.13.16-linux-x86_64-gnu/lib/python3.13/json/encoder.py", line 182, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type bool is not JSON serializable

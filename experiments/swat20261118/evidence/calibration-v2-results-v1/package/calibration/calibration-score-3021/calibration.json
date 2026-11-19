@@ -1,0 +1,60 @@
+{
+  "cell": {
+    "id": "calibration-score-3021",
+    "profile": "score",
+    "seed": 3021
+  },
+  "checkpoint": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/fits/calibration-score-3021/stable/best.pt",
+    "sha256": "340b4f731c218dd45b13b7da43a4902722d0c11b252f409035cf2af5082a00b2"
+  },
+  "support": {
+    "start": 398047,
+    "end_exclusive": 495000,
+    "length": 2048,
+    "windows": 47,
+    "scored_points": 96256,
+    "scored_end_exclusive": 494303,
+    "unscored_tail_points": 697,
+    "stride": 2048,
+    "padding": false
+  },
+  "score_lambda": 0,
+  "score": "native TIME+score_lambda*FREQ; mean over all51 channels",
+  "draws": 1,
+  "thresholds": [
+    {
+      "quantile": 0.99,
+      "primary": true,
+      "threshold": 0.02842847425490611,
+      "points": 96256,
+      "exceeded": 963,
+      "observed_fraction": 0.010004571143617021,
+      "comparison": "strict_greater",
+      "method": "linear"
+    },
+    {
+      "quantile": 0.97,
+      "primary": false,
+      "threshold": 0.00912103373557328,
+      "points": 96256,
+      "exceeded": 2888,
+      "observed_fraction": 0.030003324468085107,
+      "comparison": "strict_greater",
+      "method": "linear"
+    }
+  ],
+  "scores": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/calibration/calibration-score-3021/scores.npy",
+    "sha256": "0e30871e7ddc0dec3c9319d0a0912c8bf2264b565de4b7c6e1afe9fe7048da0b"
+  },
+  "rng_before": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/calibration/calibration-score-3021/rng_before.pt",
+    "sha256": "a302cb41ff8b59ff21a501ee0d7deba80da535e40927172f5a34e1e0fe72709e"
+  },
+  "rng_after": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/calibration/calibration-score-3021/rng_after.pt",
+    "sha256": "3737076843743ff2320cb6ea0aab2932c0cc30926e58450a352616e20484dff1"
+  },
+  "new_test_values_read": false
+}

@@ -1,0 +1,50 @@
+{
+  "status": "VERIFIED",
+  "scope": "local_small_original_byte_and_receipt_acceptance",
+  "package_receipt_sha256": "fca75afb002bef0fba59d06de6526465127936e0ea36ffedbc90a0840473f460",
+  "controller_acceptance_sha256": "f5dbd956e5a6805cfc417ea90dcb8f1fc528a8cf38b482c64db9f130e468c532",
+  "transfer_archive_sha256": "90f7cd808390830ce6546eff66da687e586f649dc91e5d5211c0cb7c306452bf",
+  "transfer_archive_bytes": 2824982,
+  "archive_files": 243,
+  "inventory_members": 242,
+  "original_files": 241,
+  "original_bytes": 11488023,
+  "strict_receipt_joins": 57,
+  "completed_pipeline_wrappers": 24,
+  "preserved_failed_wrappers": 5,
+  "previous_freeze_wrapper": 1,
+  "excluded_bulk_state_members": 83,
+  "summary_csv_rows": {
+    "calibration.csv": 12,
+    "fit_identities.csv": 6,
+    "label_run_counts.csv": 12,
+    "label_run_summary.csv": 20,
+    "label_runs.csv": 420,
+    "point_metrics.csv": 24,
+    "point_summary.csv": 88,
+    "training.csv": 24
+  },
+  "archive_source": {
+    "commit": "786df0bbed25b123d3743b82c5768ed6d836434c",
+    "sha256": {
+      "experiments/swat20261118/calibration_v2_archive.py": "5ebe30c4395f699e7f50fc0d07d168502c0a65af7a887a32ebeebe7693364365",
+      "experiments/swat20261118/calibration_v2_archive_checks.py": "aa72642dc5efcaf32bc938991b6c4794a26c3489db1b0aa183aecf5d4233edf1",
+      "experiments/swat20261118/calibration_v2_archive_protocol.md": "81b8498bd6545269876e824375e55c29f062d51229fa5375778cd241e8d953d3",
+      "experiments/swat20261118/calibration_archive.py": "887ca6572e127936ef6c659469b30b7ecb0e1940fec28564a5afe4368f8be05b"
+    }
+  },
+  "limitations": "All copied bytes and copied final/source/job/submission joins rehashed locally. Bulk/cache/model/RNG/scaler payloads remain remote; their complete identities were verified by the final remote controller and audit, not re-read by this archive.",
+  "submission_wrapper_joins": 30,
+  "completed_current_pipeline_wrappers": 24,
+  "completed_previous_freeze_wrappers": 1,
+  "failed_predecessor_wrappers": 5,
+  "chronology": "Initial freeze outer < all six fresh fits < model freeze outer < all six normal calibration jobs < threshold freeze outer < all six test jobs < summary outer < independent audit outer < final assembly",
+  "chronology_passed": true,
+  "descriptive_summary_recalculation": {
+    "point_rows": 88,
+    "label_run_rows": 20,
+    "absolute_tolerance": 1e-12,
+    "passed": true
+  },
+  "local_verified_utc": "2026-11-19T10:47:27.693046+00:00"
+}

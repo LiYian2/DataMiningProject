@@ -1,0 +1,31 @@
+{
+  "name": "swat-calibration-score-4021-calibrate-v2",
+  "hostname": "f71de4630dd3",
+  "pid": 2222237,
+  "gpu": "0",
+  "cuda_visible_devices": "0",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.swat20261118.calibration_v2",
+    "calibrate",
+    "--package-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+    "--id",
+    "calibration-score-4021",
+    "--job-name",
+    "swat-calibration-score-4021-calibrate-v2",
+    "--threads",
+    "2"
+  ],
+  "threads": 2,
+  "parent_commit": "786df0bbed25b123d3743b82c5768ed6d836434c",
+  "started_utc": "2026-11-19T10:29:18.212757+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 33.003401092253625,
+  "ended_utc": "2026-11-19T10:29:51.217933+00:00",
+  "child_peak_rss_kib": 3520856
+}

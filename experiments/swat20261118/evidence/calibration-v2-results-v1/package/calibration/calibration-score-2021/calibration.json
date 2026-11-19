@@ -1,0 +1,60 @@
+{
+  "cell": {
+    "id": "calibration-score-2021",
+    "profile": "score",
+    "seed": 2021
+  },
+  "checkpoint": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/fits/calibration-score-2021/stable/best.pt",
+    "sha256": "f8a695e7cdce1237cb4d0f7fd611acb79eb2acc70f189461324781f0adf4583f"
+  },
+  "support": {
+    "start": 398047,
+    "end_exclusive": 495000,
+    "length": 2048,
+    "windows": 47,
+    "scored_points": 96256,
+    "scored_end_exclusive": 494303,
+    "unscored_tail_points": 697,
+    "stride": 2048,
+    "padding": false
+  },
+  "score_lambda": 0,
+  "score": "native TIME+score_lambda*FREQ; mean over all51 channels",
+  "draws": 1,
+  "thresholds": [
+    {
+      "quantile": 0.99,
+      "primary": true,
+      "threshold": 0.02887883586809037,
+      "points": 96256,
+      "exceeded": 963,
+      "observed_fraction": 0.010004571143617021,
+      "comparison": "strict_greater",
+      "method": "linear"
+    },
+    {
+      "quantile": 0.97,
+      "primary": false,
+      "threshold": 0.008674219902604809,
+      "points": 96256,
+      "exceeded": 2888,
+      "observed_fraction": 0.030003324468085107,
+      "comparison": "strict_greater",
+      "method": "linear"
+    }
+  ],
+  "scores": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/calibration/calibration-score-2021/scores.npy",
+    "sha256": "d52e22916401bb93382f0c2e6e4db9f9f702cf9628046a3bbc077ed3e23eeefd"
+  },
+  "rng_before": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/calibration/calibration-score-2021/rng_before.pt",
+    "sha256": "fe62dde6a4cf21812cbe26695d5aaa8977a543e943e36f43a06e6c7770df7111"
+  },
+  "rng_after": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/calibration/calibration-score-2021/rng_after.pt",
+    "sha256": "dda47a7137fa2a46a74b3acae1011ab56af89bc76ae89bcea8c83713c470d29a"
+  },
+  "new_test_values_read": false
+}

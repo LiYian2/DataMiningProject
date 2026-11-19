@@ -1,0 +1,33 @@
+{
+  "status": "PASSED",
+  "scope": "Visual inspection of original PNGs; original PDFs retained and byte-authenticated",
+  "reviewed_utc": "2026-11-19T10:47:27.693643+00:00",
+  "artifacts": [
+    {
+      "path": "package/summary/calibration_results.png",
+      "bytes": 187659,
+      "sha256": "fac0a5bcd1fa276feef9a1664098611ffbd62188a33e983ac13f12256c145d02"
+    },
+    {
+      "path": "package/summary/calibration_results.pdf",
+      "bytes": 35112,
+      "sha256": "49e6a77b976ad60705c680eeae997f96e17973844d8b5fc9d463b7655eaaea0a"
+    },
+    {
+      "path": "package/summary/calibration_learning_curves.png",
+      "bytes": 110790,
+      "sha256": "89c9bdad1438990dd99a3b44d123fcccc01c6902ca5d18ece7b00163cd3ec223"
+    },
+    {
+      "path": "package/summary/calibration_learning_curves.pdf",
+      "bytes": 19127,
+      "sha256": "cab08b0de9a379601da8c48766aac1db7cee09b6a92ba9ac26019eca67b8395f"
+    }
+  ],
+  "observations": [
+    "Result figure: all four panels, three seed markers, mean/sample-SD markers, native/common support labels, q99/q97 labels and footer visible; no clipped axes, legends or text.",
+    "Normal learning curves: both profiles, all completed epochs, seed legend and best-selection footnote visible; stars overlap where the selected final-epoch normal losses are close.",
+    "The apparent weakness of AP/ROC and point F1 is retained on the original 0-to-1 result axes. No figure was regenerated or edited."
+  ],
+  "pdf_visual_rendering_performed": false
+}

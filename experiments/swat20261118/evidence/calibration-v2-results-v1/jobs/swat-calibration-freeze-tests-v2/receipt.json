@@ -1,0 +1,29 @@
+{
+  "name": "swat-calibration-freeze-tests-v2",
+  "hostname": "f71de4630dd3",
+  "pid": 2223535,
+  "gpu": "cpu",
+  "cuda_visible_devices": "",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.swat20261118.calibration_v2",
+    "freeze-tests",
+    "--package-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+    "--job-name",
+    "swat-calibration-freeze-tests-v2",
+    "--threads",
+    "2"
+  ],
+  "threads": 2,
+  "parent_commit": "786df0bbed25b123d3743b82c5768ed6d836434c",
+  "started_utc": "2026-11-19T10:31:23.245723+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 22.798222940415144,
+  "ended_utc": "2026-11-19T10:31:46.044661+00:00",
+  "child_peak_rss_kib": 67928
+}

@@ -1,0 +1,60 @@
+{
+  "cell": {
+    "id": "calibration-score-4021",
+    "profile": "score",
+    "seed": 4021
+  },
+  "checkpoint": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/fits/calibration-score-4021/stable/best.pt",
+    "sha256": "a3fc906cbf18e70d7d922bd88a2a81badb16097b03433dd77ac808e464de3b05"
+  },
+  "support": {
+    "start": 398047,
+    "end_exclusive": 495000,
+    "length": 2048,
+    "windows": 47,
+    "scored_points": 96256,
+    "scored_end_exclusive": 494303,
+    "unscored_tail_points": 697,
+    "stride": 2048,
+    "padding": false
+  },
+  "score_lambda": 0,
+  "score": "native TIME+score_lambda*FREQ; mean over all51 channels",
+  "draws": 1,
+  "thresholds": [
+    {
+      "quantile": 0.99,
+      "primary": true,
+      "threshold": 0.028681691922247225,
+      "points": 96256,
+      "exceeded": 963,
+      "observed_fraction": 0.010004571143617021,
+      "comparison": "strict_greater",
+      "method": "linear"
+    },
+    {
+      "quantile": 0.97,
+      "primary": false,
+      "threshold": 0.008730804827064226,
+      "points": 96256,
+      "exceeded": 2888,
+      "observed_fraction": 0.030003324468085107,
+      "comparison": "strict_greater",
+      "method": "linear"
+    }
+  ],
+  "scores": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/calibration/calibration-score-4021/scores.npy",
+    "sha256": "0bd6342c075f1a2550cd7c2ff6e896e1f6623ef926cb0530ba5d1d0c770178e2"
+  },
+  "rng_before": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/calibration/calibration-score-4021/rng_before.pt",
+    "sha256": "7377c75c90a4fd85ca737c0d77b40ff6d0fa395516424af6e27a8e0abac0ea8d"
+  },
+  "rng_after": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/calibration/calibration-score-4021/rng_after.pt",
+    "sha256": "b846d5c5f91cec1ea4bfe3863da7a6b440c5ad11d3071f8ce2adade4dbbb9a39"
+  },
+  "new_test_values_read": false
+}

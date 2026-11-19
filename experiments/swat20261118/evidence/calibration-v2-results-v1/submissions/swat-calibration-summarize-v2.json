@@ -1,0 +1,21 @@
+{
+  "name": "swat-calibration-summarize-v2",
+  "gpu": "cpu",
+  "socket": "/tmp/catch-redesign-20261118-cpu.sock",
+  "tsp_id": 88,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.swat20261118.calibration_v2_summary",
+    "summarize",
+    "--package-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+    "--job-name",
+    "swat-calibration-summarize-v2",
+    "--threads",
+    "2"
+  ],
+  "source_commit": "786df0bbed25b123d3743b82c5768ed6d836434c",
+  "submitted_utc": "2026-11-19T10:36:25.217233+00:00"
+}

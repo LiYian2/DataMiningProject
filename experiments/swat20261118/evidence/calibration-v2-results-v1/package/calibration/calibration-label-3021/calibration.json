@@ -1,0 +1,60 @@
+{
+  "cell": {
+    "id": "calibration-label-3021",
+    "profile": "label",
+    "seed": 3021
+  },
+  "checkpoint": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/fits/calibration-label-3021/released/best.pt",
+    "sha256": "d985a0f2f7f223dbdc216cc471da4692950390880c0a2b0d2783265b0fa70442"
+  },
+  "support": {
+    "start": 398047,
+    "end_exclusive": 495000,
+    "length": 192,
+    "windows": 504,
+    "scored_points": 96768,
+    "scored_end_exclusive": 494815,
+    "unscored_tail_points": 185,
+    "stride": 192,
+    "padding": false
+  },
+  "score_lambda": 0.05,
+  "score": "native TIME+score_lambda*FREQ; mean over all51 channels",
+  "draws": 1,
+  "thresholds": [
+    {
+      "quantile": 0.99,
+      "primary": true,
+      "threshold": 0.007823557527735838,
+      "points": 96768,
+      "exceeded": 968,
+      "observed_fraction": 0.010003306878306879,
+      "comparison": "strict_greater",
+      "method": "linear"
+    },
+    {
+      "quantile": 0.97,
+      "primary": false,
+      "threshold": 0.005342949610203504,
+      "points": 96768,
+      "exceeded": 2904,
+      "observed_fraction": 0.030009920634920636,
+      "comparison": "strict_greater",
+      "method": "linear"
+    }
+  ],
+  "scores": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/calibration/calibration-label-3021/scores.npy",
+    "sha256": "5a04839b4accc85894da37f0ba09c7cbb087c705ff5956d0fc87bb9c5761d03a"
+  },
+  "rng_before": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/calibration/calibration-label-3021/rng_before.pt",
+    "sha256": "397e86cae946a9e2f1b2ce00e0085c30919caaa6204864b9755d3730c6089066"
+  },
+  "rng_after": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/calibration/calibration-label-3021/rng_after.pt",
+    "sha256": "ff69a0c18ea4136f16a40b5df2111ce4d5635ac78deacee092d83b9f3f46d782"
+  },
+  "new_test_values_read": false
+}

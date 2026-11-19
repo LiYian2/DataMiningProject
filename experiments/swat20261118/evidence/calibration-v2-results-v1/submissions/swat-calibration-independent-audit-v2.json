@@ -1,0 +1,22 @@
+{
+  "name": "swat-calibration-independent-audit-v2",
+  "gpu": "cpu",
+  "socket": "/tmp/catch-redesign-20261118-cpu.sock",
+  "tsp_id": 89,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.swat20261118.audit_calibration_v2",
+    "--package-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+    "--job-name",
+    "swat-calibration-independent-audit-v2",
+    "--threads",
+    "2",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/independent-audit"
+  ],
+  "source_commit": "786df0bbed25b123d3743b82c5768ed6d836434c",
+  "submitted_utc": "2026-11-19T10:37:25.639585+00:00"
+}

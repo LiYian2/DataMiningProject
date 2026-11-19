@@ -1,0 +1,22 @@
+{
+  "freeze_sha256": "42ea4dfae96a0f85bea245e71e9fdf1633084d0510d6e45f6a53ddfc83cf8543",
+  "stage": "calibrate",
+  "id": "calibration-label-3021",
+  "name": "swat-calibration-label-3021-calibrate-v2",
+  "gpu": "0",
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.swat20261118.calibration_v2",
+    "calibrate",
+    "--package-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+    "--id",
+    "calibration-label-3021",
+    "--job-name",
+    "swat-calibration-label-3021-calibrate-v2",
+    "--threads",
+    "2"
+  ]
+}
