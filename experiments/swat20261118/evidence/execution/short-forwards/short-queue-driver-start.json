@@ -1,0 +1,21 @@
+{
+  "pid": 2093383,
+  "command": [
+    "bash",
+    "-c",
+    "\"$1\" -Bu -m experiments.swat20261118.short_queue calibrate && exec \"$1\" -Bu -m experiments.swat20261118.short_queue evaluate",
+    "short-queue",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python"
+  ],
+  "utc": "2026-11-19T06:28:32.061498+00:00",
+  "initial": {
+    "utc": "2026-11-19T06:28:31.992779+00:00",
+    "action": "START",
+    "stage": "calibrate",
+    "min_free_mib": {
+      "score": 10240,
+      "label": 10240
+    },
+    "post_plan_sha256": "54cab0486e8bcb04a91491a55356021dd106443870dc3c359edb6fc455b4ff1c"
+  }
+}
