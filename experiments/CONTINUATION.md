@@ -1,8 +1,8 @@
-# SWaT independent calibration complete, implementation bridge running — 19 November 2026
+# Both SWaT extensions complete — 20 November 2026
 
-Six fresh calibration fits completed on the A40 container. Their normal-only q99/q97 thresholds were frozen before the six test evaluations. An independent audit recalculated the saved results for all six models. On the common 448,512-point test prefix, q99 mean point F1 was 0.1102 for score and 0.0691 for label, with normal-labeled test false-positive rates of 2.05% and 1.85%. The [calibration results and originals](swat20261118/evidence/calibration-v2-results-v1/README.md) include seed variation, label-run coverage, numerical retries and the validation recorder correction.
+The [joint results](swat20261118/FINAL_RESULTS.md) close the two SWaT modules previously scheduled after the HAI/synthetic round. All **15 new fits** completed. Six models used independent normal calibration; nine new label fits joined three original baselines in the four-cell implementation bridge. Both numerical audits passed. At the primary q99 setting the independent score and label models achieved mean point F1 of 0.1102 and 0.0691 on their common prefix. Under the native label protocol, strict attention raised mean point F1 by less than 0.001 under either update rule, while mean affiliation F1 declined.
 
-The nine new bridge fits continue under a distinct native label protocol. Three released baseline identities will complete its four-cell comparison. The [runbook](swat20261118/RUNBOOK.md) records the shared execution environment, the measured two-worker training policy, and the third-worker admissions for short forwards.
+The [execution ledger](swat20261118/evidence/execution-final-v1/README.md) covers 52 successful wrappers, 10 unsuccessful wrappers and one pre-start cancellation. Each A40 reached three concurrent workers; all three dedicated tsp queues drained. The [calibration archive](swat20261118/evidence/calibration-v2-results-v1/README.md) and [bridge archive](swat20261118/evidence/bridge-v2-complete/RESULTS_REVIEW.md) retain seed-level results, the original failure lineage, source identities and shared-storage checkpoint references.
 
 # CATCH continuation — November 18 optional HAI and synthetic experiments complete
 

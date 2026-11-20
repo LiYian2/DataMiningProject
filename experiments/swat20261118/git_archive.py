@@ -13,7 +13,7 @@ BULK = {".pt", ".pth", ".ckpt", ".npy", ".npz", ".pkl", ".pickle", ".safetensors
 def manifest_rows(document):
     if isinstance(document, list):
         return document
-    for key in ("originals", "files"):
+    for key in ("originals", "files", "archived_files"):
         if isinstance(document.get(key), list):
             return document[key]
     if document and all(isinstance(v, dict) and "sha256" in v for v in document.values()):
@@ -63,7 +63,8 @@ def check(revision):
 
     manifests = {}
     for name in sorted(blobs):
-        if name.name not in ("MANIFEST.json", "evidence_manifest.json", "archive_manifest.json"):
+        if (name.name not in ("MANIFEST.json", "evidence_manifest.json", "archive_manifest.json")
+                and not name.name.endswith("_ARCHIVE_MANIFEST.json")):
             continue
         rows = manifest_rows(json.loads((ROOT / name).read_bytes()))
         seen = set()
