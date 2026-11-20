@@ -1,0 +1,18 @@
+{
+  "name": "swat-bridge-summary-v2",
+  "gpu": "cpu",
+  "socket": "/tmp/catch-redesign-20261118-cpu.sock",
+  "tsp_id": 92,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.swat20261118.bridge",
+    "summarize",
+    "--freeze",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/checkpoint_freeze.json",
+    "--job-name",
+    "swat-bridge-summary-v2"
+  ],
+  "source_commit": "d9e4323f6a38d9248568cd839ed370292d0d28a4",
+  "submitted_utc": "2026-11-20T03:54:11.188972+00:00"
+}

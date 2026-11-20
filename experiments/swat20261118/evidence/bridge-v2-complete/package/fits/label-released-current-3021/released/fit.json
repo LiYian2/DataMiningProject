@@ -1,0 +1,7196 @@
+{
+  "status": "COMPLETED",
+  "sampler": "released",
+  "id": "label-released-current-3021",
+  "profile": "label",
+  "attention": "released",
+  "update": "current",
+  "seed": 3021,
+  "reused": false,
+  "plan": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/plan.json",
+    "bytes": 26559,
+    "sha256": "de37636043454c05d153b3ef6880d480d8677640f691b637bb21fef2566e221b"
+  },
+  "parent_job": {
+    "pid": 1657293,
+    "name": "swat-bridge-label-released-current-3021-v2",
+    "receipt_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-released-current-3021-v2/receipt.json"
+  },
+  "started_utc": "2026-11-18T17:14:01.431222+00:00",
+  "environment": {
+    "torch": "2.13.0+cu126",
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "einops": "0.8.2",
+    "matplotlib": "3.11.2"
+  },
+  "cuda_visible_devices": "1",
+  "gpu": "NVIDIA A40",
+  "python": "3.13.16 (main, Oct 14 2026, 01:04:01) [Clang 23.1.3 ]",
+  "sources": {
+    "experiments/redesign20261118/official.py": "aecb38a968f8b81af8ac930a30e9d7a05dab5e2c2278cead8c201642ac8e3ae8",
+    "experiments/swat/stable_mask.py": "b0a15ad8986d08952040258f33822d89540a9c1d1c535d0647b407cf0dafbb6f",
+    "CATCH/ts_benchmark/baselines/catch/CATCH.py": "6e938febed38a821aa49fb7e46c9a6fb0ab248aa02cf71f5da0eed3075f5510a",
+    "CATCH/ts_benchmark/baselines/catch/__init__.py": "bee219246dccdeefb37fc3217100c9c6f42d71d72a4ee1e7a4401690b4b84757",
+    "CATCH/ts_benchmark/baselines/catch/layers/RevIN.py": "254f786f99f37d2e76aecb8329fdfc0c668f5e17a85fe4253b8a3a2340402f7e",
+    "CATCH/ts_benchmark/baselines/catch/layers/channel_mask.py": "db3eaa0fa686d58ad1c4ffcc9e3015648449524ad7d897fa1ed8b6628480388f",
+    "CATCH/ts_benchmark/baselines/catch/layers/cross_channel_Transformer.py": "0defcd85e0300a105ff003767ce24fc38164553c78b80a4783b51af7339b519f",
+    "CATCH/ts_benchmark/baselines/catch/models/CATCH_model.py": "989e33201e822334bb05c4bc9079ac8acd8620ef67666357ca514af3a865fd4f",
+    "CATCH/ts_benchmark/baselines/catch/models/__init__.py": "b563008435c9a3af02df64d72629663061c0d39ffa1c2f201a4b872d74d97081",
+    "CATCH/ts_benchmark/baselines/catch/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "CATCH/ts_benchmark/baselines/catch/utils/ch_discover_loss.py": "370c3a481a7c3c66f687044bd25f4d72b4afb89034ce6f8bd1b9a7a6e3ed3d51",
+    "CATCH/ts_benchmark/baselines/catch/utils/fre_rec_loss.py": "bd8c4e4481e8bc55c828cbc2629c8945038aea95c669b8ed7589f82fea590f61",
+    "CATCH/ts_benchmark/baselines/catch/utils/tools.py": "cc727017a13d59cbc0a93d402d32bfd1e3b7cf4fb62d72980e5490a8fe9ff8a4",
+    "experiments/swat20261118/bridge_core.py": "649c78d218949d9a1688e35d0996b57a00e8164ce6046ea349560724577b4c62",
+    "experiments/swat20261118/bridge_runtime.py": "2b3b0960f3efdbc989613c3a86f3939cef59b58a2e2ad6f2e4aa44019e2e0213",
+    "experiments/swat20261118/bridge_PROTOCOL.md": "cfa4e48f48bbd0b9aab64961f3873add50a518c66b84d1201815c734d26423e4",
+    "experiments/redesign20261118/official_control.py": "c524f3629c57b1604dabaf2eb92b1836c9d33148d920dc5fff1e0c029dd0665a",
+    "experiments/redesign20261118/historical_official.py": "19fcde88b78fbee24b38f25cc837e18b8bbf890fed8d4f4b36ea386be1eadf4a",
+    "experiments/redesign20261118/job.py": "735c8831ba1b39c46e1c5a1bdcd62cfd4733ba7251f62f757176afce7877fd81",
+    "CATCH/ts_benchmark/baselines/utils.py": "c1c5e636ef798f33457d34faaf7935d7c714f476cd3fcc1cefaaa75ebd6ed41c",
+    "CATCH/ts_benchmark/utils/random_utils.py": "b55472368f5e85dc249390c6fad4f9877bdae4e871b1323c2835372343a24da6",
+    "CATCH/ts_benchmark/utils/data_processing.py": "1ea84879c39fec524636b89c44d590134e60a325e7e3ec6d8424c6081ac437c6",
+    "CATCH/ts_benchmark/evaluation/metrics/__init__.py": "6097a4d5cce7f8d262127fb31b9b8fb8c75615a27956e154a6c521d0b289802b",
+    "CATCH/ts_benchmark/evaluation/metrics/affiliation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "CATCH/ts_benchmark/evaluation/metrics/affiliation/affiliation_zone.py": "b1ef39ce86b2bcdb6271cdec730bfbcf035494e33733fbf38a6358d3a2119a27",
+    "CATCH/ts_benchmark/evaluation/metrics/affiliation/generics.py": "f85ab5f263e0256053c92d2c5019741b6c5d097a28902331d65c70cdf061bf07",
+    "CATCH/ts_benchmark/evaluation/metrics/affiliation/integral_interval.py": "3b84a8a1dd85c19e667d67b1c6a3652697164ce553d50a03ca0d96cae286f69a",
+    "CATCH/ts_benchmark/evaluation/metrics/affiliation/metrics.py": "47a7b38053fd9fcf71334ae00a36201ac14e6e495af73d2a92331e6e5d91e518",
+    "CATCH/ts_benchmark/evaluation/metrics/affiliation/single_ground_truth_event.py": "a18cc106a9d590ab4a685a5a328bbf4fa737b5c7a1af964ca7309a7f0539ebb1",
+    "CATCH/ts_benchmark/evaluation/metrics/classification_metrics_label.py": "265e6f04c9f019fde6a9f51c9f594a984d292c4a2d480a00212af1768f18f898",
+    "CATCH/ts_benchmark/evaluation/metrics/classification_metrics_score.py": "18479e6941ddec90a83176f36e15f3055091f02525abf0c1643274f1b553c769",
+    "CATCH/ts_benchmark/evaluation/metrics/regression_metrics.py": "92282a52b0878fdc4dd9460d17c7253838bf3e4dca4cefda746f0a52742fca95",
+    "CATCH/ts_benchmark/evaluation/metrics/utils.py": "cd11cfda6b3dd1397e549269951900db14c0f95d149fd9b64f2d0a8155e6a514",
+    "CATCH/ts_benchmark/evaluation/metrics/vus_metrics.py": "99860e115d21b6dfdb3343b26914f3030c9139f0c57e467bb2ee56a9e6529621",
+    "CATCH/scripts/multivariate_detection/detect_label/SWAT_script/CATCH.sh": "946bf8319f186fbe8f1a8bdafa29ec40ec00b59c8c19471d5b53a72aba77c7bc"
+  },
+  "independent_normal_calibration": false,
+  "new_test_forward": false,
+  "ended_utc": "2026-11-19T02:20:40.572585+00:00",
+  "config": {
+    "lr": 0.0001,
+    "Mlr": 1e-05,
+    "e_layers": 3,
+    "n_heads": 16,
+    "cf_dim": 64,
+    "d_ff": 128,
+    "d_model": 128,
+    "head_dim": 64,
+    "individual": 0,
+    "dropout": 0.2,
+    "head_dropout": 0.1,
+    "auxi_loss": "MAE",
+    "auxi_type": "complex",
+    "auxi_mode": "fft",
+    "auxi_lambda": 0.005,
+    "score_lambda": 0.05,
+    "regular_lambda": 0.5,
+    "temperature": 0.07,
+    "patch_stride": 8,
+    "patch_size": 8,
+    "inference_patch_stride": 1,
+    "inference_patch_size": 32,
+    "dc_lambda": 0.005,
+    "module_first": true,
+    "mask": false,
+    "pretrained_model": null,
+    "num_epochs": 5,
+    "batch_size": 64,
+    "patience": 3,
+    "anomaly_ratio": 3.0,
+    "seq_len": 192,
+    "pct_start": 0.3,
+    "revin": 1,
+    "affine": 0,
+    "subtract_last": 0,
+    "lradj": "type1",
+    "freq": "s",
+    "enc_in": 51,
+    "dec_in": 51,
+    "c_out": 51,
+    "label_len": 48,
+    "task_name": "anomaly_detection",
+    "c_in": 51
+  },
+  "dataset": {
+    "source": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/dataset/anomaly_detect/data/SWAT.csv",
+    "sha256": "a8bad2c5f770dbd04e7ad44f58f565caf1c4fe1a68ab62d2d8625adb4d4cdceb",
+    "source_bytes": 976006181,
+    "shape": [
+      944919,
+      51
+    ],
+    "columns": [
+      "FIT101",
+      "LIT101",
+      " MV101",
+      "P101",
+      "P102",
+      " AIT201",
+      "AIT202",
+      "AIT203",
+      "FIT201",
+      " MV201",
+      " P201",
+      " P202",
+      "P203",
+      " P204",
+      "P205",
+      "P206",
+      "DPIT301",
+      "FIT301",
+      "LIT301",
+      "MV301",
+      "MV302",
+      " MV303",
+      "MV304",
+      "P301",
+      "P302",
+      "AIT401",
+      "AIT402",
+      "FIT401",
+      "LIT401",
+      "P401",
+      "P402",
+      "P403",
+      "P404",
+      "UV401",
+      "AIT501",
+      "AIT502",
+      "AIT503",
+      "AIT504",
+      "FIT501",
+      "FIT502",
+      "FIT503",
+      "FIT504",
+      "P501",
+      "P502",
+      "PIT501",
+      "PIT502",
+      "PIT503",
+      "FIT601",
+      "P601",
+      "P602",
+      "P603"
+    ],
+    "constant_fit_columns": [
+      "P102",
+      " P201",
+      " P202",
+      " P204",
+      "P206",
+      "P401",
+      "P403",
+      "P404",
+      "P502",
+      "P601",
+      "P603"
+    ],
+    "train_positive_points": 0,
+    "test_positive_points": 54621,
+    "test_label_runs": 35,
+    "protocol": {
+      "dataset": "SWAT.csv",
+      "train_end": 495000,
+      "fit_end": 396000,
+      "calibration_end": 494304,
+      "test_evaluation_length": 448512,
+      "validation_false_positive_rate": 0.01,
+      "sample_period_seconds_assumption": 1,
+      "alarm_merge_gap_samples": 0,
+      "seeds": [
+        2021,
+        2022,
+        2023
+      ],
+      "pca": {
+        "n_components": 0.95,
+        "svd_solver": "full"
+      },
+      "isolation_forest": {
+        "n_estimators": 100,
+        "max_samples": 256,
+        "contamination": "auto",
+        "max_features": 1.0,
+        "bootstrap": false
+      },
+      "paper": {
+        "url": "https://arxiv.org/html/2410.12261v5",
+        "table": 2,
+        "catch_score_roc_auc": 0.345,
+        "catch_label_affiliation_f1": 0.755,
+        "note": "Paper PCA uses TODS PCAODetector and IF uses Merlion; our sklearn baselines are independently specified, not exact reproductions of those wrappers."
+      }
+    },
+    "time_note": "CSV date is an integer index, not original wall-clock timestamps. 1 Hz assumed for hourly rates; label runs are not verified attack IDs."
+  },
+  "audit": {
+    "model_updates": 30925,
+    "mask_updates": 310,
+    "period": 100,
+    "extra_mask_forward_backward_seconds": 216.32350136712193,
+    "validation_seconds": 2692.291711334139,
+    "epochs": [
+      {
+        "epoch": 1,
+        "validation": 0.02060895413160324,
+        "model_updates": 6185,
+        "mask_updates": 62,
+        "epoch_model_updates": 6185,
+        "epoch_mask_updates": 62,
+        "input_order_sha256": "717cf0e40571ffb866a51b1cc529cb8f63276efba2b3abf7f38d3482088f94e2",
+        "batches": 6185,
+        "main_learning_rate": 4.000000000000002e-06,
+        "mask_learning_rate": 3.9999999999999956e-07,
+        "validation_seconds": 536.6503273770213,
+        "epoch_seconds": 6037.451233139262
+      },
+      {
+        "epoch": 2,
+        "validation": 0.0012865940807387233,
+        "model_updates": 12370,
+        "mask_updates": 124,
+        "epoch_model_updates": 6185,
+        "epoch_mask_updates": 62,
+        "input_order_sha256": "f9d7232d20585adf3711eebf9705d831951b52d3042bf956a7ba0ca498ab2cf7",
+        "batches": 6185,
+        "main_learning_rate": 0.0001,
+        "mask_learning_rate": 0.0001,
+        "validation_seconds": 507.2146064452827,
+        "epoch_seconds": 6623.186371908523
+      },
+      {
+        "epoch": 3,
+        "validation": 0.0006231178995221853,
+        "model_updates": 18555,
+        "mask_updates": 186,
+        "epoch_model_updates": 6185,
+        "epoch_mask_updates": 62,
+        "input_order_sha256": "3e311812c9494179d032f6fa2d49b00fa0f00d62316def66d8f9ea942279c709",
+        "batches": 6185,
+        "main_learning_rate": 5e-05,
+        "mask_learning_rate": 5e-05,
+        "validation_seconds": 551.4323574276641,
+        "epoch_seconds": 6691.892031000927
+      },
+      {
+        "epoch": 4,
+        "validation": 0.0004066964902449399,
+        "model_updates": 24740,
+        "mask_updates": 248,
+        "epoch_model_updates": 6185,
+        "epoch_mask_updates": 62,
+        "input_order_sha256": "25057fd73c90f50a7aa5676f2367f79c3d957b2de8ea67ccb9936e036789cc7f",
+        "batches": 6185,
+        "main_learning_rate": 2.5e-05,
+        "mask_learning_rate": 2.5e-05,
+        "validation_seconds": 548.6170102097094,
+        "epoch_seconds": 6725.7296292912215
+      },
+      {
+        "epoch": 5,
+        "validation": 0.0003553754650056362,
+        "model_updates": 30925,
+        "mask_updates": 310,
+        "epoch_model_updates": 6185,
+        "epoch_mask_updates": 62,
+        "input_order_sha256": "0ca1d8fb955bf9c4f8fbed4b3d901f0338e80fd55fffa0ce589397ee68b1227f",
+        "batches": 6185,
+        "main_learning_rate": 1.25e-05,
+        "mask_learning_rate": 1.25e-05,
+        "validation_seconds": 548.3774098744616,
+        "epoch_seconds": 6710.136724374257
+      }
+    ],
+    "initial_state_sha256": "61265ee6a6dbdffa2c5ef48af4cc8c13df2b9036b04cdfa1bec892020b23145d",
+    "parameters": 230106816,
+    "global_bindings": {
+      "checked_constructor": true,
+      "early_stopping": "fit.<locals>.RecordedStopping",
+      "current_native_globals": [
+        "CATCHModel",
+        "EarlyStopping",
+        "adjust_learning_rate",
+        "anomaly_detection_data_provider",
+        "lr_scheduler",
+        "np",
+        "pd",
+        "time",
+        "torch",
+        "train_val_split"
+      ]
+    },
+    "phase_trace": [
+      {
+        "event": "current_mask_step",
+        "model_updates": 0,
+        "mask_updates": 1,
+        "epoch": 1,
+        "batch": 1,
+        "objective": 0.11183901876211166
+      },
+      {
+        "event": "model_step",
+        "model_updates": 1,
+        "mask_updates": 1,
+        "epoch": 1,
+        "batch": 1
+      },
+      {
+        "event": "model_step",
+        "model_updates": 2,
+        "mask_updates": 1,
+        "epoch": 1,
+        "batch": 2
+      },
+      {
+        "event": "model_step",
+        "model_updates": 100,
+        "mask_updates": 1,
+        "epoch": 1,
+        "batch": 100
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 100,
+        "mask_updates": 2,
+        "epoch": 1,
+        "batch": 101,
+        "objective": 0.06775085628032684
+      },
+      {
+        "event": "model_step",
+        "model_updates": 101,
+        "mask_updates": 2,
+        "epoch": 1,
+        "batch": 101
+      },
+      {
+        "event": "model_step",
+        "model_updates": 200,
+        "mask_updates": 2,
+        "epoch": 1,
+        "batch": 200
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 200,
+        "mask_updates": 3,
+        "epoch": 1,
+        "batch": 201,
+        "objective": 0.10950447618961334
+      },
+      {
+        "event": "model_step",
+        "model_updates": 201,
+        "mask_updates": 3,
+        "epoch": 1,
+        "batch": 201
+      },
+      {
+        "event": "model_step",
+        "model_updates": 300,
+        "mask_updates": 3,
+        "epoch": 1,
+        "batch": 300
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 300,
+        "mask_updates": 4,
+        "epoch": 1,
+        "batch": 301,
+        "objective": 0.08656362444162369
+      },
+      {
+        "event": "model_step",
+        "model_updates": 301,
+        "mask_updates": 4,
+        "epoch": 1,
+        "batch": 301
+      },
+      {
+        "event": "model_step",
+        "model_updates": 400,
+        "mask_updates": 4,
+        "epoch": 1,
+        "batch": 400
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 400,
+        "mask_updates": 5,
+        "epoch": 1,
+        "batch": 401,
+        "objective": 0.060793954879045486
+      },
+      {
+        "event": "model_step",
+        "model_updates": 401,
+        "mask_updates": 5,
+        "epoch": 1,
+        "batch": 401
+      },
+      {
+        "event": "model_step",
+        "model_updates": 500,
+        "mask_updates": 5,
+        "epoch": 1,
+        "batch": 500
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 500,
+        "mask_updates": 6,
+        "epoch": 1,
+        "batch": 501,
+        "objective": 0.04957367479801178
+      },
+      {
+        "event": "model_step",
+        "model_updates": 501,
+        "mask_updates": 6,
+        "epoch": 1,
+        "batch": 501
+      },
+      {
+        "event": "model_step",
+        "model_updates": 600,
+        "mask_updates": 6,
+        "epoch": 1,
+        "batch": 600
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 600,
+        "mask_updates": 7,
+        "epoch": 1,
+        "batch": 601,
+        "objective": 0.04994300752878189
+      },
+      {
+        "event": "model_step",
+        "model_updates": 601,
+        "mask_updates": 7,
+        "epoch": 1,
+        "batch": 601
+      },
+      {
+        "event": "model_step",
+        "model_updates": 700,
+        "mask_updates": 7,
+        "epoch": 1,
+        "batch": 700
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 700,
+        "mask_updates": 8,
+        "epoch": 1,
+        "batch": 701,
+        "objective": 0.058888547122478485
+      },
+      {
+        "event": "model_step",
+        "model_updates": 701,
+        "mask_updates": 8,
+        "epoch": 1,
+        "batch": 701
+      },
+      {
+        "event": "model_step",
+        "model_updates": 800,
+        "mask_updates": 8,
+        "epoch": 1,
+        "batch": 800
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 800,
+        "mask_updates": 9,
+        "epoch": 1,
+        "batch": 801,
+        "objective": 0.059871651232242584
+      },
+      {
+        "event": "model_step",
+        "model_updates": 801,
+        "mask_updates": 9,
+        "epoch": 1,
+        "batch": 801
+      },
+      {
+        "event": "model_step",
+        "model_updates": 900,
+        "mask_updates": 9,
+        "epoch": 1,
+        "batch": 900
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 900,
+        "mask_updates": 10,
+        "epoch": 1,
+        "batch": 901,
+        "objective": 0.05105656385421753
+      },
+      {
+        "event": "model_step",
+        "model_updates": 901,
+        "mask_updates": 10,
+        "epoch": 1,
+        "batch": 901
+      },
+      {
+        "event": "model_step",
+        "model_updates": 1000,
+        "mask_updates": 10,
+        "epoch": 1,
+        "batch": 1000
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 1000,
+        "mask_updates": 11,
+        "epoch": 1,
+        "batch": 1001,
+        "objective": 0.06178534775972366
+      },
+      {
+        "event": "model_step",
+        "model_updates": 1001,
+        "mask_updates": 11,
+        "epoch": 1,
+        "batch": 1001
+      },
+      {
+        "event": "model_step",
+        "model_updates": 1100,
+        "mask_updates": 11,
+        "epoch": 1,
+        "batch": 1100
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 1100,
+        "mask_updates": 12,
+        "epoch": 1,
+        "batch": 1101,
+        "objective": 0.05353061854839325
+      },
+      {
+        "event": "model_step",
+        "model_updates": 1101,
+        "mask_updates": 12,
+        "epoch": 1,
+        "batch": 1101
+      },
+      {
+        "event": "model_step",
+        "model_updates": 1200,
+        "mask_updates": 12,
+        "epoch": 1,
+        "batch": 1200
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 1200,
+        "mask_updates": 13,
+        "epoch": 1,
+        "batch": 1201,
+        "objective": 0.05299611762166023
+      },
+      {
+        "event": "model_step",
+        "model_updates": 1201,
+        "mask_updates": 13,
+        "epoch": 1,
+        "batch": 1201
+      },
+      {
+        "event": "model_step",
+        "model_updates": 1300,
+        "mask_updates": 13,
+        "epoch": 1,
+        "batch": 1300
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 1300,
+        "mask_updates": 14,
+        "epoch": 1,
+        "batch": 1301,
+        "objective": 0.04966128244996071
+      },
+      {
+        "event": "model_step",
+        "model_updates": 1301,
+        "mask_updates": 14,
+        "epoch": 1,
+        "batch": 1301
+      },
+      {
+        "event": "model_step",
+        "model_updates": 1400,
+        "mask_updates": 14,
+        "epoch": 1,
+        "batch": 1400
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 1400,
+        "mask_updates": 15,
+        "epoch": 1,
+        "batch": 1401,
+        "objective": 0.04777158796787262
+      },
+      {
+        "event": "model_step",
+        "model_updates": 1401,
+        "mask_updates": 15,
+        "epoch": 1,
+        "batch": 1401
+      },
+      {
+        "event": "model_step",
+        "model_updates": 1500,
+        "mask_updates": 15,
+        "epoch": 1,
+        "batch": 1500
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 1500,
+        "mask_updates": 16,
+        "epoch": 1,
+        "batch": 1501,
+        "objective": 0.03453773260116577
+      },
+      {
+        "event": "model_step",
+        "model_updates": 1501,
+        "mask_updates": 16,
+        "epoch": 1,
+        "batch": 1501
+      },
+      {
+        "event": "model_step",
+        "model_updates": 1600,
+        "mask_updates": 16,
+        "epoch": 1,
+        "batch": 1600
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 1600,
+        "mask_updates": 17,
+        "epoch": 1,
+        "batch": 1601,
+        "objective": 0.046007923781871796
+      },
+      {
+        "event": "model_step",
+        "model_updates": 1601,
+        "mask_updates": 17,
+        "epoch": 1,
+        "batch": 1601
+      },
+      {
+        "event": "model_step",
+        "model_updates": 1700,
+        "mask_updates": 17,
+        "epoch": 1,
+        "batch": 1700
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 1700,
+        "mask_updates": 18,
+        "epoch": 1,
+        "batch": 1701,
+        "objective": 0.04554995521903038
+      },
+      {
+        "event": "model_step",
+        "model_updates": 1701,
+        "mask_updates": 18,
+        "epoch": 1,
+        "batch": 1701
+      },
+      {
+        "event": "model_step",
+        "model_updates": 1800,
+        "mask_updates": 18,
+        "epoch": 1,
+        "batch": 1800
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 1800,
+        "mask_updates": 19,
+        "epoch": 1,
+        "batch": 1801,
+        "objective": 0.044784046709537506
+      },
+      {
+        "event": "model_step",
+        "model_updates": 1801,
+        "mask_updates": 19,
+        "epoch": 1,
+        "batch": 1801
+      },
+      {
+        "event": "model_step",
+        "model_updates": 1900,
+        "mask_updates": 19,
+        "epoch": 1,
+        "batch": 1900
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 1900,
+        "mask_updates": 20,
+        "epoch": 1,
+        "batch": 1901,
+        "objective": 0.04583434760570526
+      },
+      {
+        "event": "model_step",
+        "model_updates": 1901,
+        "mask_updates": 20,
+        "epoch": 1,
+        "batch": 1901
+      },
+      {
+        "event": "model_step",
+        "model_updates": 2000,
+        "mask_updates": 20,
+        "epoch": 1,
+        "batch": 2000
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 2000,
+        "mask_updates": 21,
+        "epoch": 1,
+        "batch": 2001,
+        "objective": 0.03590547293424606
+      },
+      {
+        "event": "model_step",
+        "model_updates": 2001,
+        "mask_updates": 21,
+        "epoch": 1,
+        "batch": 2001
+      },
+      {
+        "event": "model_step",
+        "model_updates": 2100,
+        "mask_updates": 21,
+        "epoch": 1,
+        "batch": 2100
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 2100,
+        "mask_updates": 22,
+        "epoch": 1,
+        "batch": 2101,
+        "objective": 0.03863590955734253
+      },
+      {
+        "event": "model_step",
+        "model_updates": 2101,
+        "mask_updates": 22,
+        "epoch": 1,
+        "batch": 2101
+      },
+      {
+        "event": "model_step",
+        "model_updates": 2200,
+        "mask_updates": 22,
+        "epoch": 1,
+        "batch": 2200
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 2200,
+        "mask_updates": 23,
+        "epoch": 1,
+        "batch": 2201,
+        "objective": 0.048207737505435944
+      },
+      {
+        "event": "model_step",
+        "model_updates": 2201,
+        "mask_updates": 23,
+        "epoch": 1,
+        "batch": 2201
+      },
+      {
+        "event": "model_step",
+        "model_updates": 2300,
+        "mask_updates": 23,
+        "epoch": 1,
+        "batch": 2300
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 2300,
+        "mask_updates": 24,
+        "epoch": 1,
+        "batch": 2301,
+        "objective": 0.03136496990919113
+      },
+      {
+        "event": "model_step",
+        "model_updates": 2301,
+        "mask_updates": 24,
+        "epoch": 1,
+        "batch": 2301
+      },
+      {
+        "event": "model_step",
+        "model_updates": 2400,
+        "mask_updates": 24,
+        "epoch": 1,
+        "batch": 2400
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 2400,
+        "mask_updates": 25,
+        "epoch": 1,
+        "batch": 2401,
+        "objective": 0.03419706970453262
+      },
+      {
+        "event": "model_step",
+        "model_updates": 2401,
+        "mask_updates": 25,
+        "epoch": 1,
+        "batch": 2401
+      },
+      {
+        "event": "model_step",
+        "model_updates": 2500,
+        "mask_updates": 25,
+        "epoch": 1,
+        "batch": 2500
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 2500,
+        "mask_updates": 26,
+        "epoch": 1,
+        "batch": 2501,
+        "objective": 0.044600632041692734
+      },
+      {
+        "event": "model_step",
+        "model_updates": 2501,
+        "mask_updates": 26,
+        "epoch": 1,
+        "batch": 2501
+      },
+      {
+        "event": "model_step",
+        "model_updates": 2600,
+        "mask_updates": 26,
+        "epoch": 1,
+        "batch": 2600
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 2600,
+        "mask_updates": 27,
+        "epoch": 1,
+        "batch": 2601,
+        "objective": 0.04591317102313042
+      },
+      {
+        "event": "model_step",
+        "model_updates": 2601,
+        "mask_updates": 27,
+        "epoch": 1,
+        "batch": 2601
+      },
+      {
+        "event": "model_step",
+        "model_updates": 2700,
+        "mask_updates": 27,
+        "epoch": 1,
+        "batch": 2700
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 2700,
+        "mask_updates": 28,
+        "epoch": 1,
+        "batch": 2701,
+        "objective": 0.04128706455230713
+      },
+      {
+        "event": "model_step",
+        "model_updates": 2701,
+        "mask_updates": 28,
+        "epoch": 1,
+        "batch": 2701
+      },
+      {
+        "event": "model_step",
+        "model_updates": 2800,
+        "mask_updates": 28,
+        "epoch": 1,
+        "batch": 2800
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 2800,
+        "mask_updates": 29,
+        "epoch": 1,
+        "batch": 2801,
+        "objective": 0.03309064358472824
+      },
+      {
+        "event": "model_step",
+        "model_updates": 2801,
+        "mask_updates": 29,
+        "epoch": 1,
+        "batch": 2801
+      },
+      {
+        "event": "model_step",
+        "model_updates": 2900,
+        "mask_updates": 29,
+        "epoch": 1,
+        "batch": 2900
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 2900,
+        "mask_updates": 30,
+        "epoch": 1,
+        "batch": 2901,
+        "objective": 0.027730997651815414
+      },
+      {
+        "event": "model_step",
+        "model_updates": 2901,
+        "mask_updates": 30,
+        "epoch": 1,
+        "batch": 2901
+      },
+      {
+        "event": "model_step",
+        "model_updates": 3000,
+        "mask_updates": 30,
+        "epoch": 1,
+        "batch": 3000
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 3000,
+        "mask_updates": 31,
+        "epoch": 1,
+        "batch": 3001,
+        "objective": 0.03564419969916344
+      },
+      {
+        "event": "model_step",
+        "model_updates": 3001,
+        "mask_updates": 31,
+        "epoch": 1,
+        "batch": 3001
+      },
+      {
+        "event": "model_step",
+        "model_updates": 3100,
+        "mask_updates": 31,
+        "epoch": 1,
+        "batch": 3100
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 3100,
+        "mask_updates": 32,
+        "epoch": 1,
+        "batch": 3101,
+        "objective": 0.03493092209100723
+      },
+      {
+        "event": "model_step",
+        "model_updates": 3101,
+        "mask_updates": 32,
+        "epoch": 1,
+        "batch": 3101
+      },
+      {
+        "event": "model_step",
+        "model_updates": 3200,
+        "mask_updates": 32,
+        "epoch": 1,
+        "batch": 3200
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 3200,
+        "mask_updates": 33,
+        "epoch": 1,
+        "batch": 3201,
+        "objective": 0.03409523516893387
+      },
+      {
+        "event": "model_step",
+        "model_updates": 3201,
+        "mask_updates": 33,
+        "epoch": 1,
+        "batch": 3201
+      },
+      {
+        "event": "model_step",
+        "model_updates": 3300,
+        "mask_updates": 33,
+        "epoch": 1,
+        "batch": 3300
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 3300,
+        "mask_updates": 34,
+        "epoch": 1,
+        "batch": 3301,
+        "objective": 0.025654658675193787
+      },
+      {
+        "event": "model_step",
+        "model_updates": 3301,
+        "mask_updates": 34,
+        "epoch": 1,
+        "batch": 3301
+      },
+      {
+        "event": "model_step",
+        "model_updates": 3400,
+        "mask_updates": 34,
+        "epoch": 1,
+        "batch": 3400
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 3400,
+        "mask_updates": 35,
+        "epoch": 1,
+        "batch": 3401,
+        "objective": 0.03563880920410156
+      },
+      {
+        "event": "model_step",
+        "model_updates": 3401,
+        "mask_updates": 35,
+        "epoch": 1,
+        "batch": 3401
+      },
+      {
+        "event": "model_step",
+        "model_updates": 3500,
+        "mask_updates": 35,
+        "epoch": 1,
+        "batch": 3500
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 3500,
+        "mask_updates": 36,
+        "epoch": 1,
+        "batch": 3501,
+        "objective": 0.027984261512756348
+      },
+      {
+        "event": "model_step",
+        "model_updates": 3501,
+        "mask_updates": 36,
+        "epoch": 1,
+        "batch": 3501
+      },
+      {
+        "event": "model_step",
+        "model_updates": 3600,
+        "mask_updates": 36,
+        "epoch": 1,
+        "batch": 3600
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 3600,
+        "mask_updates": 37,
+        "epoch": 1,
+        "batch": 3601,
+        "objective": 0.03764352202415466
+      },
+      {
+        "event": "model_step",
+        "model_updates": 3601,
+        "mask_updates": 37,
+        "epoch": 1,
+        "batch": 3601
+      },
+      {
+        "event": "model_step",
+        "model_updates": 3700,
+        "mask_updates": 37,
+        "epoch": 1,
+        "batch": 3700
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 3700,
+        "mask_updates": 38,
+        "epoch": 1,
+        "batch": 3701,
+        "objective": 0.033877138048410416
+      },
+      {
+        "event": "model_step",
+        "model_updates": 3701,
+        "mask_updates": 38,
+        "epoch": 1,
+        "batch": 3701
+      },
+      {
+        "event": "model_step",
+        "model_updates": 3800,
+        "mask_updates": 38,
+        "epoch": 1,
+        "batch": 3800
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 3800,
+        "mask_updates": 39,
+        "epoch": 1,
+        "batch": 3801,
+        "objective": 0.027446206659078598
+      },
+      {
+        "event": "model_step",
+        "model_updates": 3801,
+        "mask_updates": 39,
+        "epoch": 1,
+        "batch": 3801
+      },
+      {
+        "event": "model_step",
+        "model_updates": 3900,
+        "mask_updates": 39,
+        "epoch": 1,
+        "batch": 3900
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 3900,
+        "mask_updates": 40,
+        "epoch": 1,
+        "batch": 3901,
+        "objective": 0.033386752009391785
+      },
+      {
+        "event": "model_step",
+        "model_updates": 3901,
+        "mask_updates": 40,
+        "epoch": 1,
+        "batch": 3901
+      },
+      {
+        "event": "model_step",
+        "model_updates": 4000,
+        "mask_updates": 40,
+        "epoch": 1,
+        "batch": 4000
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 4000,
+        "mask_updates": 41,
+        "epoch": 1,
+        "batch": 4001,
+        "objective": 0.027891801670193672
+      },
+      {
+        "event": "model_step",
+        "model_updates": 4001,
+        "mask_updates": 41,
+        "epoch": 1,
+        "batch": 4001
+      },
+      {
+        "event": "model_step",
+        "model_updates": 4100,
+        "mask_updates": 41,
+        "epoch": 1,
+        "batch": 4100
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 4100,
+        "mask_updates": 42,
+        "epoch": 1,
+        "batch": 4101,
+        "objective": 0.03322814404964447
+      },
+      {
+        "event": "model_step",
+        "model_updates": 4101,
+        "mask_updates": 42,
+        "epoch": 1,
+        "batch": 4101
+      },
+      {
+        "event": "model_step",
+        "model_updates": 4200,
+        "mask_updates": 42,
+        "epoch": 1,
+        "batch": 4200
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 4200,
+        "mask_updates": 43,
+        "epoch": 1,
+        "batch": 4201,
+        "objective": 0.0249194148927927
+      },
+      {
+        "event": "model_step",
+        "model_updates": 4201,
+        "mask_updates": 43,
+        "epoch": 1,
+        "batch": 4201
+      },
+      {
+        "event": "model_step",
+        "model_updates": 4300,
+        "mask_updates": 43,
+        "epoch": 1,
+        "batch": 4300
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 4300,
+        "mask_updates": 44,
+        "epoch": 1,
+        "batch": 4301,
+        "objective": 0.033735014498233795
+      },
+      {
+        "event": "model_step",
+        "model_updates": 4301,
+        "mask_updates": 44,
+        "epoch": 1,
+        "batch": 4301
+      },
+      {
+        "event": "model_step",
+        "model_updates": 4400,
+        "mask_updates": 44,
+        "epoch": 1,
+        "batch": 4400
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 4400,
+        "mask_updates": 45,
+        "epoch": 1,
+        "batch": 4401,
+        "objective": 0.025738989934325218
+      },
+      {
+        "event": "model_step",
+        "model_updates": 4401,
+        "mask_updates": 45,
+        "epoch": 1,
+        "batch": 4401
+      },
+      {
+        "event": "model_step",
+        "model_updates": 4500,
+        "mask_updates": 45,
+        "epoch": 1,
+        "batch": 4500
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 4500,
+        "mask_updates": 46,
+        "epoch": 1,
+        "batch": 4501,
+        "objective": 0.02807503193616867
+      },
+      {
+        "event": "model_step",
+        "model_updates": 4501,
+        "mask_updates": 46,
+        "epoch": 1,
+        "batch": 4501
+      },
+      {
+        "event": "model_step",
+        "model_updates": 4600,
+        "mask_updates": 46,
+        "epoch": 1,
+        "batch": 4600
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 4600,
+        "mask_updates": 47,
+        "epoch": 1,
+        "batch": 4601,
+        "objective": 0.036802127957344055
+      },
+      {
+        "event": "model_step",
+        "model_updates": 4601,
+        "mask_updates": 47,
+        "epoch": 1,
+        "batch": 4601
+      },
+      {
+        "event": "model_step",
+        "model_updates": 4700,
+        "mask_updates": 47,
+        "epoch": 1,
+        "batch": 4700
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 4700,
+        "mask_updates": 48,
+        "epoch": 1,
+        "batch": 4701,
+        "objective": 0.030350901186466217
+      },
+      {
+        "event": "model_step",
+        "model_updates": 4701,
+        "mask_updates": 48,
+        "epoch": 1,
+        "batch": 4701
+      },
+      {
+        "event": "model_step",
+        "model_updates": 4800,
+        "mask_updates": 48,
+        "epoch": 1,
+        "batch": 4800
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 4800,
+        "mask_updates": 49,
+        "epoch": 1,
+        "batch": 4801,
+        "objective": 0.028058288618922234
+      },
+      {
+        "event": "model_step",
+        "model_updates": 4801,
+        "mask_updates": 49,
+        "epoch": 1,
+        "batch": 4801
+      },
+      {
+        "event": "model_step",
+        "model_updates": 4900,
+        "mask_updates": 49,
+        "epoch": 1,
+        "batch": 4900
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 4900,
+        "mask_updates": 50,
+        "epoch": 1,
+        "batch": 4901,
+        "objective": 0.024450194090604782
+      },
+      {
+        "event": "model_step",
+        "model_updates": 4901,
+        "mask_updates": 50,
+        "epoch": 1,
+        "batch": 4901
+      },
+      {
+        "event": "model_step",
+        "model_updates": 5000,
+        "mask_updates": 50,
+        "epoch": 1,
+        "batch": 5000
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 5000,
+        "mask_updates": 51,
+        "epoch": 1,
+        "batch": 5001,
+        "objective": 0.027944887056946754
+      },
+      {
+        "event": "model_step",
+        "model_updates": 5001,
+        "mask_updates": 51,
+        "epoch": 1,
+        "batch": 5001
+      },
+      {
+        "event": "model_step",
+        "model_updates": 5100,
+        "mask_updates": 51,
+        "epoch": 1,
+        "batch": 5100
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 5100,
+        "mask_updates": 52,
+        "epoch": 1,
+        "batch": 5101,
+        "objective": 0.024531612172722816
+      },
+      {
+        "event": "model_step",
+        "model_updates": 5101,
+        "mask_updates": 52,
+        "epoch": 1,
+        "batch": 5101
+      },
+      {
+        "event": "model_step",
+        "model_updates": 5200,
+        "mask_updates": 52,
+        "epoch": 1,
+        "batch": 5200
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 5200,
+        "mask_updates": 53,
+        "epoch": 1,
+        "batch": 5201,
+        "objective": 0.03118334710597992
+      },
+      {
+        "event": "model_step",
+        "model_updates": 5201,
+        "mask_updates": 53,
+        "epoch": 1,
+        "batch": 5201
+      },
+      {
+        "event": "model_step",
+        "model_updates": 5300,
+        "mask_updates": 53,
+        "epoch": 1,
+        "batch": 5300
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 5300,
+        "mask_updates": 54,
+        "epoch": 1,
+        "batch": 5301,
+        "objective": 0.029727939516305923
+      },
+      {
+        "event": "model_step",
+        "model_updates": 5301,
+        "mask_updates": 54,
+        "epoch": 1,
+        "batch": 5301
+      },
+      {
+        "event": "model_step",
+        "model_updates": 5400,
+        "mask_updates": 54,
+        "epoch": 1,
+        "batch": 5400
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 5400,
+        "mask_updates": 55,
+        "epoch": 1,
+        "batch": 5401,
+        "objective": 0.026277737691998482
+      },
+      {
+        "event": "model_step",
+        "model_updates": 5401,
+        "mask_updates": 55,
+        "epoch": 1,
+        "batch": 5401
+      },
+      {
+        "event": "model_step",
+        "model_updates": 5500,
+        "mask_updates": 55,
+        "epoch": 1,
+        "batch": 5500
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 5500,
+        "mask_updates": 56,
+        "epoch": 1,
+        "batch": 5501,
+        "objective": 0.023503677919507027
+      },
+      {
+        "event": "model_step",
+        "model_updates": 5501,
+        "mask_updates": 56,
+        "epoch": 1,
+        "batch": 5501
+      },
+      {
+        "event": "model_step",
+        "model_updates": 5600,
+        "mask_updates": 56,
+        "epoch": 1,
+        "batch": 5600
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 5600,
+        "mask_updates": 57,
+        "epoch": 1,
+        "batch": 5601,
+        "objective": 0.023631339892745018
+      },
+      {
+        "event": "model_step",
+        "model_updates": 5601,
+        "mask_updates": 57,
+        "epoch": 1,
+        "batch": 5601
+      },
+      {
+        "event": "model_step",
+        "model_updates": 5700,
+        "mask_updates": 57,
+        "epoch": 1,
+        "batch": 5700
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 5700,
+        "mask_updates": 58,
+        "epoch": 1,
+        "batch": 5701,
+        "objective": 0.022603366523981094
+      },
+      {
+        "event": "model_step",
+        "model_updates": 5701,
+        "mask_updates": 58,
+        "epoch": 1,
+        "batch": 5701
+      },
+      {
+        "event": "model_step",
+        "model_updates": 5800,
+        "mask_updates": 58,
+        "epoch": 1,
+        "batch": 5800
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 5800,
+        "mask_updates": 59,
+        "epoch": 1,
+        "batch": 5801,
+        "objective": 0.022865094244480133
+      },
+      {
+        "event": "model_step",
+        "model_updates": 5801,
+        "mask_updates": 59,
+        "epoch": 1,
+        "batch": 5801
+      },
+      {
+        "event": "model_step",
+        "model_updates": 5900,
+        "mask_updates": 59,
+        "epoch": 1,
+        "batch": 5900
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 5900,
+        "mask_updates": 60,
+        "epoch": 1,
+        "batch": 5901,
+        "objective": 0.025636062026023865
+      },
+      {
+        "event": "model_step",
+        "model_updates": 5901,
+        "mask_updates": 60,
+        "epoch": 1,
+        "batch": 5901
+      },
+      {
+        "event": "model_step",
+        "model_updates": 6000,
+        "mask_updates": 60,
+        "epoch": 1,
+        "batch": 6000
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 6000,
+        "mask_updates": 61,
+        "epoch": 1,
+        "batch": 6001,
+        "objective": 0.027468241751194
+      },
+      {
+        "event": "model_step",
+        "model_updates": 6001,
+        "mask_updates": 61,
+        "epoch": 1,
+        "batch": 6001
+      },
+      {
+        "event": "model_step",
+        "model_updates": 6100,
+        "mask_updates": 61,
+        "epoch": 1,
+        "batch": 6100
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 6100,
+        "mask_updates": 62,
+        "epoch": 1,
+        "batch": 6101,
+        "objective": 0.019530847668647766
+      },
+      {
+        "event": "model_step",
+        "model_updates": 6101,
+        "mask_updates": 62,
+        "epoch": 1,
+        "batch": 6101
+      },
+      {
+        "event": "model_step",
+        "model_updates": 6200,
+        "mask_updates": 62,
+        "epoch": 2,
+        "batch": 15
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 6200,
+        "mask_updates": 63,
+        "epoch": 2,
+        "batch": 16,
+        "objective": 0.0521511510014534
+      },
+      {
+        "event": "model_step",
+        "model_updates": 6201,
+        "mask_updates": 63,
+        "epoch": 2,
+        "batch": 16
+      },
+      {
+        "event": "model_step",
+        "model_updates": 6300,
+        "mask_updates": 63,
+        "epoch": 2,
+        "batch": 115
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 6300,
+        "mask_updates": 64,
+        "epoch": 2,
+        "batch": 116,
+        "objective": 0.030932951718568802
+      },
+      {
+        "event": "model_step",
+        "model_updates": 6301,
+        "mask_updates": 64,
+        "epoch": 2,
+        "batch": 116
+      },
+      {
+        "event": "model_step",
+        "model_updates": 6400,
+        "mask_updates": 64,
+        "epoch": 2,
+        "batch": 215
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 6400,
+        "mask_updates": 65,
+        "epoch": 2,
+        "batch": 216,
+        "objective": 0.02070632204413414
+      },
+      {
+        "event": "model_step",
+        "model_updates": 6401,
+        "mask_updates": 65,
+        "epoch": 2,
+        "batch": 216
+      },
+      {
+        "event": "model_step",
+        "model_updates": 6500,
+        "mask_updates": 65,
+        "epoch": 2,
+        "batch": 315
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 6500,
+        "mask_updates": 66,
+        "epoch": 2,
+        "batch": 316,
+        "objective": 0.019434992223978043
+      },
+      {
+        "event": "model_step",
+        "model_updates": 6501,
+        "mask_updates": 66,
+        "epoch": 2,
+        "batch": 316
+      },
+      {
+        "event": "model_step",
+        "model_updates": 6600,
+        "mask_updates": 66,
+        "epoch": 2,
+        "batch": 415
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 6600,
+        "mask_updates": 67,
+        "epoch": 2,
+        "batch": 416,
+        "objective": 0.02331843599677086
+      },
+      {
+        "event": "model_step",
+        "model_updates": 6601,
+        "mask_updates": 67,
+        "epoch": 2,
+        "batch": 416
+      },
+      {
+        "event": "model_step",
+        "model_updates": 6700,
+        "mask_updates": 67,
+        "epoch": 2,
+        "batch": 515
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 6700,
+        "mask_updates": 68,
+        "epoch": 2,
+        "batch": 516,
+        "objective": 0.01998876966536045
+      },
+      {
+        "event": "model_step",
+        "model_updates": 6701,
+        "mask_updates": 68,
+        "epoch": 2,
+        "batch": 516
+      },
+      {
+        "event": "model_step",
+        "model_updates": 6800,
+        "mask_updates": 68,
+        "epoch": 2,
+        "batch": 615
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 6800,
+        "mask_updates": 69,
+        "epoch": 2,
+        "batch": 616,
+        "objective": 0.01715223304927349
+      },
+      {
+        "event": "model_step",
+        "model_updates": 6801,
+        "mask_updates": 69,
+        "epoch": 2,
+        "batch": 616
+      },
+      {
+        "event": "model_step",
+        "model_updates": 6900,
+        "mask_updates": 69,
+        "epoch": 2,
+        "batch": 715
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 6900,
+        "mask_updates": 70,
+        "epoch": 2,
+        "batch": 716,
+        "objective": 0.013723636977374554
+      },
+      {
+        "event": "model_step",
+        "model_updates": 6901,
+        "mask_updates": 70,
+        "epoch": 2,
+        "batch": 716
+      },
+      {
+        "event": "model_step",
+        "model_updates": 7000,
+        "mask_updates": 70,
+        "epoch": 2,
+        "batch": 815
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 7000,
+        "mask_updates": 71,
+        "epoch": 2,
+        "batch": 816,
+        "objective": 0.016685785725712776
+      },
+      {
+        "event": "model_step",
+        "model_updates": 7001,
+        "mask_updates": 71,
+        "epoch": 2,
+        "batch": 816
+      },
+      {
+        "event": "model_step",
+        "model_updates": 7100,
+        "mask_updates": 71,
+        "epoch": 2,
+        "batch": 915
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 7100,
+        "mask_updates": 72,
+        "epoch": 2,
+        "batch": 916,
+        "objective": 0.013476500287652016
+      },
+      {
+        "event": "model_step",
+        "model_updates": 7101,
+        "mask_updates": 72,
+        "epoch": 2,
+        "batch": 916
+      },
+      {
+        "event": "model_step",
+        "model_updates": 7200,
+        "mask_updates": 72,
+        "epoch": 2,
+        "batch": 1015
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 7200,
+        "mask_updates": 73,
+        "epoch": 2,
+        "batch": 1016,
+        "objective": 0.015100999735295773
+      },
+      {
+        "event": "model_step",
+        "model_updates": 7201,
+        "mask_updates": 73,
+        "epoch": 2,
+        "batch": 1016
+      },
+      {
+        "event": "model_step",
+        "model_updates": 7300,
+        "mask_updates": 73,
+        "epoch": 2,
+        "batch": 1115
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 7300,
+        "mask_updates": 74,
+        "epoch": 2,
+        "batch": 1116,
+        "objective": 0.015947600826621056
+      },
+      {
+        "event": "model_step",
+        "model_updates": 7301,
+        "mask_updates": 74,
+        "epoch": 2,
+        "batch": 1116
+      },
+      {
+        "event": "model_step",
+        "model_updates": 7400,
+        "mask_updates": 74,
+        "epoch": 2,
+        "batch": 1215
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 7400,
+        "mask_updates": 75,
+        "epoch": 2,
+        "batch": 1216,
+        "objective": 0.016039365902543068
+      },
+      {
+        "event": "model_step",
+        "model_updates": 7401,
+        "mask_updates": 75,
+        "epoch": 2,
+        "batch": 1216
+      },
+      {
+        "event": "model_step",
+        "model_updates": 7500,
+        "mask_updates": 75,
+        "epoch": 2,
+        "batch": 1315
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 7500,
+        "mask_updates": 76,
+        "epoch": 2,
+        "batch": 1316,
+        "objective": 0.01626708172261715
+      },
+      {
+        "event": "model_step",
+        "model_updates": 7501,
+        "mask_updates": 76,
+        "epoch": 2,
+        "batch": 1316
+      },
+      {
+        "event": "model_step",
+        "model_updates": 7600,
+        "mask_updates": 76,
+        "epoch": 2,
+        "batch": 1415
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 7600,
+        "mask_updates": 77,
+        "epoch": 2,
+        "batch": 1416,
+        "objective": 0.01717991754412651
+      },
+      {
+        "event": "model_step",
+        "model_updates": 7601,
+        "mask_updates": 77,
+        "epoch": 2,
+        "batch": 1416
+      },
+      {
+        "event": "model_step",
+        "model_updates": 7700,
+        "mask_updates": 77,
+        "epoch": 2,
+        "batch": 1515
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 7700,
+        "mask_updates": 78,
+        "epoch": 2,
+        "batch": 1516,
+        "objective": 0.012763412669301033
+      },
+      {
+        "event": "model_step",
+        "model_updates": 7701,
+        "mask_updates": 78,
+        "epoch": 2,
+        "batch": 1516
+      },
+      {
+        "event": "model_step",
+        "model_updates": 7800,
+        "mask_updates": 78,
+        "epoch": 2,
+        "batch": 1615
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 7800,
+        "mask_updates": 79,
+        "epoch": 2,
+        "batch": 1616,
+        "objective": 0.018957361578941345
+      },
+      {
+        "event": "model_step",
+        "model_updates": 7801,
+        "mask_updates": 79,
+        "epoch": 2,
+        "batch": 1616
+      },
+      {
+        "event": "model_step",
+        "model_updates": 7900,
+        "mask_updates": 79,
+        "epoch": 2,
+        "batch": 1715
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 7900,
+        "mask_updates": 80,
+        "epoch": 2,
+        "batch": 1716,
+        "objective": 0.01112876646220684
+      },
+      {
+        "event": "model_step",
+        "model_updates": 7901,
+        "mask_updates": 80,
+        "epoch": 2,
+        "batch": 1716
+      },
+      {
+        "event": "model_step",
+        "model_updates": 8000,
+        "mask_updates": 80,
+        "epoch": 2,
+        "batch": 1815
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 8000,
+        "mask_updates": 81,
+        "epoch": 2,
+        "batch": 1816,
+        "objective": 0.012645058333873749
+      },
+      {
+        "event": "model_step",
+        "model_updates": 8001,
+        "mask_updates": 81,
+        "epoch": 2,
+        "batch": 1816
+      },
+      {
+        "event": "model_step",
+        "model_updates": 8100,
+        "mask_updates": 81,
+        "epoch": 2,
+        "batch": 1915
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 8100,
+        "mask_updates": 82,
+        "epoch": 2,
+        "batch": 1916,
+        "objective": 0.01173320971429348
+      },
+      {
+        "event": "model_step",
+        "model_updates": 8101,
+        "mask_updates": 82,
+        "epoch": 2,
+        "batch": 1916
+      },
+      {
+        "event": "model_step",
+        "model_updates": 8200,
+        "mask_updates": 82,
+        "epoch": 2,
+        "batch": 2015
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 8200,
+        "mask_updates": 83,
+        "epoch": 2,
+        "batch": 2016,
+        "objective": 0.011374955996870995
+      },
+      {
+        "event": "model_step",
+        "model_updates": 8201,
+        "mask_updates": 83,
+        "epoch": 2,
+        "batch": 2016
+      },
+      {
+        "event": "model_step",
+        "model_updates": 8300,
+        "mask_updates": 83,
+        "epoch": 2,
+        "batch": 2115
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 8300,
+        "mask_updates": 84,
+        "epoch": 2,
+        "batch": 2116,
+        "objective": 0.009849087335169315
+      },
+      {
+        "event": "model_step",
+        "model_updates": 8301,
+        "mask_updates": 84,
+        "epoch": 2,
+        "batch": 2116
+      },
+      {
+        "event": "model_step",
+        "model_updates": 8400,
+        "mask_updates": 84,
+        "epoch": 2,
+        "batch": 2215
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 8400,
+        "mask_updates": 85,
+        "epoch": 2,
+        "batch": 2216,
+        "objective": 0.010996592231094837
+      },
+      {
+        "event": "model_step",
+        "model_updates": 8401,
+        "mask_updates": 85,
+        "epoch": 2,
+        "batch": 2216
+      },
+      {
+        "event": "model_step",
+        "model_updates": 8500,
+        "mask_updates": 85,
+        "epoch": 2,
+        "batch": 2315
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 8500,
+        "mask_updates": 86,
+        "epoch": 2,
+        "batch": 2316,
+        "objective": 0.010575151070952415
+      },
+      {
+        "event": "model_step",
+        "model_updates": 8501,
+        "mask_updates": 86,
+        "epoch": 2,
+        "batch": 2316
+      },
+      {
+        "event": "model_step",
+        "model_updates": 8600,
+        "mask_updates": 86,
+        "epoch": 2,
+        "batch": 2415
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 8600,
+        "mask_updates": 87,
+        "epoch": 2,
+        "batch": 2416,
+        "objective": 0.009191684424877167
+      },
+      {
+        "event": "model_step",
+        "model_updates": 8601,
+        "mask_updates": 87,
+        "epoch": 2,
+        "batch": 2416
+      },
+      {
+        "event": "model_step",
+        "model_updates": 8700,
+        "mask_updates": 87,
+        "epoch": 2,
+        "batch": 2515
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 8700,
+        "mask_updates": 88,
+        "epoch": 2,
+        "batch": 2516,
+        "objective": 0.009997285902500153
+      },
+      {
+        "event": "model_step",
+        "model_updates": 8701,
+        "mask_updates": 88,
+        "epoch": 2,
+        "batch": 2516
+      },
+      {
+        "event": "model_step",
+        "model_updates": 8800,
+        "mask_updates": 88,
+        "epoch": 2,
+        "batch": 2615
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 8800,
+        "mask_updates": 89,
+        "epoch": 2,
+        "batch": 2616,
+        "objective": 0.009604275226593018
+      },
+      {
+        "event": "model_step",
+        "model_updates": 8801,
+        "mask_updates": 89,
+        "epoch": 2,
+        "batch": 2616
+      },
+      {
+        "event": "model_step",
+        "model_updates": 8900,
+        "mask_updates": 89,
+        "epoch": 2,
+        "batch": 2715
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 8900,
+        "mask_updates": 90,
+        "epoch": 2,
+        "batch": 2716,
+        "objective": 0.009600922465324402
+      },
+      {
+        "event": "model_step",
+        "model_updates": 8901,
+        "mask_updates": 90,
+        "epoch": 2,
+        "batch": 2716
+      },
+      {
+        "event": "model_step",
+        "model_updates": 9000,
+        "mask_updates": 90,
+        "epoch": 2,
+        "batch": 2815
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 9000,
+        "mask_updates": 91,
+        "epoch": 2,
+        "batch": 2816,
+        "objective": 0.01159275509417057
+      },
+      {
+        "event": "model_step",
+        "model_updates": 9001,
+        "mask_updates": 91,
+        "epoch": 2,
+        "batch": 2816
+      },
+      {
+        "event": "model_step",
+        "model_updates": 9100,
+        "mask_updates": 91,
+        "epoch": 2,
+        "batch": 2915
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 9100,
+        "mask_updates": 92,
+        "epoch": 2,
+        "batch": 2916,
+        "objective": 0.008896999061107635
+      },
+      {
+        "event": "model_step",
+        "model_updates": 9101,
+        "mask_updates": 92,
+        "epoch": 2,
+        "batch": 2916
+      },
+      {
+        "event": "model_step",
+        "model_updates": 9200,
+        "mask_updates": 92,
+        "epoch": 2,
+        "batch": 3015
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 9200,
+        "mask_updates": 93,
+        "epoch": 2,
+        "batch": 3016,
+        "objective": 0.013713810592889786
+      },
+      {
+        "event": "model_step",
+        "model_updates": 9201,
+        "mask_updates": 93,
+        "epoch": 2,
+        "batch": 3016
+      },
+      {
+        "event": "model_step",
+        "model_updates": 9300,
+        "mask_updates": 93,
+        "epoch": 2,
+        "batch": 3115
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 9300,
+        "mask_updates": 94,
+        "epoch": 2,
+        "batch": 3116,
+        "objective": 0.012178873643279076
+      },
+      {
+        "event": "model_step",
+        "model_updates": 9301,
+        "mask_updates": 94,
+        "epoch": 2,
+        "batch": 3116
+      },
+      {
+        "event": "model_step",
+        "model_updates": 9400,
+        "mask_updates": 94,
+        "epoch": 2,
+        "batch": 3215
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 9400,
+        "mask_updates": 95,
+        "epoch": 2,
+        "batch": 3216,
+        "objective": 0.010851032100617886
+      },
+      {
+        "event": "model_step",
+        "model_updates": 9401,
+        "mask_updates": 95,
+        "epoch": 2,
+        "batch": 3216
+      },
+      {
+        "event": "model_step",
+        "model_updates": 9500,
+        "mask_updates": 95,
+        "epoch": 2,
+        "batch": 3315
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 9500,
+        "mask_updates": 96,
+        "epoch": 2,
+        "batch": 3316,
+        "objective": 0.009680105373263359
+      },
+      {
+        "event": "model_step",
+        "model_updates": 9501,
+        "mask_updates": 96,
+        "epoch": 2,
+        "batch": 3316
+      },
+      {
+        "event": "model_step",
+        "model_updates": 9600,
+        "mask_updates": 96,
+        "epoch": 2,
+        "batch": 3415
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 9600,
+        "mask_updates": 97,
+        "epoch": 2,
+        "batch": 3416,
+        "objective": 0.009108826518058777
+      },
+      {
+        "event": "model_step",
+        "model_updates": 9601,
+        "mask_updates": 97,
+        "epoch": 2,
+        "batch": 3416
+      },
+      {
+        "event": "model_step",
+        "model_updates": 9700,
+        "mask_updates": 97,
+        "epoch": 2,
+        "batch": 3515
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 9700,
+        "mask_updates": 98,
+        "epoch": 2,
+        "batch": 3516,
+        "objective": 0.008906991221010685
+      },
+      {
+        "event": "model_step",
+        "model_updates": 9701,
+        "mask_updates": 98,
+        "epoch": 2,
+        "batch": 3516
+      },
+      {
+        "event": "model_step",
+        "model_updates": 9800,
+        "mask_updates": 98,
+        "epoch": 2,
+        "batch": 3615
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 9800,
+        "mask_updates": 99,
+        "epoch": 2,
+        "batch": 3616,
+        "objective": 0.01039503701031208
+      },
+      {
+        "event": "model_step",
+        "model_updates": 9801,
+        "mask_updates": 99,
+        "epoch": 2,
+        "batch": 3616
+      },
+      {
+        "event": "model_step",
+        "model_updates": 9900,
+        "mask_updates": 99,
+        "epoch": 2,
+        "batch": 3715
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 9900,
+        "mask_updates": 100,
+        "epoch": 2,
+        "batch": 3716,
+        "objective": 0.007588379085063934
+      },
+      {
+        "event": "model_step",
+        "model_updates": 9901,
+        "mask_updates": 100,
+        "epoch": 2,
+        "batch": 3716
+      },
+      {
+        "event": "model_step",
+        "model_updates": 10000,
+        "mask_updates": 100,
+        "epoch": 2,
+        "batch": 3815
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 10000,
+        "mask_updates": 101,
+        "epoch": 2,
+        "batch": 3816,
+        "objective": 0.00757915573194623
+      },
+      {
+        "event": "model_step",
+        "model_updates": 10001,
+        "mask_updates": 101,
+        "epoch": 2,
+        "batch": 3816
+      },
+      {
+        "event": "model_step",
+        "model_updates": 10100,
+        "mask_updates": 101,
+        "epoch": 2,
+        "batch": 3915
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 10100,
+        "mask_updates": 102,
+        "epoch": 2,
+        "batch": 3916,
+        "objective": 0.007573550101369619
+      },
+      {
+        "event": "model_step",
+        "model_updates": 10101,
+        "mask_updates": 102,
+        "epoch": 2,
+        "batch": 3916
+      },
+      {
+        "event": "model_step",
+        "model_updates": 10200,
+        "mask_updates": 102,
+        "epoch": 2,
+        "batch": 4015
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 10200,
+        "mask_updates": 103,
+        "epoch": 2,
+        "batch": 4016,
+        "objective": 0.009756747633218765
+      },
+      {
+        "event": "model_step",
+        "model_updates": 10201,
+        "mask_updates": 103,
+        "epoch": 2,
+        "batch": 4016
+      },
+      {
+        "event": "model_step",
+        "model_updates": 10300,
+        "mask_updates": 103,
+        "epoch": 2,
+        "batch": 4115
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 10300,
+        "mask_updates": 104,
+        "epoch": 2,
+        "batch": 4116,
+        "objective": 0.007821017876267433
+      },
+      {
+        "event": "model_step",
+        "model_updates": 10301,
+        "mask_updates": 104,
+        "epoch": 2,
+        "batch": 4116
+      },
+      {
+        "event": "model_step",
+        "model_updates": 10400,
+        "mask_updates": 104,
+        "epoch": 2,
+        "batch": 4215
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 10400,
+        "mask_updates": 105,
+        "epoch": 2,
+        "batch": 4216,
+        "objective": 0.009022729471325874
+      },
+      {
+        "event": "model_step",
+        "model_updates": 10401,
+        "mask_updates": 105,
+        "epoch": 2,
+        "batch": 4216
+      },
+      {
+        "event": "model_step",
+        "model_updates": 10500,
+        "mask_updates": 105,
+        "epoch": 2,
+        "batch": 4315
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 10500,
+        "mask_updates": 106,
+        "epoch": 2,
+        "batch": 4316,
+        "objective": 0.008879763074219227
+      },
+      {
+        "event": "model_step",
+        "model_updates": 10501,
+        "mask_updates": 106,
+        "epoch": 2,
+        "batch": 4316
+      },
+      {
+        "event": "model_step",
+        "model_updates": 10600,
+        "mask_updates": 106,
+        "epoch": 2,
+        "batch": 4415
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 10600,
+        "mask_updates": 107,
+        "epoch": 2,
+        "batch": 4416,
+        "objective": 0.007046198472380638
+      },
+      {
+        "event": "model_step",
+        "model_updates": 10601,
+        "mask_updates": 107,
+        "epoch": 2,
+        "batch": 4416
+      },
+      {
+        "event": "model_step",
+        "model_updates": 10700,
+        "mask_updates": 107,
+        "epoch": 2,
+        "batch": 4515
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 10700,
+        "mask_updates": 108,
+        "epoch": 2,
+        "batch": 4516,
+        "objective": 0.007725066971033812
+      },
+      {
+        "event": "model_step",
+        "model_updates": 10701,
+        "mask_updates": 108,
+        "epoch": 2,
+        "batch": 4516
+      },
+      {
+        "event": "model_step",
+        "model_updates": 10800,
+        "mask_updates": 108,
+        "epoch": 2,
+        "batch": 4615
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 10800,
+        "mask_updates": 109,
+        "epoch": 2,
+        "batch": 4616,
+        "objective": 0.007298862095922232
+      },
+      {
+        "event": "model_step",
+        "model_updates": 10801,
+        "mask_updates": 109,
+        "epoch": 2,
+        "batch": 4616
+      },
+      {
+        "event": "model_step",
+        "model_updates": 10900,
+        "mask_updates": 109,
+        "epoch": 2,
+        "batch": 4715
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 10900,
+        "mask_updates": 110,
+        "epoch": 2,
+        "batch": 4716,
+        "objective": 0.009653517976403236
+      },
+      {
+        "event": "model_step",
+        "model_updates": 10901,
+        "mask_updates": 110,
+        "epoch": 2,
+        "batch": 4716
+      },
+      {
+        "event": "model_step",
+        "model_updates": 11000,
+        "mask_updates": 110,
+        "epoch": 2,
+        "batch": 4815
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 11000,
+        "mask_updates": 111,
+        "epoch": 2,
+        "batch": 4816,
+        "objective": 0.007442303467541933
+      },
+      {
+        "event": "model_step",
+        "model_updates": 11001,
+        "mask_updates": 111,
+        "epoch": 2,
+        "batch": 4816
+      },
+      {
+        "event": "model_step",
+        "model_updates": 11100,
+        "mask_updates": 111,
+        "epoch": 2,
+        "batch": 4915
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 11100,
+        "mask_updates": 112,
+        "epoch": 2,
+        "batch": 4916,
+        "objective": 0.008471145294606686
+      },
+      {
+        "event": "model_step",
+        "model_updates": 11101,
+        "mask_updates": 112,
+        "epoch": 2,
+        "batch": 4916
+      },
+      {
+        "event": "model_step",
+        "model_updates": 11200,
+        "mask_updates": 112,
+        "epoch": 2,
+        "batch": 5015
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 11200,
+        "mask_updates": 113,
+        "epoch": 2,
+        "batch": 5016,
+        "objective": 0.007195175625383854
+      },
+      {
+        "event": "model_step",
+        "model_updates": 11201,
+        "mask_updates": 113,
+        "epoch": 2,
+        "batch": 5016
+      },
+      {
+        "event": "model_step",
+        "model_updates": 11300,
+        "mask_updates": 113,
+        "epoch": 2,
+        "batch": 5115
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 11300,
+        "mask_updates": 114,
+        "epoch": 2,
+        "batch": 5116,
+        "objective": 0.007723960094153881
+      },
+      {
+        "event": "model_step",
+        "model_updates": 11301,
+        "mask_updates": 114,
+        "epoch": 2,
+        "batch": 5116
+      },
+      {
+        "event": "model_step",
+        "model_updates": 11400,
+        "mask_updates": 114,
+        "epoch": 2,
+        "batch": 5215
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 11400,
+        "mask_updates": 115,
+        "epoch": 2,
+        "batch": 5216,
+        "objective": 0.007854430936276913
+      },
+      {
+        "event": "model_step",
+        "model_updates": 11401,
+        "mask_updates": 115,
+        "epoch": 2,
+        "batch": 5216
+      },
+      {
+        "event": "model_step",
+        "model_updates": 11500,
+        "mask_updates": 115,
+        "epoch": 2,
+        "batch": 5315
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 11500,
+        "mask_updates": 116,
+        "epoch": 2,
+        "batch": 5316,
+        "objective": 0.008161814883351326
+      },
+      {
+        "event": "model_step",
+        "model_updates": 11501,
+        "mask_updates": 116,
+        "epoch": 2,
+        "batch": 5316
+      },
+      {
+        "event": "model_step",
+        "model_updates": 11600,
+        "mask_updates": 116,
+        "epoch": 2,
+        "batch": 5415
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 11600,
+        "mask_updates": 117,
+        "epoch": 2,
+        "batch": 5416,
+        "objective": 0.007749325595796108
+      },
+      {
+        "event": "model_step",
+        "model_updates": 11601,
+        "mask_updates": 117,
+        "epoch": 2,
+        "batch": 5416
+      },
+      {
+        "event": "model_step",
+        "model_updates": 11700,
+        "mask_updates": 117,
+        "epoch": 2,
+        "batch": 5515
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 11700,
+        "mask_updates": 118,
+        "epoch": 2,
+        "batch": 5516,
+        "objective": 0.007751737721264362
+      },
+      {
+        "event": "model_step",
+        "model_updates": 11701,
+        "mask_updates": 118,
+        "epoch": 2,
+        "batch": 5516
+      },
+      {
+        "event": "model_step",
+        "model_updates": 11800,
+        "mask_updates": 118,
+        "epoch": 2,
+        "batch": 5615
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 11800,
+        "mask_updates": 119,
+        "epoch": 2,
+        "batch": 5616,
+        "objective": 0.00744591373950243
+      },
+      {
+        "event": "model_step",
+        "model_updates": 11801,
+        "mask_updates": 119,
+        "epoch": 2,
+        "batch": 5616
+      },
+      {
+        "event": "model_step",
+        "model_updates": 11900,
+        "mask_updates": 119,
+        "epoch": 2,
+        "batch": 5715
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 11900,
+        "mask_updates": 120,
+        "epoch": 2,
+        "batch": 5716,
+        "objective": 0.008698122575879097
+      },
+      {
+        "event": "model_step",
+        "model_updates": 11901,
+        "mask_updates": 120,
+        "epoch": 2,
+        "batch": 5716
+      },
+      {
+        "event": "model_step",
+        "model_updates": 12000,
+        "mask_updates": 120,
+        "epoch": 2,
+        "batch": 5815
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 12000,
+        "mask_updates": 121,
+        "epoch": 2,
+        "batch": 5816,
+        "objective": 0.007686051540076733
+      },
+      {
+        "event": "model_step",
+        "model_updates": 12001,
+        "mask_updates": 121,
+        "epoch": 2,
+        "batch": 5816
+      },
+      {
+        "event": "model_step",
+        "model_updates": 12100,
+        "mask_updates": 121,
+        "epoch": 2,
+        "batch": 5915
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 12100,
+        "mask_updates": 122,
+        "epoch": 2,
+        "batch": 5916,
+        "objective": 0.007836253382265568
+      },
+      {
+        "event": "model_step",
+        "model_updates": 12101,
+        "mask_updates": 122,
+        "epoch": 2,
+        "batch": 5916
+      },
+      {
+        "event": "model_step",
+        "model_updates": 12200,
+        "mask_updates": 122,
+        "epoch": 2,
+        "batch": 6015
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 12200,
+        "mask_updates": 123,
+        "epoch": 2,
+        "batch": 6016,
+        "objective": 0.007851723581552505
+      },
+      {
+        "event": "model_step",
+        "model_updates": 12201,
+        "mask_updates": 123,
+        "epoch": 2,
+        "batch": 6016
+      },
+      {
+        "event": "model_step",
+        "model_updates": 12300,
+        "mask_updates": 123,
+        "epoch": 2,
+        "batch": 6115
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 12300,
+        "mask_updates": 124,
+        "epoch": 2,
+        "batch": 6116,
+        "objective": 0.007348502054810524
+      },
+      {
+        "event": "model_step",
+        "model_updates": 12301,
+        "mask_updates": 124,
+        "epoch": 2,
+        "batch": 6116
+      },
+      {
+        "event": "model_step",
+        "model_updates": 12400,
+        "mask_updates": 124,
+        "epoch": 3,
+        "batch": 30
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 12400,
+        "mask_updates": 125,
+        "epoch": 3,
+        "batch": 31,
+        "objective": 0.007010444533079863
+      },
+      {
+        "event": "model_step",
+        "model_updates": 12401,
+        "mask_updates": 125,
+        "epoch": 3,
+        "batch": 31
+      },
+      {
+        "event": "model_step",
+        "model_updates": 12500,
+        "mask_updates": 125,
+        "epoch": 3,
+        "batch": 130
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 12500,
+        "mask_updates": 126,
+        "epoch": 3,
+        "batch": 131,
+        "objective": 0.007802692241966724
+      },
+      {
+        "event": "model_step",
+        "model_updates": 12501,
+        "mask_updates": 126,
+        "epoch": 3,
+        "batch": 131
+      },
+      {
+        "event": "model_step",
+        "model_updates": 12600,
+        "mask_updates": 126,
+        "epoch": 3,
+        "batch": 230
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 12600,
+        "mask_updates": 127,
+        "epoch": 3,
+        "batch": 231,
+        "objective": 0.0073709068819880486
+      },
+      {
+        "event": "model_step",
+        "model_updates": 12601,
+        "mask_updates": 127,
+        "epoch": 3,
+        "batch": 231
+      },
+      {
+        "event": "model_step",
+        "model_updates": 12700,
+        "mask_updates": 127,
+        "epoch": 3,
+        "batch": 330
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 12700,
+        "mask_updates": 128,
+        "epoch": 3,
+        "batch": 331,
+        "objective": 0.006772567518055439
+      },
+      {
+        "event": "model_step",
+        "model_updates": 12701,
+        "mask_updates": 128,
+        "epoch": 3,
+        "batch": 331
+      },
+      {
+        "event": "model_step",
+        "model_updates": 12800,
+        "mask_updates": 128,
+        "epoch": 3,
+        "batch": 430
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 12800,
+        "mask_updates": 129,
+        "epoch": 3,
+        "batch": 431,
+        "objective": 0.00678436690941453
+      },
+      {
+        "event": "model_step",
+        "model_updates": 12801,
+        "mask_updates": 129,
+        "epoch": 3,
+        "batch": 431
+      },
+      {
+        "event": "model_step",
+        "model_updates": 12900,
+        "mask_updates": 129,
+        "epoch": 3,
+        "batch": 530
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 12900,
+        "mask_updates": 130,
+        "epoch": 3,
+        "batch": 531,
+        "objective": 0.006833480205386877
+      },
+      {
+        "event": "model_step",
+        "model_updates": 12901,
+        "mask_updates": 130,
+        "epoch": 3,
+        "batch": 531
+      },
+      {
+        "event": "model_step",
+        "model_updates": 13000,
+        "mask_updates": 130,
+        "epoch": 3,
+        "batch": 630
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 13000,
+        "mask_updates": 131,
+        "epoch": 3,
+        "batch": 631,
+        "objective": 0.006033673882484436
+      },
+      {
+        "event": "model_step",
+        "model_updates": 13001,
+        "mask_updates": 131,
+        "epoch": 3,
+        "batch": 631
+      },
+      {
+        "event": "model_step",
+        "model_updates": 13100,
+        "mask_updates": 131,
+        "epoch": 3,
+        "batch": 730
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 13100,
+        "mask_updates": 132,
+        "epoch": 3,
+        "batch": 731,
+        "objective": 0.006539604626595974
+      },
+      {
+        "event": "model_step",
+        "model_updates": 13101,
+        "mask_updates": 132,
+        "epoch": 3,
+        "batch": 731
+      },
+      {
+        "event": "model_step",
+        "model_updates": 13200,
+        "mask_updates": 132,
+        "epoch": 3,
+        "batch": 830
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 13200,
+        "mask_updates": 133,
+        "epoch": 3,
+        "batch": 831,
+        "objective": 0.006524791941046715
+      },
+      {
+        "event": "model_step",
+        "model_updates": 13201,
+        "mask_updates": 133,
+        "epoch": 3,
+        "batch": 831
+      },
+      {
+        "event": "model_step",
+        "model_updates": 13300,
+        "mask_updates": 133,
+        "epoch": 3,
+        "batch": 930
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 13300,
+        "mask_updates": 134,
+        "epoch": 3,
+        "batch": 931,
+        "objective": 0.00677613727748394
+      },
+      {
+        "event": "model_step",
+        "model_updates": 13301,
+        "mask_updates": 134,
+        "epoch": 3,
+        "batch": 931
+      },
+      {
+        "event": "model_step",
+        "model_updates": 13400,
+        "mask_updates": 134,
+        "epoch": 3,
+        "batch": 1030
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 13400,
+        "mask_updates": 135,
+        "epoch": 3,
+        "batch": 1031,
+        "objective": 0.006819520145654678
+      },
+      {
+        "event": "model_step",
+        "model_updates": 13401,
+        "mask_updates": 135,
+        "epoch": 3,
+        "batch": 1031
+      },
+      {
+        "event": "model_step",
+        "model_updates": 13500,
+        "mask_updates": 135,
+        "epoch": 3,
+        "batch": 1130
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 13500,
+        "mask_updates": 136,
+        "epoch": 3,
+        "batch": 1131,
+        "objective": 0.006087351590394974
+      },
+      {
+        "event": "model_step",
+        "model_updates": 13501,
+        "mask_updates": 136,
+        "epoch": 3,
+        "batch": 1131
+      },
+      {
+        "event": "model_step",
+        "model_updates": 13600,
+        "mask_updates": 136,
+        "epoch": 3,
+        "batch": 1230
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 13600,
+        "mask_updates": 137,
+        "epoch": 3,
+        "batch": 1231,
+        "objective": 0.006634030025452375
+      },
+      {
+        "event": "model_step",
+        "model_updates": 13601,
+        "mask_updates": 137,
+        "epoch": 3,
+        "batch": 1231
+      },
+      {
+        "event": "model_step",
+        "model_updates": 13700,
+        "mask_updates": 137,
+        "epoch": 3,
+        "batch": 1330
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 13700,
+        "mask_updates": 138,
+        "epoch": 3,
+        "batch": 1331,
+        "objective": 0.006487817037850618
+      },
+      {
+        "event": "model_step",
+        "model_updates": 13701,
+        "mask_updates": 138,
+        "epoch": 3,
+        "batch": 1331
+      },
+      {
+        "event": "model_step",
+        "model_updates": 13800,
+        "mask_updates": 138,
+        "epoch": 3,
+        "batch": 1430
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 13800,
+        "mask_updates": 139,
+        "epoch": 3,
+        "batch": 1431,
+        "objective": 0.006739212200045586
+      },
+      {
+        "event": "model_step",
+        "model_updates": 13801,
+        "mask_updates": 139,
+        "epoch": 3,
+        "batch": 1431
+      },
+      {
+        "event": "model_step",
+        "model_updates": 13900,
+        "mask_updates": 139,
+        "epoch": 3,
+        "batch": 1530
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 13900,
+        "mask_updates": 140,
+        "epoch": 3,
+        "batch": 1531,
+        "objective": 0.007005504332482815
+      },
+      {
+        "event": "model_step",
+        "model_updates": 13901,
+        "mask_updates": 140,
+        "epoch": 3,
+        "batch": 1531
+      },
+      {
+        "event": "model_step",
+        "model_updates": 14000,
+        "mask_updates": 140,
+        "epoch": 3,
+        "batch": 1630
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 14000,
+        "mask_updates": 141,
+        "epoch": 3,
+        "batch": 1631,
+        "objective": 0.006551794707775116
+      },
+      {
+        "event": "model_step",
+        "model_updates": 14001,
+        "mask_updates": 141,
+        "epoch": 3,
+        "batch": 1631
+      },
+      {
+        "event": "model_step",
+        "model_updates": 14100,
+        "mask_updates": 141,
+        "epoch": 3,
+        "batch": 1730
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 14100,
+        "mask_updates": 142,
+        "epoch": 3,
+        "batch": 1731,
+        "objective": 0.006798234768211842
+      },
+      {
+        "event": "model_step",
+        "model_updates": 14101,
+        "mask_updates": 142,
+        "epoch": 3,
+        "batch": 1731
+      },
+      {
+        "event": "model_step",
+        "model_updates": 14200,
+        "mask_updates": 142,
+        "epoch": 3,
+        "batch": 1830
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 14200,
+        "mask_updates": 143,
+        "epoch": 3,
+        "batch": 1831,
+        "objective": 0.006458418909460306
+      },
+      {
+        "event": "model_step",
+        "model_updates": 14201,
+        "mask_updates": 143,
+        "epoch": 3,
+        "batch": 1831
+      },
+      {
+        "event": "model_step",
+        "model_updates": 14300,
+        "mask_updates": 143,
+        "epoch": 3,
+        "batch": 1930
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 14300,
+        "mask_updates": 144,
+        "epoch": 3,
+        "batch": 1931,
+        "objective": 0.007161919493228197
+      },
+      {
+        "event": "model_step",
+        "model_updates": 14301,
+        "mask_updates": 144,
+        "epoch": 3,
+        "batch": 1931
+      },
+      {
+        "event": "model_step",
+        "model_updates": 14400,
+        "mask_updates": 144,
+        "epoch": 3,
+        "batch": 2030
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 14400,
+        "mask_updates": 145,
+        "epoch": 3,
+        "batch": 2031,
+        "objective": 0.006573755759745836
+      },
+      {
+        "event": "model_step",
+        "model_updates": 14401,
+        "mask_updates": 145,
+        "epoch": 3,
+        "batch": 2031
+      },
+      {
+        "event": "model_step",
+        "model_updates": 14500,
+        "mask_updates": 145,
+        "epoch": 3,
+        "batch": 2130
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 14500,
+        "mask_updates": 146,
+        "epoch": 3,
+        "batch": 2131,
+        "objective": 0.006399238016456366
+      },
+      {
+        "event": "model_step",
+        "model_updates": 14501,
+        "mask_updates": 146,
+        "epoch": 3,
+        "batch": 2131
+      },
+      {
+        "event": "model_step",
+        "model_updates": 14600,
+        "mask_updates": 146,
+        "epoch": 3,
+        "batch": 2230
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 14600,
+        "mask_updates": 147,
+        "epoch": 3,
+        "batch": 2231,
+        "objective": 0.006778831128031015
+      },
+      {
+        "event": "model_step",
+        "model_updates": 14601,
+        "mask_updates": 147,
+        "epoch": 3,
+        "batch": 2231
+      },
+      {
+        "event": "model_step",
+        "model_updates": 14700,
+        "mask_updates": 147,
+        "epoch": 3,
+        "batch": 2330
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 14700,
+        "mask_updates": 148,
+        "epoch": 3,
+        "batch": 2331,
+        "objective": 0.006159702315926552
+      },
+      {
+        "event": "model_step",
+        "model_updates": 14701,
+        "mask_updates": 148,
+        "epoch": 3,
+        "batch": 2331
+      },
+      {
+        "event": "model_step",
+        "model_updates": 14800,
+        "mask_updates": 148,
+        "epoch": 3,
+        "batch": 2430
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 14800,
+        "mask_updates": 149,
+        "epoch": 3,
+        "batch": 2431,
+        "objective": 0.006120011210441589
+      },
+      {
+        "event": "model_step",
+        "model_updates": 14801,
+        "mask_updates": 149,
+        "epoch": 3,
+        "batch": 2431
+      },
+      {
+        "event": "model_step",
+        "model_updates": 14900,
+        "mask_updates": 149,
+        "epoch": 3,
+        "batch": 2530
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 14900,
+        "mask_updates": 150,
+        "epoch": 3,
+        "batch": 2531,
+        "objective": 0.006574000231921673
+      },
+      {
+        "event": "model_step",
+        "model_updates": 14901,
+        "mask_updates": 150,
+        "epoch": 3,
+        "batch": 2531
+      },
+      {
+        "event": "model_step",
+        "model_updates": 15000,
+        "mask_updates": 150,
+        "epoch": 3,
+        "batch": 2630
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 15000,
+        "mask_updates": 151,
+        "epoch": 3,
+        "batch": 2631,
+        "objective": 0.006040358915925026
+      },
+      {
+        "event": "model_step",
+        "model_updates": 15001,
+        "mask_updates": 151,
+        "epoch": 3,
+        "batch": 2631
+      },
+      {
+        "event": "model_step",
+        "model_updates": 15100,
+        "mask_updates": 151,
+        "epoch": 3,
+        "batch": 2730
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 15100,
+        "mask_updates": 152,
+        "epoch": 3,
+        "batch": 2731,
+        "objective": 0.006364138331264257
+      },
+      {
+        "event": "model_step",
+        "model_updates": 15101,
+        "mask_updates": 152,
+        "epoch": 3,
+        "batch": 2731
+      },
+      {
+        "event": "model_step",
+        "model_updates": 15200,
+        "mask_updates": 152,
+        "epoch": 3,
+        "batch": 2830
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 15200,
+        "mask_updates": 153,
+        "epoch": 3,
+        "batch": 2831,
+        "objective": 0.006392237730324268
+      },
+      {
+        "event": "model_step",
+        "model_updates": 15201,
+        "mask_updates": 153,
+        "epoch": 3,
+        "batch": 2831
+      },
+      {
+        "event": "model_step",
+        "model_updates": 15300,
+        "mask_updates": 153,
+        "epoch": 3,
+        "batch": 2930
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 15300,
+        "mask_updates": 154,
+        "epoch": 3,
+        "batch": 2931,
+        "objective": 0.005848146975040436
+      },
+      {
+        "event": "model_step",
+        "model_updates": 15301,
+        "mask_updates": 154,
+        "epoch": 3,
+        "batch": 2931
+      },
+      {
+        "event": "model_step",
+        "model_updates": 15400,
+        "mask_updates": 154,
+        "epoch": 3,
+        "batch": 3030
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 15400,
+        "mask_updates": 155,
+        "epoch": 3,
+        "batch": 3031,
+        "objective": 0.005841215141117573
+      },
+      {
+        "event": "model_step",
+        "model_updates": 15401,
+        "mask_updates": 155,
+        "epoch": 3,
+        "batch": 3031
+      },
+      {
+        "event": "model_step",
+        "model_updates": 15500,
+        "mask_updates": 155,
+        "epoch": 3,
+        "batch": 3130
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 15500,
+        "mask_updates": 156,
+        "epoch": 3,
+        "batch": 3131,
+        "objective": 0.00635429285466671
+      },
+      {
+        "event": "model_step",
+        "model_updates": 15501,
+        "mask_updates": 156,
+        "epoch": 3,
+        "batch": 3131
+      },
+      {
+        "event": "model_step",
+        "model_updates": 15600,
+        "mask_updates": 156,
+        "epoch": 3,
+        "batch": 3230
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 15600,
+        "mask_updates": 157,
+        "epoch": 3,
+        "batch": 3231,
+        "objective": 0.0065889921970665455
+      },
+      {
+        "event": "model_step",
+        "model_updates": 15601,
+        "mask_updates": 157,
+        "epoch": 3,
+        "batch": 3231
+      },
+      {
+        "event": "model_step",
+        "model_updates": 15700,
+        "mask_updates": 157,
+        "epoch": 3,
+        "batch": 3330
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 15700,
+        "mask_updates": 158,
+        "epoch": 3,
+        "batch": 3331,
+        "objective": 0.00691369129344821
+      },
+      {
+        "event": "model_step",
+        "model_updates": 15701,
+        "mask_updates": 158,
+        "epoch": 3,
+        "batch": 3331
+      },
+      {
+        "event": "model_step",
+        "model_updates": 15800,
+        "mask_updates": 158,
+        "epoch": 3,
+        "batch": 3430
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 15800,
+        "mask_updates": 159,
+        "epoch": 3,
+        "batch": 3431,
+        "objective": 0.006551670841872692
+      },
+      {
+        "event": "model_step",
+        "model_updates": 15801,
+        "mask_updates": 159,
+        "epoch": 3,
+        "batch": 3431
+      },
+      {
+        "event": "model_step",
+        "model_updates": 15900,
+        "mask_updates": 159,
+        "epoch": 3,
+        "batch": 3530
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 15900,
+        "mask_updates": 160,
+        "epoch": 3,
+        "batch": 3531,
+        "objective": 0.00640051020309329
+      },
+      {
+        "event": "model_step",
+        "model_updates": 15901,
+        "mask_updates": 160,
+        "epoch": 3,
+        "batch": 3531
+      },
+      {
+        "event": "model_step",
+        "model_updates": 16000,
+        "mask_updates": 160,
+        "epoch": 3,
+        "batch": 3630
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 16000,
+        "mask_updates": 161,
+        "epoch": 3,
+        "batch": 3631,
+        "objective": 0.006261525209993124
+      },
+      {
+        "event": "model_step",
+        "model_updates": 16001,
+        "mask_updates": 161,
+        "epoch": 3,
+        "batch": 3631
+      },
+      {
+        "event": "model_step",
+        "model_updates": 16100,
+        "mask_updates": 161,
+        "epoch": 3,
+        "batch": 3730
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 16100,
+        "mask_updates": 162,
+        "epoch": 3,
+        "batch": 3731,
+        "objective": 0.006382988765835762
+      },
+      {
+        "event": "model_step",
+        "model_updates": 16101,
+        "mask_updates": 162,
+        "epoch": 3,
+        "batch": 3731
+      },
+      {
+        "event": "model_step",
+        "model_updates": 16200,
+        "mask_updates": 162,
+        "epoch": 3,
+        "batch": 3830
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 16200,
+        "mask_updates": 163,
+        "epoch": 3,
+        "batch": 3831,
+        "objective": 0.0060212016105651855
+      },
+      {
+        "event": "model_step",
+        "model_updates": 16201,
+        "mask_updates": 163,
+        "epoch": 3,
+        "batch": 3831
+      },
+      {
+        "event": "model_step",
+        "model_updates": 16300,
+        "mask_updates": 163,
+        "epoch": 3,
+        "batch": 3930
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 16300,
+        "mask_updates": 164,
+        "epoch": 3,
+        "batch": 3931,
+        "objective": 0.006058114115148783
+      },
+      {
+        "event": "model_step",
+        "model_updates": 16301,
+        "mask_updates": 164,
+        "epoch": 3,
+        "batch": 3931
+      },
+      {
+        "event": "model_step",
+        "model_updates": 16400,
+        "mask_updates": 164,
+        "epoch": 3,
+        "batch": 4030
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 16400,
+        "mask_updates": 165,
+        "epoch": 3,
+        "batch": 4031,
+        "objective": 0.005921464413404465
+      },
+      {
+        "event": "model_step",
+        "model_updates": 16401,
+        "mask_updates": 165,
+        "epoch": 3,
+        "batch": 4031
+      },
+      {
+        "event": "model_step",
+        "model_updates": 16500,
+        "mask_updates": 165,
+        "epoch": 3,
+        "batch": 4130
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 16500,
+        "mask_updates": 166,
+        "epoch": 3,
+        "batch": 4131,
+        "objective": 0.006163658574223518
+      },
+      {
+        "event": "model_step",
+        "model_updates": 16501,
+        "mask_updates": 166,
+        "epoch": 3,
+        "batch": 4131
+      },
+      {
+        "event": "model_step",
+        "model_updates": 16600,
+        "mask_updates": 166,
+        "epoch": 3,
+        "batch": 4230
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 16600,
+        "mask_updates": 167,
+        "epoch": 3,
+        "batch": 4231,
+        "objective": 0.00662736501544714
+      },
+      {
+        "event": "model_step",
+        "model_updates": 16601,
+        "mask_updates": 167,
+        "epoch": 3,
+        "batch": 4231
+      },
+      {
+        "event": "model_step",
+        "model_updates": 16700,
+        "mask_updates": 167,
+        "epoch": 3,
+        "batch": 4330
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 16700,
+        "mask_updates": 168,
+        "epoch": 3,
+        "batch": 4331,
+        "objective": 0.005837846081703901
+      },
+      {
+        "event": "model_step",
+        "model_updates": 16701,
+        "mask_updates": 168,
+        "epoch": 3,
+        "batch": 4331
+      },
+      {
+        "event": "model_step",
+        "model_updates": 16800,
+        "mask_updates": 168,
+        "epoch": 3,
+        "batch": 4430
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 16800,
+        "mask_updates": 169,
+        "epoch": 3,
+        "batch": 4431,
+        "objective": 0.006453925743699074
+      },
+      {
+        "event": "model_step",
+        "model_updates": 16801,
+        "mask_updates": 169,
+        "epoch": 3,
+        "batch": 4431
+      },
+      {
+        "event": "model_step",
+        "model_updates": 16900,
+        "mask_updates": 169,
+        "epoch": 3,
+        "batch": 4530
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 16900,
+        "mask_updates": 170,
+        "epoch": 3,
+        "batch": 4531,
+        "objective": 0.005880672950297594
+      },
+      {
+        "event": "model_step",
+        "model_updates": 16901,
+        "mask_updates": 170,
+        "epoch": 3,
+        "batch": 4531
+      },
+      {
+        "event": "model_step",
+        "model_updates": 17000,
+        "mask_updates": 170,
+        "epoch": 3,
+        "batch": 4630
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 17000,
+        "mask_updates": 171,
+        "epoch": 3,
+        "batch": 4631,
+        "objective": 0.006340336054563522
+      },
+      {
+        "event": "model_step",
+        "model_updates": 17001,
+        "mask_updates": 171,
+        "epoch": 3,
+        "batch": 4631
+      },
+      {
+        "event": "model_step",
+        "model_updates": 17100,
+        "mask_updates": 171,
+        "epoch": 3,
+        "batch": 4730
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 17100,
+        "mask_updates": 172,
+        "epoch": 3,
+        "batch": 4731,
+        "objective": 0.00608038529753685
+      },
+      {
+        "event": "model_step",
+        "model_updates": 17101,
+        "mask_updates": 172,
+        "epoch": 3,
+        "batch": 4731
+      },
+      {
+        "event": "model_step",
+        "model_updates": 17200,
+        "mask_updates": 172,
+        "epoch": 3,
+        "batch": 4830
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 17200,
+        "mask_updates": 173,
+        "epoch": 3,
+        "batch": 4831,
+        "objective": 0.0063179861754179
+      },
+      {
+        "event": "model_step",
+        "model_updates": 17201,
+        "mask_updates": 173,
+        "epoch": 3,
+        "batch": 4831
+      },
+      {
+        "event": "model_step",
+        "model_updates": 17300,
+        "mask_updates": 173,
+        "epoch": 3,
+        "batch": 4930
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 17300,
+        "mask_updates": 174,
+        "epoch": 3,
+        "batch": 4931,
+        "objective": 0.006342282518744469
+      },
+      {
+        "event": "model_step",
+        "model_updates": 17301,
+        "mask_updates": 174,
+        "epoch": 3,
+        "batch": 4931
+      },
+      {
+        "event": "model_step",
+        "model_updates": 17400,
+        "mask_updates": 174,
+        "epoch": 3,
+        "batch": 5030
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 17400,
+        "mask_updates": 175,
+        "epoch": 3,
+        "batch": 5031,
+        "objective": 0.005537698976695538
+      },
+      {
+        "event": "model_step",
+        "model_updates": 17401,
+        "mask_updates": 175,
+        "epoch": 3,
+        "batch": 5031
+      },
+      {
+        "event": "model_step",
+        "model_updates": 17500,
+        "mask_updates": 175,
+        "epoch": 3,
+        "batch": 5130
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 17500,
+        "mask_updates": 176,
+        "epoch": 3,
+        "batch": 5131,
+        "objective": 0.0061008622869849205
+      },
+      {
+        "event": "model_step",
+        "model_updates": 17501,
+        "mask_updates": 176,
+        "epoch": 3,
+        "batch": 5131
+      },
+      {
+        "event": "model_step",
+        "model_updates": 17600,
+        "mask_updates": 176,
+        "epoch": 3,
+        "batch": 5230
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 17600,
+        "mask_updates": 177,
+        "epoch": 3,
+        "batch": 5231,
+        "objective": 0.005999076180160046
+      },
+      {
+        "event": "model_step",
+        "model_updates": 17601,
+        "mask_updates": 177,
+        "epoch": 3,
+        "batch": 5231
+      },
+      {
+        "event": "model_step",
+        "model_updates": 17700,
+        "mask_updates": 177,
+        "epoch": 3,
+        "batch": 5330
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 17700,
+        "mask_updates": 178,
+        "epoch": 3,
+        "batch": 5331,
+        "objective": 0.006481615360826254
+      },
+      {
+        "event": "model_step",
+        "model_updates": 17701,
+        "mask_updates": 178,
+        "epoch": 3,
+        "batch": 5331
+      },
+      {
+        "event": "model_step",
+        "model_updates": 17800,
+        "mask_updates": 178,
+        "epoch": 3,
+        "batch": 5430
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 17800,
+        "mask_updates": 179,
+        "epoch": 3,
+        "batch": 5431,
+        "objective": 0.006119962781667709
+      },
+      {
+        "event": "model_step",
+        "model_updates": 17801,
+        "mask_updates": 179,
+        "epoch": 3,
+        "batch": 5431
+      },
+      {
+        "event": "model_step",
+        "model_updates": 17900,
+        "mask_updates": 179,
+        "epoch": 3,
+        "batch": 5530
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 17900,
+        "mask_updates": 180,
+        "epoch": 3,
+        "batch": 5531,
+        "objective": 0.006159003358334303
+      },
+      {
+        "event": "model_step",
+        "model_updates": 17901,
+        "mask_updates": 180,
+        "epoch": 3,
+        "batch": 5531
+      },
+      {
+        "event": "model_step",
+        "model_updates": 18000,
+        "mask_updates": 180,
+        "epoch": 3,
+        "batch": 5630
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 18000,
+        "mask_updates": 181,
+        "epoch": 3,
+        "batch": 5631,
+        "objective": 0.005880669690668583
+      },
+      {
+        "event": "model_step",
+        "model_updates": 18001,
+        "mask_updates": 181,
+        "epoch": 3,
+        "batch": 5631
+      },
+      {
+        "event": "model_step",
+        "model_updates": 18100,
+        "mask_updates": 181,
+        "epoch": 3,
+        "batch": 5730
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 18100,
+        "mask_updates": 182,
+        "epoch": 3,
+        "batch": 5731,
+        "objective": 0.0062628393061459064
+      },
+      {
+        "event": "model_step",
+        "model_updates": 18101,
+        "mask_updates": 182,
+        "epoch": 3,
+        "batch": 5731
+      },
+      {
+        "event": "model_step",
+        "model_updates": 18200,
+        "mask_updates": 182,
+        "epoch": 3,
+        "batch": 5830
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 18200,
+        "mask_updates": 183,
+        "epoch": 3,
+        "batch": 5831,
+        "objective": 0.0056436751037836075
+      },
+      {
+        "event": "model_step",
+        "model_updates": 18201,
+        "mask_updates": 183,
+        "epoch": 3,
+        "batch": 5831
+      },
+      {
+        "event": "model_step",
+        "model_updates": 18300,
+        "mask_updates": 183,
+        "epoch": 3,
+        "batch": 5930
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 18300,
+        "mask_updates": 184,
+        "epoch": 3,
+        "batch": 5931,
+        "objective": 0.00589588051661849
+      },
+      {
+        "event": "model_step",
+        "model_updates": 18301,
+        "mask_updates": 184,
+        "epoch": 3,
+        "batch": 5931
+      },
+      {
+        "event": "model_step",
+        "model_updates": 18400,
+        "mask_updates": 184,
+        "epoch": 3,
+        "batch": 6030
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 18400,
+        "mask_updates": 185,
+        "epoch": 3,
+        "batch": 6031,
+        "objective": 0.0059118568897247314
+      },
+      {
+        "event": "model_step",
+        "model_updates": 18401,
+        "mask_updates": 185,
+        "epoch": 3,
+        "batch": 6031
+      },
+      {
+        "event": "model_step",
+        "model_updates": 18500,
+        "mask_updates": 185,
+        "epoch": 3,
+        "batch": 6130
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 18500,
+        "mask_updates": 186,
+        "epoch": 3,
+        "batch": 6131,
+        "objective": 0.006072400137782097
+      },
+      {
+        "event": "model_step",
+        "model_updates": 18501,
+        "mask_updates": 186,
+        "epoch": 3,
+        "batch": 6131
+      },
+      {
+        "event": "model_step",
+        "model_updates": 18600,
+        "mask_updates": 186,
+        "epoch": 4,
+        "batch": 45
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 18600,
+        "mask_updates": 187,
+        "epoch": 4,
+        "batch": 46,
+        "objective": 0.0069746049121022224
+      },
+      {
+        "event": "model_step",
+        "model_updates": 18601,
+        "mask_updates": 187,
+        "epoch": 4,
+        "batch": 46
+      },
+      {
+        "event": "model_step",
+        "model_updates": 18700,
+        "mask_updates": 187,
+        "epoch": 4,
+        "batch": 145
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 18700,
+        "mask_updates": 188,
+        "epoch": 4,
+        "batch": 146,
+        "objective": 0.005368602462112904
+      },
+      {
+        "event": "model_step",
+        "model_updates": 18701,
+        "mask_updates": 188,
+        "epoch": 4,
+        "batch": 146
+      },
+      {
+        "event": "model_step",
+        "model_updates": 18800,
+        "mask_updates": 188,
+        "epoch": 4,
+        "batch": 245
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 18800,
+        "mask_updates": 189,
+        "epoch": 4,
+        "batch": 246,
+        "objective": 0.005786294117569923
+      },
+      {
+        "event": "model_step",
+        "model_updates": 18801,
+        "mask_updates": 189,
+        "epoch": 4,
+        "batch": 246
+      },
+      {
+        "event": "model_step",
+        "model_updates": 18900,
+        "mask_updates": 189,
+        "epoch": 4,
+        "batch": 345
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 18900,
+        "mask_updates": 190,
+        "epoch": 4,
+        "batch": 346,
+        "objective": 0.005510360933840275
+      },
+      {
+        "event": "model_step",
+        "model_updates": 18901,
+        "mask_updates": 190,
+        "epoch": 4,
+        "batch": 346
+      },
+      {
+        "event": "model_step",
+        "model_updates": 19000,
+        "mask_updates": 190,
+        "epoch": 4,
+        "batch": 445
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 19000,
+        "mask_updates": 191,
+        "epoch": 4,
+        "batch": 446,
+        "objective": 0.0055274637416005135
+      },
+      {
+        "event": "model_step",
+        "model_updates": 19001,
+        "mask_updates": 191,
+        "epoch": 4,
+        "batch": 446
+      },
+      {
+        "event": "model_step",
+        "model_updates": 19100,
+        "mask_updates": 191,
+        "epoch": 4,
+        "batch": 545
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 19100,
+        "mask_updates": 192,
+        "epoch": 4,
+        "batch": 546,
+        "objective": 0.005741639994084835
+      },
+      {
+        "event": "model_step",
+        "model_updates": 19101,
+        "mask_updates": 192,
+        "epoch": 4,
+        "batch": 546
+      },
+      {
+        "event": "model_step",
+        "model_updates": 19200,
+        "mask_updates": 192,
+        "epoch": 4,
+        "batch": 645
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 19200,
+        "mask_updates": 193,
+        "epoch": 4,
+        "batch": 646,
+        "objective": 0.005874901078641415
+      },
+      {
+        "event": "model_step",
+        "model_updates": 19201,
+        "mask_updates": 193,
+        "epoch": 4,
+        "batch": 646
+      },
+      {
+        "event": "model_step",
+        "model_updates": 19300,
+        "mask_updates": 193,
+        "epoch": 4,
+        "batch": 745
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 19300,
+        "mask_updates": 194,
+        "epoch": 4,
+        "batch": 746,
+        "objective": 0.005342771299183369
+      },
+      {
+        "event": "model_step",
+        "model_updates": 19301,
+        "mask_updates": 194,
+        "epoch": 4,
+        "batch": 746
+      },
+      {
+        "event": "model_step",
+        "model_updates": 19400,
+        "mask_updates": 194,
+        "epoch": 4,
+        "batch": 845
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 19400,
+        "mask_updates": 195,
+        "epoch": 4,
+        "batch": 846,
+        "objective": 0.00519773131236434
+      },
+      {
+        "event": "model_step",
+        "model_updates": 19401,
+        "mask_updates": 195,
+        "epoch": 4,
+        "batch": 846
+      },
+      {
+        "event": "model_step",
+        "model_updates": 19500,
+        "mask_updates": 195,
+        "epoch": 4,
+        "batch": 945
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 19500,
+        "mask_updates": 196,
+        "epoch": 4,
+        "batch": 946,
+        "objective": 0.0054987771436572075
+      },
+      {
+        "event": "model_step",
+        "model_updates": 19501,
+        "mask_updates": 196,
+        "epoch": 4,
+        "batch": 946
+      },
+      {
+        "event": "model_step",
+        "model_updates": 19600,
+        "mask_updates": 196,
+        "epoch": 4,
+        "batch": 1045
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 19600,
+        "mask_updates": 197,
+        "epoch": 4,
+        "batch": 1046,
+        "objective": 0.005626580212265253
+      },
+      {
+        "event": "model_step",
+        "model_updates": 19601,
+        "mask_updates": 197,
+        "epoch": 4,
+        "batch": 1046
+      },
+      {
+        "event": "model_step",
+        "model_updates": 19700,
+        "mask_updates": 197,
+        "epoch": 4,
+        "batch": 1145
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 19700,
+        "mask_updates": 198,
+        "epoch": 4,
+        "batch": 1146,
+        "objective": 0.005408469121903181
+      },
+      {
+        "event": "model_step",
+        "model_updates": 19701,
+        "mask_updates": 198,
+        "epoch": 4,
+        "batch": 1146
+      },
+      {
+        "event": "model_step",
+        "model_updates": 19800,
+        "mask_updates": 198,
+        "epoch": 4,
+        "batch": 1245
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 19800,
+        "mask_updates": 199,
+        "epoch": 4,
+        "batch": 1246,
+        "objective": 0.005335394758731127
+      },
+      {
+        "event": "model_step",
+        "model_updates": 19801,
+        "mask_updates": 199,
+        "epoch": 4,
+        "batch": 1246
+      },
+      {
+        "event": "model_step",
+        "model_updates": 19900,
+        "mask_updates": 199,
+        "epoch": 4,
+        "batch": 1345
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 19900,
+        "mask_updates": 200,
+        "epoch": 4,
+        "batch": 1346,
+        "objective": 0.005601389333605766
+      },
+      {
+        "event": "model_step",
+        "model_updates": 19901,
+        "mask_updates": 200,
+        "epoch": 4,
+        "batch": 1346
+      },
+      {
+        "event": "model_step",
+        "model_updates": 20000,
+        "mask_updates": 200,
+        "epoch": 4,
+        "batch": 1445
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 20000,
+        "mask_updates": 201,
+        "epoch": 4,
+        "batch": 1446,
+        "objective": 0.005665530450642109
+      },
+      {
+        "event": "model_step",
+        "model_updates": 20001,
+        "mask_updates": 201,
+        "epoch": 4,
+        "batch": 1446
+      },
+      {
+        "event": "model_step",
+        "model_updates": 20100,
+        "mask_updates": 201,
+        "epoch": 4,
+        "batch": 1545
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 20100,
+        "mask_updates": 202,
+        "epoch": 4,
+        "batch": 1546,
+        "objective": 0.00534415990114212
+      },
+      {
+        "event": "model_step",
+        "model_updates": 20101,
+        "mask_updates": 202,
+        "epoch": 4,
+        "batch": 1546
+      },
+      {
+        "event": "model_step",
+        "model_updates": 20200,
+        "mask_updates": 202,
+        "epoch": 4,
+        "batch": 1645
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 20200,
+        "mask_updates": 203,
+        "epoch": 4,
+        "batch": 1646,
+        "objective": 0.005221806466579437
+      },
+      {
+        "event": "model_step",
+        "model_updates": 20201,
+        "mask_updates": 203,
+        "epoch": 4,
+        "batch": 1646
+      },
+      {
+        "event": "model_step",
+        "model_updates": 20300,
+        "mask_updates": 203,
+        "epoch": 4,
+        "batch": 1745
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 20300,
+        "mask_updates": 204,
+        "epoch": 4,
+        "batch": 1746,
+        "objective": 0.005546282045543194
+      },
+      {
+        "event": "model_step",
+        "model_updates": 20301,
+        "mask_updates": 204,
+        "epoch": 4,
+        "batch": 1746
+      },
+      {
+        "event": "model_step",
+        "model_updates": 20400,
+        "mask_updates": 204,
+        "epoch": 4,
+        "batch": 1845
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 20400,
+        "mask_updates": 205,
+        "epoch": 4,
+        "batch": 1846,
+        "objective": 0.005308968015015125
+      },
+      {
+        "event": "model_step",
+        "model_updates": 20401,
+        "mask_updates": 205,
+        "epoch": 4,
+        "batch": 1846
+      },
+      {
+        "event": "model_step",
+        "model_updates": 20500,
+        "mask_updates": 205,
+        "epoch": 4,
+        "batch": 1945
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 20500,
+        "mask_updates": 206,
+        "epoch": 4,
+        "batch": 1946,
+        "objective": 0.005585579201579094
+      },
+      {
+        "event": "model_step",
+        "model_updates": 20501,
+        "mask_updates": 206,
+        "epoch": 4,
+        "batch": 1946
+      },
+      {
+        "event": "model_step",
+        "model_updates": 20600,
+        "mask_updates": 206,
+        "epoch": 4,
+        "batch": 2045
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 20600,
+        "mask_updates": 207,
+        "epoch": 4,
+        "batch": 2046,
+        "objective": 0.005535012111067772
+      },
+      {
+        "event": "model_step",
+        "model_updates": 20601,
+        "mask_updates": 207,
+        "epoch": 4,
+        "batch": 2046
+      },
+      {
+        "event": "model_step",
+        "model_updates": 20700,
+        "mask_updates": 207,
+        "epoch": 4,
+        "batch": 2145
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 20700,
+        "mask_updates": 208,
+        "epoch": 4,
+        "batch": 2146,
+        "objective": 0.005481073632836342
+      },
+      {
+        "event": "model_step",
+        "model_updates": 20701,
+        "mask_updates": 208,
+        "epoch": 4,
+        "batch": 2146
+      },
+      {
+        "event": "model_step",
+        "model_updates": 20800,
+        "mask_updates": 208,
+        "epoch": 4,
+        "batch": 2245
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 20800,
+        "mask_updates": 209,
+        "epoch": 4,
+        "batch": 2246,
+        "objective": 0.005367929581552744
+      },
+      {
+        "event": "model_step",
+        "model_updates": 20801,
+        "mask_updates": 209,
+        "epoch": 4,
+        "batch": 2246
+      },
+      {
+        "event": "model_step",
+        "model_updates": 20900,
+        "mask_updates": 209,
+        "epoch": 4,
+        "batch": 2345
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 20900,
+        "mask_updates": 210,
+        "epoch": 4,
+        "batch": 2346,
+        "objective": 0.005150883924216032
+      },
+      {
+        "event": "model_step",
+        "model_updates": 20901,
+        "mask_updates": 210,
+        "epoch": 4,
+        "batch": 2346
+      },
+      {
+        "event": "model_step",
+        "model_updates": 21000,
+        "mask_updates": 210,
+        "epoch": 4,
+        "batch": 2445
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 21000,
+        "mask_updates": 211,
+        "epoch": 4,
+        "batch": 2446,
+        "objective": 0.005039762705564499
+      },
+      {
+        "event": "model_step",
+        "model_updates": 21001,
+        "mask_updates": 211,
+        "epoch": 4,
+        "batch": 2446
+      },
+      {
+        "event": "model_step",
+        "model_updates": 21100,
+        "mask_updates": 211,
+        "epoch": 4,
+        "batch": 2545
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 21100,
+        "mask_updates": 212,
+        "epoch": 4,
+        "batch": 2546,
+        "objective": 0.005320332944393158
+      },
+      {
+        "event": "model_step",
+        "model_updates": 21101,
+        "mask_updates": 212,
+        "epoch": 4,
+        "batch": 2546
+      },
+      {
+        "event": "model_step",
+        "model_updates": 21200,
+        "mask_updates": 212,
+        "epoch": 4,
+        "batch": 2645
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 21200,
+        "mask_updates": 213,
+        "epoch": 4,
+        "batch": 2646,
+        "objective": 0.005472374148666859
+      },
+      {
+        "event": "model_step",
+        "model_updates": 21201,
+        "mask_updates": 213,
+        "epoch": 4,
+        "batch": 2646
+      },
+      {
+        "event": "model_step",
+        "model_updates": 21300,
+        "mask_updates": 213,
+        "epoch": 4,
+        "batch": 2745
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 21300,
+        "mask_updates": 214,
+        "epoch": 4,
+        "batch": 2746,
+        "objective": 0.0056164804846048355
+      },
+      {
+        "event": "model_step",
+        "model_updates": 21301,
+        "mask_updates": 214,
+        "epoch": 4,
+        "batch": 2746
+      },
+      {
+        "event": "model_step",
+        "model_updates": 21400,
+        "mask_updates": 214,
+        "epoch": 4,
+        "batch": 2845
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 21400,
+        "mask_updates": 215,
+        "epoch": 4,
+        "batch": 2846,
+        "objective": 0.006303099915385246
+      },
+      {
+        "event": "model_step",
+        "model_updates": 21401,
+        "mask_updates": 215,
+        "epoch": 4,
+        "batch": 2846
+      },
+      {
+        "event": "model_step",
+        "model_updates": 21500,
+        "mask_updates": 215,
+        "epoch": 4,
+        "batch": 2945
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 21500,
+        "mask_updates": 216,
+        "epoch": 4,
+        "batch": 2946,
+        "objective": 0.005538491997867823
+      },
+      {
+        "event": "model_step",
+        "model_updates": 21501,
+        "mask_updates": 216,
+        "epoch": 4,
+        "batch": 2946
+      },
+      {
+        "event": "model_step",
+        "model_updates": 21600,
+        "mask_updates": 216,
+        "epoch": 4,
+        "batch": 3045
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 21600,
+        "mask_updates": 217,
+        "epoch": 4,
+        "batch": 3046,
+        "objective": 0.0054663000628352165
+      },
+      {
+        "event": "model_step",
+        "model_updates": 21601,
+        "mask_updates": 217,
+        "epoch": 4,
+        "batch": 3046
+      },
+      {
+        "event": "model_step",
+        "model_updates": 21700,
+        "mask_updates": 217,
+        "epoch": 4,
+        "batch": 3145
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 21700,
+        "mask_updates": 218,
+        "epoch": 4,
+        "batch": 3146,
+        "objective": 0.0054832808673381805
+      },
+      {
+        "event": "model_step",
+        "model_updates": 21701,
+        "mask_updates": 218,
+        "epoch": 4,
+        "batch": 3146
+      },
+      {
+        "event": "model_step",
+        "model_updates": 21800,
+        "mask_updates": 218,
+        "epoch": 4,
+        "batch": 3245
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 21800,
+        "mask_updates": 219,
+        "epoch": 4,
+        "batch": 3246,
+        "objective": 0.00546932453289628
+      },
+      {
+        "event": "model_step",
+        "model_updates": 21801,
+        "mask_updates": 219,
+        "epoch": 4,
+        "batch": 3246
+      },
+      {
+        "event": "model_step",
+        "model_updates": 21900,
+        "mask_updates": 219,
+        "epoch": 4,
+        "batch": 3345
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 21900,
+        "mask_updates": 220,
+        "epoch": 4,
+        "batch": 3346,
+        "objective": 0.005159731023013592
+      },
+      {
+        "event": "model_step",
+        "model_updates": 21901,
+        "mask_updates": 220,
+        "epoch": 4,
+        "batch": 3346
+      },
+      {
+        "event": "model_step",
+        "model_updates": 22000,
+        "mask_updates": 220,
+        "epoch": 4,
+        "batch": 3445
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 22000,
+        "mask_updates": 221,
+        "epoch": 4,
+        "batch": 3446,
+        "objective": 0.00527442479506135
+      },
+      {
+        "event": "model_step",
+        "model_updates": 22001,
+        "mask_updates": 221,
+        "epoch": 4,
+        "batch": 3446
+      },
+      {
+        "event": "model_step",
+        "model_updates": 22100,
+        "mask_updates": 221,
+        "epoch": 4,
+        "batch": 3545
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 22100,
+        "mask_updates": 222,
+        "epoch": 4,
+        "batch": 3546,
+        "objective": 0.005283558741211891
+      },
+      {
+        "event": "model_step",
+        "model_updates": 22101,
+        "mask_updates": 222,
+        "epoch": 4,
+        "batch": 3546
+      },
+      {
+        "event": "model_step",
+        "model_updates": 22200,
+        "mask_updates": 222,
+        "epoch": 4,
+        "batch": 3645
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 22200,
+        "mask_updates": 223,
+        "epoch": 4,
+        "batch": 3646,
+        "objective": 0.005323790945112705
+      },
+      {
+        "event": "model_step",
+        "model_updates": 22201,
+        "mask_updates": 223,
+        "epoch": 4,
+        "batch": 3646
+      },
+      {
+        "event": "model_step",
+        "model_updates": 22300,
+        "mask_updates": 223,
+        "epoch": 4,
+        "batch": 3745
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 22300,
+        "mask_updates": 224,
+        "epoch": 4,
+        "batch": 3746,
+        "objective": 0.00526267196983099
+      },
+      {
+        "event": "model_step",
+        "model_updates": 22301,
+        "mask_updates": 224,
+        "epoch": 4,
+        "batch": 3746
+      },
+      {
+        "event": "model_step",
+        "model_updates": 22400,
+        "mask_updates": 224,
+        "epoch": 4,
+        "batch": 3845
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 22400,
+        "mask_updates": 225,
+        "epoch": 4,
+        "batch": 3846,
+        "objective": 0.0054673198610544205
+      },
+      {
+        "event": "model_step",
+        "model_updates": 22401,
+        "mask_updates": 225,
+        "epoch": 4,
+        "batch": 3846
+      },
+      {
+        "event": "model_step",
+        "model_updates": 22500,
+        "mask_updates": 225,
+        "epoch": 4,
+        "batch": 3945
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 22500,
+        "mask_updates": 226,
+        "epoch": 4,
+        "batch": 3946,
+        "objective": 0.005313489586114883
+      },
+      {
+        "event": "model_step",
+        "model_updates": 22501,
+        "mask_updates": 226,
+        "epoch": 4,
+        "batch": 3946
+      },
+      {
+        "event": "model_step",
+        "model_updates": 22600,
+        "mask_updates": 226,
+        "epoch": 4,
+        "batch": 4045
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 22600,
+        "mask_updates": 227,
+        "epoch": 4,
+        "batch": 4046,
+        "objective": 0.005432873498648405
+      },
+      {
+        "event": "model_step",
+        "model_updates": 22601,
+        "mask_updates": 227,
+        "epoch": 4,
+        "batch": 4046
+      },
+      {
+        "event": "model_step",
+        "model_updates": 22700,
+        "mask_updates": 227,
+        "epoch": 4,
+        "batch": 4145
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 22700,
+        "mask_updates": 228,
+        "epoch": 4,
+        "batch": 4146,
+        "objective": 0.00589974969625473
+      },
+      {
+        "event": "model_step",
+        "model_updates": 22701,
+        "mask_updates": 228,
+        "epoch": 4,
+        "batch": 4146
+      },
+      {
+        "event": "model_step",
+        "model_updates": 22800,
+        "mask_updates": 228,
+        "epoch": 4,
+        "batch": 4245
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 22800,
+        "mask_updates": 229,
+        "epoch": 4,
+        "batch": 4246,
+        "objective": 0.005244187545031309
+      },
+      {
+        "event": "model_step",
+        "model_updates": 22801,
+        "mask_updates": 229,
+        "epoch": 4,
+        "batch": 4246
+      },
+      {
+        "event": "model_step",
+        "model_updates": 22900,
+        "mask_updates": 229,
+        "epoch": 4,
+        "batch": 4345
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 22900,
+        "mask_updates": 230,
+        "epoch": 4,
+        "batch": 4346,
+        "objective": 0.005367990583181381
+      },
+      {
+        "event": "model_step",
+        "model_updates": 22901,
+        "mask_updates": 230,
+        "epoch": 4,
+        "batch": 4346
+      },
+      {
+        "event": "model_step",
+        "model_updates": 23000,
+        "mask_updates": 230,
+        "epoch": 4,
+        "batch": 4445
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 23000,
+        "mask_updates": 231,
+        "epoch": 4,
+        "batch": 4446,
+        "objective": 0.005479968152940273
+      },
+      {
+        "event": "model_step",
+        "model_updates": 23001,
+        "mask_updates": 231,
+        "epoch": 4,
+        "batch": 4446
+      },
+      {
+        "event": "model_step",
+        "model_updates": 23100,
+        "mask_updates": 231,
+        "epoch": 4,
+        "batch": 4545
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 23100,
+        "mask_updates": 232,
+        "epoch": 4,
+        "batch": 4546,
+        "objective": 0.005131561309099197
+      },
+      {
+        "event": "model_step",
+        "model_updates": 23101,
+        "mask_updates": 232,
+        "epoch": 4,
+        "batch": 4546
+      },
+      {
+        "event": "model_step",
+        "model_updates": 23200,
+        "mask_updates": 232,
+        "epoch": 4,
+        "batch": 4645
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 23200,
+        "mask_updates": 233,
+        "epoch": 4,
+        "batch": 4646,
+        "objective": 0.0052337609231472015
+      },
+      {
+        "event": "model_step",
+        "model_updates": 23201,
+        "mask_updates": 233,
+        "epoch": 4,
+        "batch": 4646
+      },
+      {
+        "event": "model_step",
+        "model_updates": 23300,
+        "mask_updates": 233,
+        "epoch": 4,
+        "batch": 4745
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 23300,
+        "mask_updates": 234,
+        "epoch": 4,
+        "batch": 4746,
+        "objective": 0.00539497472345829
+      },
+      {
+        "event": "model_step",
+        "model_updates": 23301,
+        "mask_updates": 234,
+        "epoch": 4,
+        "batch": 4746
+      },
+      {
+        "event": "model_step",
+        "model_updates": 23400,
+        "mask_updates": 234,
+        "epoch": 4,
+        "batch": 4845
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 23400,
+        "mask_updates": 235,
+        "epoch": 4,
+        "batch": 4846,
+        "objective": 0.005398367531597614
+      },
+      {
+        "event": "model_step",
+        "model_updates": 23401,
+        "mask_updates": 235,
+        "epoch": 4,
+        "batch": 4846
+      },
+      {
+        "event": "model_step",
+        "model_updates": 23500,
+        "mask_updates": 235,
+        "epoch": 4,
+        "batch": 4945
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 23500,
+        "mask_updates": 236,
+        "epoch": 4,
+        "batch": 4946,
+        "objective": 0.005561237223446369
+      },
+      {
+        "event": "model_step",
+        "model_updates": 23501,
+        "mask_updates": 236,
+        "epoch": 4,
+        "batch": 4946
+      },
+      {
+        "event": "model_step",
+        "model_updates": 23600,
+        "mask_updates": 236,
+        "epoch": 4,
+        "batch": 5045
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 23600,
+        "mask_updates": 237,
+        "epoch": 4,
+        "batch": 5046,
+        "objective": 0.005131659097969532
+      },
+      {
+        "event": "model_step",
+        "model_updates": 23601,
+        "mask_updates": 237,
+        "epoch": 4,
+        "batch": 5046
+      },
+      {
+        "event": "model_step",
+        "model_updates": 23700,
+        "mask_updates": 237,
+        "epoch": 4,
+        "batch": 5145
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 23700,
+        "mask_updates": 238,
+        "epoch": 4,
+        "batch": 5146,
+        "objective": 0.0049959346652030945
+      },
+      {
+        "event": "model_step",
+        "model_updates": 23701,
+        "mask_updates": 238,
+        "epoch": 4,
+        "batch": 5146
+      },
+      {
+        "event": "model_step",
+        "model_updates": 23800,
+        "mask_updates": 238,
+        "epoch": 4,
+        "batch": 5245
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 23800,
+        "mask_updates": 239,
+        "epoch": 4,
+        "batch": 5246,
+        "objective": 0.005227614659816027
+      },
+      {
+        "event": "model_step",
+        "model_updates": 23801,
+        "mask_updates": 239,
+        "epoch": 4,
+        "batch": 5246
+      },
+      {
+        "event": "model_step",
+        "model_updates": 23900,
+        "mask_updates": 239,
+        "epoch": 4,
+        "batch": 5345
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 23900,
+        "mask_updates": 240,
+        "epoch": 4,
+        "batch": 5346,
+        "objective": 0.005201063118875027
+      },
+      {
+        "event": "model_step",
+        "model_updates": 23901,
+        "mask_updates": 240,
+        "epoch": 4,
+        "batch": 5346
+      },
+      {
+        "event": "model_step",
+        "model_updates": 24000,
+        "mask_updates": 240,
+        "epoch": 4,
+        "batch": 5445
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 24000,
+        "mask_updates": 241,
+        "epoch": 4,
+        "batch": 5446,
+        "objective": 0.00538239162415266
+      },
+      {
+        "event": "model_step",
+        "model_updates": 24001,
+        "mask_updates": 241,
+        "epoch": 4,
+        "batch": 5446
+      },
+      {
+        "event": "model_step",
+        "model_updates": 24100,
+        "mask_updates": 241,
+        "epoch": 4,
+        "batch": 5545
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 24100,
+        "mask_updates": 242,
+        "epoch": 4,
+        "batch": 5546,
+        "objective": 0.0051337359473109245
+      },
+      {
+        "event": "model_step",
+        "model_updates": 24101,
+        "mask_updates": 242,
+        "epoch": 4,
+        "batch": 5546
+      },
+      {
+        "event": "model_step",
+        "model_updates": 24200,
+        "mask_updates": 242,
+        "epoch": 4,
+        "batch": 5645
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 24200,
+        "mask_updates": 243,
+        "epoch": 4,
+        "batch": 5646,
+        "objective": 0.00506674824282527
+      },
+      {
+        "event": "model_step",
+        "model_updates": 24201,
+        "mask_updates": 243,
+        "epoch": 4,
+        "batch": 5646
+      },
+      {
+        "event": "model_step",
+        "model_updates": 24300,
+        "mask_updates": 243,
+        "epoch": 4,
+        "batch": 5745
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 24300,
+        "mask_updates": 244,
+        "epoch": 4,
+        "batch": 5746,
+        "objective": 0.004924347158521414
+      },
+      {
+        "event": "model_step",
+        "model_updates": 24301,
+        "mask_updates": 244,
+        "epoch": 4,
+        "batch": 5746
+      },
+      {
+        "event": "model_step",
+        "model_updates": 24400,
+        "mask_updates": 244,
+        "epoch": 4,
+        "batch": 5845
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 24400,
+        "mask_updates": 245,
+        "epoch": 4,
+        "batch": 5846,
+        "objective": 0.005320325493812561
+      },
+      {
+        "event": "model_step",
+        "model_updates": 24401,
+        "mask_updates": 245,
+        "epoch": 4,
+        "batch": 5846
+      },
+      {
+        "event": "model_step",
+        "model_updates": 24500,
+        "mask_updates": 245,
+        "epoch": 4,
+        "batch": 5945
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 24500,
+        "mask_updates": 246,
+        "epoch": 4,
+        "batch": 5946,
+        "objective": 0.005211058538407087
+      },
+      {
+        "event": "model_step",
+        "model_updates": 24501,
+        "mask_updates": 246,
+        "epoch": 4,
+        "batch": 5946
+      },
+      {
+        "event": "model_step",
+        "model_updates": 24600,
+        "mask_updates": 246,
+        "epoch": 4,
+        "batch": 6045
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 24600,
+        "mask_updates": 247,
+        "epoch": 4,
+        "batch": 6046,
+        "objective": 0.005106472875922918
+      },
+      {
+        "event": "model_step",
+        "model_updates": 24601,
+        "mask_updates": 247,
+        "epoch": 4,
+        "batch": 6046
+      },
+      {
+        "event": "model_step",
+        "model_updates": 24700,
+        "mask_updates": 247,
+        "epoch": 4,
+        "batch": 6145
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 24700,
+        "mask_updates": 248,
+        "epoch": 4,
+        "batch": 6146,
+        "objective": 0.0051652779802680016
+      },
+      {
+        "event": "model_step",
+        "model_updates": 24701,
+        "mask_updates": 248,
+        "epoch": 4,
+        "batch": 6146
+      },
+      {
+        "event": "model_step",
+        "model_updates": 24800,
+        "mask_updates": 248,
+        "epoch": 5,
+        "batch": 60
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 24800,
+        "mask_updates": 249,
+        "epoch": 5,
+        "batch": 61,
+        "objective": 0.005380093120038509
+      },
+      {
+        "event": "model_step",
+        "model_updates": 24801,
+        "mask_updates": 249,
+        "epoch": 5,
+        "batch": 61
+      },
+      {
+        "event": "model_step",
+        "model_updates": 24900,
+        "mask_updates": 249,
+        "epoch": 5,
+        "batch": 160
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 24900,
+        "mask_updates": 250,
+        "epoch": 5,
+        "batch": 161,
+        "objective": 0.005041014403104782
+      },
+      {
+        "event": "model_step",
+        "model_updates": 24901,
+        "mask_updates": 250,
+        "epoch": 5,
+        "batch": 161
+      },
+      {
+        "event": "model_step",
+        "model_updates": 25000,
+        "mask_updates": 250,
+        "epoch": 5,
+        "batch": 260
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 25000,
+        "mask_updates": 251,
+        "epoch": 5,
+        "batch": 261,
+        "objective": 0.005199299193918705
+      },
+      {
+        "event": "model_step",
+        "model_updates": 25001,
+        "mask_updates": 251,
+        "epoch": 5,
+        "batch": 261
+      },
+      {
+        "event": "model_step",
+        "model_updates": 25100,
+        "mask_updates": 251,
+        "epoch": 5,
+        "batch": 360
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 25100,
+        "mask_updates": 252,
+        "epoch": 5,
+        "batch": 361,
+        "objective": 0.004962591454386711
+      },
+      {
+        "event": "model_step",
+        "model_updates": 25101,
+        "mask_updates": 252,
+        "epoch": 5,
+        "batch": 361
+      },
+      {
+        "event": "model_step",
+        "model_updates": 25200,
+        "mask_updates": 252,
+        "epoch": 5,
+        "batch": 460
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 25200,
+        "mask_updates": 253,
+        "epoch": 5,
+        "batch": 461,
+        "objective": 0.005286273546516895
+      },
+      {
+        "event": "model_step",
+        "model_updates": 25201,
+        "mask_updates": 253,
+        "epoch": 5,
+        "batch": 461
+      },
+      {
+        "event": "model_step",
+        "model_updates": 25300,
+        "mask_updates": 253,
+        "epoch": 5,
+        "batch": 560
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 25300,
+        "mask_updates": 254,
+        "epoch": 5,
+        "batch": 561,
+        "objective": 0.0052328333258628845
+      },
+      {
+        "event": "model_step",
+        "model_updates": 25301,
+        "mask_updates": 254,
+        "epoch": 5,
+        "batch": 561
+      },
+      {
+        "event": "model_step",
+        "model_updates": 25400,
+        "mask_updates": 254,
+        "epoch": 5,
+        "batch": 660
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 25400,
+        "mask_updates": 255,
+        "epoch": 5,
+        "batch": 661,
+        "objective": 0.005262404680252075
+      },
+      {
+        "event": "model_step",
+        "model_updates": 25401,
+        "mask_updates": 255,
+        "epoch": 5,
+        "batch": 661
+      },
+      {
+        "event": "model_step",
+        "model_updates": 25500,
+        "mask_updates": 255,
+        "epoch": 5,
+        "batch": 760
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 25500,
+        "mask_updates": 256,
+        "epoch": 5,
+        "batch": 761,
+        "objective": 0.005065148696303368
+      },
+      {
+        "event": "model_step",
+        "model_updates": 25501,
+        "mask_updates": 256,
+        "epoch": 5,
+        "batch": 761
+      },
+      {
+        "event": "model_step",
+        "model_updates": 25600,
+        "mask_updates": 256,
+        "epoch": 5,
+        "batch": 860
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 25600,
+        "mask_updates": 257,
+        "epoch": 5,
+        "batch": 861,
+        "objective": 0.005082149989902973
+      },
+      {
+        "event": "model_step",
+        "model_updates": 25601,
+        "mask_updates": 257,
+        "epoch": 5,
+        "batch": 861
+      },
+      {
+        "event": "model_step",
+        "model_updates": 25700,
+        "mask_updates": 257,
+        "epoch": 5,
+        "batch": 960
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 25700,
+        "mask_updates": 258,
+        "epoch": 5,
+        "batch": 961,
+        "objective": 0.005278030876070261
+      },
+      {
+        "event": "model_step",
+        "model_updates": 25701,
+        "mask_updates": 258,
+        "epoch": 5,
+        "batch": 961
+      },
+      {
+        "event": "model_step",
+        "model_updates": 25800,
+        "mask_updates": 258,
+        "epoch": 5,
+        "batch": 1060
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 25800,
+        "mask_updates": 259,
+        "epoch": 5,
+        "batch": 1061,
+        "objective": 0.005183157976716757
+      },
+      {
+        "event": "model_step",
+        "model_updates": 25801,
+        "mask_updates": 259,
+        "epoch": 5,
+        "batch": 1061
+      },
+      {
+        "event": "model_step",
+        "model_updates": 25900,
+        "mask_updates": 259,
+        "epoch": 5,
+        "batch": 1160
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 25900,
+        "mask_updates": 260,
+        "epoch": 5,
+        "batch": 1161,
+        "objective": 0.005077301990240812
+      },
+      {
+        "event": "model_step",
+        "model_updates": 25901,
+        "mask_updates": 260,
+        "epoch": 5,
+        "batch": 1161
+      },
+      {
+        "event": "model_step",
+        "model_updates": 26000,
+        "mask_updates": 260,
+        "epoch": 5,
+        "batch": 1260
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 26000,
+        "mask_updates": 261,
+        "epoch": 5,
+        "batch": 1261,
+        "objective": 0.005062652286142111
+      },
+      {
+        "event": "model_step",
+        "model_updates": 26001,
+        "mask_updates": 261,
+        "epoch": 5,
+        "batch": 1261
+      },
+      {
+        "event": "model_step",
+        "model_updates": 26100,
+        "mask_updates": 261,
+        "epoch": 5,
+        "batch": 1360
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 26100,
+        "mask_updates": 262,
+        "epoch": 5,
+        "batch": 1361,
+        "objective": 0.005655794404447079
+      },
+      {
+        "event": "model_step",
+        "model_updates": 26101,
+        "mask_updates": 262,
+        "epoch": 5,
+        "batch": 1361
+      },
+      {
+        "event": "model_step",
+        "model_updates": 26200,
+        "mask_updates": 262,
+        "epoch": 5,
+        "batch": 1460
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 26200,
+        "mask_updates": 263,
+        "epoch": 5,
+        "batch": 1461,
+        "objective": 0.00513951200991869
+      },
+      {
+        "event": "model_step",
+        "model_updates": 26201,
+        "mask_updates": 263,
+        "epoch": 5,
+        "batch": 1461
+      },
+      {
+        "event": "model_step",
+        "model_updates": 26300,
+        "mask_updates": 263,
+        "epoch": 5,
+        "batch": 1560
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 26300,
+        "mask_updates": 264,
+        "epoch": 5,
+        "batch": 1561,
+        "objective": 0.005055650137364864
+      },
+      {
+        "event": "model_step",
+        "model_updates": 26301,
+        "mask_updates": 264,
+        "epoch": 5,
+        "batch": 1561
+      },
+      {
+        "event": "model_step",
+        "model_updates": 26400,
+        "mask_updates": 264,
+        "epoch": 5,
+        "batch": 1660
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 26400,
+        "mask_updates": 265,
+        "epoch": 5,
+        "batch": 1661,
+        "objective": 0.004908646456897259
+      },
+      {
+        "event": "model_step",
+        "model_updates": 26401,
+        "mask_updates": 265,
+        "epoch": 5,
+        "batch": 1661
+      },
+      {
+        "event": "model_step",
+        "model_updates": 26500,
+        "mask_updates": 265,
+        "epoch": 5,
+        "batch": 1760
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 26500,
+        "mask_updates": 266,
+        "epoch": 5,
+        "batch": 1761,
+        "objective": 0.005456310696899891
+      },
+      {
+        "event": "model_step",
+        "model_updates": 26501,
+        "mask_updates": 266,
+        "epoch": 5,
+        "batch": 1761
+      },
+      {
+        "event": "model_step",
+        "model_updates": 26600,
+        "mask_updates": 266,
+        "epoch": 5,
+        "batch": 1860
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 26600,
+        "mask_updates": 267,
+        "epoch": 5,
+        "batch": 1861,
+        "objective": 0.005125298164784908
+      },
+      {
+        "event": "model_step",
+        "model_updates": 26601,
+        "mask_updates": 267,
+        "epoch": 5,
+        "batch": 1861
+      },
+      {
+        "event": "model_step",
+        "model_updates": 26700,
+        "mask_updates": 267,
+        "epoch": 5,
+        "batch": 1960
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 26700,
+        "mask_updates": 268,
+        "epoch": 5,
+        "batch": 1961,
+        "objective": 0.0055454811081290245
+      },
+      {
+        "event": "model_step",
+        "model_updates": 26701,
+        "mask_updates": 268,
+        "epoch": 5,
+        "batch": 1961
+      },
+      {
+        "event": "model_step",
+        "model_updates": 26800,
+        "mask_updates": 268,
+        "epoch": 5,
+        "batch": 2060
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 26800,
+        "mask_updates": 269,
+        "epoch": 5,
+        "batch": 2061,
+        "objective": 0.0048471540212631226
+      },
+      {
+        "event": "model_step",
+        "model_updates": 26801,
+        "mask_updates": 269,
+        "epoch": 5,
+        "batch": 2061
+      },
+      {
+        "event": "model_step",
+        "model_updates": 26900,
+        "mask_updates": 269,
+        "epoch": 5,
+        "batch": 2160
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 26900,
+        "mask_updates": 270,
+        "epoch": 5,
+        "batch": 2161,
+        "objective": 0.0050726174376904964
+      },
+      {
+        "event": "model_step",
+        "model_updates": 26901,
+        "mask_updates": 270,
+        "epoch": 5,
+        "batch": 2161
+      },
+      {
+        "event": "model_step",
+        "model_updates": 27000,
+        "mask_updates": 270,
+        "epoch": 5,
+        "batch": 2260
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 27000,
+        "mask_updates": 271,
+        "epoch": 5,
+        "batch": 2261,
+        "objective": 0.004730892367660999
+      },
+      {
+        "event": "model_step",
+        "model_updates": 27001,
+        "mask_updates": 271,
+        "epoch": 5,
+        "batch": 2261
+      },
+      {
+        "event": "model_step",
+        "model_updates": 27100,
+        "mask_updates": 271,
+        "epoch": 5,
+        "batch": 2360
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 27100,
+        "mask_updates": 272,
+        "epoch": 5,
+        "batch": 2361,
+        "objective": 0.004887349903583527
+      },
+      {
+        "event": "model_step",
+        "model_updates": 27101,
+        "mask_updates": 272,
+        "epoch": 5,
+        "batch": 2361
+      },
+      {
+        "event": "model_step",
+        "model_updates": 27200,
+        "mask_updates": 272,
+        "epoch": 5,
+        "batch": 2460
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 27200,
+        "mask_updates": 273,
+        "epoch": 5,
+        "batch": 2461,
+        "objective": 0.005415927153080702
+      },
+      {
+        "event": "model_step",
+        "model_updates": 27201,
+        "mask_updates": 273,
+        "epoch": 5,
+        "batch": 2461
+      },
+      {
+        "event": "model_step",
+        "model_updates": 27300,
+        "mask_updates": 273,
+        "epoch": 5,
+        "batch": 2560
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 27300,
+        "mask_updates": 274,
+        "epoch": 5,
+        "batch": 2561,
+        "objective": 0.005355944857001305
+      },
+      {
+        "event": "model_step",
+        "model_updates": 27301,
+        "mask_updates": 274,
+        "epoch": 5,
+        "batch": 2561
+      },
+      {
+        "event": "model_step",
+        "model_updates": 27400,
+        "mask_updates": 274,
+        "epoch": 5,
+        "batch": 2660
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 27400,
+        "mask_updates": 275,
+        "epoch": 5,
+        "batch": 2661,
+        "objective": 0.00493472209200263
+      },
+      {
+        "event": "model_step",
+        "model_updates": 27401,
+        "mask_updates": 275,
+        "epoch": 5,
+        "batch": 2661
+      },
+      {
+        "event": "model_step",
+        "model_updates": 27500,
+        "mask_updates": 275,
+        "epoch": 5,
+        "batch": 2760
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 27500,
+        "mask_updates": 276,
+        "epoch": 5,
+        "batch": 2761,
+        "objective": 0.005457804538309574
+      },
+      {
+        "event": "model_step",
+        "model_updates": 27501,
+        "mask_updates": 276,
+        "epoch": 5,
+        "batch": 2761
+      },
+      {
+        "event": "model_step",
+        "model_updates": 27600,
+        "mask_updates": 276,
+        "epoch": 5,
+        "batch": 2860
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 27600,
+        "mask_updates": 277,
+        "epoch": 5,
+        "batch": 2861,
+        "objective": 0.005051825195550919
+      },
+      {
+        "event": "model_step",
+        "model_updates": 27601,
+        "mask_updates": 277,
+        "epoch": 5,
+        "batch": 2861
+      },
+      {
+        "event": "model_step",
+        "model_updates": 27700,
+        "mask_updates": 277,
+        "epoch": 5,
+        "batch": 2960
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 27700,
+        "mask_updates": 278,
+        "epoch": 5,
+        "batch": 2961,
+        "objective": 0.005178040824830532
+      },
+      {
+        "event": "model_step",
+        "model_updates": 27701,
+        "mask_updates": 278,
+        "epoch": 5,
+        "batch": 2961
+      },
+      {
+        "event": "model_step",
+        "model_updates": 27800,
+        "mask_updates": 278,
+        "epoch": 5,
+        "batch": 3060
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 27800,
+        "mask_updates": 279,
+        "epoch": 5,
+        "batch": 3061,
+        "objective": 0.004873925819993019
+      },
+      {
+        "event": "model_step",
+        "model_updates": 27801,
+        "mask_updates": 279,
+        "epoch": 5,
+        "batch": 3061
+      },
+      {
+        "event": "model_step",
+        "model_updates": 27900,
+        "mask_updates": 279,
+        "epoch": 5,
+        "batch": 3160
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 27900,
+        "mask_updates": 280,
+        "epoch": 5,
+        "batch": 3161,
+        "objective": 0.004778617061674595
+      },
+      {
+        "event": "model_step",
+        "model_updates": 27901,
+        "mask_updates": 280,
+        "epoch": 5,
+        "batch": 3161
+      },
+      {
+        "event": "model_step",
+        "model_updates": 28000,
+        "mask_updates": 280,
+        "epoch": 5,
+        "batch": 3260
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 28000,
+        "mask_updates": 281,
+        "epoch": 5,
+        "batch": 3261,
+        "objective": 0.004923217464238405
+      },
+      {
+        "event": "model_step",
+        "model_updates": 28001,
+        "mask_updates": 281,
+        "epoch": 5,
+        "batch": 3261
+      },
+      {
+        "event": "model_step",
+        "model_updates": 28100,
+        "mask_updates": 281,
+        "epoch": 5,
+        "batch": 3360
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 28100,
+        "mask_updates": 282,
+        "epoch": 5,
+        "batch": 3361,
+        "objective": 0.004881266970187426
+      },
+      {
+        "event": "model_step",
+        "model_updates": 28101,
+        "mask_updates": 282,
+        "epoch": 5,
+        "batch": 3361
+      },
+      {
+        "event": "model_step",
+        "model_updates": 28200,
+        "mask_updates": 282,
+        "epoch": 5,
+        "batch": 3460
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 28200,
+        "mask_updates": 283,
+        "epoch": 5,
+        "batch": 3461,
+        "objective": 0.0049281734973192215
+      },
+      {
+        "event": "model_step",
+        "model_updates": 28201,
+        "mask_updates": 283,
+        "epoch": 5,
+        "batch": 3461
+      },
+      {
+        "event": "model_step",
+        "model_updates": 28300,
+        "mask_updates": 283,
+        "epoch": 5,
+        "batch": 3560
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 28300,
+        "mask_updates": 284,
+        "epoch": 5,
+        "batch": 3561,
+        "objective": 0.005115514621138573
+      },
+      {
+        "event": "model_step",
+        "model_updates": 28301,
+        "mask_updates": 284,
+        "epoch": 5,
+        "batch": 3561
+      },
+      {
+        "event": "model_step",
+        "model_updates": 28400,
+        "mask_updates": 284,
+        "epoch": 5,
+        "batch": 3660
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 28400,
+        "mask_updates": 285,
+        "epoch": 5,
+        "batch": 3661,
+        "objective": 0.00530492328107357
+      },
+      {
+        "event": "model_step",
+        "model_updates": 28401,
+        "mask_updates": 285,
+        "epoch": 5,
+        "batch": 3661
+      },
+      {
+        "event": "model_step",
+        "model_updates": 28500,
+        "mask_updates": 285,
+        "epoch": 5,
+        "batch": 3760
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 28500,
+        "mask_updates": 286,
+        "epoch": 5,
+        "batch": 3761,
+        "objective": 0.005103789269924164
+      },
+      {
+        "event": "model_step",
+        "model_updates": 28501,
+        "mask_updates": 286,
+        "epoch": 5,
+        "batch": 3761
+      },
+      {
+        "event": "model_step",
+        "model_updates": 28600,
+        "mask_updates": 286,
+        "epoch": 5,
+        "batch": 3860
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 28600,
+        "mask_updates": 287,
+        "epoch": 5,
+        "batch": 3861,
+        "objective": 0.005053561646491289
+      },
+      {
+        "event": "model_step",
+        "model_updates": 28601,
+        "mask_updates": 287,
+        "epoch": 5,
+        "batch": 3861
+      },
+      {
+        "event": "model_step",
+        "model_updates": 28700,
+        "mask_updates": 287,
+        "epoch": 5,
+        "batch": 3960
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 28700,
+        "mask_updates": 288,
+        "epoch": 5,
+        "batch": 3961,
+        "objective": 0.005067405290901661
+      },
+      {
+        "event": "model_step",
+        "model_updates": 28701,
+        "mask_updates": 288,
+        "epoch": 5,
+        "batch": 3961
+      },
+      {
+        "event": "model_step",
+        "model_updates": 28800,
+        "mask_updates": 288,
+        "epoch": 5,
+        "batch": 4060
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 28800,
+        "mask_updates": 289,
+        "epoch": 5,
+        "batch": 4061,
+        "objective": 0.0049973176792263985
+      },
+      {
+        "event": "model_step",
+        "model_updates": 28801,
+        "mask_updates": 289,
+        "epoch": 5,
+        "batch": 4061
+      },
+      {
+        "event": "model_step",
+        "model_updates": 28900,
+        "mask_updates": 289,
+        "epoch": 5,
+        "batch": 4160
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 28900,
+        "mask_updates": 290,
+        "epoch": 5,
+        "batch": 4161,
+        "objective": 0.004960616584867239
+      },
+      {
+        "event": "model_step",
+        "model_updates": 28901,
+        "mask_updates": 290,
+        "epoch": 5,
+        "batch": 4161
+      },
+      {
+        "event": "model_step",
+        "model_updates": 29000,
+        "mask_updates": 290,
+        "epoch": 5,
+        "batch": 4260
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 29000,
+        "mask_updates": 291,
+        "epoch": 5,
+        "batch": 4261,
+        "objective": 0.005161473527550697
+      },
+      {
+        "event": "model_step",
+        "model_updates": 29001,
+        "mask_updates": 291,
+        "epoch": 5,
+        "batch": 4261
+      },
+      {
+        "event": "model_step",
+        "model_updates": 29100,
+        "mask_updates": 291,
+        "epoch": 5,
+        "batch": 4360
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 29100,
+        "mask_updates": 292,
+        "epoch": 5,
+        "batch": 4361,
+        "objective": 0.0048966193571686745
+      },
+      {
+        "event": "model_step",
+        "model_updates": 29101,
+        "mask_updates": 292,
+        "epoch": 5,
+        "batch": 4361
+      },
+      {
+        "event": "model_step",
+        "model_updates": 29200,
+        "mask_updates": 292,
+        "epoch": 5,
+        "batch": 4460
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 29200,
+        "mask_updates": 293,
+        "epoch": 5,
+        "batch": 4461,
+        "objective": 0.005061319097876549
+      },
+      {
+        "event": "model_step",
+        "model_updates": 29201,
+        "mask_updates": 293,
+        "epoch": 5,
+        "batch": 4461
+      },
+      {
+        "event": "model_step",
+        "model_updates": 29300,
+        "mask_updates": 293,
+        "epoch": 5,
+        "batch": 4560
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 29300,
+        "mask_updates": 294,
+        "epoch": 5,
+        "batch": 4561,
+        "objective": 0.005123539827764034
+      },
+      {
+        "event": "model_step",
+        "model_updates": 29301,
+        "mask_updates": 294,
+        "epoch": 5,
+        "batch": 4561
+      },
+      {
+        "event": "model_step",
+        "model_updates": 29400,
+        "mask_updates": 294,
+        "epoch": 5,
+        "batch": 4660
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 29400,
+        "mask_updates": 295,
+        "epoch": 5,
+        "batch": 4661,
+        "objective": 0.004837367683649063
+      },
+      {
+        "event": "model_step",
+        "model_updates": 29401,
+        "mask_updates": 295,
+        "epoch": 5,
+        "batch": 4661
+      },
+      {
+        "event": "model_step",
+        "model_updates": 29500,
+        "mask_updates": 295,
+        "epoch": 5,
+        "batch": 4760
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 29500,
+        "mask_updates": 296,
+        "epoch": 5,
+        "batch": 4761,
+        "objective": 0.004866806790232658
+      },
+      {
+        "event": "model_step",
+        "model_updates": 29501,
+        "mask_updates": 296,
+        "epoch": 5,
+        "batch": 4761
+      },
+      {
+        "event": "model_step",
+        "model_updates": 29600,
+        "mask_updates": 296,
+        "epoch": 5,
+        "batch": 4860
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 29600,
+        "mask_updates": 297,
+        "epoch": 5,
+        "batch": 4861,
+        "objective": 0.005010291002690792
+      },
+      {
+        "event": "model_step",
+        "model_updates": 29601,
+        "mask_updates": 297,
+        "epoch": 5,
+        "batch": 4861
+      },
+      {
+        "event": "model_step",
+        "model_updates": 29700,
+        "mask_updates": 297,
+        "epoch": 5,
+        "batch": 4960
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 29700,
+        "mask_updates": 298,
+        "epoch": 5,
+        "batch": 4961,
+        "objective": 0.0048773037269711494
+      },
+      {
+        "event": "model_step",
+        "model_updates": 29701,
+        "mask_updates": 298,
+        "epoch": 5,
+        "batch": 4961
+      },
+      {
+        "event": "model_step",
+        "model_updates": 29800,
+        "mask_updates": 298,
+        "epoch": 5,
+        "batch": 5060
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 29800,
+        "mask_updates": 299,
+        "epoch": 5,
+        "batch": 5061,
+        "objective": 0.005091466940939426
+      },
+      {
+        "event": "model_step",
+        "model_updates": 29801,
+        "mask_updates": 299,
+        "epoch": 5,
+        "batch": 5061
+      },
+      {
+        "event": "model_step",
+        "model_updates": 29900,
+        "mask_updates": 299,
+        "epoch": 5,
+        "batch": 5160
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 29900,
+        "mask_updates": 300,
+        "epoch": 5,
+        "batch": 5161,
+        "objective": 0.004844744689762592
+      },
+      {
+        "event": "model_step",
+        "model_updates": 29901,
+        "mask_updates": 300,
+        "epoch": 5,
+        "batch": 5161
+      },
+      {
+        "event": "model_step",
+        "model_updates": 30000,
+        "mask_updates": 300,
+        "epoch": 5,
+        "batch": 5260
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 30000,
+        "mask_updates": 301,
+        "epoch": 5,
+        "batch": 5261,
+        "objective": 0.004890209995210171
+      },
+      {
+        "event": "model_step",
+        "model_updates": 30001,
+        "mask_updates": 301,
+        "epoch": 5,
+        "batch": 5261
+      },
+      {
+        "event": "model_step",
+        "model_updates": 30100,
+        "mask_updates": 301,
+        "epoch": 5,
+        "batch": 5360
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 30100,
+        "mask_updates": 302,
+        "epoch": 5,
+        "batch": 5361,
+        "objective": 0.004812730010598898
+      },
+      {
+        "event": "model_step",
+        "model_updates": 30101,
+        "mask_updates": 302,
+        "epoch": 5,
+        "batch": 5361
+      },
+      {
+        "event": "model_step",
+        "model_updates": 30200,
+        "mask_updates": 302,
+        "epoch": 5,
+        "batch": 5460
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 30200,
+        "mask_updates": 303,
+        "epoch": 5,
+        "batch": 5461,
+        "objective": 0.004779870621860027
+      },
+      {
+        "event": "model_step",
+        "model_updates": 30201,
+        "mask_updates": 303,
+        "epoch": 5,
+        "batch": 5461
+      },
+      {
+        "event": "model_step",
+        "model_updates": 30300,
+        "mask_updates": 303,
+        "epoch": 5,
+        "batch": 5560
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 30300,
+        "mask_updates": 304,
+        "epoch": 5,
+        "batch": 5561,
+        "objective": 0.005179382860660553
+      },
+      {
+        "event": "model_step",
+        "model_updates": 30301,
+        "mask_updates": 304,
+        "epoch": 5,
+        "batch": 5561
+      },
+      {
+        "event": "model_step",
+        "model_updates": 30400,
+        "mask_updates": 304,
+        "epoch": 5,
+        "batch": 5660
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 30400,
+        "mask_updates": 305,
+        "epoch": 5,
+        "batch": 5661,
+        "objective": 0.0048705097287893295
+      },
+      {
+        "event": "model_step",
+        "model_updates": 30401,
+        "mask_updates": 305,
+        "epoch": 5,
+        "batch": 5661
+      },
+      {
+        "event": "model_step",
+        "model_updates": 30500,
+        "mask_updates": 305,
+        "epoch": 5,
+        "batch": 5760
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 30500,
+        "mask_updates": 306,
+        "epoch": 5,
+        "batch": 5761,
+        "objective": 0.00486774044111371
+      },
+      {
+        "event": "model_step",
+        "model_updates": 30501,
+        "mask_updates": 306,
+        "epoch": 5,
+        "batch": 5761
+      },
+      {
+        "event": "model_step",
+        "model_updates": 30600,
+        "mask_updates": 306,
+        "epoch": 5,
+        "batch": 5860
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 30600,
+        "mask_updates": 307,
+        "epoch": 5,
+        "batch": 5861,
+        "objective": 0.004746166989207268
+      },
+      {
+        "event": "model_step",
+        "model_updates": 30601,
+        "mask_updates": 307,
+        "epoch": 5,
+        "batch": 5861
+      },
+      {
+        "event": "model_step",
+        "model_updates": 30700,
+        "mask_updates": 307,
+        "epoch": 5,
+        "batch": 5960
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 30700,
+        "mask_updates": 308,
+        "epoch": 5,
+        "batch": 5961,
+        "objective": 0.004916556179523468
+      },
+      {
+        "event": "model_step",
+        "model_updates": 30701,
+        "mask_updates": 308,
+        "epoch": 5,
+        "batch": 5961
+      },
+      {
+        "event": "model_step",
+        "model_updates": 30800,
+        "mask_updates": 308,
+        "epoch": 5,
+        "batch": 6060
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 30800,
+        "mask_updates": 309,
+        "epoch": 5,
+        "batch": 6061,
+        "objective": 0.004924744833260775
+      },
+      {
+        "event": "model_step",
+        "model_updates": 30801,
+        "mask_updates": 309,
+        "epoch": 5,
+        "batch": 6061
+      },
+      {
+        "event": "model_step",
+        "model_updates": 30900,
+        "mask_updates": 309,
+        "epoch": 5,
+        "batch": 6160
+      },
+      {
+        "event": "current_mask_step",
+        "model_updates": 30900,
+        "mask_updates": 310,
+        "epoch": 5,
+        "batch": 6161,
+        "objective": 0.005163704510778189
+      },
+      {
+        "event": "model_step",
+        "model_updates": 30901,
+        "mask_updates": 310,
+        "epoch": 5,
+        "batch": 6161
+      }
+    ],
+    "zero_grad_calls": {
+      "backbone": 31235,
+      "mask": 620
+    },
+    "current_cycle_crosses_epoch_boundaries": true,
+    "current_final_partial_cycle_model_updates": 25,
+    "released_epoch_local_period_and_cross_epoch_gradient_carry": true
+  },
+  "seconds": 32796.99867077265,
+  "peak_gpu_bytes": 14219397120,
+  "peak_rss_kib": 8112072,
+  "artifacts": [
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/released/checkpoint.pt",
+      "bytes": 920461045,
+      "sha256": "0ea82b9e144afb30773d0e9d67f0250448a9ebc43f669a1c9119bccbfa7896dc"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/released/terminal.pt",
+      "bytes": 920460871,
+      "sha256": "fbf7aa0bd946a81256d4f91034796a43e34264cfb75ab43f0d321940e28e0c43"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/released/scaler.pkl",
+      "bytes": 1649,
+      "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/released/inference_rng.pt",
+      "bytes": 6933,
+      "sha256": "6f4f65fa7c6569f5b5148a9ae2528323435a480bfdff8c474118085fbc21fcf6"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/released/validation.jsonl",
+      "bytes": 311,
+      "sha256": "563c2238c6a3984c2e7b5d11b83379f3239b7b0c23508852f83c14a32b550f22"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/released/history.jsonl",
+      "bytes": 2002,
+      "sha256": "85447b5e6c9c09667b5d56208e023014f7297453f08f1613d1cd8c0e36aa5c8d"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/released/detect_fit.executed.py",
+      "bytes": 4976,
+      "sha256": "5caf383d6b3fd588cce3c2a0888f890bbd2975c0e12111242f4073ddbf0b2644"
+    }
+  ]
+}

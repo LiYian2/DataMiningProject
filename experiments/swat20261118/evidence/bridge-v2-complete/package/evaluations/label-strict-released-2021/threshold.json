@@ -1,0 +1,35 @@
+{
+  "arrays": {
+    "threshold_train_energy.npy": {
+      "points": 75995328,
+      "dtype": "float32",
+      "artifact": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-2021/threshold_train_energy.npy",
+        "bytes": 303981440,
+        "sha256": "e348ea0af240cb3ca2a47ba8f0957d68547da452a09918649add3eada2bb6af6"
+      }
+    },
+    "threshold_test_energy.npy": {
+      "points": 86347776,
+      "dtype": "float32",
+      "artifact": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-2021/threshold_test_energy.npy",
+        "bytes": 345391232,
+        "sha256": "3273939aa1499b2deb6fe5888cbaae1f66720d24ab9a8b909581c734d0dd9608"
+      }
+    }
+  },
+  "thresholds": {
+    "3.0": {
+      "anomaly_ratio_percent": 3.0,
+      "percentile": 97.0,
+      "threshold": 0.005474109202623367,
+      "threshold_dtype": "float32",
+      "strict_exceedance": true,
+      "combined_points": 162343104,
+      "percentile_method": "native numpy default linear",
+      "numerical_threshold_uses_test_inputs": true,
+      "threshold_uses_test_labels": false
+    }
+  }
+}

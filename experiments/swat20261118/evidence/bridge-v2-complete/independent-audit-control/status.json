@@ -1,0 +1,122 @@
+{
+  "status": "COMPLETED",
+  "stage": "independent_audit_completed",
+  "pid": 1524403,
+  "started_utc": "2026-11-18T13:18:18.357695+00:00",
+  "package": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2",
+  "job_name": "swat-bridge-independent-audit-v2",
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.swat20261118.audit",
+    "bridge",
+    "--package-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/independent-audit",
+    "--job-name",
+    "swat-bridge-independent-audit-v2",
+    "--threads",
+    "2"
+  ],
+  "auditor_commit": "d53c43b360369da10c1de020b86328df67512e62",
+  "auditor_source_sha256": {
+    "experiments/swat20261118/audit.py": "f083f4f334f7a1d75535df6e738d7842a9bf560ed52bacec135f1f3f594d7b07",
+    "experiments/swat20261118/audit_checks.py": "30db63321bc8fabf8c09d400dcacde9251599bf0d1df15f738a3b541cb65f2c6",
+    "experiments/swat20261118/audit_PROTOCOL.md": "9e8a5fbf4c920dfa52c0638d8ef4d555d14d8de0e9d26afb3bb332d3a0bc4ed4"
+  },
+  "controller_sha256": "c3ee1754827903a4350b87b0906be09bd3bb8e1f7f0cc371a06ed9d8b94fbfe2",
+  "new_fit_or_inference": false,
+  "queue_capacity_mutations": false,
+  "observed_utc": "2026-11-20T03:57:19.716759+00:00",
+  "producer_summary": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/summary/receipt.json",
+    "bytes": 32952,
+    "sha256": "d97c8e5b45fa8135d7ccc8e0ed27f73897b3ba380ef696bb385c5114fee57605"
+  },
+  "producer_summary_outer": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-summary-v2/receipt.json",
+    "bytes": 821,
+    "sha256": "d7eda90566d137a3eb1b5e1d10d99bec04e1788821b2cc2be92e3974d457cca1"
+  },
+  "submission": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-independent-audit-v2.json",
+    "bytes": 779,
+    "sha256": "d2b362c04700472bdd4ce84d55a48fea309105fae4c9975d6890f4dce1d101fb"
+  },
+  "receipt": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/independent-audit/receipt.json",
+    "bytes": 72399,
+    "sha256": "cd5d0d000649bce334b5736f0d03acfc8c31b3a8ed79af860f1ca7aa732bc029"
+  },
+  "outer": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-independent-audit-v2/receipt.json",
+    "bytes": 985,
+    "sha256": "2cde713d13c3f9d60a352cc1b20144559eb4a60e2fae2e0abcdda7636f019d6b"
+  },
+  "counts": {
+    "identities": 12,
+    "new_fits": 9,
+    "reused_originals": 3,
+    "new_thresholds_verified": 9,
+    "full_label_runs": 35
+  },
+  "files": [
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/independent-audit/REVIEW.md",
+      "bytes": 686,
+      "sha256": "b64daae49fa417eeb5c1a31cc31b7051e779e94316dc60b16bebc99c61229de0"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/independent-audit/cell_summary.csv",
+      "bytes": 593,
+      "sha256": "7ef4a4cb0aa74c46c8d7cf3fe1b211476007f702563372c683ae89db4a7aad72"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/independent-audit/paired.csv",
+      "bytes": 2285,
+      "sha256": "c9bc5b2e5e37175f7f5982962a53008369fcb91c39fe95359b37838e8d5bb84f"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/independent-audit/paired_summary.csv",
+      "bytes": 2999,
+      "sha256": "e3630a4c3f735356d99311f3fc74c493c6ed581e6e35d298535d43dd41904dba"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/independent-audit/per_seed.csv",
+      "bytes": 1601,
+      "sha256": "0564a30ae0a0d37a0130db45cc54e334b45709b5abad686736882462c6869100"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/independent-audit/receipt.json",
+      "bytes": 72399,
+      "sha256": "cd5d0d000649bce334b5736f0d03acfc8c31b3a8ed79af860f1ca7aa732bc029"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/independent-audit/thresholds.csv",
+      "bytes": 873,
+      "sha256": "09d4af7a10ad8daa8663efe84a643271feb02262c760d9e8982b4ab915af9ed0"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-independent-audit-v2/receipt.json",
+      "bytes": 985,
+      "sha256": "2cde713d13c3f9d60a352cc1b20144559eb4a60e2fae2e0abcdda7636f019d6b"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-independent-audit-v2/stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-independent-audit-v2/stdout.log",
+      "bytes": 369,
+      "sha256": "b5858f959c7f9294e9011924a3e03d4fdd66e64a4770414c76e57c2561eeafc0"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-independent-audit-v2.json",
+      "bytes": 779,
+      "sha256": "d2b362c04700472bdd4ce84d55a48fea309105fae4c9975d6890f4dce1d101fb"
+    }
+  ],
+  "ended_utc": "2026-11-20T03:57:19.716706+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "swat-bridge-independent-audit-v2",
+  "hostname": "f71de4630dd3",
+  "pid": 2783403,
+  "gpu": "cpu",
+  "cuda_visible_devices": "",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.swat20261118.audit",
+    "bridge",
+    "--package-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/independent-audit",
+    "--job-name",
+    "swat-bridge-independent-audit-v2",
+    "--threads",
+    "2"
+  ],
+  "threads": 2,
+  "parent_commit": "d9e4323f6a38d9248568cd839ed370292d0d28a4",
+  "started_utc": "2026-11-20T03:55:19.757454+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 63.57640190050006,
+  "ended_utc": "2026-11-20T03:56:23.334904+00:00",
+  "child_peak_rss_kib": 2047260
+}

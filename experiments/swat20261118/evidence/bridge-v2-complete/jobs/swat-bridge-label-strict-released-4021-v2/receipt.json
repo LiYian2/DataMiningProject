@@ -1,0 +1,28 @@
+{
+  "name": "swat-bridge-label-strict-released-4021-v2",
+  "hostname": "f71de4630dd3",
+  "pid": 1881128,
+  "gpu": "0",
+  "cuda_visible_devices": "0",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.swat20261118.bridge_core",
+    "fit",
+    "--plan",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/plan.json",
+    "--id",
+    "label-strict-released-4021",
+    "--threads",
+    "2"
+  ],
+  "threads": 2,
+  "parent_commit": "481a45a0463e5ee06e6a097beda963d00960148e",
+  "started_utc": "2026-11-18T23:57:25.011431+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 35975.87216739915,
+  "ended_utc": "2026-11-19T09:57:00.885307+00:00",
+  "child_peak_rss_kib": 8220456
+}

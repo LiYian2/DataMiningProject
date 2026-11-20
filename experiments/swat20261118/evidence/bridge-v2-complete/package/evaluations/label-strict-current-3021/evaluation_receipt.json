@@ -1,0 +1,191 @@
+{
+  "status": "COMPLETED",
+  "id": "label-strict-current-3021",
+  "started_utc": "2026-11-20T02:27:02.545585+00:00",
+  "parent_job": {
+    "pid": 2734573,
+    "name": "swat-bridge-eval-label-strict-current-3021-v2",
+    "receipt_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-eval-label-strict-current-3021-v2/receipt.json"
+  },
+  "freeze": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/checkpoint_freeze.json",
+    "bytes": 59495,
+    "sha256": "4727c7188ff5d650a9b52fa9372383633a9e2fd0ef87a4ffd18f1521c38217de"
+  },
+  "source_sha256": {
+    "experiments/redesign20261118/official.py": "aecb38a968f8b81af8ac930a30e9d7a05dab5e2c2278cead8c201642ac8e3ae8",
+    "experiments/swat/stable_mask.py": "b0a15ad8986d08952040258f33822d89540a9c1d1c535d0647b407cf0dafbb6f",
+    "CATCH/ts_benchmark/baselines/catch/CATCH.py": "6e938febed38a821aa49fb7e46c9a6fb0ab248aa02cf71f5da0eed3075f5510a",
+    "CATCH/ts_benchmark/baselines/catch/__init__.py": "bee219246dccdeefb37fc3217100c9c6f42d71d72a4ee1e7a4401690b4b84757",
+    "CATCH/ts_benchmark/baselines/catch/layers/RevIN.py": "254f786f99f37d2e76aecb8329fdfc0c668f5e17a85fe4253b8a3a2340402f7e",
+    "CATCH/ts_benchmark/baselines/catch/layers/channel_mask.py": "db3eaa0fa686d58ad1c4ffcc9e3015648449524ad7d897fa1ed8b6628480388f",
+    "CATCH/ts_benchmark/baselines/catch/layers/cross_channel_Transformer.py": "0defcd85e0300a105ff003767ce24fc38164553c78b80a4783b51af7339b519f",
+    "CATCH/ts_benchmark/baselines/catch/models/CATCH_model.py": "989e33201e822334bb05c4bc9079ac8acd8620ef67666357ca514af3a865fd4f",
+    "CATCH/ts_benchmark/baselines/catch/models/__init__.py": "b563008435c9a3af02df64d72629663061c0d39ffa1c2f201a4b872d74d97081",
+    "CATCH/ts_benchmark/baselines/catch/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "CATCH/ts_benchmark/baselines/catch/utils/ch_discover_loss.py": "370c3a481a7c3c66f687044bd25f4d72b4afb89034ce6f8bd1b9a7a6e3ed3d51",
+    "CATCH/ts_benchmark/baselines/catch/utils/fre_rec_loss.py": "bd8c4e4481e8bc55c828cbc2629c8945038aea95c669b8ed7589f82fea590f61",
+    "CATCH/ts_benchmark/baselines/catch/utils/tools.py": "cc727017a13d59cbc0a93d402d32bfd1e3b7cf4fb62d72980e5490a8fe9ff8a4",
+    "experiments/swat20261118/bridge_core.py": "649c78d218949d9a1688e35d0996b57a00e8164ce6046ea349560724577b4c62",
+    "experiments/swat20261118/bridge_runtime.py": "2b3b0960f3efdbc989613c3a86f3939cef59b58a2e2ad6f2e4aa44019e2e0213",
+    "experiments/swat20261118/bridge_PROTOCOL.md": "cfa4e48f48bbd0b9aab64961f3873add50a518c66b84d1201815c734d26423e4",
+    "experiments/redesign20261118/official_control.py": "c524f3629c57b1604dabaf2eb92b1836c9d33148d920dc5fff1e0c029dd0665a",
+    "experiments/redesign20261118/historical_official.py": "19fcde88b78fbee24b38f25cc837e18b8bbf890fed8d4f4b36ea386be1eadf4a",
+    "experiments/redesign20261118/job.py": "735c8831ba1b39c46e1c5a1bdcd62cfd4733ba7251f62f757176afce7877fd81",
+    "CATCH/ts_benchmark/baselines/utils.py": "c1c5e636ef798f33457d34faaf7935d7c714f476cd3fcc1cefaaa75ebd6ed41c",
+    "CATCH/ts_benchmark/utils/random_utils.py": "b55472368f5e85dc249390c6fad4f9877bdae4e871b1323c2835372343a24da6",
+    "CATCH/ts_benchmark/utils/data_processing.py": "1ea84879c39fec524636b89c44d590134e60a325e7e3ec6d8424c6081ac437c6",
+    "CATCH/ts_benchmark/evaluation/metrics/__init__.py": "6097a4d5cce7f8d262127fb31b9b8fb8c75615a27956e154a6c521d0b289802b",
+    "CATCH/ts_benchmark/evaluation/metrics/affiliation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "CATCH/ts_benchmark/evaluation/metrics/affiliation/affiliation_zone.py": "b1ef39ce86b2bcdb6271cdec730bfbcf035494e33733fbf38a6358d3a2119a27",
+    "CATCH/ts_benchmark/evaluation/metrics/affiliation/generics.py": "f85ab5f263e0256053c92d2c5019741b6c5d097a28902331d65c70cdf061bf07",
+    "CATCH/ts_benchmark/evaluation/metrics/affiliation/integral_interval.py": "3b84a8a1dd85c19e667d67b1c6a3652697164ce553d50a03ca0d96cae286f69a",
+    "CATCH/ts_benchmark/evaluation/metrics/affiliation/metrics.py": "47a7b38053fd9fcf71334ae00a36201ac14e6e495af73d2a92331e6e5d91e518",
+    "CATCH/ts_benchmark/evaluation/metrics/affiliation/single_ground_truth_event.py": "a18cc106a9d590ab4a685a5a328bbf4fa737b5c7a1af964ca7309a7f0539ebb1",
+    "CATCH/ts_benchmark/evaluation/metrics/classification_metrics_label.py": "265e6f04c9f019fde6a9f51c9f594a984d292c4a2d480a00212af1768f18f898",
+    "CATCH/ts_benchmark/evaluation/metrics/classification_metrics_score.py": "18479e6941ddec90a83176f36e15f3055091f02525abf0c1643274f1b553c769",
+    "CATCH/ts_benchmark/evaluation/metrics/regression_metrics.py": "92282a52b0878fdc4dd9460d17c7253838bf3e4dca4cefda746f0a52742fca95",
+    "CATCH/ts_benchmark/evaluation/metrics/utils.py": "cd11cfda6b3dd1397e549269951900db14c0f95d149fd9b64f2d0a8155e6a514",
+    "CATCH/ts_benchmark/evaluation/metrics/vus_metrics.py": "99860e115d21b6dfdb3343b26914f3030c9139f0c57e467bb2ee56a9e6529621",
+    "CATCH/scripts/multivariate_detection/detect_label/SWAT_script/CATCH.sh": "946bf8319f186fbe8f1a8bdafa29ec40ec00b59c8c19471d5b53a72aba77c7bc",
+    "experiments/swat20261118/bridge.py": "64df17af130a2651170bac18de756fcc800154c2a8dc7e449eb0c7d30133813f"
+  },
+  "identity": {
+    "id": "label-strict-current-3021",
+    "profile": "label",
+    "attention": "strict",
+    "update": "current",
+    "seed": 3021,
+    "reused": false,
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/released",
+    "sampler": "released",
+    "origin": "new_bridge_fit",
+    "best_validation": 0.00035409157862886786,
+    "selected_epoch": 5,
+    "updates": 30925,
+    "mask_updates": 310,
+    "files": [
+      {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/fit.json",
+        "bytes": 6233,
+        "sha256": "5683990e3365592f274e147cc6731be8f241cacf60a355d7acf993dee9b778ad"
+      },
+      {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/status.json",
+        "bytes": 6233,
+        "sha256": "5683990e3365592f274e147cc6731be8f241cacf60a355d7acf993dee9b778ad"
+      },
+      {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/released/fit.json",
+        "bytes": 170046,
+        "sha256": "c4b2dcd01e8dd3ebc63785f314bdff22aeb42d8f980ebae5cee40df13bd2d63d"
+      },
+      {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/released/status.json",
+        "bytes": 170046,
+        "sha256": "c4b2dcd01e8dd3ebc63785f314bdff22aeb42d8f980ebae5cee40df13bd2d63d"
+      },
+      {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/released/checkpoint.pt",
+        "bytes": 920461045,
+        "sha256": "dd0d70ce9524ae02f4bee6ecf7e0f648fc9a9ea86535844e8bb739f2613c6d7b"
+      },
+      {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/released/scaler.pkl",
+        "bytes": 1649,
+        "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+      },
+      {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/released/inference_rng.pt",
+        "bytes": 6933,
+        "sha256": "6f4f65fa7c6569f5b5148a9ae2528323435a480bfdff8c474118085fbc21fcf6"
+      },
+      {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/released/history.jsonl",
+        "bytes": 2002,
+        "sha256": "2a077f13144c9a4a4afe8397a75f35a2e6e94894abff3b49d4cc05880255968c"
+      },
+      {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/released/validation.jsonl",
+        "bytes": 315,
+        "sha256": "4e9d135825cff8b0ca7fbc724ace7fdc0f51107823d67bada3c53ed15cb10d44"
+      }
+    ],
+    "outer_job": {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-strict-current-3021-v2/receipt.json",
+      "bytes": 847,
+      "sha256": "39062db00c17c98105270490298374798965d85c68e4a5df623d07831dfe727b"
+    },
+    "training_gpu": "NVIDIA A40",
+    "training_environment": {
+      "torch": "2.13.0+cu126",
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "einops": "0.8.2",
+      "matplotlib": "3.11.2"
+    },
+    "failed_attempts": []
+  },
+  "environment": {
+    "torch": "2.13.0+cu126",
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "einops": "0.8.2",
+    "matplotlib": "3.11.2"
+  },
+  "gpu": "NVIDIA A40",
+  "independent_normal_calibration": false,
+  "all_twelve_checkpoints_verified": true,
+  "ended_utc": "2026-11-20T03:40:56.565616+00:00",
+  "seconds": 4433.995795533061,
+  "peak_gpu_bytes": 3427870720,
+  "metrics": {
+    "affiliation_f1": 0.7320707063552545,
+    "f1": 0.08257905591200733,
+    "anomaly_ratio_percent": 3.0,
+    "zero_padded_tail_points": 63
+  },
+  "new_test_forward": true,
+  "original_reference_values_preserved": true,
+  "artifacts": [
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-3021/threshold_train_energy.npy",
+      "bytes": 303981440,
+      "sha256": "61c83378962d423fff14f48a79c9c1d1de1d7fc14436b6dd64c5ab37257b20d0"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-3021/threshold_test_energy.npy",
+      "bytes": 345391232,
+      "sha256": "9fce305cfe27b6ad8ef0bb9929bd2f17f97719b910eda9d021953c13db00053e"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-3021/test_scores.npy",
+      "bytes": 1799552,
+      "sha256": "4c71040ddd4b273967891483e27b86f06cd2b02efc91f0a80c9c72a78787e539"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-3021/published_predictions.npy",
+      "bytes": 3599480,
+      "sha256": "9660942a6f1edb47be9b48dc4120a471dbe9bcb82d8d72d3898ec19eb83af0c1"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-3021/threshold.json",
+      "bytes": 1263,
+      "sha256": "7bcf8fee10a95c78d4f0c51eb245bef9d71b94554c00fc5d56ae3680205cdd57"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-3021/published_metrics.json",
+      "bytes": 137,
+      "sha256": "e74c8646caf3f702f1b61bd817d07220e3d222e86f859828691fbdccbc589a8d"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-3021/detect_label.executed.py",
+      "bytes": 4018,
+      "sha256": "0048417725a5370684f401ad00df968c12aed4a836a866161b5e71a8ce70f5b6"
+    }
+  ]
+}
