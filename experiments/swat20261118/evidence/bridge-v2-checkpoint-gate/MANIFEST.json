@@ -1,0 +1,251 @@
+{
+  "captured_utc": "2026-11-20T00:29:58.381123+00:00",
+  "scope": "bridge_complete_checkpoint_gate_and_nine_evaluation_submissions",
+  "freeze": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/checkpoint_freeze.json",
+    "bytes": 59495,
+    "sha256": "4727c7188ff5d650a9b52fa9372383633a9e2fd0ef87a4ffd18f1521c38217de"
+  },
+  "freeze_job": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-checkpoints-v2/receipt.json",
+    "bytes": 824,
+    "sha256": "44b536822272b72ca822eb24146227037b71a123cf73cf26eee315ed065a7a3a"
+  },
+  "fit_summary": [
+    {
+      "id": "label-released-current-2021",
+      "sampler": "released",
+      "selected_epoch": 5,
+      "updates": 30925,
+      "mask_updates": 310,
+      "best_validation": 0.0003663793613668531
+    },
+    {
+      "id": "label-released-current-3021",
+      "sampler": "released",
+      "selected_epoch": 5,
+      "updates": 30925,
+      "mask_updates": 310,
+      "best_validation": 0.0003553754650056362
+    },
+    {
+      "id": "label-released-current-4021",
+      "sampler": "released",
+      "selected_epoch": 5,
+      "updates": 30925,
+      "mask_updates": 310,
+      "best_validation": 0.00037146155955269933
+    },
+    {
+      "id": "label-strict-released-2021",
+      "sampler": "released",
+      "selected_epoch": 5,
+      "updates": 30925,
+      "mask_updates": 305,
+      "best_validation": 0.000359981699148193
+    },
+    {
+      "id": "label-strict-released-3021",
+      "sampler": "released",
+      "selected_epoch": 5,
+      "updates": 30925,
+      "mask_updates": 305,
+      "best_validation": 0.00033917289692908525
+    },
+    {
+      "id": "label-strict-released-4021",
+      "sampler": "released",
+      "selected_epoch": 5,
+      "updates": 30925,
+      "mask_updates": 305,
+      "best_validation": 0.0003582151257432997
+    },
+    {
+      "id": "label-strict-current-2021",
+      "sampler": "released",
+      "selected_epoch": 5,
+      "updates": 30925,
+      "mask_updates": 310,
+      "best_validation": 0.0003571819106582552
+    },
+    {
+      "id": "label-strict-current-3021",
+      "sampler": "released",
+      "selected_epoch": 5,
+      "updates": 30925,
+      "mask_updates": 310,
+      "best_validation": 0.00035409157862886786
+    },
+    {
+      "id": "label-strict-current-4021",
+      "sampler": "released",
+      "selected_epoch": 5,
+      "updates": 30925,
+      "mask_updates": 310,
+      "best_validation": 0.00037003832403570414
+    }
+  ],
+  "evaluations": [
+    {
+      "id": "label-released-current-2021",
+      "job_name": "swat-bridge-eval-label-released-current-2021-v2",
+      "gpu": 0,
+      "tsp_id": 383,
+      "status": "RUNNING"
+    },
+    {
+      "id": "label-released-current-3021",
+      "job_name": "swat-bridge-eval-label-released-current-3021-v2",
+      "gpu": 1,
+      "tsp_id": 409,
+      "status": "RUNNING"
+    },
+    {
+      "id": "label-released-current-4021",
+      "job_name": "swat-bridge-eval-label-released-current-4021-v2",
+      "gpu": 0,
+      "tsp_id": 384,
+      "status": "RUNNING"
+    },
+    {
+      "id": "label-strict-released-2021",
+      "job_name": "swat-bridge-eval-label-strict-released-2021-v2",
+      "gpu": 1,
+      "tsp_id": 410,
+      "status": "RUNNING"
+    },
+    {
+      "id": "label-strict-released-3021",
+      "job_name": "swat-bridge-eval-label-strict-released-3021-v2",
+      "gpu": 0,
+      "tsp_id": 385,
+      "status": "RUNNING"
+    },
+    {
+      "id": "label-strict-released-4021",
+      "job_name": "swat-bridge-eval-label-strict-released-4021-v2",
+      "gpu": 1,
+      "tsp_id": 411,
+      "status": "RUNNING"
+    },
+    {
+      "id": "label-strict-current-2021",
+      "job_name": "swat-bridge-eval-label-strict-current-2021-v2",
+      "gpu": 0,
+      "tsp_id": 386,
+      "status": "QUEUED"
+    },
+    {
+      "id": "label-strict-current-3021",
+      "job_name": "swat-bridge-eval-label-strict-current-3021-v2",
+      "gpu": 1,
+      "tsp_id": 412,
+      "status": "QUEUED"
+    },
+    {
+      "id": "label-strict-current-4021",
+      "job_name": "swat-bridge-eval-label-strict-current-4021-v2",
+      "gpu": 0,
+      "tsp_id": 387,
+      "status": "QUEUED"
+    }
+  ],
+  "originals": [
+    {
+      "archive_path": "checkpoint_freeze.json",
+      "source": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/checkpoint_freeze.json",
+      "bytes": 59495,
+      "sha256": "4727c7188ff5d650a9b52fa9372383633a9e2fd0ef87a4ffd18f1521c38217de"
+    },
+    {
+      "archive_path": "evaluation_commands.json",
+      "source": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluation_commands.json",
+      "bytes": 4961,
+      "sha256": "3d5b318a890171c82681a4d5981d1882317ad6feea10cf1613625a9737f88546"
+    },
+    {
+      "archive_path": "controller_status.snapshot.json",
+      "source": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/controller_status.json",
+      "bytes": 789,
+      "sha256": "c25225278ced8b27ad6abf07b62f8060f8df095bfdfdead9c5b70bcddbcf347a"
+    },
+    {
+      "archive_path": "freeze-job/receipt.json",
+      "source": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-checkpoints-v2/receipt.json",
+      "bytes": 824,
+      "sha256": "44b536822272b72ca822eb24146227037b71a123cf73cf26eee315ed065a7a3a"
+    },
+    {
+      "archive_path": "freeze-job/stdout.log",
+      "source": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-checkpoints-v2/stdout.log",
+      "bytes": 304,
+      "sha256": "b8fb400f772d65bba091da8ee89b1bf3bceca9fc9e05aa6f0f60f3fa608441a0"
+    },
+    {
+      "archive_path": "freeze-job/stderr.log",
+      "source": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-checkpoints-v2/stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "archive_path": "freeze-job/submission.json",
+      "source": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-checkpoints-v2.json",
+      "bytes": 618,
+      "sha256": "da753bb3151d2c379020fb3f31d5b2d128a2b3a7f998fa08cc0bfe14b22d4533"
+    },
+    {
+      "archive_path": "evaluation-submissions/swat-bridge-eval-label-released-current-2021-v2.json",
+      "source": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-eval-label-released-current-2021-v2.json",
+      "bytes": 663,
+      "sha256": "f312b1c7e0a0418dc31ca0377ff064add47840eb45bc535a972e32512b171b59"
+    },
+    {
+      "archive_path": "evaluation-submissions/swat-bridge-eval-label-released-current-3021-v2.json",
+      "source": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-eval-label-released-current-3021-v2.json",
+      "bytes": 663,
+      "sha256": "f1de00e45fabe28eae7a6e3fe5a737916f95a9239ed30256e0b5a16050dda3e4"
+    },
+    {
+      "archive_path": "evaluation-submissions/swat-bridge-eval-label-released-current-4021-v2.json",
+      "source": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-eval-label-released-current-4021-v2.json",
+      "bytes": 663,
+      "sha256": "6471315b39d76ec2e8511927568e668c32027b6bf72ce7c12cd22c3023ee343a"
+    },
+    {
+      "archive_path": "evaluation-submissions/swat-bridge-eval-label-strict-released-2021-v2.json",
+      "source": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-eval-label-strict-released-2021-v2.json",
+      "bytes": 661,
+      "sha256": "ba21ca5f2058f5967794fe885f676f11302ee1d083de22120fff1886c9c62dfb"
+    },
+    {
+      "archive_path": "evaluation-submissions/swat-bridge-eval-label-strict-released-3021-v2.json",
+      "source": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-eval-label-strict-released-3021-v2.json",
+      "bytes": 661,
+      "sha256": "d1f57bdd3c045f6844f6ed099819dda7b80085a43597ef1eefc13f2eea3ca9a4"
+    },
+    {
+      "archive_path": "evaluation-submissions/swat-bridge-eval-label-strict-released-4021-v2.json",
+      "source": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-eval-label-strict-released-4021-v2.json",
+      "bytes": 661,
+      "sha256": "49a681d74145535bd98c2228823d1e7c6b4d89bd5db3c29ad36c2558a6856491"
+    },
+    {
+      "archive_path": "evaluation-submissions/swat-bridge-eval-label-strict-current-2021-v2.json",
+      "source": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-eval-label-strict-current-2021-v2.json",
+      "bytes": 659,
+      "sha256": "dff498a298f79450b53378f68ebaad1066d885cd103c8782b76649eb560db8ed"
+    },
+    {
+      "archive_path": "evaluation-submissions/swat-bridge-eval-label-strict-current-3021-v2.json",
+      "source": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-eval-label-strict-current-3021-v2.json",
+      "bytes": 659,
+      "sha256": "54e2c208ce9fe048026dc711ab36813f2837a9703fc89dd5d36d1d81c20df8f6"
+    },
+    {
+      "archive_path": "evaluation-submissions/swat-bridge-eval-label-strict-current-4021-v2.json",
+      "source": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-eval-label-strict-current-4021-v2.json",
+      "bytes": 659,
+      "sha256": "2c11fd2c27ec5a6dcba61029c5f23cbf4de4d0b47aa098196142c9784f6a9720"
+    }
+  ]
+}

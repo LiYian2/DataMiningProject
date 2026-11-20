@@ -1,0 +1,20 @@
+{
+  "name": "swat-bridge-eval-label-strict-released-2021-v2",
+  "gpu": 1,
+  "socket": "/tmp/catch-redesign-20261118-gpu1.sock",
+  "tsp_id": 410,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.swat20261118.bridge",
+    "evaluate",
+    "--freeze",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/checkpoint_freeze.json",
+    "--id",
+    "label-strict-released-2021",
+    "--threads",
+    "2"
+  ],
+  "source_commit": "d9e4323f6a38d9248568cd839ed370292d0d28a4",
+  "submitted_utc": "2026-11-20T00:26:10.515943+00:00"
+}

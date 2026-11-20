@@ -1,0 +1,1115 @@
+{
+  "schema_version": 1,
+  "status": "FROZEN",
+  "kind": "swat_bridge_complete_checkpoint_block",
+  "created_utc": "2026-11-20T00:25:51.465233+00:00",
+  "parent_job": {
+    "name": "swat-bridge-checkpoints-v2",
+    "pid": 2667519,
+    "receipt_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-checkpoints-v2/receipt.json"
+  },
+  "plan": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/plan.json",
+    "bytes": 26559,
+    "sha256": "de37636043454c05d153b3ef6880d480d8677640f691b637bb21fef2566e221b"
+  },
+  "sources": {
+    "experiments/redesign20261118/official.py": "aecb38a968f8b81af8ac930a30e9d7a05dab5e2c2278cead8c201642ac8e3ae8",
+    "experiments/swat/stable_mask.py": "b0a15ad8986d08952040258f33822d89540a9c1d1c535d0647b407cf0dafbb6f",
+    "CATCH/ts_benchmark/baselines/catch/CATCH.py": "6e938febed38a821aa49fb7e46c9a6fb0ab248aa02cf71f5da0eed3075f5510a",
+    "CATCH/ts_benchmark/baselines/catch/__init__.py": "bee219246dccdeefb37fc3217100c9c6f42d71d72a4ee1e7a4401690b4b84757",
+    "CATCH/ts_benchmark/baselines/catch/layers/RevIN.py": "254f786f99f37d2e76aecb8329fdfc0c668f5e17a85fe4253b8a3a2340402f7e",
+    "CATCH/ts_benchmark/baselines/catch/layers/channel_mask.py": "db3eaa0fa686d58ad1c4ffcc9e3015648449524ad7d897fa1ed8b6628480388f",
+    "CATCH/ts_benchmark/baselines/catch/layers/cross_channel_Transformer.py": "0defcd85e0300a105ff003767ce24fc38164553c78b80a4783b51af7339b519f",
+    "CATCH/ts_benchmark/baselines/catch/models/CATCH_model.py": "989e33201e822334bb05c4bc9079ac8acd8620ef67666357ca514af3a865fd4f",
+    "CATCH/ts_benchmark/baselines/catch/models/__init__.py": "b563008435c9a3af02df64d72629663061c0d39ffa1c2f201a4b872d74d97081",
+    "CATCH/ts_benchmark/baselines/catch/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "CATCH/ts_benchmark/baselines/catch/utils/ch_discover_loss.py": "370c3a481a7c3c66f687044bd25f4d72b4afb89034ce6f8bd1b9a7a6e3ed3d51",
+    "CATCH/ts_benchmark/baselines/catch/utils/fre_rec_loss.py": "bd8c4e4481e8bc55c828cbc2629c8945038aea95c669b8ed7589f82fea590f61",
+    "CATCH/ts_benchmark/baselines/catch/utils/tools.py": "cc727017a13d59cbc0a93d402d32bfd1e3b7cf4fb62d72980e5490a8fe9ff8a4",
+    "experiments/swat20261118/bridge_core.py": "649c78d218949d9a1688e35d0996b57a00e8164ce6046ea349560724577b4c62",
+    "experiments/swat20261118/bridge_runtime.py": "2b3b0960f3efdbc989613c3a86f3939cef59b58a2e2ad6f2e4aa44019e2e0213",
+    "experiments/swat20261118/bridge_PROTOCOL.md": "cfa4e48f48bbd0b9aab64961f3873add50a518c66b84d1201815c734d26423e4",
+    "experiments/redesign20261118/official_control.py": "c524f3629c57b1604dabaf2eb92b1836c9d33148d920dc5fff1e0c029dd0665a",
+    "experiments/redesign20261118/historical_official.py": "19fcde88b78fbee24b38f25cc837e18b8bbf890fed8d4f4b36ea386be1eadf4a",
+    "experiments/redesign20261118/job.py": "735c8831ba1b39c46e1c5a1bdcd62cfd4733ba7251f62f757176afce7877fd81",
+    "CATCH/ts_benchmark/baselines/utils.py": "c1c5e636ef798f33457d34faaf7935d7c714f476cd3fcc1cefaaa75ebd6ed41c",
+    "CATCH/ts_benchmark/utils/random_utils.py": "b55472368f5e85dc249390c6fad4f9877bdae4e871b1323c2835372343a24da6",
+    "CATCH/ts_benchmark/utils/data_processing.py": "1ea84879c39fec524636b89c44d590134e60a325e7e3ec6d8424c6081ac437c6",
+    "CATCH/ts_benchmark/evaluation/metrics/__init__.py": "6097a4d5cce7f8d262127fb31b9b8fb8c75615a27956e154a6c521d0b289802b",
+    "CATCH/ts_benchmark/evaluation/metrics/affiliation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "CATCH/ts_benchmark/evaluation/metrics/affiliation/affiliation_zone.py": "b1ef39ce86b2bcdb6271cdec730bfbcf035494e33733fbf38a6358d3a2119a27",
+    "CATCH/ts_benchmark/evaluation/metrics/affiliation/generics.py": "f85ab5f263e0256053c92d2c5019741b6c5d097a28902331d65c70cdf061bf07",
+    "CATCH/ts_benchmark/evaluation/metrics/affiliation/integral_interval.py": "3b84a8a1dd85c19e667d67b1c6a3652697164ce553d50a03ca0d96cae286f69a",
+    "CATCH/ts_benchmark/evaluation/metrics/affiliation/metrics.py": "47a7b38053fd9fcf71334ae00a36201ac14e6e495af73d2a92331e6e5d91e518",
+    "CATCH/ts_benchmark/evaluation/metrics/affiliation/single_ground_truth_event.py": "a18cc106a9d590ab4a685a5a328bbf4fa737b5c7a1af964ca7309a7f0539ebb1",
+    "CATCH/ts_benchmark/evaluation/metrics/classification_metrics_label.py": "265e6f04c9f019fde6a9f51c9f594a984d292c4a2d480a00212af1768f18f898",
+    "CATCH/ts_benchmark/evaluation/metrics/classification_metrics_score.py": "18479e6941ddec90a83176f36e15f3055091f02525abf0c1643274f1b553c769",
+    "CATCH/ts_benchmark/evaluation/metrics/regression_metrics.py": "92282a52b0878fdc4dd9460d17c7253838bf3e4dca4cefda746f0a52742fca95",
+    "CATCH/ts_benchmark/evaluation/metrics/utils.py": "cd11cfda6b3dd1397e549269951900db14c0f95d149fd9b64f2d0a8155e6a514",
+    "CATCH/ts_benchmark/evaluation/metrics/vus_metrics.py": "99860e115d21b6dfdb3343b26914f3030c9139f0c57e467bb2ee56a9e6529621",
+    "CATCH/scripts/multivariate_detection/detect_label/SWAT_script/CATCH.sh": "946bf8319f186fbe8f1a8bdafa29ec40ec00b59c8c19471d5b53a72aba77c7bc",
+    "experiments/swat20261118/bridge.py": "64df17af130a2651170bac18de756fcc800154c2a8dc7e449eb0c7d30133813f"
+  },
+  "rows": [
+    {
+      "id": "label-released-released-2021",
+      "profile": "label",
+      "attention": "released",
+      "update": "released",
+      "seed": 2021,
+      "reused": true,
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/catch-label-2021",
+      "origin": "historical_already_observed",
+      "sampler": "released",
+      "files": [
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/catch-label-2021/checkpoint.pt",
+          "bytes": 920461045,
+          "sha256": "bb203fc78bff4cd59aa1b03b5501b743721a5336aec038187ded221ed4a49828"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/catch-label-2021/scaler.pkl",
+          "bytes": 1649,
+          "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/catch-label-2021/inference_rng.pt",
+          "bytes": 6933,
+          "sha256": "3314e7e8eb23fda26ff2586bbdeb986b3b58e678d4c4facdb3499af7db365fcf"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/catch-label-2021/published_metrics.json",
+          "bytes": 137,
+          "sha256": "ca4ba7a324058f5873786c654c58d448be4ac6e25527ce6d9e47cc9ab2f5ad8c"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/replay-label2021/replay_receipt.json",
+          "bytes": 2456,
+          "sha256": "90691125c4f22a687af1c7ca864e9042b49e2f2049ae1a340f1364b0fbfedbad"
+        }
+      ],
+      "reference": {
+        "id": "label-released-released-2021",
+        "profile": "label",
+        "attention": "released",
+        "update": "released",
+        "seed": 2021,
+        "reused": true,
+        "frozen": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/catch-label-2021",
+          "origin": "historical_already_observed",
+          "profile": "label",
+          "seed": 2021,
+          "mode": "released",
+          "checkpoint_sha256": "bb203fc78bff4cd59aa1b03b5501b743721a5336aec038187ded221ed4a49828",
+          "scaler_sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576",
+          "rng_sha256": "3314e7e8eb23fda26ff2586bbdeb986b3b58e678d4c4facdb3499af7db365fcf",
+          "admission_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/label-2021-admission.json",
+          "admission_sha256": "83bc2c942cf8cce84926667d2e5228e723515c972fdbfbc19ee5dcf16e08c8c8",
+          "historical_metrics_sha256": "ca4ba7a324058f5873786c654c58d448be4ac6e25527ce6d9e47cc9ab2f5ad8c"
+        },
+        "official": {
+          "profile": "label",
+          "seed": 2021,
+          "mode": "released",
+          "origin": "historical_already_observed",
+          "checkpoint_sha256": "bb203fc78bff4cd59aa1b03b5501b743721a5336aec038187ded221ed4a49828",
+          "metrics": {
+            "affiliation_f1": 0.7563309145330859,
+            "f1": 0.08611474384488543,
+            "anomaly_ratio_percent": 3.0,
+            "zero_padded_tail_points": 63
+          },
+          "metrics_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/catch-label-2021/published_metrics.json",
+          "metrics_sha256": "ca4ba7a324058f5873786c654c58d448be4ac6e25527ce6d9e47cc9ab2f5ad8c",
+          "evaluation_receipt_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/replay-label2021/replay_receipt.json",
+          "evaluation_receipt_sha256": "90691125c4f22a687af1c7ca864e9042b49e2f2049ae1a340f1364b0fbfedbad",
+          "replay_tolerance": {
+            "score_rtol": 0.0001,
+            "score_atol": 1e-06,
+            "metric_atol": 1e-06,
+            "label_decision_mismatches_allowed": 0,
+            "bitwise_equality_required": false,
+            "saved_metric_arithmetic_atol": 1e-12
+          },
+          "archive_status": "ADMITTED",
+          "replay_status": "DISCREPANCY",
+          "training_gpu": "NVIDIA A800-SXM4-80GB",
+          "training_torch": "2.13.0+cu126",
+          "training_python": "3.13.16 (main, Oct  9 2026, 15:23:36) [Clang 22.1.3 ]",
+          "replay_gpu": "NVIDIA A40",
+          "replay_comparison": {
+            "score_bitwise_equal": false,
+            "score_within_tolerance": false,
+            "score_dtype": "float32",
+            "original_score_dtype": "float32",
+            "score_max_abs_difference": 0.1089634895324707,
+            "score_rms_difference": 0.0006509969853544241,
+            "score_points_outside_tolerance": 297035,
+            "metric_absolute_differences": {
+              "affiliation_f1": 0.0019174614192148942,
+              "f1": 0.0006229244759586305,
+              "anomaly_ratio_percent": 0.0,
+              "zero_padded_tail_points": 0
+            },
+            "metrics_within_tolerance": false,
+            "label_decision_mismatches": 1237,
+            "label_decisions_bitwise_equal": false,
+            "verified": false
+          },
+          "original_historical_metrics_used": true
+        },
+        "evidence": [
+          {
+            "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/catch-label-2021/published_metrics.json",
+            "bytes": 137,
+            "sha256": "ca4ba7a324058f5873786c654c58d448be4ac6e25527ce6d9e47cc9ab2f5ad8c"
+          },
+          {
+            "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/replay-label2021/replay_receipt.json",
+            "bytes": 2456,
+            "sha256": "90691125c4f22a687af1c7ca864e9042b49e2f2049ae1a340f1364b0fbfedbad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "label-released-released-3021",
+      "profile": "label",
+      "attention": "released",
+      "update": "released",
+      "seed": 3021,
+      "reused": true,
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-3021/released",
+      "origin": "fresh_current_campaign",
+      "sampler": "released",
+      "files": [
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-3021/released/checkpoint.pt",
+          "bytes": 920461045,
+          "sha256": "4a1fe9bfb98a7640a7b965505932aaa574501da488f91b4af29c6c1db8e7f6b3"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-3021/released/scaler.pkl",
+          "bytes": 1649,
+          "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-3021/released/inference_rng.pt",
+          "bytes": 6933,
+          "sha256": "3572ae27a18f66d126ff1ede58c3f16516c810132b33962ecdc00ddcfc82bd1e"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-3021/released/published_metrics.json",
+          "bytes": 514,
+          "sha256": "d770e2c5f0562c373aeb58f7b874cb404c66a463a1d57d8f07952856a10181c7"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-3021/released/mixed_evaluation_receipt.json",
+          "bytes": 663,
+          "sha256": "91ca0b739b7a6651f52473649ce5081dfbcc0cb01ba87f9a0fa2cee4afcf6062"
+        }
+      ],
+      "reference": {
+        "id": "label-released-released-3021",
+        "profile": "label",
+        "attention": "released",
+        "update": "released",
+        "seed": 3021,
+        "reused": true,
+        "frozen": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-3021/released",
+          "origin": "fresh_current_campaign",
+          "profile": "label",
+          "seed": 3021,
+          "mode": "released",
+          "checkpoint_sha256": "4a1fe9bfb98a7640a7b965505932aaa574501da488f91b4af29c6c1db8e7f6b3",
+          "scaler_sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576",
+          "rng_sha256": "3572ae27a18f66d126ff1ede58c3f16516c810132b33962ecdc00ddcfc82bd1e",
+          "fit_sha256": "924a108d12e7d4ac7a02f5e27d324a10f75c56bef654a4c110e4de9160b33ead",
+          "status_sha256": "1e82ab01f6743e73dcb0deaf738aa24e501c75a401da1e0deb0ea0bf1e8dba45",
+          "parent_commit": "dfb81555f0e71c02851c3f6db5225c8db3e120ac",
+          "catch_commit": "26ca0ae58905d133d53476fdd3f53172e8cdabf2",
+          "script": "CATCH/scripts/multivariate_detection/detect_label/SWAT_script/CATCH.sh",
+          "script_sha256": "946bf8319f186fbe8f1a8bdafa29ec40ec00b59c8c19471d5b53a72aba77c7bc"
+        },
+        "official": {
+          "profile": "label",
+          "seed": 3021,
+          "mode": "released",
+          "origin": "fresh_current_campaign",
+          "checkpoint_sha256": "4a1fe9bfb98a7640a7b965505932aaa574501da488f91b4af29c6c1db8e7f6b3",
+          "metrics": {
+            "affiliation_f1": 0.7439694113015983,
+            "f1": 0.08463784630724307,
+            "anomaly_ratio_percent": 3.0,
+            "profile": "label",
+            "seed": 3021,
+            "mode": "released",
+            "zero_padded_tail_points": 63,
+            "seconds": 5049.117003667168,
+            "freeze_sha256": "199ae2d06e8aa67b2c62ece928c38b667fde6781bd612ec99fcd7b62f84d5254",
+            "score_sha256": "cb8c0e2e939efcbc6d04d9c75e82ad4a805dee88910fd37986b4f91502909b39",
+            "protocol": "Published profile, native tail padding and native evaluator; no independent normal calibration"
+          },
+          "metrics_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-3021/released/published_metrics.json",
+          "metrics_sha256": "d770e2c5f0562c373aeb58f7b874cb404c66a463a1d57d8f07952856a10181c7",
+          "evaluation_receipt_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-3021/released/mixed_evaluation_receipt.json",
+          "evaluation_receipt_sha256": "91ca0b739b7a6651f52473649ce5081dfbcc0cb01ba87f9a0fa2cee4afcf6062",
+          "replay_tolerance": {
+            "score_rtol": 0.0001,
+            "score_atol": 1e-06,
+            "metric_atol": 1e-06,
+            "label_decision_mismatches_allowed": 0,
+            "bitwise_equality_required": false,
+            "saved_metric_arithmetic_atol": 1e-12
+          },
+          "archive_status": "not_applicable",
+          "replay_status": "not_applicable",
+          "training_gpu": "NVIDIA A40",
+          "training_torch": "2.13.0+cu126",
+          "training_python": "3.13.16 (main, Oct 14 2026, 01:04:01) [Clang 23.1.3 ]",
+          "replay_gpu": null,
+          "replay_comparison": null,
+          "original_historical_metrics_used": false
+        },
+        "evidence": [
+          {
+            "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-3021/released/published_metrics.json",
+            "bytes": 514,
+            "sha256": "d770e2c5f0562c373aeb58f7b874cb404c66a463a1d57d8f07952856a10181c7"
+          },
+          {
+            "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-3021/released/mixed_evaluation_receipt.json",
+            "bytes": 663,
+            "sha256": "91ca0b739b7a6651f52473649ce5081dfbcc0cb01ba87f9a0fa2cee4afcf6062"
+          }
+        ]
+      }
+    },
+    {
+      "id": "label-released-released-4021",
+      "profile": "label",
+      "attention": "released",
+      "update": "released",
+      "seed": 4021,
+      "reused": true,
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-4021/released",
+      "origin": "fresh_current_campaign",
+      "sampler": "released",
+      "files": [
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-4021/released/checkpoint.pt",
+          "bytes": 920461045,
+          "sha256": "746a7c6a9b5346b41db5f5c4ea3b604cfae523725a3b5c642d78a1cdeca373d6"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-4021/released/scaler.pkl",
+          "bytes": 1649,
+          "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-4021/released/inference_rng.pt",
+          "bytes": 6933,
+          "sha256": "03cd0bc38b59ccd5de6039a009ff85bd61f7ebf0773621b35e091f29e1fb40a3"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-4021/released/published_metrics.json",
+          "bytes": 513,
+          "sha256": "aa2d4e4ac3a02af8407b352554645ba584c2083dae2685d6ff6d2d47156bc1ed"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-4021/released/mixed_evaluation_receipt.json",
+          "bytes": 663,
+          "sha256": "df27076a63302b688a9f845bb4fa35a03014624f674e3c8992fe466a594d9af1"
+        }
+      ],
+      "reference": {
+        "id": "label-released-released-4021",
+        "profile": "label",
+        "attention": "released",
+        "update": "released",
+        "seed": 4021,
+        "reused": true,
+        "frozen": {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-4021/released",
+          "origin": "fresh_current_campaign",
+          "profile": "label",
+          "seed": 4021,
+          "mode": "released",
+          "checkpoint_sha256": "746a7c6a9b5346b41db5f5c4ea3b604cfae523725a3b5c642d78a1cdeca373d6",
+          "scaler_sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576",
+          "rng_sha256": "03cd0bc38b59ccd5de6039a009ff85bd61f7ebf0773621b35e091f29e1fb40a3",
+          "fit_sha256": "4b12df864b57457f4006b32b91e8dfe909fe126cddef07968b70f3e2fe9e494d",
+          "status_sha256": "153d385fd95ff754bb3491c48b36c15903bc810da64fdcb574306b880b50f1dc",
+          "parent_commit": "da582a3e4f6ca18e74e6f68da4c7bbd7d09632bd",
+          "catch_commit": "26ca0ae58905d133d53476fdd3f53172e8cdabf2",
+          "script": "CATCH/scripts/multivariate_detection/detect_label/SWAT_script/CATCH.sh",
+          "script_sha256": "946bf8319f186fbe8f1a8bdafa29ec40ec00b59c8c19471d5b53a72aba77c7bc"
+        },
+        "official": {
+          "profile": "label",
+          "seed": 4021,
+          "mode": "released",
+          "origin": "fresh_current_campaign",
+          "checkpoint_sha256": "746a7c6a9b5346b41db5f5c4ea3b604cfae523725a3b5c642d78a1cdeca373d6",
+          "metrics": {
+            "affiliation_f1": 0.743525757762657,
+            "f1": 0.09048260222521437,
+            "anomaly_ratio_percent": 3.0,
+            "profile": "label",
+            "seed": 4021,
+            "mode": "released",
+            "zero_padded_tail_points": 63,
+            "seconds": 5161.298728547059,
+            "freeze_sha256": "199ae2d06e8aa67b2c62ece928c38b667fde6781bd612ec99fcd7b62f84d5254",
+            "score_sha256": "ecf99855662807f8a1cc3e57554c9592c757d7c1c0e9dee9b62aac1b4403a886",
+            "protocol": "Published profile, native tail padding and native evaluator; no independent normal calibration"
+          },
+          "metrics_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-4021/released/published_metrics.json",
+          "metrics_sha256": "aa2d4e4ac3a02af8407b352554645ba584c2083dae2685d6ff6d2d47156bc1ed",
+          "evaluation_receipt_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-4021/released/mixed_evaluation_receipt.json",
+          "evaluation_receipt_sha256": "df27076a63302b688a9f845bb4fa35a03014624f674e3c8992fe466a594d9af1",
+          "replay_tolerance": {
+            "score_rtol": 0.0001,
+            "score_atol": 1e-06,
+            "metric_atol": 1e-06,
+            "label_decision_mismatches_allowed": 0,
+            "bitwise_equality_required": false,
+            "saved_metric_arithmetic_atol": 1e-12
+          },
+          "archive_status": "not_applicable",
+          "replay_status": "not_applicable",
+          "training_gpu": "NVIDIA A40",
+          "training_torch": "2.13.0+cu126",
+          "training_python": "3.13.16 (main, Oct 14 2026, 01:04:01) [Clang 23.1.3 ]",
+          "replay_gpu": null,
+          "replay_comparison": null,
+          "original_historical_metrics_used": false
+        },
+        "evidence": [
+          {
+            "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-4021/released/published_metrics.json",
+            "bytes": 513,
+            "sha256": "aa2d4e4ac3a02af8407b352554645ba584c2083dae2685d6ff6d2d47156bc1ed"
+          },
+          {
+            "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-4021/released/mixed_evaluation_receipt.json",
+            "bytes": 663,
+            "sha256": "df27076a63302b688a9f845bb4fa35a03014624f674e3c8992fe466a594d9af1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "label-released-current-2021",
+      "profile": "label",
+      "attention": "released",
+      "update": "current",
+      "seed": 2021,
+      "reused": false,
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-2021/released",
+      "sampler": "released",
+      "origin": "new_bridge_fit",
+      "best_validation": 0.0003663793613668531,
+      "selected_epoch": 5,
+      "updates": 30925,
+      "mask_updates": 310,
+      "files": [
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-2021/fit.json",
+          "bytes": 6245,
+          "sha256": "424bbf8536a749fcd07c0b14d47683d1e689980addc32bab937c687d928b67bb"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-2021/status.json",
+          "bytes": 6245,
+          "sha256": "424bbf8536a749fcd07c0b14d47683d1e689980addc32bab937c687d928b67bb"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-2021/released/fit.json",
+          "bytes": 170057,
+          "sha256": "f2dc038374718e0806047b7530b4d9ea4310424f4cb68bd22f2dc5dba2130ff0"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-2021/released/status.json",
+          "bytes": 170057,
+          "sha256": "f2dc038374718e0806047b7530b4d9ea4310424f4cb68bd22f2dc5dba2130ff0"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-2021/released/checkpoint.pt",
+          "bytes": 920461045,
+          "sha256": "a5dc3008cb272b610c9e697a7802f3d58b2e2191b511eb2496b3db11d16c2b6e"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-2021/released/scaler.pkl",
+          "bytes": 1649,
+          "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-2021/released/inference_rng.pt",
+          "bytes": 6933,
+          "sha256": "35c6848d5c79f443e0b23882a28a7d170a4016185b864ff6cf23b2b4420f9a26"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-2021/released/history.jsonl",
+          "bytes": 2003,
+          "sha256": "3933538c99958fc503af54be664782c7a874f59cd2a26753acb24b8cf6322d4e"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-2021/released/validation.jsonl",
+          "bytes": 313,
+          "sha256": "c2641b5aaaf9011e91f2029bcc14eb2b6937fae369d6d84f3bc1be2cfa7aed63"
+        }
+      ],
+      "outer_job": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-released-current-2021-v2/receipt.json",
+        "bytes": 850,
+        "sha256": "a3300b20f1b4ef886171938ddebd08c8ff0028e920b1834d9547d6caaed938dd"
+      },
+      "training_gpu": "NVIDIA A40",
+      "training_environment": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1",
+        "einops": "0.8.2",
+        "matplotlib": "3.11.2"
+      },
+      "failed_attempts": []
+    },
+    {
+      "id": "label-released-current-3021",
+      "profile": "label",
+      "attention": "released",
+      "update": "current",
+      "seed": 3021,
+      "reused": false,
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/released",
+      "sampler": "released",
+      "origin": "new_bridge_fit",
+      "best_validation": 0.0003553754650056362,
+      "selected_epoch": 5,
+      "updates": 30925,
+      "mask_updates": 310,
+      "files": [
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/fit.json",
+          "bytes": 6245,
+          "sha256": "e49da219da4439abc2af92ae6dfcd6bd5eac3664bfe40bfa5cc8e3f8fc22d41f"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/status.json",
+          "bytes": 6245,
+          "sha256": "e49da219da4439abc2af92ae6dfcd6bd5eac3664bfe40bfa5cc8e3f8fc22d41f"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/released/fit.json",
+          "bytes": 170066,
+          "sha256": "93e7e1a304f9ed8898dec0d9f362f638cc9666bdce5c3f7ac9aa7358e2271c2d"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/released/status.json",
+          "bytes": 170066,
+          "sha256": "93e7e1a304f9ed8898dec0d9f362f638cc9666bdce5c3f7ac9aa7358e2271c2d"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/released/checkpoint.pt",
+          "bytes": 920461045,
+          "sha256": "0ea82b9e144afb30773d0e9d67f0250448a9ebc43f669a1c9119bccbfa7896dc"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/released/scaler.pkl",
+          "bytes": 1649,
+          "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/released/inference_rng.pt",
+          "bytes": 6933,
+          "sha256": "6f4f65fa7c6569f5b5148a9ae2528323435a480bfdff8c474118085fbc21fcf6"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/released/history.jsonl",
+          "bytes": 2002,
+          "sha256": "85447b5e6c9c09667b5d56208e023014f7297453f08f1613d1cd8c0e36aa5c8d"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/released/validation.jsonl",
+          "bytes": 311,
+          "sha256": "563c2238c6a3984c2e7b5d11b83379f3239b7b0c23508852f83c14a32b550f22"
+        }
+      ],
+      "outer_job": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-released-current-3021-v2/receipt.json",
+        "bytes": 850,
+        "sha256": "5569a79596f6b7fbc88d6ba2534c7ac21c2f20938cff0a1940a5292e36c23a53"
+      },
+      "training_gpu": "NVIDIA A40",
+      "training_environment": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1",
+        "einops": "0.8.2",
+        "matplotlib": "3.11.2"
+      },
+      "failed_attempts": []
+    },
+    {
+      "id": "label-released-current-4021",
+      "profile": "label",
+      "attention": "released",
+      "update": "current",
+      "seed": 4021,
+      "reused": false,
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-4021/released",
+      "sampler": "released",
+      "origin": "new_bridge_fit",
+      "best_validation": 0.00037146155955269933,
+      "selected_epoch": 5,
+      "updates": 30925,
+      "mask_updates": 310,
+      "files": [
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-4021/fit.json",
+          "bytes": 6245,
+          "sha256": "52fc33f23ab76f9b42ad98b753212b0131082eace4e87f8ad2cfad0f7dfc4d7b"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-4021/status.json",
+          "bytes": 6245,
+          "sha256": "52fc33f23ab76f9b42ad98b753212b0131082eace4e87f8ad2cfad0f7dfc4d7b"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-4021/released/fit.json",
+          "bytes": 170070,
+          "sha256": "52aaa96c312f15ae8893a039dda4bbb07735f15d109391362870265171a39461"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-4021/released/status.json",
+          "bytes": 170070,
+          "sha256": "52aaa96c312f15ae8893a039dda4bbb07735f15d109391362870265171a39461"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-4021/released/checkpoint.pt",
+          "bytes": 920461045,
+          "sha256": "60f571acaa9f7dbbf17978644cb9b3da5f196aeda8976700cad17f6eb7092602"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-4021/released/scaler.pkl",
+          "bytes": 1649,
+          "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-4021/released/inference_rng.pt",
+          "bytes": 6933,
+          "sha256": "c874498475967058e45e44369021c8ac8efe7a64425e810b0bfce1f36511572a"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-4021/released/history.jsonl",
+          "bytes": 2005,
+          "sha256": "c89b18569f8009b687ba32ed39bbd3b621fb47304fc7578ec1597470221101e1"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-4021/released/validation.jsonl",
+          "bytes": 317,
+          "sha256": "2b3c207b608ac126ec376f870022a1c7919fa7e1efe5f933ca420813ac4f7bc1"
+        }
+      ],
+      "outer_job": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-released-current-4021-v2/receipt.json",
+        "bytes": 851,
+        "sha256": "77402ff2fb57505b30db144d24abdd163b2b4921eb7d42defb701a838e523920"
+      },
+      "training_gpu": "NVIDIA A40",
+      "training_environment": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1",
+        "einops": "0.8.2",
+        "matplotlib": "3.11.2"
+      },
+      "failed_attempts": []
+    },
+    {
+      "id": "label-strict-released-2021",
+      "profile": "label",
+      "attention": "strict",
+      "update": "released",
+      "seed": 2021,
+      "reused": false,
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-2021/released",
+      "sampler": "released",
+      "origin": "new_bridge_fit",
+      "best_validation": 0.000359981699148193,
+      "selected_epoch": 5,
+      "updates": 30925,
+      "mask_updates": 305,
+      "files": [
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-2021/fit.json",
+          "bytes": 6239,
+          "sha256": "a97df75c297bcecfee65a64e2f579ad7a37a3f75217c385bd70622ffff85d1d9"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-2021/status.json",
+          "bytes": 6239,
+          "sha256": "a97df75c297bcecfee65a64e2f579ad7a37a3f75217c385bd70622ffff85d1d9"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-2021/released/fit.json",
+          "bytes": 164815,
+          "sha256": "bab34697b3acb4dd17e13ab19efe2a18be963425c0a3b2530fb94c581748f8e3"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-2021/released/status.json",
+          "bytes": 164815,
+          "sha256": "bab34697b3acb4dd17e13ab19efe2a18be963425c0a3b2530fb94c581748f8e3"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-2021/released/checkpoint.pt",
+          "bytes": 920461045,
+          "sha256": "ab1a91692cc60c52149e830274629b22151c1d4459d7f692c20eb1ab9d9bdaeb"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-2021/released/scaler.pkl",
+          "bytes": 1649,
+          "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-2021/released/inference_rng.pt",
+          "bytes": 6933,
+          "sha256": "70922d871e91fa40c4a71b1dfc8546b185a94ccb7cfe2aaa4dcc2522ad5254f1"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-2021/released/history.jsonl",
+          "bytes": 1996,
+          "sha256": "fb954b0cbb515e2221acda2c11fa516c95d4bf7cd38bbf7ab3c30f01bfd42414"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-2021/released/validation.jsonl",
+          "bytes": 307,
+          "sha256": "9a3d537268cb4af565310b4bdb3a0e55e524a7759e2b8b74d48f52f3ec7ca84e"
+        }
+      ],
+      "outer_job": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-strict-released-2021-v2/receipt.json",
+        "bytes": 849,
+        "sha256": "d9bb80259c59af780e14af76b181a74f8159c3a8f67d56b5ed4bde4af8ea27fc"
+      },
+      "training_gpu": "NVIDIA A40",
+      "training_environment": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1",
+        "einops": "0.8.2",
+        "matplotlib": "3.11.2"
+      },
+      "failed_attempts": []
+    },
+    {
+      "id": "label-strict-released-3021",
+      "profile": "label",
+      "attention": "strict",
+      "update": "released",
+      "seed": 3021,
+      "reused": false,
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-3021/released",
+      "sampler": "released",
+      "origin": "new_bridge_fit",
+      "best_validation": 0.00033917289692908525,
+      "selected_epoch": 5,
+      "updates": 30925,
+      "mask_updates": 305,
+      "files": [
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-3021/fit.json",
+          "bytes": 6239,
+          "sha256": "b823023de236dfeaef7e370ec3dc66e9dab08eb4e1e287b9ef3e0a3d375ae747"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-3021/status.json",
+          "bytes": 6239,
+          "sha256": "b823023de236dfeaef7e370ec3dc66e9dab08eb4e1e287b9ef3e0a3d375ae747"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-3021/released/fit.json",
+          "bytes": 164823,
+          "sha256": "3f376f299db9f840e9677a8ffb7e2c0630a2c6e63ff02de3754a977032036acd"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-3021/released/status.json",
+          "bytes": 164823,
+          "sha256": "3f376f299db9f840e9677a8ffb7e2c0630a2c6e63ff02de3754a977032036acd"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-3021/released/checkpoint.pt",
+          "bytes": 920461045,
+          "sha256": "52f876abad26ad08c1057635c614f75666ebc7861b560c156d60ded651b0bba3"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-3021/released/scaler.pkl",
+          "bytes": 1649,
+          "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-3021/released/inference_rng.pt",
+          "bytes": 6933,
+          "sha256": "3572ae27a18f66d126ff1ede58c3f16516c810132b33962ecdc00ddcfc82bd1e"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-3021/released/history.jsonl",
+          "bytes": 2004,
+          "sha256": "353167c3691b4aae5147548e41215ee334f3f56aa5ed56469d6a67b688605dbe"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-3021/released/validation.jsonl",
+          "bytes": 315,
+          "sha256": "8bff3aa8b5b01f3462ae03bc949f19b436612de22911c53ea08597e9300de299"
+        }
+      ],
+      "outer_job": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-strict-released-3021-v2/receipt.json",
+        "bytes": 848,
+        "sha256": "b4c3ed8b91613f925aa02d097018b4d8fa32e69d3d62c1d2bc283a26eedf1f54"
+      },
+      "training_gpu": "NVIDIA A40",
+      "training_environment": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1",
+        "einops": "0.8.2",
+        "matplotlib": "3.11.2"
+      },
+      "failed_attempts": []
+    },
+    {
+      "id": "label-strict-released-4021",
+      "profile": "label",
+      "attention": "strict",
+      "update": "released",
+      "seed": 4021,
+      "reused": false,
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-4021/released",
+      "sampler": "released",
+      "origin": "new_bridge_fit",
+      "best_validation": 0.0003582151257432997,
+      "selected_epoch": 5,
+      "updates": 30925,
+      "mask_updates": 305,
+      "files": [
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-4021/fit.json",
+          "bytes": 6239,
+          "sha256": "c1941c16b7a7e93fa1f89d4bbc4de105da48463f7b154845a417128860efa213"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-4021/status.json",
+          "bytes": 6239,
+          "sha256": "c1941c16b7a7e93fa1f89d4bbc4de105da48463f7b154845a417128860efa213"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-4021/released/fit.json",
+          "bytes": 164816,
+          "sha256": "37ee283c1a1b259bfaf88bbce8788968d57ed27085c1404e205d5ac5c34803eb"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-4021/released/status.json",
+          "bytes": 164816,
+          "sha256": "37ee283c1a1b259bfaf88bbce8788968d57ed27085c1404e205d5ac5c34803eb"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-4021/released/checkpoint.pt",
+          "bytes": 920461045,
+          "sha256": "6a85ca2fbb16891ed624165d9329aeb7a096a553522520cacea4ea5ce85995f7"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-4021/released/scaler.pkl",
+          "bytes": 1649,
+          "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-4021/released/inference_rng.pt",
+          "bytes": 6933,
+          "sha256": "03cd0bc38b59ccd5de6039a009ff85bd61f7ebf0773621b35e091f29e1fb40a3"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-4021/released/history.jsonl",
+          "bytes": 2000,
+          "sha256": "4df615bd1a316f13db8a36e5390e79f5fdfe6ad7932c597f58d233a179423b4c"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-4021/released/validation.jsonl",
+          "bytes": 311,
+          "sha256": "154b591015ad44de447076cb186df24662c8cca2f2ec4f785589e54dbbf3749b"
+        }
+      ],
+      "outer_job": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-strict-released-4021-v2/receipt.json",
+        "bytes": 848,
+        "sha256": "49188fee0c3d08bb659dda2230149a04fcd3a56c83b119897a8d209338da1e72"
+      },
+      "training_gpu": "NVIDIA A40",
+      "training_environment": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1",
+        "einops": "0.8.2",
+        "matplotlib": "3.11.2"
+      },
+      "failed_attempts": []
+    },
+    {
+      "id": "label-strict-current-2021",
+      "profile": "label",
+      "attention": "strict",
+      "update": "current",
+      "seed": 2021,
+      "reused": false,
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-2021/released",
+      "sampler": "released",
+      "origin": "new_bridge_fit",
+      "best_validation": 0.0003571819106582552,
+      "selected_epoch": 5,
+      "updates": 30925,
+      "mask_updates": 310,
+      "files": [
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-2021/fit.json",
+          "bytes": 6233,
+          "sha256": "37a40d75c0fcb1d70544541f27ff9e9709c97f45b0c2039ec6ab25d06ac6ae7f"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-2021/status.json",
+          "bytes": 6233,
+          "sha256": "37a40d75c0fcb1d70544541f27ff9e9709c97f45b0c2039ec6ab25d06ac6ae7f"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-2021/released/fit.json",
+          "bytes": 170040,
+          "sha256": "b8fd918db416bf5c6526dadba921f53a119ab57994fc201b7c98104f17800004"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-2021/released/status.json",
+          "bytes": 170040,
+          "sha256": "b8fd918db416bf5c6526dadba921f53a119ab57994fc201b7c98104f17800004"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-2021/released/checkpoint.pt",
+          "bytes": 920461045,
+          "sha256": "b3f889408f9f5746c08aab2b95d4c501aa99272217595935ce1e1f86841ef7eb"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-2021/released/scaler.pkl",
+          "bytes": 1649,
+          "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-2021/released/inference_rng.pt",
+          "bytes": 6933,
+          "sha256": "35c6848d5c79f443e0b23882a28a7d170a4016185b864ff6cf23b2b4420f9a26"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-2021/released/history.jsonl",
+          "bytes": 2002,
+          "sha256": "47485060c860f3a6f7b7335d1740de80648d06c8c5a335ccf21f0e0d033a6749"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-2021/released/validation.jsonl",
+          "bytes": 313,
+          "sha256": "3857fa484e00be0d90b3d34f2e678446e5f5761cdb9bcaf954312a82a61ab39b"
+        }
+      ],
+      "outer_job": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-strict-current-2021-v2/receipt.json",
+        "bytes": 847,
+        "sha256": "001a0d6563cededfff3174292429f8a3008ba86f4100d198ae4e9d4e3fdd6da0"
+      },
+      "training_gpu": "NVIDIA A40",
+      "training_environment": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1",
+        "einops": "0.8.2",
+        "matplotlib": "3.11.2"
+      },
+      "failed_attempts": []
+    },
+    {
+      "id": "label-strict-current-3021",
+      "profile": "label",
+      "attention": "strict",
+      "update": "current",
+      "seed": 3021,
+      "reused": false,
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/released",
+      "sampler": "released",
+      "origin": "new_bridge_fit",
+      "best_validation": 0.00035409157862886786,
+      "selected_epoch": 5,
+      "updates": 30925,
+      "mask_updates": 310,
+      "files": [
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/fit.json",
+          "bytes": 6233,
+          "sha256": "5683990e3365592f274e147cc6731be8f241cacf60a355d7acf993dee9b778ad"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/status.json",
+          "bytes": 6233,
+          "sha256": "5683990e3365592f274e147cc6731be8f241cacf60a355d7acf993dee9b778ad"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/released/fit.json",
+          "bytes": 170046,
+          "sha256": "c4b2dcd01e8dd3ebc63785f314bdff22aeb42d8f980ebae5cee40df13bd2d63d"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/released/status.json",
+          "bytes": 170046,
+          "sha256": "c4b2dcd01e8dd3ebc63785f314bdff22aeb42d8f980ebae5cee40df13bd2d63d"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/released/checkpoint.pt",
+          "bytes": 920461045,
+          "sha256": "dd0d70ce9524ae02f4bee6ecf7e0f648fc9a9ea86535844e8bb739f2613c6d7b"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/released/scaler.pkl",
+          "bytes": 1649,
+          "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/released/inference_rng.pt",
+          "bytes": 6933,
+          "sha256": "6f4f65fa7c6569f5b5148a9ae2528323435a480bfdff8c474118085fbc21fcf6"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/released/history.jsonl",
+          "bytes": 2002,
+          "sha256": "2a077f13144c9a4a4afe8397a75f35a2e6e94894abff3b49d4cc05880255968c"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/released/validation.jsonl",
+          "bytes": 315,
+          "sha256": "4e9d135825cff8b0ca7fbc724ace7fdc0f51107823d67bada3c53ed15cb10d44"
+        }
+      ],
+      "outer_job": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-strict-current-3021-v2/receipt.json",
+        "bytes": 847,
+        "sha256": "39062db00c17c98105270490298374798965d85c68e4a5df623d07831dfe727b"
+      },
+      "training_gpu": "NVIDIA A40",
+      "training_environment": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1",
+        "einops": "0.8.2",
+        "matplotlib": "3.11.2"
+      },
+      "failed_attempts": []
+    },
+    {
+      "id": "label-strict-current-4021",
+      "profile": "label",
+      "attention": "strict",
+      "update": "current",
+      "seed": 4021,
+      "reused": false,
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-4021/released",
+      "sampler": "released",
+      "origin": "new_bridge_fit",
+      "best_validation": 0.00037003832403570414,
+      "selected_epoch": 5,
+      "updates": 30925,
+      "mask_updates": 310,
+      "files": [
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-4021/fit.json",
+          "bytes": 6233,
+          "sha256": "6d9e917e6ff51f5e7a5ff76e35ba5aaf742e7ce53fb3c66cd7ff1f3c98ca4ad5"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-4021/status.json",
+          "bytes": 6233,
+          "sha256": "6d9e917e6ff51f5e7a5ff76e35ba5aaf742e7ce53fb3c66cd7ff1f3c98ca4ad5"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-4021/released/fit.json",
+          "bytes": 170044,
+          "sha256": "d18ccb55a9950a8572fdfe350523977ebe1a2b74bc743049ab8c62f98bd18d27"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-4021/released/status.json",
+          "bytes": 170044,
+          "sha256": "d18ccb55a9950a8572fdfe350523977ebe1a2b74bc743049ab8c62f98bd18d27"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-4021/released/checkpoint.pt",
+          "bytes": 920461045,
+          "sha256": "9914ff331ba0980fb9d426ec202d87aca58c67a8852ff8abe80914bc35276ab9"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-4021/released/scaler.pkl",
+          "bytes": 1649,
+          "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-4021/released/inference_rng.pt",
+          "bytes": 6933,
+          "sha256": "c874498475967058e45e44369021c8ac8efe7a64425e810b0bfce1f36511572a"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-4021/released/history.jsonl",
+          "bytes": 2004,
+          "sha256": "ea767d6214616617c581f4102b18eeb1afb79b1fb0fd2b7a37e021c83b17aa6e"
+        },
+        {
+          "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-4021/released/validation.jsonl",
+          "bytes": 315,
+          "sha256": "47a746b739f92ed1394fcae2b006f6a20472c71450697aece3db7e27da79a381"
+        }
+      ],
+      "outer_job": {
+        "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-strict-current-4021-v2/receipt.json",
+        "bytes": 847,
+        "sha256": "67863cc3f56bb01bb5b3e9b3347deb7067b156e0fb004065ccf89c01c3b0ba71"
+      },
+      "training_gpu": "NVIDIA A40",
+      "training_environment": {
+        "torch": "2.13.0+cu126",
+        "numpy": "2.5.4",
+        "pandas": "2.3.3",
+        "scikit-learn": "1.9.1",
+        "scipy": "1.18.1",
+        "einops": "0.8.2",
+        "matplotlib": "3.11.2"
+      },
+      "failed_attempts": []
+    }
+  ],
+  "allow_new_test_forward": true,
+  "new_fits": 9,
+  "reused_fits": 3,
+  "numeric_threshold_not_yet_observed": true,
+  "frozen_threshold_rule": "native np.percentile(concat(overlap_train_scores,overlap_test_scores),97); strict >",
+  "independent_normal_calibration": false,
+  "original_reference_values_preserved": true
+}
