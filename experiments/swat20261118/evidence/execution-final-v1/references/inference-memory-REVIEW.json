@@ -1,0 +1,136 @@
+{
+  "status": "VERIFIED",
+  "scope": "bounded_inference_resource_evidence",
+  "slurm_job_id": "14017927",
+  "slurm_state": "COMPLETED",
+  "slurm_exit_code": "0:0",
+  "slurm_allocated_gpu_seconds": 50,
+  "slurm_allocated_cpu_seconds": 100,
+  "slurm_total_cpu": "00:43.955",
+  "node": "gpu3-9",
+  "profiles": [
+    {
+      "profile": "score",
+      "pid": 3113562,
+      "gpu_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+      "batch_sizes": [
+        32,
+        15,
+        27
+      ],
+      "sequence_length": 2048,
+      "allocated_peak_mib": 4352.43701171875,
+      "reserved_peak_mib": 5216.0,
+      "own_pid_nvml_sample_high_water_mib": 5538.0,
+      "formula_entry_mib": 8970.5,
+      "additional_driver_reserve_mib": 1024,
+      "entry_with_driver_reserve_mib": 9995,
+      "recommended_operational_min_free_mib": 10240,
+      "native_seconds": 10.185612823348492,
+      "observer_inclusive_inference_seconds": 2.4751773648895323,
+      "receipt_sha256": "5eddfd5d088e8303950b0ed04a2fb857d050bd98403e2165611a5ff2f78f4723",
+      "measurements_sha256": "391cc00821897e8ca263fedd738b4dfb7a251c3703814991318e8308f63c4052"
+    },
+    {
+      "profile": "label",
+      "pid": 3114790,
+      "gpu_uuid": "GPU-24151bae-726f-3780-8243-e109d6267e03",
+      "batch_sizes": [
+        64,
+        56,
+        39
+      ],
+      "sequence_length": 192,
+      "allocated_peak_mib": 3510.43115234375,
+      "reserved_peak_mib": 5246.0,
+      "own_pid_nvml_sample_high_water_mib": 5568.0,
+      "formula_entry_mib": 9008.0,
+      "additional_driver_reserve_mib": 1024,
+      "entry_with_driver_reserve_mib": 10032,
+      "recommended_operational_min_free_mib": 10240,
+      "native_seconds": 5.930659145116806,
+      "observer_inclusive_inference_seconds": 2.0464898040518165,
+      "receipt_sha256": "37b525e5e24968065880e945d3882b0fa4a7cabd8a681a7380237d63dea8b1b5",
+      "measurements_sha256": "a7ec06959d9848ede1630686a6ac83c1457ba50a0565fb9ec737a1aafa10ee95"
+    }
+  ],
+  "runtime": {
+    "shared": {
+      "python": "3.13.16 (main, Oct 14 2026, 01:04:01) [Clang 23.1.3 ]",
+      "numpy": "2.5.4",
+      "torch": "2.13.0+cu126",
+      "cuda": "12.6",
+      "cudnn": 91002,
+      "threads": 2
+    },
+    "debug_driver": "575.57.08",
+    "formal_driver": "570.195.03",
+    "same_gpu_model": "NVIDIA A40",
+    "formal_observed_utc": "2026-11-19T06:28:06.386147+00:00",
+    "formal_gpu_snapshot": [
+      {
+        "index": 0,
+        "uuid": "GPU-a9d66a06-acb4-f3a5-2f1a-d09810527397",
+        "name": "NVIDIA A40",
+        "driver": "570.195.03",
+        "total_mib": 49140,
+        "free_mib": 15764,
+        "utilization": 99
+      },
+      {
+        "index": 1,
+        "uuid": "GPU-bd399654-226a-ec8e-2c25-eec348c019ec",
+        "name": "NVIDIA A40",
+        "driver": "570.195.03",
+        "total_mib": 49140,
+        "free_mib": 15512,
+        "utilization": 100
+      }
+    ]
+  },
+  "native_and_slurm_terminals_verified": true,
+  "all_archived_original_hashes_verified": true,
+  "all_frozen_source_hashes_verified": true,
+  "no_bulk_inputs_copied_or_rehashed_in_this_review": true,
+  "no_new_swat_array_reads": true,
+  "no_queue_mutations": true,
+  "limitations": [
+    "NVML values are synchronized own-PID samples, not continuous-process peaks.",
+    "Three synthetic batch shapes do not certify future allocator peaks or all concurrent training phases.",
+    "One GiB for driver differences is an explicit conservative scheduling allowance, not an empirically isolated driver effect.",
+    "Entry requires a fresh free-memory check, unchanged formal shape/source/precision, and no more than one extra short inference worker per card.",
+    "GPU allocation seconds, native receipt seconds and observer-inclusive inference seconds are different quantities; no throughput speedup is claimed."
+  ],
+  "originals": [
+    {
+      "path": "inference-memory-score-debug-v1/receipt.json",
+      "sha256": "5eddfd5d088e8303950b0ed04a2fb857d050bd98403e2165611a5ff2f78f4723",
+      "bytes": 192559
+    },
+    {
+      "path": "inference-memory-score-debug-v1/measurements.json",
+      "sha256": "391cc00821897e8ca263fedd738b4dfb7a251c3703814991318e8308f63c4052",
+      "bytes": 8843
+    },
+    {
+      "path": "inference-memory-label-debug-v1/receipt.json",
+      "sha256": "37b525e5e24968065880e945d3882b0fa4a7cabd8a681a7380237d63dea8b1b5",
+      "bytes": 192348
+    },
+    {
+      "path": "inference-memory-label-debug-v1/measurements.json",
+      "sha256": "a7ec06959d9848ede1630686a6ac83c1457ba50a0565fb9ec737a1aafa10ee95",
+      "bytes": 8825
+    },
+    {
+      "path": "inference-debug-14017927.out",
+      "sha256": "65161e6325942a8ff22fd4555e7de5583191955765c05313304edb282c14e98e",
+      "bytes": 1666
+    },
+    {
+      "path": "inference-debug-14017927.err",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    }
+  ]
+}

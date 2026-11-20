@@ -1,0 +1,1127 @@
+{
+  "status": "COMPLETED",
+  "scope": "swat_independent_numeric_audit",
+  "module": "bridge",
+  "job": {
+    "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-independent-audit-v2/receipt.json",
+    "identity": {
+      "name": "swat-bridge-independent-audit-v2",
+      "pid": 2783403,
+      "hostname": "f71de4630dd3",
+      "gpu": "cpu",
+      "threads": 2,
+      "command": [
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+        "-m",
+        "experiments.swat20261118.audit",
+        "bridge",
+        "--package-dir",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2",
+        "--out",
+        "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/independent-audit",
+        "--job-name",
+        "swat-bridge-independent-audit-v2",
+        "--threads",
+        "2"
+      ]
+    }
+  },
+  "started_utc": "2026-11-20T03:55:21.065598+00:00",
+  "source_commit": "d9e4323f6a38d9248568cd839ed370292d0d28a4",
+  "source_sha256": {
+    "experiments/swat20261118/audit.py": "f083f4f334f7a1d75535df6e738d7842a9bf560ed52bacec135f1f3f594d7b07",
+    "experiments/swat20261118/audit_checks.py": "30db63321bc8fabf8c09d400dcacde9251599bf0d1df15f738a3b541cb65f2c6",
+    "experiments/swat20261118/audit_PROTOCOL.md": "9e8a5fbf4c920dfa52c0638d8ef4d555d14d8de0e9d26afb3bb332d3a0bc4ed4"
+  },
+  "threads": 2,
+  "model_forward": false,
+  "new_training": false,
+  "metric_absolute_tolerance": 1e-12,
+  "derived_float_ulp_allowance": 8,
+  "threshold_and_decision_comparison": "exact",
+  "versions": {
+    "numpy": "2.5.4",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "producer_freeze_sha256": "4727c7188ff5d650a9b52fa9372383633a9e2fd0ef87a4ffd18f1521c38217de",
+  "summary_receipt_sha256": "d97c8e5b45fa8135d7ccc8e0ed27f73897b3ba380ef696bb385c5114fee57605",
+  "counts": {
+    "identities": 12,
+    "new_fits": 9,
+    "reused_originals": 3,
+    "new_thresholds_verified": 9,
+    "full_label_runs": 35
+  },
+  "notes": [
+    "Historical2021 original remains primary; replay DISCREPANCY is retained, never substituted.",
+    "Three reused originals lack first-two-pass arrays: only their saved-decision metrics are reaudited.",
+    "Native transductive97th-percentile protocol; not independent normal calibration.",
+    "Paired means/sample SD are descriptive and mix historical/current provenance; no significance claim.",
+    "Current extra mask passes consume RNG and have different update counts; no synchronous-Adam equivalence."
+  ],
+  "independent_arithmetic_passed": true,
+  "ended_utc": "2026-11-20T03:56:23.197331+00:00",
+  "inputs": [
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.cache/swat/features.npy",
+      "sha256": "e032d674daa9c15c76a59e1819b5d342ec4c802b7311bf2491ec311e88bd4475"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.cache/swat/labels.npy",
+      "sha256": "58473d5d67df6f21649a0a9b182d790503bcface9ad265d6d033cd0a5c357e1e"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.cache/swat/manifest.json",
+      "sha256": "9231d303f4fe61b965900a79c1d99e8a546ae3209a0cf6b77370ff6e844a3317"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/scripts/multivariate_detection/detect_label/SWAT_script/CATCH.sh",
+      "sha256": "946bf8319f186fbe8f1a8bdafa29ec40ec00b59c8c19471d5b53a72aba77c7bc"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/baselines/catch/CATCH.py",
+      "sha256": "6e938febed38a821aa49fb7e46c9a6fb0ab248aa02cf71f5da0eed3075f5510a"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/baselines/catch/__init__.py",
+      "sha256": "bee219246dccdeefb37fc3217100c9c6f42d71d72a4ee1e7a4401690b4b84757"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/baselines/catch/layers/RevIN.py",
+      "sha256": "254f786f99f37d2e76aecb8329fdfc0c668f5e17a85fe4253b8a3a2340402f7e"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/baselines/catch/layers/channel_mask.py",
+      "sha256": "db3eaa0fa686d58ad1c4ffcc9e3015648449524ad7d897fa1ed8b6628480388f"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/baselines/catch/layers/cross_channel_Transformer.py",
+      "sha256": "0defcd85e0300a105ff003767ce24fc38164553c78b80a4783b51af7339b519f"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/baselines/catch/models/CATCH_model.py",
+      "sha256": "989e33201e822334bb05c4bc9079ac8acd8620ef67666357ca514af3a865fd4f"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/baselines/catch/models/__init__.py",
+      "sha256": "b563008435c9a3af02df64d72629663061c0d39ffa1c2f201a4b872d74d97081"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/baselines/catch/utils/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/baselines/catch/utils/ch_discover_loss.py",
+      "sha256": "370c3a481a7c3c66f687044bd25f4d72b4afb89034ce6f8bd1b9a7a6e3ed3d51"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/baselines/catch/utils/fre_rec_loss.py",
+      "sha256": "bd8c4e4481e8bc55c828cbc2629c8945038aea95c669b8ed7589f82fea590f61"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/baselines/catch/utils/tools.py",
+      "sha256": "cc727017a13d59cbc0a93d402d32bfd1e3b7cf4fb62d72980e5490a8fe9ff8a4"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/baselines/utils.py",
+      "sha256": "c1c5e636ef798f33457d34faaf7935d7c714f476cd3fcc1cefaaa75ebd6ed41c"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/evaluation/metrics/__init__.py",
+      "sha256": "6097a4d5cce7f8d262127fb31b9b8fb8c75615a27956e154a6c521d0b289802b"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/evaluation/metrics/affiliation/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/evaluation/metrics/affiliation/affiliation_zone.py",
+      "sha256": "b1ef39ce86b2bcdb6271cdec730bfbcf035494e33733fbf38a6358d3a2119a27"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/evaluation/metrics/affiliation/generics.py",
+      "sha256": "f85ab5f263e0256053c92d2c5019741b6c5d097a28902331d65c70cdf061bf07"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/evaluation/metrics/affiliation/integral_interval.py",
+      "sha256": "3b84a8a1dd85c19e667d67b1c6a3652697164ce553d50a03ca0d96cae286f69a"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/evaluation/metrics/affiliation/metrics.py",
+      "sha256": "47a7b38053fd9fcf71334ae00a36201ac14e6e495af73d2a92331e6e5d91e518"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/evaluation/metrics/affiliation/single_ground_truth_event.py",
+      "sha256": "a18cc106a9d590ab4a685a5a328bbf4fa737b5c7a1af964ca7309a7f0539ebb1"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/evaluation/metrics/classification_metrics_label.py",
+      "sha256": "265e6f04c9f019fde6a9f51c9f594a984d292c4a2d480a00212af1768f18f898"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/evaluation/metrics/classification_metrics_score.py",
+      "sha256": "18479e6941ddec90a83176f36e15f3055091f02525abf0c1643274f1b553c769"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/evaluation/metrics/regression_metrics.py",
+      "sha256": "92282a52b0878fdc4dd9460d17c7253838bf3e4dca4cefda746f0a52742fca95"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/evaluation/metrics/utils.py",
+      "sha256": "cd11cfda6b3dd1397e549269951900db14c0f95d149fd9b64f2d0a8155e6a514"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/evaluation/metrics/vus_metrics.py",
+      "sha256": "99860e115d21b6dfdb3343b26914f3030c9139f0c57e467bb2ee56a9e6529621"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/utils/data_processing.py",
+      "sha256": "1ea84879c39fec524636b89c44d590134e60a325e7e3ec6d8424c6081ac437c6"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/CATCH/ts_benchmark/utils/random_utils.py",
+      "sha256": "b55472368f5e85dc249390c6fad4f9877bdae4e871b1323c2835372343a24da6"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/redesign20261118/historical_official.py",
+      "sha256": "19fcde88b78fbee24b38f25cc837e18b8bbf890fed8d4f4b36ea386be1eadf4a"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/redesign20261118/job.py",
+      "sha256": "735c8831ba1b39c46e1c5a1bdcd62cfd4733ba7251f62f757176afce7877fd81"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/redesign20261118/official.py",
+      "sha256": "aecb38a968f8b81af8ac930a30e9d7a05dab5e2c2278cead8c201642ac8e3ae8"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/redesign20261118/official_control.py",
+      "sha256": "c524f3629c57b1604dabaf2eb92b1836c9d33148d920dc5fff1e0c029dd0665a"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat/stable_mask.py",
+      "sha256": "b0a15ad8986d08952040258f33822d89540a9c1d1c535d0647b407cf0dafbb6f"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/bridge.py",
+      "sha256": "64df17af130a2651170bac18de756fcc800154c2a8dc7e449eb0c7d30133813f"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/bridge_PROTOCOL.md",
+      "sha256": "cfa4e48f48bbd0b9aab64961f3873add50a518c66b84d1201815c734d26423e4"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/bridge_core.py",
+      "sha256": "649c78d218949d9a1688e35d0996b57a00e8164ce6046ea349560724577b4c62"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/experiments/swat20261118/bridge_runtime.py",
+      "sha256": "2b3b0960f3efdbc989613c3a86f3939cef59b58a2e2ad6f2e4aa44019e2e0213"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/catch-label-2021.source_manifest.json",
+      "sha256": "3b81c9537ae3f7f6a7e84fb3857a76aa6bfc740b8dceadc3d4fb0ce30dd54123"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/catch-label-2021/checkpoint.pt",
+      "sha256": "bb203fc78bff4cd59aa1b03b5501b743721a5336aec038187ded221ed4a49828"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/catch-label-2021/inference_rng.pt",
+      "sha256": "3314e7e8eb23fda26ff2586bbdeb986b3b58e678d4c4facdb3499af7db365fcf"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/catch-label-2021/published_metrics.json",
+      "sha256": "ca4ba7a324058f5873786c654c58d448be4ac6e25527ce6d9e47cc9ab2f5ad8c"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/catch-label-2021/published_predictions.npy",
+      "sha256": "b6b69f851fc342c74e9984c8351c4aa97369a946b88fe42ed5726e74f6c30176"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/catch-label-2021/scaler.pkl",
+      "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/catch-label-2021/test_scores.npy",
+      "sha256": "18cfc89447cc1e0e1cb5268dd30acaf5cf7fd85531a38a32d5010d87694dc9ce"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/historical/swat-2021/label-2021-admission.json",
+      "sha256": "83bc2c942cf8cce84926667d2e5228e723515c972fdbfbc19ee5dcf16e08c8c8"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-checkpoints-v2/receipt.json",
+      "sha256": "44b536822272b72ca822eb24146227037b71a123cf73cf26eee315ed065a7a3a"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-eval-label-released-current-2021-v2/receipt.json",
+      "sha256": "47582d17a058563d8ca224b5dae48248d991cb11ecbb60435a53b45ac042b80a"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-eval-label-released-current-3021-v2/receipt.json",
+      "sha256": "4d59f6d77be7baa6125e3eb1b3c353fe8d06ca87d60b3c399d8020d2e57f4a09"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-eval-label-released-current-4021-v2/receipt.json",
+      "sha256": "158717e2afc8a9d2718a800f9b336d059fdb9a1aaba986888175ecc0c3bbf89f"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-eval-label-strict-current-2021-v2/receipt.json",
+      "sha256": "f87b4fffc1258e349c5821c2bf12c6e521994b09d315cf176f5243ac4a42e370"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-eval-label-strict-current-3021-v2/receipt.json",
+      "sha256": "69c2f426b520ae4375a75e019f01bbbb87491ea4f1fe00715d1d0cbd51da6218"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-eval-label-strict-current-4021-v2/receipt.json",
+      "sha256": "6c24d667999602a95c7668110ec56cc50273f6d945f283dcca8735002f06c2d5"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-eval-label-strict-released-2021-v2/receipt.json",
+      "sha256": "a6a6091920d66a2695f92cdfa85bde8ab01ad20cb64abe4a12c4b12aa6ca654d"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-eval-label-strict-released-3021-v2/receipt.json",
+      "sha256": "440d00574ec572fd30f285ff4388ff0e8501fcedc1f8fba4adadbf3d36799877"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-eval-label-strict-released-4021-v2/receipt.json",
+      "sha256": "0285469492007620cc81ac22b7af9408b7d0adbe9d20a8b13c7a11800b733c1f"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-released-current-2021-v2/receipt.json",
+      "sha256": "a3300b20f1b4ef886171938ddebd08c8ff0028e920b1834d9547d6caaed938dd"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-released-current-3021-v2/receipt.json",
+      "sha256": "5569a79596f6b7fbc88d6ba2534c7ac21c2f20938cff0a1940a5292e36c23a53"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-released-current-4021-v2/receipt.json",
+      "sha256": "77402ff2fb57505b30db144d24abdd163b2b4921eb7d42defb701a838e523920"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-strict-current-2021-v2/receipt.json",
+      "sha256": "001a0d6563cededfff3174292429f8a3008ba86f4100d198ae4e9d4e3fdd6da0"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-strict-current-3021-v2/receipt.json",
+      "sha256": "39062db00c17c98105270490298374798965d85c68e4a5df623d07831dfe727b"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-strict-current-4021-v2/receipt.json",
+      "sha256": "67863cc3f56bb01bb5b3e9b3347deb7067b156e0fb004065ccf89c01c3b0ba71"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-strict-released-2021-v2/receipt.json",
+      "sha256": "d9bb80259c59af780e14af76b181a74f8159c3a8f67d56b5ed4bde4af8ea27fc"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-strict-released-3021-v2/receipt.json",
+      "sha256": "b4c3ed8b91613f925aa02d097018b4d8fa32e69d3d62c1d2bc283a26eedf1f54"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-strict-released-4021-v2/receipt.json",
+      "sha256": "49188fee0c3d08bb659dda2230149a04fcd3a56c83b119897a8d209338da1e72"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-summary-v2/receipt.json",
+      "sha256": "d7eda90566d137a3eb1b5e1d10d99bec04e1788821b2cc2be92e3974d457cca1"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official-freeze.json",
+      "sha256": "199ae2d06e8aa67b2c62ece928c38b667fde6781bd612ec99fcd7b62f84d5254"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official-suite.json",
+      "sha256": "9f64499628f22b1d5d64441f98fef506923e0ec2a56a9f875951b13f6d79c909"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-3021/released/checkpoint.pt",
+      "sha256": "4a1fe9bfb98a7640a7b965505932aaa574501da488f91b4af29c6c1db8e7f6b3"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-3021/released/inference_rng.pt",
+      "sha256": "3572ae27a18f66d126ff1ede58c3f16516c810132b33962ecdc00ddcfc82bd1e"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-3021/released/mixed_evaluation_receipt.json",
+      "sha256": "91ca0b739b7a6651f52473649ce5081dfbcc0cb01ba87f9a0fa2cee4afcf6062"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-3021/released/published_metrics.json",
+      "sha256": "d770e2c5f0562c373aeb58f7b874cb404c66a463a1d57d8f07952856a10181c7"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-3021/released/published_predictions.npy",
+      "sha256": "24c6bede0044c3d0b39953dbdd797d6d26b86a9a9d5164c1bedd9b9389ba8d09"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-3021/released/scaler.pkl",
+      "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-3021/released/test_scores.npy",
+      "sha256": "cb8c0e2e939efcbc6d04d9c75e82ad4a805dee88910fd37986b4f91502909b39"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-4021/released/checkpoint.pt",
+      "sha256": "746a7c6a9b5346b41db5f5c4ea3b604cfae523725a3b5c642d78a1cdeca373d6"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-4021/released/inference_rng.pt",
+      "sha256": "03cd0bc38b59ccd5de6039a009ff85bd61f7ebf0773621b35e091f29e1fb40a3"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-4021/released/mixed_evaluation_receipt.json",
+      "sha256": "df27076a63302b688a9f845bb4fa35a03014624f674e3c8992fe466a594d9af1"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-4021/released/published_metrics.json",
+      "sha256": "aa2d4e4ac3a02af8407b352554645ba584c2083dae2685d6ff6d2d47156bc1ed"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-4021/released/published_predictions.npy",
+      "sha256": "37c3d01286e46f5a287f5bee824bbe79df2301f9baf121db8f3f472145782dfb"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-4021/released/scaler.pkl",
+      "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official/label-4021/released/test_scores.npy",
+      "sha256": "ecf99855662807f8a1cc3e57554c9592c757d7c1c0e9dee9b62aac1b4403a886"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/replay-label2021/replay_receipt.json",
+      "sha256": "90691125c4f22a687af1c7ca864e9042b49e2f2049ae1a340f1364b0fbfedbad"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/checkpoint_freeze.json",
+      "sha256": "4727c7188ff5d650a9b52fa9372383633a9e2fd0ef87a4ffd18f1521c38217de"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-released-current-2021/detect_label.executed.py",
+      "sha256": "0048417725a5370684f401ad00df968c12aed4a836a866161b5e71a8ce70f5b6"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-released-current-2021/evaluation_receipt.json",
+      "sha256": "6a2017c1fc62a88b6aaf4f0fbd47786ec143253809fc213b8c9d2833e4788ed8"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-released-current-2021/published_metrics.json",
+      "sha256": "8d0c7d8329af48da501207b60841a58abd04aba91af29084cb7acb4a37ae9d8c"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-released-current-2021/published_predictions.npy",
+      "sha256": "d5ec9fdd889c8390e5bd01a482cae63ba143b735bfb0c9c5eb6da662966e901a"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-released-current-2021/test_scores.npy",
+      "sha256": "b88bc388f2630076e1c8a11f497ff50f239d2bfb4bb1959fa994a2002f146650"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-released-current-2021/threshold.json",
+      "sha256": "32f2a2e800c44632af5bdc1f685b30b043db8aa8aa97268d1b951309ae7906e8"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-released-current-2021/threshold_test_energy.npy",
+      "sha256": "f4645870a250264e6df298ffb0dfff25bd7def8dcd8bac4293bb85cbe9c06030"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-released-current-2021/threshold_train_energy.npy",
+      "sha256": "3a122bace462c74c3790f4f86dce9754a9773c8789e977bd32b6efe3e712340d"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-released-current-3021/detect_label.executed.py",
+      "sha256": "0048417725a5370684f401ad00df968c12aed4a836a866161b5e71a8ce70f5b6"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-released-current-3021/evaluation_receipt.json",
+      "sha256": "c217ebf72f7621c90694b7d48d3aa871a93a0692ab7c7244cd33895ef53bdcb2"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-released-current-3021/published_metrics.json",
+      "sha256": "eeebe0757f761be8ed374525f960fe490c4a02e68a6008717bc8857be308eba2"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-released-current-3021/published_predictions.npy",
+      "sha256": "1eb76fcbd22f0f8486e40c10c6ce3fbebf6c507d3f9d194d2dc11688084671cb"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-released-current-3021/test_scores.npy",
+      "sha256": "a9ffdd8d14ab2b725727f05f1e045b4f475b350a410fe53fac8bdeeadfc3dca4"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-released-current-3021/threshold.json",
+      "sha256": "9d0dda193d39e55a7a49f9f233158f838d7d0df4bd236b6ea6f47f60a8ecef7a"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-released-current-3021/threshold_test_energy.npy",
+      "sha256": "eaf165e7343e02c5404363cec50a6da6447a660d5cdc2ab20d51887c1d96b0dd"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-released-current-3021/threshold_train_energy.npy",
+      "sha256": "2180bfa5219fbf42a07b4508fba2af7149011a91b4ef6ef389dc3c406c389ba8"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-released-current-4021/detect_label.executed.py",
+      "sha256": "0048417725a5370684f401ad00df968c12aed4a836a866161b5e71a8ce70f5b6"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-released-current-4021/evaluation_receipt.json",
+      "sha256": "3626e4f35476f42ab1468390301480e46a9849c479cc51f23be52f3b7d1c22c5"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-released-current-4021/published_metrics.json",
+      "sha256": "477e40ac57ca78063b1ff96cbdf3eccdece53f5b6ba4b98925f4a8fcf8b7c144"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-released-current-4021/published_predictions.npy",
+      "sha256": "db3f54f7b56356188d5e2e8971a79eb92a3f603f81e37d4c62030a3f03af244c"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-released-current-4021/test_scores.npy",
+      "sha256": "6422e618794b9413b5debe40b7e3c13c6c31d2f8192ae12fe6752b4f879e3a91"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-released-current-4021/threshold.json",
+      "sha256": "e9177ff47676b61bf4fc67cee2f4bddfb5e54b6d39fe554faf3ad1e4184f203d"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-released-current-4021/threshold_test_energy.npy",
+      "sha256": "40f0f04470e3721e3ae5daea322436fcad7ab8e436b2cac101e5678c94ef13f8"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-released-current-4021/threshold_train_energy.npy",
+      "sha256": "cb9f8b2bbb5b998d121762b6adb32ed6ceeb67a8fca0be435b5f9061f532450b"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-2021/detect_label.executed.py",
+      "sha256": "0048417725a5370684f401ad00df968c12aed4a836a866161b5e71a8ce70f5b6"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-2021/evaluation_receipt.json",
+      "sha256": "4a5e7b5a25553173227d9fd614e360aebe24d9f30f3bfe80fdc3ec4f931ea820"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-2021/published_metrics.json",
+      "sha256": "59f6e17a74968109a1afa4c62bfba980d6410b0e604d31905842acc7434f85c4"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-2021/published_predictions.npy",
+      "sha256": "edf0aa99c5397414c236ce69290056c38f29fae9d908ab01c874a0c594ce377e"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-2021/test_scores.npy",
+      "sha256": "49fa995ff55080bfb938ea9ff2680bb1bece6907444325c8a5069da6193d41f3"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-2021/threshold.json",
+      "sha256": "281ab44af46d446dd1f2f8a857149130385628df09fd9f73091cfd3c51c270d7"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-2021/threshold_test_energy.npy",
+      "sha256": "2e38369252450931cce4da8b4fdf4f4d04ad77ccf01562e2e37256bb0958741a"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-2021/threshold_train_energy.npy",
+      "sha256": "e699348a3d91511f61e56a5a517119f501649fd8a291f0a84c751dbbcf8cd5d3"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-3021/detect_label.executed.py",
+      "sha256": "0048417725a5370684f401ad00df968c12aed4a836a866161b5e71a8ce70f5b6"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-3021/evaluation_receipt.json",
+      "sha256": "59748d67516d7d8b0cf9a15385c41e58d1c620add6e2f2ae33e489dce86f9cb1"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-3021/published_metrics.json",
+      "sha256": "e74c8646caf3f702f1b61bd817d07220e3d222e86f859828691fbdccbc589a8d"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-3021/published_predictions.npy",
+      "sha256": "9660942a6f1edb47be9b48dc4120a471dbe9bcb82d8d72d3898ec19eb83af0c1"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-3021/test_scores.npy",
+      "sha256": "4c71040ddd4b273967891483e27b86f06cd2b02efc91f0a80c9c72a78787e539"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-3021/threshold.json",
+      "sha256": "7bcf8fee10a95c78d4f0c51eb245bef9d71b94554c00fc5d56ae3680205cdd57"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-3021/threshold_test_energy.npy",
+      "sha256": "9fce305cfe27b6ad8ef0bb9929bd2f17f97719b910eda9d021953c13db00053e"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-3021/threshold_train_energy.npy",
+      "sha256": "61c83378962d423fff14f48a79c9c1d1de1d7fc14436b6dd64c5ab37257b20d0"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-4021/detect_label.executed.py",
+      "sha256": "0048417725a5370684f401ad00df968c12aed4a836a866161b5e71a8ce70f5b6"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-4021/evaluation_receipt.json",
+      "sha256": "75ea1d995138256ba6e0de755fce30d1806b81e1ee3a569fc88c3436aace0ed9"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-4021/published_metrics.json",
+      "sha256": "e5aaaeb53b8b0cdfbf2a301c8a35b5ec960f35b926234a8c5d71b5dae0d26c10"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-4021/published_predictions.npy",
+      "sha256": "ffd0324eaa7cc4251a958dcbeb09ed2834f541aa195723ab375aaf0878f25f36"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-4021/test_scores.npy",
+      "sha256": "d7f097244c161b92c9182345c929c5e21e2a7063f92c8a8b6080b803c6e5ed5b"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-4021/threshold.json",
+      "sha256": "ea805aa5da7e1dcce89d51b1598a853192a79ee268fbaf73e56ec5ff83c554d6"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-4021/threshold_test_energy.npy",
+      "sha256": "bd87500c09338be360c9bf1b697d578e75565432ba4487e9cc1a94c2985e15bd"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-current-4021/threshold_train_energy.npy",
+      "sha256": "e277bdc7dc9eacceae29168bc0a1c840528df6ce7b18332a4a2d5888e53c9c02"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-2021/detect_label.executed.py",
+      "sha256": "0048417725a5370684f401ad00df968c12aed4a836a866161b5e71a8ce70f5b6"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-2021/evaluation_receipt.json",
+      "sha256": "1efacdd133b694b47d0989793455bc2d9577c12aa20f0422a29c724bd23042f6"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-2021/published_metrics.json",
+      "sha256": "95a253305af87e050d59924532e5db7e635491680c892fe4cd1a247df7608708"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-2021/published_predictions.npy",
+      "sha256": "667c6cf6901f1091b9afc315f43595f63615f7f308d03a850da9a081264ef22b"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-2021/test_scores.npy",
+      "sha256": "b97c78a30926ef02fe9959afbc83caf574702a65cc7f27f5ac1721ca25145108"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-2021/threshold.json",
+      "sha256": "526eb0f88d928b7cc6407ab9cb60a9f3dfa9c55fe78b91dbeec2364b10953165"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-2021/threshold_test_energy.npy",
+      "sha256": "3273939aa1499b2deb6fe5888cbaae1f66720d24ab9a8b909581c734d0dd9608"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-2021/threshold_train_energy.npy",
+      "sha256": "e348ea0af240cb3ca2a47ba8f0957d68547da452a09918649add3eada2bb6af6"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-3021/detect_label.executed.py",
+      "sha256": "0048417725a5370684f401ad00df968c12aed4a836a866161b5e71a8ce70f5b6"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-3021/evaluation_receipt.json",
+      "sha256": "5970ac1486677f489053a199929b5622d78e4b73c35fb60b4b7eb63b8ebe2c84"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-3021/published_metrics.json",
+      "sha256": "3adcbdc81571faad3fb2018f8415d2909455aa58cee9df6870633a675902c34c"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-3021/published_predictions.npy",
+      "sha256": "7bce3cd81657ccc95109bb088afdce8758eb07d33adebe92a2d5d97778c87766"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-3021/test_scores.npy",
+      "sha256": "060fd18dae7c17b0b257b006aefce55dfdbdb3eafb721190760f6f30f31d3c0c"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-3021/threshold.json",
+      "sha256": "4f7c169a5dd9bf7797b0364c3b480dcd90b1faea04210275b227ee91bc952445"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-3021/threshold_test_energy.npy",
+      "sha256": "238ea22d1182d4b4aaba5c8bb2212891afa1f3815fc4e44e33c57cac94b808b2"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-3021/threshold_train_energy.npy",
+      "sha256": "ba2736b94ffec071ad4c669b73d280e32c55ab3721bb4cc74683ac93561b9b10"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-4021/detect_label.executed.py",
+      "sha256": "0048417725a5370684f401ad00df968c12aed4a836a866161b5e71a8ce70f5b6"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-4021/evaluation_receipt.json",
+      "sha256": "3a12ab8376d79d99d519cc64be0098d00441ad4a23d599d0e69823075b5a1438"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-4021/published_metrics.json",
+      "sha256": "6f9d624ac440a5159bdb113ec85e2be8c902aa7804f32ab3cd69a6ffd6a24e7b"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-4021/published_predictions.npy",
+      "sha256": "6845fb40ef3b5032d7950897b76adee41e82f44eca57fcfe73553a05c81428f1"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-4021/test_scores.npy",
+      "sha256": "63e63fd4ca3e799bbda0d2a12064d13b9600f2632bf402c8e56561c38c334695"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-4021/threshold.json",
+      "sha256": "8e67528abbd6fc336a1e9675f61ba055519e07b62f22313d6c359a2a48b907c5"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-4021/threshold_test_energy.npy",
+      "sha256": "ad3b8ecbd2254e2d13155fb01f9504ca044ca104e4eba27270e2ec529bb52d7d"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/evaluations/label-strict-released-4021/threshold_train_energy.npy",
+      "sha256": "35bcb248f95dacdc16c9a9a3dd479133a833d22ac63bc5c5eb69e359eeb97b77"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-2021/fit.json",
+      "sha256": "424bbf8536a749fcd07c0b14d47683d1e689980addc32bab937c687d928b67bb"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-2021/released/checkpoint.pt",
+      "sha256": "a5dc3008cb272b610c9e697a7802f3d58b2e2191b511eb2496b3db11d16c2b6e"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-2021/released/detect_fit.executed.py",
+      "sha256": "5caf383d6b3fd588cce3c2a0888f890bbd2975c0e12111242f4073ddbf0b2644"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-2021/released/fit.json",
+      "sha256": "f2dc038374718e0806047b7530b4d9ea4310424f4cb68bd22f2dc5dba2130ff0"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-2021/released/history.jsonl",
+      "sha256": "3933538c99958fc503af54be664782c7a874f59cd2a26753acb24b8cf6322d4e"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-2021/released/inference_rng.pt",
+      "sha256": "35c6848d5c79f443e0b23882a28a7d170a4016185b864ff6cf23b2b4420f9a26"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-2021/released/scaler.pkl",
+      "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-2021/released/status.json",
+      "sha256": "f2dc038374718e0806047b7530b4d9ea4310424f4cb68bd22f2dc5dba2130ff0"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-2021/released/terminal.pt",
+      "sha256": "da6962f05ea34c5437eb576c486ae92903654c9c546feaecbf1ea76a077184b3"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-2021/released/validation.jsonl",
+      "sha256": "c2641b5aaaf9011e91f2029bcc14eb2b6937fae369d6d84f3bc1be2cfa7aed63"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-2021/status.json",
+      "sha256": "424bbf8536a749fcd07c0b14d47683d1e689980addc32bab937c687d928b67bb"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/fit.json",
+      "sha256": "e49da219da4439abc2af92ae6dfcd6bd5eac3664bfe40bfa5cc8e3f8fc22d41f"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/released/checkpoint.pt",
+      "sha256": "0ea82b9e144afb30773d0e9d67f0250448a9ebc43f669a1c9119bccbfa7896dc"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/released/detect_fit.executed.py",
+      "sha256": "5caf383d6b3fd588cce3c2a0888f890bbd2975c0e12111242f4073ddbf0b2644"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/released/fit.json",
+      "sha256": "93e7e1a304f9ed8898dec0d9f362f638cc9666bdce5c3f7ac9aa7358e2271c2d"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/released/history.jsonl",
+      "sha256": "85447b5e6c9c09667b5d56208e023014f7297453f08f1613d1cd8c0e36aa5c8d"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/released/inference_rng.pt",
+      "sha256": "6f4f65fa7c6569f5b5148a9ae2528323435a480bfdff8c474118085fbc21fcf6"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/released/scaler.pkl",
+      "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/released/status.json",
+      "sha256": "93e7e1a304f9ed8898dec0d9f362f638cc9666bdce5c3f7ac9aa7358e2271c2d"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/released/terminal.pt",
+      "sha256": "fbf7aa0bd946a81256d4f91034796a43e34264cfb75ab43f0d321940e28e0c43"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/released/validation.jsonl",
+      "sha256": "563c2238c6a3984c2e7b5d11b83379f3239b7b0c23508852f83c14a32b550f22"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-3021/status.json",
+      "sha256": "e49da219da4439abc2af92ae6dfcd6bd5eac3664bfe40bfa5cc8e3f8fc22d41f"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-4021/fit.json",
+      "sha256": "52fc33f23ab76f9b42ad98b753212b0131082eace4e87f8ad2cfad0f7dfc4d7b"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-4021/released/checkpoint.pt",
+      "sha256": "60f571acaa9f7dbbf17978644cb9b3da5f196aeda8976700cad17f6eb7092602"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-4021/released/detect_fit.executed.py",
+      "sha256": "5caf383d6b3fd588cce3c2a0888f890bbd2975c0e12111242f4073ddbf0b2644"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-4021/released/fit.json",
+      "sha256": "52aaa96c312f15ae8893a039dda4bbb07735f15d109391362870265171a39461"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-4021/released/history.jsonl",
+      "sha256": "c89b18569f8009b687ba32ed39bbd3b621fb47304fc7578ec1597470221101e1"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-4021/released/inference_rng.pt",
+      "sha256": "c874498475967058e45e44369021c8ac8efe7a64425e810b0bfce1f36511572a"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-4021/released/scaler.pkl",
+      "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-4021/released/status.json",
+      "sha256": "52aaa96c312f15ae8893a039dda4bbb07735f15d109391362870265171a39461"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-4021/released/terminal.pt",
+      "sha256": "c89e126aa9a9025a9de8be4ddc2c6d3ea48ab53c1e54248128244cc59592b067"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-4021/released/validation.jsonl",
+      "sha256": "2b3c207b608ac126ec376f870022a1c7919fa7e1efe5f933ca420813ac4f7bc1"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-released-current-4021/status.json",
+      "sha256": "52fc33f23ab76f9b42ad98b753212b0131082eace4e87f8ad2cfad0f7dfc4d7b"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-2021/fit.json",
+      "sha256": "37a40d75c0fcb1d70544541f27ff9e9709c97f45b0c2039ec6ab25d06ac6ae7f"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-2021/released/checkpoint.pt",
+      "sha256": "b3f889408f9f5746c08aab2b95d4c501aa99272217595935ce1e1f86841ef7eb"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-2021/released/detect_fit.executed.py",
+      "sha256": "5caf383d6b3fd588cce3c2a0888f890bbd2975c0e12111242f4073ddbf0b2644"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-2021/released/fit.json",
+      "sha256": "b8fd918db416bf5c6526dadba921f53a119ab57994fc201b7c98104f17800004"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-2021/released/history.jsonl",
+      "sha256": "47485060c860f3a6f7b7335d1740de80648d06c8c5a335ccf21f0e0d033a6749"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-2021/released/inference_rng.pt",
+      "sha256": "35c6848d5c79f443e0b23882a28a7d170a4016185b864ff6cf23b2b4420f9a26"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-2021/released/scaler.pkl",
+      "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-2021/released/status.json",
+      "sha256": "b8fd918db416bf5c6526dadba921f53a119ab57994fc201b7c98104f17800004"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-2021/released/terminal.pt",
+      "sha256": "f218995a1b01257a3c898e5504a621a05775db72c27dcefee1197f45d983d2f2"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-2021/released/validation.jsonl",
+      "sha256": "3857fa484e00be0d90b3d34f2e678446e5f5761cdb9bcaf954312a82a61ab39b"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-2021/status.json",
+      "sha256": "37a40d75c0fcb1d70544541f27ff9e9709c97f45b0c2039ec6ab25d06ac6ae7f"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/fit.json",
+      "sha256": "5683990e3365592f274e147cc6731be8f241cacf60a355d7acf993dee9b778ad"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/released/checkpoint.pt",
+      "sha256": "dd0d70ce9524ae02f4bee6ecf7e0f648fc9a9ea86535844e8bb739f2613c6d7b"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/released/detect_fit.executed.py",
+      "sha256": "5caf383d6b3fd588cce3c2a0888f890bbd2975c0e12111242f4073ddbf0b2644"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/released/fit.json",
+      "sha256": "c4b2dcd01e8dd3ebc63785f314bdff22aeb42d8f980ebae5cee40df13bd2d63d"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/released/history.jsonl",
+      "sha256": "2a077f13144c9a4a4afe8397a75f35a2e6e94894abff3b49d4cc05880255968c"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/released/inference_rng.pt",
+      "sha256": "6f4f65fa7c6569f5b5148a9ae2528323435a480bfdff8c474118085fbc21fcf6"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/released/scaler.pkl",
+      "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/released/status.json",
+      "sha256": "c4b2dcd01e8dd3ebc63785f314bdff22aeb42d8f980ebae5cee40df13bd2d63d"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/released/terminal.pt",
+      "sha256": "b93fd0fa32baea7c7b16af46ada1ab76479ea9d4ccd13673ade5797fd4eaf997"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/released/validation.jsonl",
+      "sha256": "4e9d135825cff8b0ca7fbc724ace7fdc0f51107823d67bada3c53ed15cb10d44"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-3021/status.json",
+      "sha256": "5683990e3365592f274e147cc6731be8f241cacf60a355d7acf993dee9b778ad"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-4021/fit.json",
+      "sha256": "6d9e917e6ff51f5e7a5ff76e35ba5aaf742e7ce53fb3c66cd7ff1f3c98ca4ad5"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-4021/released/checkpoint.pt",
+      "sha256": "9914ff331ba0980fb9d426ec202d87aca58c67a8852ff8abe80914bc35276ab9"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-4021/released/detect_fit.executed.py",
+      "sha256": "5caf383d6b3fd588cce3c2a0888f890bbd2975c0e12111242f4073ddbf0b2644"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-4021/released/fit.json",
+      "sha256": "d18ccb55a9950a8572fdfe350523977ebe1a2b74bc743049ab8c62f98bd18d27"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-4021/released/history.jsonl",
+      "sha256": "ea767d6214616617c581f4102b18eeb1afb79b1fb0fd2b7a37e021c83b17aa6e"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-4021/released/inference_rng.pt",
+      "sha256": "c874498475967058e45e44369021c8ac8efe7a64425e810b0bfce1f36511572a"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-4021/released/scaler.pkl",
+      "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-4021/released/status.json",
+      "sha256": "d18ccb55a9950a8572fdfe350523977ebe1a2b74bc743049ab8c62f98bd18d27"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-4021/released/terminal.pt",
+      "sha256": "fff30166f6b6d97c2047b994106ef80c44851495843cfa9d37a90f0f316e4985"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-4021/released/validation.jsonl",
+      "sha256": "47a746b739f92ed1394fcae2b006f6a20472c71450697aece3db7e27da79a381"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-current-4021/status.json",
+      "sha256": "6d9e917e6ff51f5e7a5ff76e35ba5aaf742e7ce53fb3c66cd7ff1f3c98ca4ad5"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-2021/fit.json",
+      "sha256": "a97df75c297bcecfee65a64e2f579ad7a37a3f75217c385bd70622ffff85d1d9"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-2021/released/checkpoint.pt",
+      "sha256": "ab1a91692cc60c52149e830274629b22151c1d4459d7f692c20eb1ab9d9bdaeb"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-2021/released/detect_fit.executed.py",
+      "sha256": "0abf5d32daa6f1cf7c370ef2c6b61835e4e5a7d17a689a777de225acd528354d"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-2021/released/fit.json",
+      "sha256": "bab34697b3acb4dd17e13ab19efe2a18be963425c0a3b2530fb94c581748f8e3"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-2021/released/history.jsonl",
+      "sha256": "fb954b0cbb515e2221acda2c11fa516c95d4bf7cd38bbf7ab3c30f01bfd42414"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-2021/released/inference_rng.pt",
+      "sha256": "70922d871e91fa40c4a71b1dfc8546b185a94ccb7cfe2aaa4dcc2522ad5254f1"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-2021/released/scaler.pkl",
+      "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-2021/released/status.json",
+      "sha256": "bab34697b3acb4dd17e13ab19efe2a18be963425c0a3b2530fb94c581748f8e3"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-2021/released/terminal.pt",
+      "sha256": "82b42db454804e9e840080a423e8d98c52b69fbfa36853211c56f20556d1b6ac"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-2021/released/validation.jsonl",
+      "sha256": "9a3d537268cb4af565310b4bdb3a0e55e524a7759e2b8b74d48f52f3ec7ca84e"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-2021/status.json",
+      "sha256": "a97df75c297bcecfee65a64e2f579ad7a37a3f75217c385bd70622ffff85d1d9"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-3021/fit.json",
+      "sha256": "b823023de236dfeaef7e370ec3dc66e9dab08eb4e1e287b9ef3e0a3d375ae747"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-3021/released/checkpoint.pt",
+      "sha256": "52f876abad26ad08c1057635c614f75666ebc7861b560c156d60ded651b0bba3"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-3021/released/detect_fit.executed.py",
+      "sha256": "0abf5d32daa6f1cf7c370ef2c6b61835e4e5a7d17a689a777de225acd528354d"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-3021/released/fit.json",
+      "sha256": "3f376f299db9f840e9677a8ffb7e2c0630a2c6e63ff02de3754a977032036acd"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-3021/released/history.jsonl",
+      "sha256": "353167c3691b4aae5147548e41215ee334f3f56aa5ed56469d6a67b688605dbe"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-3021/released/inference_rng.pt",
+      "sha256": "3572ae27a18f66d126ff1ede58c3f16516c810132b33962ecdc00ddcfc82bd1e"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-3021/released/scaler.pkl",
+      "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-3021/released/status.json",
+      "sha256": "3f376f299db9f840e9677a8ffb7e2c0630a2c6e63ff02de3754a977032036acd"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-3021/released/terminal.pt",
+      "sha256": "db4d59110de259034c90fc9d8883a7670d81d14d9ebf653d73726402bbc6dc03"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-3021/released/validation.jsonl",
+      "sha256": "8bff3aa8b5b01f3462ae03bc949f19b436612de22911c53ea08597e9300de299"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-3021/status.json",
+      "sha256": "b823023de236dfeaef7e370ec3dc66e9dab08eb4e1e287b9ef3e0a3d375ae747"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-4021/fit.json",
+      "sha256": "c1941c16b7a7e93fa1f89d4bbc4de105da48463f7b154845a417128860efa213"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-4021/released/checkpoint.pt",
+      "sha256": "6a85ca2fbb16891ed624165d9329aeb7a096a553522520cacea4ea5ce85995f7"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-4021/released/detect_fit.executed.py",
+      "sha256": "0abf5d32daa6f1cf7c370ef2c6b61835e4e5a7d17a689a777de225acd528354d"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-4021/released/fit.json",
+      "sha256": "37ee283c1a1b259bfaf88bbce8788968d57ed27085c1404e205d5ac5c34803eb"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-4021/released/history.jsonl",
+      "sha256": "4df615bd1a316f13db8a36e5390e79f5fdfe6ad7932c597f58d233a179423b4c"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-4021/released/inference_rng.pt",
+      "sha256": "03cd0bc38b59ccd5de6039a009ff85bd61f7ebf0773621b35e091f29e1fb40a3"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-4021/released/scaler.pkl",
+      "sha256": "b370869068acbd7bf3ca3370a36b5349f47246fca371bce4d125d5c0603ea576"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-4021/released/status.json",
+      "sha256": "37ee283c1a1b259bfaf88bbce8788968d57ed27085c1404e205d5ac5c34803eb"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-4021/released/terminal.pt",
+      "sha256": "e14160d92098b4db273c3244e4bf060c64299d7c30e9dbfbcb361e924fa42a15"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-4021/released/validation.jsonl",
+      "sha256": "154b591015ad44de447076cb186df24662c8cca2f2ec4f785589e54dbbf3749b"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/fits/label-strict-released-4021/status.json",
+      "sha256": "c1941c16b7a7e93fa1f89d4bbc4de105da48463f7b154845a417128860efa213"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/plan.json",
+      "sha256": "de37636043454c05d153b3ef6880d480d8677640f691b637bb21fef2566e221b"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/summary/README.md",
+      "sha256": "a60b19494b1cc49ebc0be96ddb6f72f71d56ca214461134b0c09bcb710f27aff"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/summary/cell_summary.csv",
+      "sha256": "15de597e4c1d51da3cafa53e4d74458ac03963a1f06438eeea65cf2e88e39aad"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/summary/paired.csv",
+      "sha256": "b6fd7b7e1289e1c164f887aaabf1134ce5e749051ddf6505ffea2999a4fe0c6c"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/summary/paired_summary.csv",
+      "sha256": "0e1521299d2a63e1d1efc565e591e9e70ab13e7508d882a39b12f8d046879da6"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/summary/per_seed.csv",
+      "sha256": "cd66a0695a32e4adf90faf4cc30e13b176df1bcc2b8776e0a325bde3c8d98587"
+    },
+    {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/summary/receipt.json",
+      "sha256": "d97c8e5b45fa8135d7ccc8e0ed27f73897b3ba380ef696bb385c5114fee57605"
+    }
+  ],
+  "output_sha256": {
+    "REVIEW.md": "b64daae49fa417eeb5c1a31cc31b7051e779e94316dc60b16bebc99c61229de0",
+    "cell_summary.csv": "7ef4a4cb0aa74c46c8d7cf3fe1b211476007f702563372c683ae89db4a7aad72",
+    "paired.csv": "c9bc5b2e5e37175f7f5982962a53008369fcb91c39fe95359b37838e8d5bb84f",
+    "paired_summary.csv": "e3630a4c3f735356d99311f3fc74c493c6ed581e6e35d298535d43dd41904dba",
+    "per_seed.csv": "0564a30ae0a0d37a0130db45cc54e334b45709b5abad686736882462c6869100",
+    "thresholds.csv": "09d4af7a10ad8daa8663efe84a643271feb02262c760d9e8982b4ab915af9ed0"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "swat-calibration-independent-audit-v2",
+  "hostname": "f71de4630dd3",
+  "pid": 2226897,
+  "gpu": "cpu",
+  "cuda_visible_devices": "",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.swat20261118.audit_calibration_v2",
+    "--package-dir",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2",
+    "--job-name",
+    "swat-calibration-independent-audit-v2",
+    "--threads",
+    "2",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/independent-audit"
+  ],
+  "threads": 2,
+  "parent_commit": "786df0bbed25b123d3743b82c5768ed6d836434c",
+  "started_utc": "2026-11-19T10:37:25.706608+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 66.00309659913182,
+  "ended_utc": "2026-11-19T10:38:31.710389+00:00",
+  "child_peak_rss_kib": 181364
+}

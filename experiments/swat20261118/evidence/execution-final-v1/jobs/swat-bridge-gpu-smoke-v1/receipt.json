@@ -1,0 +1,26 @@
+{
+  "name": "swat-bridge-gpu-smoke-v1",
+  "hostname": "f71de4630dd3",
+  "pid": 1499137,
+  "gpu": "0",
+  "cuda_visible_devices": "0",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.swat20261118.bridge_checks",
+    "--device",
+    "cuda",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-gpu-smoke-v1.json"
+  ],
+  "threads": 2,
+  "parent_commit": "48749142c9fa070ed1f6afaeab1f275285293133",
+  "started_utc": "2026-11-18T12:49:41.017763+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 14.03234169445932,
+  "ended_utc": "2026-11-18T12:49:55.051155+00:00",
+  "child_peak_rss_kib": 2354116
+}

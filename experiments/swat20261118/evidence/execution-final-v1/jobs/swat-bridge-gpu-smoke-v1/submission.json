@@ -1,0 +1,18 @@
+{
+  "name": "swat-bridge-gpu-smoke-v1",
+  "gpu": 0,
+  "socket": "/tmp/catch-redesign-20261118-gpu0.sock",
+  "tsp_id": 363,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.swat20261118.bridge_checks",
+    "--device",
+    "cuda",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-gpu-smoke-v1.json"
+  ],
+  "source_commit": "48749142c9fa070ed1f6afaeab1f275285293133",
+  "submitted_utc": "2026-11-18T12:49:40.958998+00:00"
+}

@@ -1,0 +1,206 @@
+{
+  "utc": "2026-11-20T00:29:44.656445+00:00",
+  "utc_end": "2026-11-20T00:29:55.184228+00:00",
+  "checkpoint_freeze_sha256": "4727c7188ff5d650a9b52fa9372383633a9e2fd0ef87a4ffd18f1521c38217de",
+  "historical_label_rss_kib": {
+    "official-replay-label-2021-v1": 23174164,
+    "official-evaluate-label-3021-v1": 24646148,
+    "official-evaluate-label-4021-v1": 22846148
+  },
+  "before": {
+    "utc": "2026-11-20T00:29:44.682224+00:00",
+    "counts": {
+      "COMPLETED": 41,
+      "RUNNING": 4,
+      "QUEUED": 5,
+      "FAILED": 10,
+      "CANCELLED_BEFORE_START": 1
+    },
+    "in_progress": {
+      "swat-bridge-eval-label-released-current-2021-v2": {
+        "gpu": 0,
+        "state": "RUNNING"
+      },
+      "swat-bridge-eval-label-released-current-3021-v2": {
+        "gpu": 1,
+        "state": "RUNNING"
+      },
+      "swat-bridge-eval-label-released-current-4021-v2": {
+        "gpu": 0,
+        "state": "RUNNING"
+      },
+      "swat-bridge-eval-label-strict-current-2021-v2": {
+        "gpu": 0,
+        "state": "QUEUED"
+      },
+      "swat-bridge-eval-label-strict-current-3021-v2": {
+        "gpu": 1,
+        "state": "QUEUED"
+      },
+      "swat-bridge-eval-label-strict-current-4021-v2": {
+        "gpu": 0,
+        "state": "QUEUED"
+      },
+      "swat-bridge-eval-label-strict-released-2021-v2": {
+        "gpu": 1,
+        "state": "RUNNING"
+      },
+      "swat-bridge-eval-label-strict-released-3021-v2": {
+        "gpu": 0,
+        "state": "QUEUED"
+      },
+      "swat-bridge-eval-label-strict-released-4021-v2": {
+        "gpu": 1,
+        "state": "QUEUED"
+      },
+      "swat-bridge-label-released-current-3021-v1": {
+        "gpu": 1,
+        "state": "FAILED"
+      },
+      "swat-bridge-label-strict-current-2021-v1": {
+        "gpu": 0,
+        "state": "FAILED"
+      },
+      "swat-calibration-label-2021-fit-v1": {
+        "gpu": 0,
+        "state": "FAILED"
+      },
+      "swat-calibration-label-3021-fit-v1": {
+        "gpu": 1,
+        "state": "FAILED"
+      },
+      "swat-calibration-score-2021-fit-stable-v1": {
+        "gpu": 0,
+        "state": "FAILED"
+      },
+      "swat-calibration-score-2021-fit-v1": {
+        "gpu": 0,
+        "state": "FAILED"
+      },
+      "swat-calibration-score-3021-fit-stable-v1": {
+        "gpu": 1,
+        "state": "FAILED"
+      },
+      "swat-calibration-score-3021-fit-v1": {
+        "gpu": 1,
+        "state": "FAILED"
+      },
+      "swat-calibration-score-4021-fit-stable-v1": {
+        "gpu": 1,
+        "state": "FAILED"
+      },
+      "swat-calibration-score-4021-fit-v1": {
+        "gpu": 1,
+        "state": "FAILED"
+      }
+    },
+    "gpu": [
+      [
+        "0",
+        "11147",
+        "99",
+        "267.15"
+      ],
+      [
+        "1",
+        "10841",
+        "99",
+        "263.53"
+      ]
+    ],
+    "processes": [
+      [
+        "GPU-a9d66a06-acb4-f3a5-2f1a-d09810527397",
+        "2668102",
+        "5568"
+      ],
+      [
+        "GPU-a9d66a06-acb4-f3a5-2f1a-d09810527397",
+        "2668106",
+        "5568"
+      ],
+      [
+        "GPU-bd399654-226a-ec8e-2c25-eec348c019ec",
+        "2668098",
+        "5568"
+      ],
+      [
+        "GPU-bd399654-226a-ec8e-2c25-eec348c019ec",
+        "2668112",
+        "5262"
+      ]
+    ]
+  },
+  "decisions": {
+    "0": {
+      "gpu": 0,
+      "peers": [
+        "swat-bridge-eval-label-released-current-2021-v2",
+        "swat-bridge-eval-label-released-current-4021-v2"
+      ],
+      "pids": [
+        2668102,
+        2668106
+      ],
+      "first_process_mib": {
+        "2668102": 5568,
+        "2668106": 5568
+      },
+      "second_process_mib": {
+        "2668102": 5568,
+        "2668106": 5568
+      },
+      "gpu_sample": {
+        "index": "0",
+        "name": "NVIDIA A40",
+        "uuid": "GPU-a9d66a06-acb4-f3a5-2f1a-d09810527397",
+        "memory.used": "11147",
+        "memory.free": "37404",
+        "utilization.gpu": "90"
+      },
+      "host_available_mib": 947475,
+      "min_host_free_mib": 168480,
+      "min_gpu_free_mib": 12448,
+      "admitted": true,
+      "job": "swat-bridge-eval-label-strict-released-3021-v2",
+      "id": "385",
+      "utc": "2026-11-20T00:29:49.986658+00:00",
+      "restored_slots": "2"
+    },
+    "1": {
+      "gpu": 1,
+      "peers": [
+        "swat-bridge-eval-label-released-current-3021-v2",
+        "swat-bridge-eval-label-strict-released-2021-v2"
+      ],
+      "pids": [
+        2668098,
+        2668112
+      ],
+      "first_process_mib": {
+        "2668098": 5568,
+        "2668112": 5262
+      },
+      "second_process_mib": {
+        "2668098": 5568,
+        "2668112": 5262
+      },
+      "gpu_sample": {
+        "index": "1",
+        "name": "NVIDIA A40",
+        "uuid": "GPU-bd399654-226a-ec8e-2c25-eec348c019ec",
+        "memory.used": "10841",
+        "memory.free": "37710",
+        "utilization.gpu": "98"
+      },
+      "host_available_mib": 947566,
+      "min_host_free_mib": 168480,
+      "min_gpu_free_mib": 12448,
+      "admitted": true,
+      "job": "swat-bridge-eval-label-strict-released-4021-v2",
+      "id": "411",
+      "utc": "2026-11-20T00:29:55.182455+00:00",
+      "restored_slots": "2"
+    }
+  }
+}

@@ -1,0 +1,926 @@
+{
+  "additional_originals": "Three previously committed Slurm reference files and one later read-only observer-termination capture.",
+  "originals": [
+    {
+      "archive_path": "execution-complete.json",
+      "bytes": 4280,
+      "sha256": "e1f1f989ecd997ed108503eff232b260b6a1a1d39c5013c4879855c0001fc128",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/execution-complete.json"
+    },
+    {
+      "archive_path": "execution-jobs.csv",
+      "bytes": 75460,
+      "sha256": "a68f04134f19df1043870151d3b832b0489538f58027915319b56a3f4efc070f",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/execution-jobs.csv"
+    },
+    {
+      "archive_path": "execution-queue-cpu.txt",
+      "bytes": 59798,
+      "sha256": "4780bac26163864605e552b14ee58174cbdd6e94736e410643ba2ec6c8a6a946",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/execution-queue-cpu.txt"
+    },
+    {
+      "archive_path": "execution-queue-gpu0.txt",
+      "bytes": 243287,
+      "sha256": "3205033303cbc5a5d1ff29fda020fed88bfa6cdf0074c2ecf98a258c98af04fb",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/execution-queue-gpu0.txt"
+    },
+    {
+      "archive_path": "execution-queue-gpu1.txt",
+      "bytes": 258969,
+      "sha256": "25fd65fa0e93d2898eeffd056eb23d930a167f62ee0e66544e5b4d818f55b74c",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/execution-queue-gpu1.txt"
+    },
+    {
+      "archive_path": "bridge-evaluation-admission.json",
+      "bytes": 5139,
+      "sha256": "05d4ae88c10e759e038a8834756a7df1e91e667d6dd6d5bcddf251b9a09e8eea",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-evaluation-admission.json"
+    },
+    {
+      "archive_path": "short-queue-calibrate.jsonl",
+      "bytes": 3236,
+      "sha256": "e8687847e21b8d4c96d6920085487f243caa6e3f35ea83517a195dce5261f385",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/short-queue-calibrate.jsonl"
+    },
+    {
+      "archive_path": "short-queue-evaluate.jsonl",
+      "bytes": 3222,
+      "sha256": "ff2e57be506f090f1b8d2d684dc574e0f888f274f33a98eb34dd31f493544622",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/short-queue-evaluate.jsonl"
+    },
+    {
+      "archive_path": "cancelled-before-start.json",
+      "bytes": 1602,
+      "sha256": "35bdc70631f947e20106d80c0952c4c21e3c9401a9e40a4221e8276c4f04c2f6",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v1-recorder-retirement/cancelled-before-start.json"
+    },
+    {
+      "archive_path": "bindings/calibration-package.json",
+      "bytes": 551384,
+      "sha256": "fca75afb002bef0fba59d06de6526465127936e0ea36ffedbc90a0840473f460",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/package_receipt.json"
+    },
+    {
+      "archive_path": "bindings/calibration-audit.json",
+      "bytes": 361788,
+      "sha256": "a549503cc2775be54c818cdf07b220afb4c68a72c9c776c45da837183486699e",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/independent-audit/receipt.json"
+    },
+    {
+      "archive_path": "bindings/bridge-summary.json",
+      "bytes": 32952,
+      "sha256": "d97c8e5b45fa8135d7ccc8e0ed27f73897b3ba380ef696bb385c5114fee57605",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/summary/receipt.json"
+    },
+    {
+      "archive_path": "bindings/bridge-audit.json",
+      "bytes": 72399,
+      "sha256": "cd5d0d000649bce334b5736f0d03acfc8c31b3a8ed79af860f1ca7aa732bc029",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/independent-audit/receipt.json"
+    },
+    {
+      "archive_path": "bindings/calibration-model-freeze.json",
+      "bytes": 214202,
+      "sha256": "041cfefd1e1a65f048b6516836174ad50ea97d9b3b6fda94ba7e8709aa16327e",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/model_freeze.json"
+    },
+    {
+      "archive_path": "bindings/bridge-checkpoint-freeze.json",
+      "bytes": 59495,
+      "sha256": "4727c7188ff5d650a9b52fa9372383633a9e2fd0ef87a4ffd18f1521c38217de",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/checkpoint_freeze.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-checkpoints-v2/submission.json",
+      "bytes": 618,
+      "sha256": "da753bb3151d2c379020fb3f31d5b2d128a2b3a7f998fa08cc0bfe14b22d4533",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-checkpoints-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-checkpoints-v2/receipt.json",
+      "bytes": 824,
+      "sha256": "44b536822272b72ca822eb24146227037b71a123cf73cf26eee315ed065a7a3a",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-checkpoints-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-eval-label-released-current-2021-v2/submission.json",
+      "bytes": 663,
+      "sha256": "f312b1c7e0a0418dc31ca0377ff064add47840eb45bc535a972e32512b171b59",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-eval-label-released-current-2021-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-eval-label-released-current-2021-v2/receipt.json",
+      "bytes": 871,
+      "sha256": "47582d17a058563d8ca224b5dae48248d991cb11ecbb60435a53b45ac042b80a",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-eval-label-released-current-2021-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-eval-label-released-current-3021-v2/submission.json",
+      "bytes": 663,
+      "sha256": "f1de00e45fabe28eae7a6e3fe5a737916f95a9239ed30256e0b5a16050dda3e4",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-eval-label-released-current-3021-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-eval-label-released-current-3021-v2/receipt.json",
+      "bytes": 871,
+      "sha256": "4d59f6d77be7baa6125e3eb1b3c353fe8d06ca87d60b3c399d8020d2e57f4a09",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-eval-label-released-current-3021-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-eval-label-released-current-4021-v2/submission.json",
+      "bytes": 663,
+      "sha256": "6471315b39d76ec2e8511927568e668c32027b6bf72ce7c12cd22c3023ee343a",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-eval-label-released-current-4021-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-eval-label-released-current-4021-v2/receipt.json",
+      "bytes": 871,
+      "sha256": "158717e2afc8a9d2718a800f9b336d059fdb9a1aaba986888175ecc0c3bbf89f",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-eval-label-released-current-4021-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-eval-label-strict-current-2021-v2/submission.json",
+      "bytes": 659,
+      "sha256": "dff498a298f79450b53378f68ebaad1066d885cd103c8782b76649eb560db8ed",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-eval-label-strict-current-2021-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-eval-label-strict-current-2021-v2/receipt.json",
+      "bytes": 867,
+      "sha256": "f87b4fffc1258e349c5821c2bf12c6e521994b09d315cf176f5243ac4a42e370",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-eval-label-strict-current-2021-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-eval-label-strict-current-3021-v2/submission.json",
+      "bytes": 659,
+      "sha256": "54e2c208ce9fe048026dc711ab36813f2837a9703fc89dd5d36d1d81c20df8f6",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-eval-label-strict-current-3021-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-eval-label-strict-current-3021-v2/receipt.json",
+      "bytes": 867,
+      "sha256": "69c2f426b520ae4375a75e019f01bbbb87491ea4f1fe00715d1d0cbd51da6218",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-eval-label-strict-current-3021-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-eval-label-strict-current-4021-v2/submission.json",
+      "bytes": 659,
+      "sha256": "2c11fd2c27ec5a6dcba61029c5f23cbf4de4d0b47aa098196142c9784f6a9720",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-eval-label-strict-current-4021-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-eval-label-strict-current-4021-v2/receipt.json",
+      "bytes": 867,
+      "sha256": "6c24d667999602a95c7668110ec56cc50273f6d945f283dcca8735002f06c2d5",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-eval-label-strict-current-4021-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-eval-label-strict-released-2021-v2/submission.json",
+      "bytes": 661,
+      "sha256": "ba21ca5f2058f5967794fe885f676f11302ee1d083de22120fff1886c9c62dfb",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-eval-label-strict-released-2021-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-eval-label-strict-released-2021-v2/receipt.json",
+      "bytes": 869,
+      "sha256": "a6a6091920d66a2695f92cdfa85bde8ab01ad20cb64abe4a12c4b12aa6ca654d",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-eval-label-strict-released-2021-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-eval-label-strict-released-3021-v2/submission.json",
+      "bytes": 661,
+      "sha256": "d1f57bdd3c045f6844f6ed099819dda7b80085a43597ef1eefc13f2eea3ca9a4",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-eval-label-strict-released-3021-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-eval-label-strict-released-3021-v2/receipt.json",
+      "bytes": 869,
+      "sha256": "440d00574ec572fd30f285ff4388ff0e8501fcedc1f8fba4adadbf3d36799877",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-eval-label-strict-released-3021-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-eval-label-strict-released-4021-v2/submission.json",
+      "bytes": 661,
+      "sha256": "49a681d74145535bd98c2228823d1e7c6b4d89bd5db3c29ad36c2558a6856491",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-eval-label-strict-released-4021-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-eval-label-strict-released-4021-v2/receipt.json",
+      "bytes": 869,
+      "sha256": "0285469492007620cc81ac22b7af9408b7d0adbe9d20a8b13c7a11800b733c1f",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-eval-label-strict-released-4021-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-freeze-v1/submission.json",
+      "bytes": 852,
+      "sha256": "672979148e83dbd9ea7cf1ef6dda780cd5eedd9dba3ff9e2317671375ecb247d",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-freeze-v1.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-freeze-v1/receipt.json",
+      "bytes": 1057,
+      "sha256": "b02bd97f90641fa1998366e521f26b929ddcb498bdf33f66875801865e56fb61",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-freeze-v1/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-freeze-v2/submission.json",
+      "bytes": 852,
+      "sha256": "6e6a0a1a5e8c2235c1874551a5aea11211ea72d3e61096a21f49153e44070da9",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-freeze-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-freeze-v2/receipt.json",
+      "bytes": 1057,
+      "sha256": "dd68396326911c4f3a1f0dba00b7bffb5bbc6e747fc7a78e37f09848fc435896",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-freeze-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-gpu-smoke-v1/submission.json",
+      "bytes": 585,
+      "sha256": "bf0bb1f0a21ca66c4036dfbbac92b6671fedaf2e04e53583d9d9a6393754f241",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-gpu-smoke-v1.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-gpu-smoke-v1/receipt.json",
+      "bytes": 792,
+      "sha256": "722a85cbfe5f33f5b933904dc350d1d64e0f860c1f68428c78c9da11a5f8ab81",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-gpu-smoke-v1/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-gpu-smoke-v2/submission.json",
+      "bytes": 585,
+      "sha256": "492421fdf9900a36b64b20a98763b701120587f6d70eec60377573cd1403f050",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-gpu-smoke-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-gpu-smoke-v2/receipt.json",
+      "bytes": 793,
+      "sha256": "64779d4c90e7fae551c8f81f01c5537ae1a23eba46710de5b71a3ca248c84b94",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-gpu-smoke-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-independent-audit-v2/submission.json",
+      "bytes": 779,
+      "sha256": "d2b362c04700472bdd4ce84d55a48fea309105fae4c9975d6890f4dce1d101fb",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-independent-audit-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-independent-audit-v2/receipt.json",
+      "bytes": 985,
+      "sha256": "2cde713d13c3f9d60a352cc1b20144559eb4a60e2fae2e0abcdda7636f019d6b",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-independent-audit-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-label-released-current-2021-v2/submission.json",
+      "bytes": 643,
+      "sha256": "9fa8541c78a840bc6b4064773db4981fdba66e602fbd4fa0078cf809befa3929",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-label-released-current-2021-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-label-released-current-2021-v2/receipt.json",
+      "bytes": 850,
+      "sha256": "a3300b20f1b4ef886171938ddebd08c8ff0028e920b1834d9547d6caaed938dd",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-released-current-2021-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-label-released-current-3021-v1/submission.json",
+      "bytes": 643,
+      "sha256": "f1fcbc3686e798d15ed53121b569c6b5b3e8841f1d9f4987290c537227706547",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-label-released-current-3021-v1.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-label-released-current-3021-v1/receipt.json",
+      "bytes": 850,
+      "sha256": "88d555016296aa6ea133a2a100b844ee35b60066885aff0fabe43409f29de771",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-released-current-3021-v1/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-label-released-current-3021-v2/submission.json",
+      "bytes": 643,
+      "sha256": "67e95d3cae2817bb92f0f28959b158b0202bd3b7f98937c604d2269be8f62eea",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-label-released-current-3021-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-label-released-current-3021-v2/receipt.json",
+      "bytes": 850,
+      "sha256": "5569a79596f6b7fbc88d6ba2534c7ac21c2f20938cff0a1940a5292e36c23a53",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-released-current-3021-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-label-released-current-4021-v2/submission.json",
+      "bytes": 643,
+      "sha256": "5a5372dd8d08c371bf7bd6c5450f61804980cecfeb5401cc4969971a300a228d",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-label-released-current-4021-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-label-released-current-4021-v2/receipt.json",
+      "bytes": 851,
+      "sha256": "77402ff2fb57505b30db144d24abdd163b2b4921eb7d42defb701a838e523920",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-released-current-4021-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-label-strict-current-2021-v1/submission.json",
+      "bytes": 639,
+      "sha256": "d1ebac8572c61ad7939e6ef6e606ab88998efafd6def6e8d3609efc3b0e1dc85",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-label-strict-current-2021-v1.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-label-strict-current-2021-v1/receipt.json",
+      "bytes": 846,
+      "sha256": "e88c17fa553f326e1632858d8eeef77754b5480db2389fdc9880876ea27cb660",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-strict-current-2021-v1/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-label-strict-current-2021-v2/submission.json",
+      "bytes": 639,
+      "sha256": "93718ce69c46de6ed9b6bb856c1d5d64f334ec0a6055e3975a6ce0996948ef71",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-label-strict-current-2021-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-label-strict-current-2021-v2/receipt.json",
+      "bytes": 847,
+      "sha256": "001a0d6563cededfff3174292429f8a3008ba86f4100d198ae4e9d4e3fdd6da0",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-strict-current-2021-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-label-strict-current-3021-v2/submission.json",
+      "bytes": 639,
+      "sha256": "731c9348c0642faabf5744aa9fb5f6d8b84dc7c1093b60c145f3af3fe4b7cde8",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-label-strict-current-3021-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-label-strict-current-3021-v2/receipt.json",
+      "bytes": 847,
+      "sha256": "39062db00c17c98105270490298374798965d85c68e4a5df623d07831dfe727b",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-strict-current-3021-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-label-strict-current-4021-v2/submission.json",
+      "bytes": 639,
+      "sha256": "1a2bdb39783f248f726df4e59c84831cf9292e48d82f512b82f6c94d55727606",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-label-strict-current-4021-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-label-strict-current-4021-v2/receipt.json",
+      "bytes": 847,
+      "sha256": "67863cc3f56bb01bb5b3e9b3347deb7067b156e0fb004065ccf89c01c3b0ba71",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-strict-current-4021-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-label-strict-released-2021-v2/submission.json",
+      "bytes": 641,
+      "sha256": "315a3c62548b688b3b58a555cc039e70c4df9ab60ff0ebad67318dc7ff92532a",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-label-strict-released-2021-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-label-strict-released-2021-v2/receipt.json",
+      "bytes": 849,
+      "sha256": "d9bb80259c59af780e14af76b181a74f8159c3a8f67d56b5ed4bde4af8ea27fc",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-strict-released-2021-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-label-strict-released-3021-v2/submission.json",
+      "bytes": 641,
+      "sha256": "1f7b0cf83d728d162e116ee4d485d560e3c95557018804e6aee2f1fedfe29a26",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-label-strict-released-3021-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-label-strict-released-3021-v2/receipt.json",
+      "bytes": 848,
+      "sha256": "b4c3ed8b91613f925aa02d097018b4d8fa32e69d3d62c1d2bc283a26eedf1f54",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-strict-released-3021-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-label-strict-released-4021-v2/submission.json",
+      "bytes": 641,
+      "sha256": "fb70b8ec9b377d27e4fa08b487ba52820a97e8ba6e545f5361bf99acc7a83119",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-label-strict-released-4021-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-label-strict-released-4021-v2/receipt.json",
+      "bytes": 848,
+      "sha256": "49188fee0c3d08bb659dda2230149a04fcd3a56c83b119897a8d209338da1e72",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-label-strict-released-4021-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-summary-v2/submission.json",
+      "bytes": 616,
+      "sha256": "7966a195bb9d4821fabb4341e00ef2752edd9fc567926478d18ffb3c54f30508",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-bridge-summary-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-bridge-summary-v2/receipt.json",
+      "bytes": 821,
+      "sha256": "d7eda90566d137a3eb1b5e1d10d99bec04e1788821b2cc2be92e3974d457cca1",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-bridge-summary-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-complete-v2/submission.json",
+      "bytes": 833,
+      "sha256": "daef776f1d5ac525616d76a8c0cbc99e8cf2bb6632639e482262a640f0856a9f",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-complete-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-complete-v2/receipt.json",
+      "bytes": 1036,
+      "sha256": "631220676cd6f5c2f597344db9eeebecf57bcfdfa9267d9a62076ba6802c43bf",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-complete-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-freeze-models-v2/submission.json",
+      "bytes": 673,
+      "sha256": "86afd0c233cf2c93b07a914d84c1a32a88eeb275e1ebf0ec8c1e2da99b1621db",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-freeze-models-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-freeze-models-v2/receipt.json",
+      "bytes": 878,
+      "sha256": "13ba84bb213895e1de230b76c7ea8c1b71f73723b3b94a3766802865de4710ba",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-freeze-models-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-freeze-tests-v2/submission.json",
+      "bytes": 670,
+      "sha256": "988c74e3c7af5ef4bd8c84f580dab24c7e4dd417340047d289203a34fd6ad97e",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-freeze-tests-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-freeze-tests-v2/receipt.json",
+      "bytes": 875,
+      "sha256": "c1ab641e348834bf3a197bf36f8f41a26ebf344e941b58ac005badc57e03e8fa",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-freeze-tests-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-freeze-v1/submission.json",
+      "bytes": 803,
+      "sha256": "7ad7cf427e6dcf0ac01a1f0aa0e9b68cdbc826d99bdcdd8d76568bf8b21243c5",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-freeze-v1.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-freeze-v1/receipt.json",
+      "bytes": 1006,
+      "sha256": "08aa73c81c5ac0ec00b97b7db052feab2aa5270b1c3116ff56d52149885c4a16",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-freeze-v1/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-freeze-v2/submission.json",
+      "bytes": 941,
+      "sha256": "b6afeefb7119372750984218d0897bd6f851b307df9b0533bbc99ea877e3e61a",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-freeze-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-freeze-v2/receipt.json",
+      "bytes": 1145,
+      "sha256": "8e3f3123c58a325e5a2f3d0b26ca2c9f9904fb027a8f7cddbeae4e66950f6048",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-freeze-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-independent-audit-v2/submission.json",
+      "bytes": 810,
+      "sha256": "860cfe5deef2bce61e55f6c41ecab221153378d5d7ce8a3005bb9179e4709af5",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-independent-audit-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-independent-audit-v2/receipt.json",
+      "bytes": 1015,
+      "sha256": "e5852139629fcc14c6cb62f8a38585d716e2af737621b4c5809ac7ffbe00f97c",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-independent-audit-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-label-2021-calibrate-v2/submission.json",
+      "bytes": 725,
+      "sha256": "b58fef8d3d9904eb801b75718af67b860cc7f817c6b7e2fd37e3a1bca0f438e2",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-label-2021-calibrate-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-label-2021-calibrate-v2/receipt.json",
+      "bytes": 930,
+      "sha256": "abeea237011bf3daecca966620d36ae1411b3d99e284645b1e4bb6280977ee97",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-label-2021-calibrate-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-label-2021-evaluate-v2/submission.json",
+      "bytes": 722,
+      "sha256": "63c383f435187e7305efc5b1f59c0e0562a59add1757bbdef250430de3a6d189",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-label-2021-evaluate-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-label-2021-evaluate-v2/receipt.json",
+      "bytes": 927,
+      "sha256": "176e905088b2bc160c39acf2e894f040c7950b219c905e687bb6053e08fcc7d2",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-label-2021-evaluate-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-label-2021-fit-v1/submission.json",
+      "bytes": 706,
+      "sha256": "cf304b515555ec33ed22b3d3785e115c0cfe76c01a37f146be3188a243d7eb8a",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-label-2021-fit-v1.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-label-2021-fit-v1/receipt.json",
+      "bytes": 911,
+      "sha256": "a9d6c9a56e2d0e33e84cff961939e5a747eabffb23c59924e70c380ff5582899",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-label-2021-fit-v1/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-label-2021-fit-v2/submission.json",
+      "bytes": 735,
+      "sha256": "b7cd5ae473c881ca29d7d073658a0bf30e9fbbd140c96be7f18f047a28f5cc92",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-label-2021-fit-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-label-2021-fit-v2/receipt.json",
+      "bytes": 943,
+      "sha256": "fa0b35a2e2cf32155f85aaa8578bbaa5f0e14c6ace4b7c881a17548f7a1d24d9",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-label-2021-fit-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-label-3021-calibrate-v2/submission.json",
+      "bytes": 725,
+      "sha256": "cd3678c46b79b86f25f696901f6fcdd9abaa2c724c3ceb16ad8d736d1aac4530",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-label-3021-calibrate-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-label-3021-calibrate-v2/receipt.json",
+      "bytes": 931,
+      "sha256": "d1d7af2100e550c199026306f6c9829e720aee18cb26c0067824d9333ee17d38",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-label-3021-calibrate-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-label-3021-evaluate-v2/submission.json",
+      "bytes": 722,
+      "sha256": "24b307c10e79ce70e40a8af881d8ce21ad849db6e55ddedfd3e17d76be3d2dfe",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-label-3021-evaluate-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-label-3021-evaluate-v2/receipt.json",
+      "bytes": 927,
+      "sha256": "d8391a418c2dbf9275e35c2aa192775c621baa9f79320e680b3056ed15492f4c",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-label-3021-evaluate-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-label-3021-fit-v1/submission.json",
+      "bytes": 706,
+      "sha256": "eb39442fd5de6af8e99c91fe606dc4a36205685a7f951f1e9ef874df966570a9",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-label-3021-fit-v1.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-label-3021-fit-v1/receipt.json",
+      "bytes": 911,
+      "sha256": "e429cc30847e936201bc4ef08c1778abeda7db0eda2aabb718277431d40ee488",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-label-3021-fit-v1/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-label-3021-fit-v2/submission.json",
+      "bytes": 735,
+      "sha256": "d17f6d4f572be6913379f6b647bbc639e0e1f4b89d43866bd90799da6d4b70cf",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-label-3021-fit-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-label-3021-fit-v2/receipt.json",
+      "bytes": 943,
+      "sha256": "4d9c33c65e215e3ac07c81a1fe56499f178f55a424545c249ccfc19a14092c5d",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-label-3021-fit-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-label-4021-calibrate-v2/submission.json",
+      "bytes": 725,
+      "sha256": "81e951462b870c4d13a19e1bb225a80a5f3defe28d26e261414687f69d745448",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-label-4021-calibrate-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-label-4021-calibrate-v2/receipt.json",
+      "bytes": 931,
+      "sha256": "86041657b97b947de384adf9cb72d43e8f640b2af6eb918def1f7d2e7f9d435c",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-label-4021-calibrate-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-label-4021-evaluate-v2/submission.json",
+      "bytes": 722,
+      "sha256": "c8c6f752f2cafeb84f4a02637dca6193a52750d5db7e0304a9d1e5785db65a63",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-label-4021-evaluate-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-label-4021-evaluate-v2/receipt.json",
+      "bytes": 927,
+      "sha256": "0b49fe93f5125380dd8058698ac58a016396d56bf4dc6fbc0c102a6ae0e7c668",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-label-4021-evaluate-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-label-4021-fit-v1/submission.json",
+      "bytes": 706,
+      "sha256": "b81ed652494f80cd030dbe28c3d89b1791ec96f3aa8de38ea85580cd19f50b88",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-label-4021-fit-v1.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-label-4021-fit-v2/submission.json",
+      "bytes": 735,
+      "sha256": "9f692d0d7a3438a614930a07c4e14e6bb8a96a87376f517948986bfe7049b168",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-label-4021-fit-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-label-4021-fit-v2/receipt.json",
+      "bytes": 943,
+      "sha256": "ea0a420d1b6193afa357558860ba0d084445927597e7c3ef46fe1a1dafc895e0",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-label-4021-fit-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-2021-calibrate-v2/submission.json",
+      "bytes": 725,
+      "sha256": "6d3c785ddae945ddb2bd7698d111b7221c0ae5cad0a70140607b7f5a526d8191",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-score-2021-calibrate-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-2021-calibrate-v2/receipt.json",
+      "bytes": 931,
+      "sha256": "b7d92fa1671a076bd50a580f41a6bb148b0187358722c520f2389beac849aeec",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-score-2021-calibrate-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-2021-evaluate-v2/submission.json",
+      "bytes": 722,
+      "sha256": "3e0604b6acbf1e680d278c17e3c31c515e15bf174de7148bd6ea2cfcc1b658bf",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-score-2021-evaluate-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-2021-evaluate-v2/receipt.json",
+      "bytes": 927,
+      "sha256": "e5189d1f8b50e9c002ed5de9a72cc7f0430015fbbfc96cff1ff5824a918be2ab",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-score-2021-evaluate-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-2021-fit-stable-v1/submission.json",
+      "bytes": 748,
+      "sha256": "9d0f156e4696c16b323111285cabba3b79c5242ca4be13a6db27343272fbebee",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-score-2021-fit-stable-v1.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-2021-fit-stable-v1/receipt.json",
+      "bytes": 954,
+      "sha256": "0f31ac7948d6872bd53791706d8406c68097e7c16508ccbb2c4a3f40b17337d5",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-score-2021-fit-stable-v1/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-2021-fit-stable-v2/submission.json",
+      "bytes": 747,
+      "sha256": "58e0c1b4aa09881a2dfa94f3b1bc594815fd64dcda423abad4151a4583128fc5",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-score-2021-fit-stable-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-2021-fit-stable-v2/receipt.json",
+      "bytes": 956,
+      "sha256": "de08b02e6ca0342552ab22d93a62f207ca2fb319a7b5b358f05a3bfbcccfc0f8",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-score-2021-fit-stable-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-2021-fit-v1/submission.json",
+      "bytes": 706,
+      "sha256": "722fd88cda59c75b6108b0bba236f5656cf1e02ceef2af3a4deb2da050bba912",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-score-2021-fit-v1.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-2021-fit-v1/receipt.json",
+      "bytes": 912,
+      "sha256": "01a908a6bab7bcd06bd384e95cd99bcb9cf842c1f73cbdce480ced9f9a418c82",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-score-2021-fit-v1/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-3021-calibrate-v2/submission.json",
+      "bytes": 725,
+      "sha256": "5bb4a51fa0982f4f1e5e0e53ede2752a25b8f4fe8ab191796bb695517dfce5ba",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-score-3021-calibrate-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-3021-calibrate-v2/receipt.json",
+      "bytes": 931,
+      "sha256": "e2388aa0cbca356b64628de870ef96d21cb7546da411c8b0f59a15e1be927d17",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-score-3021-calibrate-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-3021-evaluate-v2/submission.json",
+      "bytes": 722,
+      "sha256": "60f54724e5e2f2f2ea3bd368bf34531fbbeed3b5e17ff794ba2387fa27180d10",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-score-3021-evaluate-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-3021-evaluate-v2/receipt.json",
+      "bytes": 928,
+      "sha256": "2f08dcf628753ef6271f2206c9c6cbf494b8e30b53c8365fbc22309a96a6f257",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-score-3021-evaluate-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-3021-fit-stable-v1/submission.json",
+      "bytes": 748,
+      "sha256": "55a21d9b367d6431e96fa61a6aa8cdb069f1ced25a77749e1e4b6d296090d3ea",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-score-3021-fit-stable-v1.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-3021-fit-stable-v1/receipt.json",
+      "bytes": 953,
+      "sha256": "0e7b2caf6e87d459eaf780c4ffbe7f9cb407b56c675958bd340180b72505393c",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-score-3021-fit-stable-v1/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-3021-fit-stable-v2/submission.json",
+      "bytes": 747,
+      "sha256": "8a2fe49e4306b8a6b84971c25834f19bddf54a6a7013f23ce0c314515965c3ad",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-score-3021-fit-stable-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-3021-fit-stable-v2/receipt.json",
+      "bytes": 955,
+      "sha256": "d94787cf308fd8cd97c4aa7dad5aec54366bb059f4e9ec171618ab19874c7dfb",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-score-3021-fit-stable-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-3021-fit-v1/submission.json",
+      "bytes": 706,
+      "sha256": "cb577fd1c52623f89bbe4ff4457eb5783d3dd671972641d2927b1abb8bf6af65",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-score-3021-fit-v1.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-3021-fit-v1/receipt.json",
+      "bytes": 912,
+      "sha256": "e67ef06b60ca92212c2b0587da4193b19f679f00471da9591b30d185c9aed1f4",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-score-3021-fit-v1/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-4021-calibrate-v2/submission.json",
+      "bytes": 725,
+      "sha256": "239467a0656c83c3cf8eecd867b39c07d565d141c4e054158ec540e688eab33f",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-score-4021-calibrate-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-4021-calibrate-v2/receipt.json",
+      "bytes": 931,
+      "sha256": "6af66a8d968d5c1b1f27e441a68c7f27cf5a19ec8d25fc32aa1bd20684909f69",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-score-4021-calibrate-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-4021-evaluate-v2/submission.json",
+      "bytes": 722,
+      "sha256": "86bde35f783c96ec0186ee933ca544b871c3f75b71eda4650ac01281f779d42f",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-score-4021-evaluate-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-4021-evaluate-v2/receipt.json",
+      "bytes": 926,
+      "sha256": "11ac6aa09c059ba0912545edc790f2cf8060db2dff259900c8c228e402625422",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-score-4021-evaluate-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-4021-fit-stable-v1/submission.json",
+      "bytes": 748,
+      "sha256": "bfc5bea6e08aca1952edc141c02cc82cd5c9df422e24f767e4c8208910a55c38",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-score-4021-fit-stable-v1.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-4021-fit-stable-v1/receipt.json",
+      "bytes": 955,
+      "sha256": "351b0d21eb8d0ba51b85cf076692f69c0163ff440ba429844ef7ed3ed7391c9a",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-score-4021-fit-stable-v1/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-4021-fit-stable-v2/submission.json",
+      "bytes": 747,
+      "sha256": "4a2d104be3fb1f4b3427c09eefe255a4a0cdd4f14ee8fc6baa371b5016b83f2a",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-score-4021-fit-stable-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-4021-fit-stable-v2/receipt.json",
+      "bytes": 955,
+      "sha256": "f2756d2966a12dcebc5a0abe5feac468be142038d70c6a7d5738649f706b9093",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-score-4021-fit-stable-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-4021-fit-v1/submission.json",
+      "bytes": 706,
+      "sha256": "83c3280a444ee45b5abb29839a42365d8d926a06fb621e4f0557a9beb03626d5",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-score-4021-fit-v1.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-score-4021-fit-v1/receipt.json",
+      "bytes": 910,
+      "sha256": "95b3c65ba1a238590a23474cb6a6c6dbcfec20a6d7ab90953fa18ba1822ef9e5",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-score-4021-fit-v1/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-summarize-v2/submission.json",
+      "bytes": 669,
+      "sha256": "c8957407a3f273af0764d008e8cc21d382523cd3ab85083e8037831b3e956ae5",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-summarize-v2.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-summarize-v2/receipt.json",
+      "bytes": 875,
+      "sha256": "80035542adedb3977e510a012ba259f489c10462ec453ad2130f4f8c63cb3009",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-summarize-v2/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-v2-gpu-smoke-label-v1/submission.json",
+      "bytes": 711,
+      "sha256": "4a4e70aecbadfd9d2dc68ae676f1b9adda1ed0fff2550cf15227dafe68f898b7",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-v2-gpu-smoke-label-v1.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-v2-gpu-smoke-label-v1/receipt.json",
+      "bytes": 918,
+      "sha256": "5ffb6a97c738ba32b63a9f657eebb44841e8789acbf91eef21baa33ce034b2f7",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-v2-gpu-smoke-label-v1/receipt.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-v2-gpu-smoke-score-v1/submission.json",
+      "bytes": 711,
+      "sha256": "e57b6471cbfbf9956a31ccca9e7e347983a776d77fc144bcb9dc90336f16dc42",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/submissions/swat-calibration-v2-gpu-smoke-score-v1.json"
+    },
+    {
+      "archive_path": "jobs/swat-calibration-v2-gpu-smoke-score-v1/receipt.json",
+      "bytes": 917,
+      "sha256": "f9fd0e348453910bc87e42f954f0c04d9f27b4eeea63c30e47f84cc1f68b86ae",
+      "source_path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/jobs/swat-calibration-v2-gpu-smoke-score-v1/receipt.json"
+    },
+    {
+      "archive_path": "finalization/state.json",
+      "bytes": 1458,
+      "sha256": "281f78b8accc02329fd7f7bcee3f0a2e2f89dc0b5af8a8cf702f3c193738a0ba",
+      "source_path": "/tmp/catch-swat-execution-finalizer-v1/state.json"
+    },
+    {
+      "archive_path": "finalization/events.jsonl",
+      "bytes": 7136,
+      "sha256": "397402701484c5e33a5aabc42d26c352cb5b8166a585b2aea761c5f1d3b4054f",
+      "source_path": "/tmp/catch-swat-execution-finalizer-v1/events.jsonl"
+    },
+    {
+      "archive_path": "finalization/command.json",
+      "bytes": 978,
+      "sha256": "1fb5a8bf1137a2e75a447837868c27f17abb30f82ff938f7ad952919a09184e8",
+      "source_path": "/tmp/catch-swat-execution-finalizer-v1/command.json"
+    },
+    {
+      "archive_path": "finalization/execution.stdout",
+      "bytes": 4280,
+      "sha256": "851a3ed1a422e0dd9e47c439f4bfdcab07e80e6f167ef887ae98e33883b27543",
+      "source_path": "/tmp/catch-swat-execution-finalizer-v1/execution.stdout"
+    },
+    {
+      "archive_path": "finalization/execution.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_path": "/tmp/catch-swat-execution-finalizer-v1/execution.stderr"
+    },
+    {
+      "archive_path": "finalization/collection.stdout",
+      "bytes": 801,
+      "sha256": "18236c9bd294a1b5836a242abaaf13b1cf0f94800f7668563c381e5ffddf8ef7",
+      "source_path": "/tmp/catch-swat-execution-finalizer-v1/collection.stdout"
+    },
+    {
+      "archive_path": "finalization/collection.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_path": "/tmp/catch-swat-execution-finalizer-v1/collection.stderr"
+    },
+    {
+      "archive_path": "finalization/finalizer.py",
+      "bytes": 4844,
+      "sha256": "a5df1b071ed6f66664f1c05c340d2948d2f468f390c04c345fc9299fd717fe8f",
+      "source_path": "/tmp/catch-swat-execution-finalizer-v1.py"
+    },
+    {
+      "archive_path": "finalization/collector.py",
+      "bytes": 4190,
+      "sha256": "a9fc5d1bc324a58b8a44bd12cb5fffdd95198afa82ef39ce3bf634bb385d5068",
+      "source_path": "/tmp/catch-execution-collect.py"
+    },
+    {
+      "archive_path": "references/slurm-accounting.psv",
+      "bytes": 700,
+      "sha256": "2a599c30e398ca2e6ad309eafe2d5410efd8e68fe15b73b346022c32e3f9d615",
+      "source_path": "/home/leo/.codex/worktrees/catch-redesign-20261118/DataMiningProject/experiments/swat20261118/evidence/inference-memory-debug-v1/slurm-accounting.psv"
+    },
+    {
+      "archive_path": "references/inference-memory-REVIEW.json",
+      "bytes": 4880,
+      "sha256": "27e391d5d88be628a79813768603b9dfeadf934e71cacf64b6171f98a4005c56",
+      "source_path": "/home/leo/.codex/worktrees/catch-redesign-20261118/DataMiningProject/experiments/swat20261118/evidence/inference-memory-debug-v1/REVIEW.json"
+    },
+    {
+      "archive_path": "references/inference-memory-MANIFEST.json",
+      "bytes": 2774,
+      "sha256": "64846b077a7bddf53e46a55f5cb94a943cd2d1098ddca03e3b802a0020c36a03",
+      "source_path": "/home/leo/.codex/worktrees/catch-redesign-20261118/DataMiningProject/experiments/swat20261118/evidence/inference-memory-debug-v1/MANIFEST.json"
+    },
+    {
+      "archive_path": "finalization/observer-terminal.json",
+      "bytes": 247,
+      "sha256": "9570d62ad08d7cd02adddac8d4e48327d8816a877cbfa8793c8e7c544302edd9",
+      "source_path": "/tmp/catch-execution-final-v1-originals/finalization/observer-terminal.json"
+    }
+  ],
+  "scientific_bulk_arrays_copied": false,
+  "transport_archive_originals": 149,
+  "transport_archive_sha256": "75df767c9bd3ec208600c500df52e3baf8f112807809a1c38f7e3d177efde468"
+}

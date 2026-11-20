@@ -1,0 +1,29 @@
+{
+  "name": "swat-bridge-freeze-v2",
+  "hostname": "f71de4630dd3",
+  "pid": 1508925,
+  "gpu": "cpu",
+  "cuda_visible_devices": "",
+  "slurm_job_id": null,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.swat20261118.bridge_core",
+    "freeze-plan",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2",
+    "--official-freeze",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official-freeze.json",
+    "--official-suite",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/redesign20261118/official-suite.json"
+  ],
+  "threads": 2,
+  "parent_commit": "7efc63bf663803914714ff4a7f7d0905ca25bf02",
+  "started_utc": "2026-11-18T12:59:19.622823+00:00",
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "seconds": 12.24747021868825,
+  "ended_utc": "2026-11-18T12:59:31.871055+00:00",
+  "child_peak_rss_kib": 455680
+}

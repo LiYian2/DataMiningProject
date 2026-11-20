@@ -1,0 +1,97 @@
+{
+  "status": "COMPLETED",
+  "utc": "2026-11-20T03:56:36.759430+00:00",
+  "packages": {
+    "calibration_package": {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/package_receipt.json",
+      "sha256": "fca75afb002bef0fba59d06de6526465127936e0ea36ffedbc90a0840473f460"
+    },
+    "calibration_audit": {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2/independent-audit/receipt.json",
+      "sha256": "a549503cc2775be54c818cdf07b220afb4c68a72c9c776c45da837183486699e"
+    },
+    "bridge_summary": {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/summary/receipt.json",
+      "sha256": "d97c8e5b45fa8135d7ccc8e0ed27f73897b3ba380ef696bb385c5114fee57605"
+    },
+    "bridge_audit": {
+      "path": "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v2/independent-audit/receipt.json",
+      "sha256": "cd5d0d000649bce334b5736f0d03acfc8c31b3a8ed79af860f1ca7aa732bc029"
+    }
+  },
+  "scope": "All SWaT task wrappers, including failed/superseded attempts and late stable retries; the single authenticated pre-start cancellation is listed with zero charged time and no execution interval. Queue wait, historical training and controller daemons are excluded.",
+  "status_counts": {
+    "COMPLETED": 52,
+    "FAILED": 10,
+    "CANCELLED_BEFORE_START": 1
+  },
+  "failed": [
+    "swat-bridge-label-released-current-3021-v1",
+    "swat-bridge-label-strict-current-2021-v1",
+    "swat-calibration-label-2021-fit-v1",
+    "swat-calibration-label-3021-fit-v1",
+    "swat-calibration-score-2021-fit-stable-v1",
+    "swat-calibration-score-2021-fit-v1",
+    "swat-calibration-score-3021-fit-stable-v1",
+    "swat-calibration-score-3021-fit-v1",
+    "swat-calibration-score-4021-fit-stable-v1",
+    "swat-calibration-score-4021-fit-v1"
+  ],
+  "cancelled_before_start": [
+    "swat-calibration-label-4021-fit-v1"
+  ],
+  "queues": {
+    "cpu": {
+      "header": "ID   State      Output               E-Level  Times(r/u/s)   Command [run=0/2]",
+      "states": {
+        "finished": 94
+      },
+      "listing_file": "execution-queue-cpu.txt",
+      "listing_sha256": "4780bac26163864605e552b14ee58174cbdd6e94736e410643ba2ec6c8a6a946"
+    },
+    "gpu0": {
+      "header": "ID   State      Output               E-Level  Times(r/u/s)   Command [run=0/2]",
+      "states": {
+        "finished": 388
+      },
+      "listing_file": "execution-queue-gpu0.txt",
+      "listing_sha256": "3205033303cbc5a5d1ff29fda020fed88bfa6cdf0074c2ecf98a258c98af04fb"
+    },
+    "gpu1": {
+      "header": "ID   State      Output               E-Level  Times(r/u/s)   Command [run=0/2]",
+      "states": {
+        "finished": 412
+      },
+      "listing_file": "execution-queue-gpu1.txt",
+      "listing_sha256": "25fd65fa0e93d2898eeffd056eb23d930a167f62ee0e66544e5b4d818f55b74c"
+    }
+  },
+  "resources": {
+    "0": {
+      "peak_concurrent_workers": 3,
+      "interval_union_hours": 36.674126459722224,
+      "summed_worker_hours": 76.77392623332122
+    },
+    "1": {
+      "peak_concurrent_workers": 3,
+      "interval_union_hours": 38.811703852222216,
+      "summed_worker_hours": 78.18818487438709
+    },
+    "cpu": {
+      "peak_concurrent_workers": 1,
+      "interval_union_hours": 0.14117144972222223,
+      "summed_worker_hours": 0.14116847845829195
+    }
+  },
+  "identity_sha256": "b684dbc44029dc7dfb96a4972da8d9350e30f94725449cad893346613d3975f2",
+  "execution_source_sha256": "2080c22914e00f5505198c6cffdfebdc6fc52c4488f2500ae587c51aff764a8e",
+  "scientific_bulk_artifacts_rehashed": false,
+  "closure_run_directly_not_through_tsp": true,
+  "output_sha256": {
+    "execution-jobs.csv": "a68f04134f19df1043870151d3b832b0489538f58027915319b56a3f4efc070f",
+    "execution-queue-cpu.txt": "4780bac26163864605e552b14ee58174cbdd6e94736e410643ba2ec6c8a6a946",
+    "execution-queue-gpu0.txt": "3205033303cbc5a5d1ff29fda020fed88bfa6cdf0074c2ecf98a258c98af04fb",
+    "execution-queue-gpu1.txt": "25fd65fa0e93d2898eeffd056eb23d930a167f62ee0e66544e5b4d818f55b74c"
+  },
+  "job_table_sha256": "a68f04134f19df1043870151d3b832b0489538f58027915319b56a3f4efc070f"
+}

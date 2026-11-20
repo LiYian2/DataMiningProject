@@ -1,0 +1,22 @@
+{
+  "name": "swat-calibration-v2-gpu-smoke-label-v1",
+  "gpu": 1,
+  "socket": "/tmp/catch-redesign-20261118-gpu1.sock",
+  "tsp_id": 398,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-B",
+    "-m",
+    "experiments.swat20261118.calibration_v2_gpu_smoke",
+    "--profile",
+    "label",
+    "--out",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/calibration-v2-gpu-smoke-label-v1",
+    "--job-name",
+    "swat-calibration-v2-gpu-smoke-label-v1",
+    "--threads",
+    "2"
+  ],
+  "source_commit": "f30ad35695b6f1fa930c561e93ede490affa981d",
+  "submitted_utc": "2026-11-18T17:25:34.364049+00:00"
+}

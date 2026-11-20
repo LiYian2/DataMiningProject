@@ -1,0 +1,275 @@
+{
+  "bridge_third_inference_admissions": 2,
+  "executed_wrapper_rows": 62,
+  "failed": [
+    {
+      "exit_code": -15,
+      "gpu": "1",
+      "name": "swat-bridge-label-released-current-3021-v1",
+      "seconds": 347.17190300952643
+    },
+    {
+      "exit_code": -15,
+      "gpu": "0",
+      "name": "swat-bridge-label-strict-current-2021-v1",
+      "seconds": 347.11157358810306
+    },
+    {
+      "exit_code": 1,
+      "gpu": "0",
+      "name": "swat-calibration-label-2021-fit-v1",
+      "seconds": 15176.175986750051
+    },
+    {
+      "exit_code": 1,
+      "gpu": "1",
+      "name": "swat-calibration-label-3021-fit-v1",
+      "seconds": 15222.474104521796
+    },
+    {
+      "exit_code": -15,
+      "gpu": "0",
+      "name": "swat-calibration-score-2021-fit-stable-v1",
+      "seconds": 4704.455175988376
+    },
+    {
+      "exit_code": 1,
+      "gpu": "0",
+      "name": "swat-calibration-score-2021-fit-v1",
+      "seconds": 10480.023813868873
+    },
+    {
+      "exit_code": -15,
+      "gpu": "1",
+      "name": "swat-calibration-score-3021-fit-stable-v1",
+      "seconds": 4611.56366646383
+    },
+    {
+      "exit_code": 1,
+      "gpu": "1",
+      "name": "swat-calibration-score-3021-fit-v1",
+      "seconds": 10801.918136796914
+    },
+    {
+      "exit_code": -15,
+      "gpu": "1",
+      "name": "swat-calibration-score-4021-fit-stable-v1",
+      "seconds": 4079.4481503944844
+    },
+    {
+      "exit_code": 1,
+      "gpu": "1",
+      "name": "swat-calibration-score-4021-fit-v1",
+      "seconds": 10969.4126349492
+    }
+  ],
+  "failed_worker_hours_sum": 21.316598651758653,
+  "fresh_fit_identities": [
+    {
+      "id": "calibration-score-2021",
+      "mode": "stable",
+      "module": "calibration",
+      "name": "swat-calibration-score-2021-fit-stable-v2"
+    },
+    {
+      "id": "calibration-score-3021",
+      "mode": "stable",
+      "module": "calibration",
+      "name": "swat-calibration-score-3021-fit-stable-v2"
+    },
+    {
+      "id": "calibration-score-4021",
+      "mode": "stable",
+      "module": "calibration",
+      "name": "swat-calibration-score-4021-fit-stable-v2"
+    },
+    {
+      "id": "calibration-label-2021",
+      "mode": "released",
+      "module": "calibration",
+      "name": "swat-calibration-label-2021-fit-v2"
+    },
+    {
+      "id": "calibration-label-3021",
+      "mode": "released",
+      "module": "calibration",
+      "name": "swat-calibration-label-3021-fit-v2"
+    },
+    {
+      "id": "calibration-label-4021",
+      "mode": "released",
+      "module": "calibration",
+      "name": "swat-calibration-label-4021-fit-v2"
+    },
+    {
+      "id": "label-released-current-2021",
+      "mode": "released",
+      "module": "bridge",
+      "name": "swat-bridge-label-released-current-2021-v2"
+    },
+    {
+      "id": "label-released-current-3021",
+      "mode": "released",
+      "module": "bridge",
+      "name": "swat-bridge-label-released-current-3021-v2"
+    },
+    {
+      "id": "label-released-current-4021",
+      "mode": "released",
+      "module": "bridge",
+      "name": "swat-bridge-label-released-current-4021-v2"
+    },
+    {
+      "id": "label-strict-released-2021",
+      "mode": "released",
+      "module": "bridge",
+      "name": "swat-bridge-label-strict-released-2021-v2"
+    },
+    {
+      "id": "label-strict-released-3021",
+      "mode": "released",
+      "module": "bridge",
+      "name": "swat-bridge-label-strict-released-3021-v2"
+    },
+    {
+      "id": "label-strict-released-4021",
+      "mode": "released",
+      "module": "bridge",
+      "name": "swat-bridge-label-strict-released-4021-v2"
+    },
+    {
+      "id": "label-strict-current-2021",
+      "mode": "released",
+      "module": "bridge",
+      "name": "swat-bridge-label-strict-current-2021-v2"
+    },
+    {
+      "id": "label-strict-current-3021",
+      "mode": "released",
+      "module": "bridge",
+      "name": "swat-bridge-label-strict-current-3021-v2"
+    },
+    {
+      "id": "label-strict-current-4021",
+      "mode": "released",
+      "module": "bridge",
+      "name": "swat-bridge-label-strict-current-4021-v2"
+    }
+  ],
+  "gpu_active_device_hours_sum": 75.48583031194445,
+  "gpu_worker_hours_sum": 154.96211110770832,
+  "historical_reference_identities": [
+    {
+      "id": "label-released-released-2021",
+      "new_worker_hours_charged": 0,
+      "origin": "historical_already_observed"
+    },
+    {
+      "id": "label-released-released-3021",
+      "new_worker_hours_charged": 0,
+      "origin": "fresh_current_campaign"
+    },
+    {
+      "id": "label-released-released-4021",
+      "new_worker_hours_charged": 0,
+      "origin": "fresh_current_campaign"
+    }
+  ],
+  "model_forward": false,
+  "originals_verified": 153,
+  "resource_samples": {
+    "bytes": 3200150,
+    "devices": {
+      "0": {
+        "memory_used_mib_max": 44354.0,
+        "memory_used_mib_median": 33563.0,
+        "power_watts_max": 308.98,
+        "power_watts_mean_unweighted": 281.9883535417996,
+        "samples": 1567,
+        "utilization_percent_max": 100.0,
+        "utilization_percent_mean_unweighted": 94.92916400765795,
+        "utilization_percent_median": 100.0
+      },
+      "1": {
+        "memory_used_mib_max": 39506.0,
+        "memory_used_mib_median": 32561.0,
+        "power_watts_max": 312.19,
+        "power_watts_mean_unweighted": 289.453267389917,
+        "samples": 1567,
+        "utilization_percent_max": 100.0,
+        "utilization_percent_mean_unweighted": 97.40076579451181,
+        "utilization_percent_median": 100.0
+      }
+    },
+    "first_utc": "2026-11-18T12:42:52.371277+00:00",
+    "first_wrapper_utc": "2026-11-18T12:49:41.017763+00:00",
+    "gap_rule": "More than twice the intended 90-second sampling interval; no interpolation.",
+    "gaps_over_180_seconds": [],
+    "intended_interval_seconds": 90,
+    "interval_max_seconds": 90.4520571231842,
+    "interval_median_seconds": 90.15212035179138,
+    "last_gpu_wrapper_utc": "2026-11-20T03:53:59.685372+00:00",
+    "last_utc": "2026-11-20T03:55:45.317113+00:00",
+    "last_wrapper_utc": "2026-11-20T03:56:23.334904+00:00",
+    "limitations": [
+      "Device-wide aggregate samples include other workloads.",
+      "Sample maxima are not continuous peaks. Sample means are unweighted observations, not time integrals.",
+      "No continuous CPU, cgroup-memory, throttle or power-energy series was collected by this sampler."
+    ],
+    "observation_errors": [],
+    "observed_span_hours": 39.21470717661911,
+    "rows": 1567,
+    "seconds_before_first_wrapper": 408.6464858055115,
+    "sha256": "573cde4611d95b701d81cf683613bdd2540bac78e83e587bfe42f8efabb803f3",
+    "unobserved_final_gpu_wrapper_seconds": 0,
+    "unobserved_final_wrapper_seconds": 38.01779103279114
+  },
+  "resources": {
+    "0": {
+      "interval_union_hours": 36.674126459722224,
+      "peak_concurrent_workers": 3,
+      "summed_worker_hours": 76.77392623332122
+    },
+    "1": {
+      "interval_union_hours": 38.81170385222222,
+      "peak_concurrent_workers": 3,
+      "summed_worker_hours": 78.18818487438709
+    },
+    "cpu": {
+      "interval_union_hours": 0.14117144972222223,
+      "peak_concurrent_workers": 1,
+      "summed_worker_hours": 0.14116847845829195
+    }
+  },
+  "scientific_result_arrays_read": false,
+  "scope": "execution_metadata_and_sampled_resources",
+  "slurm_probe": {
+    "accounting_in_wrapper_csv": false,
+    "allocated_cpu_seconds": 100,
+    "allocated_gpu_seconds": 50,
+    "job_id": "14017927",
+    "reference": "../inference-memory-debug-v1/slurm-accounting.psv"
+  },
+  "source_sha256": "c41ef6ab54b41f2b04f5e06b2277e33ca903ecfd4f7846dd795f846628397030",
+  "status": "VERIFIED",
+  "status_counts": {
+    "CANCELLED_BEFORE_START": 1,
+    "COMPLETED": 52,
+    "FAILED": 10
+  },
+  "submission_rows": 63,
+  "third_short_forward_jobs": [
+    "swat-calibration-score-2021-calibrate-v2",
+    "swat-calibration-score-3021-calibrate-v2",
+    "swat-calibration-score-4021-calibrate-v2",
+    "swat-calibration-label-2021-calibrate-v2",
+    "swat-calibration-label-3021-calibrate-v2",
+    "swat-calibration-label-4021-calibrate-v2",
+    "swat-calibration-score-2021-evaluate-v2",
+    "swat-calibration-score-3021-evaluate-v2",
+    "swat-calibration-score-4021-evaluate-v2",
+    "swat-calibration-label-2021-evaluate-v2",
+    "swat-calibration-label-3021-evaluate-v2",
+    "swat-calibration-label-4021-evaluate-v2"
+  ]
+}

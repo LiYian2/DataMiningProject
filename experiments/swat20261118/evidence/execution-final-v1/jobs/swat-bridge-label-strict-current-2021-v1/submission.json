@@ -1,0 +1,20 @@
+{
+  "name": "swat-bridge-label-strict-current-2021-v1",
+  "gpu": 0,
+  "socket": "/tmp/catch-redesign-20261118-gpu0.sock",
+  "tsp_id": 364,
+  "command": [
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/.venv/bin/python",
+    "-m",
+    "experiments.swat20261118.bridge_core",
+    "fit",
+    "--plan",
+    "/hpc2ssd/JH_DATA/spooler/wchen330/DataMiningProject-redesign-20261118/results/swat20261118/bridge-v1/plan.json",
+    "--id",
+    "label-strict-current-2021",
+    "--threads",
+    "2"
+  ],
+  "source_commit": "311e01d8fc471075b9da469775807e19fac3c5bd",
+  "submitted_utc": "2026-11-18T12:51:14.809443+00:00"
+}
