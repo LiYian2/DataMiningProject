@@ -1,0 +1,44 @@
+{
+  "base": "existing Python3.12.3 + torch2.7.1+cu126",
+  "python": "/home/wrrr/files/DeeplearningPJ/.venv/bin/python",
+  "packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.6.1",
+    "einops": "0.8.1"
+  },
+  "pip_phases": [],
+  "system_pkgs": [],
+  "env": {
+    "PYTHONPATH": ".cache/extension-a-deps",
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "OMP_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2"
+  },
+  "weight_dirs": {},
+  "resource": {
+    "cpus": 2,
+    "gpus": 1,
+    "gpu": "RTX4060 Laptop8GB"
+  },
+  "smoke": {
+    "import_names": [
+      "torch",
+      "numpy",
+      "scipy",
+      "sklearn",
+      "einops"
+    ],
+    "gpu_tests": [
+      {
+        "cmd": "bash /home/wrrr/files/DataMiningProject/experiments/relation_closeout/check_environment.sh",
+        "expect": "WITNESS closeout fixtures PASSED"
+      }
+    ],
+    "cli_checks": [
+      "nvidia-smi"
+    ]
+  }
+}

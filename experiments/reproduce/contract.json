@@ -1,0 +1,116 @@
+{
+  "description": "Independent normal-only HAI23.05 ordinary existing-context CATCH seed2021 reproduction contract; no result directory is an execution dependency.",
+  "seed": 2021,
+  "targets": [
+    "P1_FCV01Z",
+    "P1_FCV02Z",
+    "P1_FCV03Z",
+    "P1_FT01Z",
+    "P1_FT02Z",
+    "P1_FT03Z",
+    "P1_LCV01Z",
+    "P1_LIT01",
+    "P1_PCV01Z",
+    "P1_PCV02Z",
+    "P1_PIT01",
+    "P1_PIT02",
+    "P1_TIT01",
+    "P1_TIT02",
+    "P1_TIT03"
+  ],
+  "existing_context": [
+    "x1001_05_SETPOINT_OUT",
+    "x1001_15_ASSIGN_OUT",
+    "x1002_07_SETPOINT_OUT",
+    "x1002_08_SETPOINT_OUT",
+    "x1003_10_SETPOINT_OUT",
+    "x1003_18_SETPOINT_OUT",
+    "x1003_24_SUM_OUT",
+    "P1_FCV01D",
+    "P1_FCV02D",
+    "P1_FCV03D",
+    "P1_LCV01D",
+    "P1_PCV01D",
+    "P1_PCV02D",
+    "P1_PP04SP"
+  ],
+  "extra_context": [
+    "1001.13-OUT",
+    "1001.14-OUT",
+    "1001.16-OUT",
+    "1001.17-OUT",
+    "1001.20-OUT",
+    "1002.9-OUT",
+    "1002.20-OUT",
+    "1002.21-OUT",
+    "1002.30-OUT",
+    "1002.31-OUT",
+    "1003.5-OUT",
+    "1003.11-OUT",
+    "1003.17-OUT",
+    "1003.23-OUT",
+    "1003.25-OUT",
+    "1003.26-OUT",
+    "1003.29-OUT",
+    "1003.30-OUT",
+    "1020.13-OUT",
+    "1020.14-OUT",
+    "1020.15-OUT"
+  ],
+  "records": [
+    {
+      "record": 1,
+      "rows": 280799,
+      "start": "2022-08-04 18:00:01",
+      "end": "2022-08-07 23:59:59"
+    },
+    {
+      "record": 2,
+      "rows": 291599,
+      "start": "2022-08-13 07:00:01",
+      "end": "2022-08-16 15:59:59"
+    },
+    {
+      "record": 3,
+      "rows": 125999,
+      "start": "2022-08-19 16:00:01",
+      "end": "2022-08-21 02:59:59"
+    }
+  ],
+  "splits": {
+    "fit": [
+      0,
+      196608
+    ],
+    "validation": [
+      198656,
+      231424
+    ],
+    "calibration": [
+      233472,
+      266240
+    ]
+  },
+  "width": 2048,
+  "training_stride": 128,
+  "epochs": 12,
+  "batch_size": 32,
+  "updates": 1152,
+  "parameters": 386726720,
+  "initial_state_sha256": "8813e8a6855ea5cd54d793c7f07d82a52408eb08df7c3789e757d9b3f339c589",
+  "raw_sha256": {
+    "dataset/hai-23.05/hai-train1.csv": "53007b0ba604fbf338e7ac2e08cd81d874b5d1388f3aecb213ddcba5bf2bec4a",
+    "dataset/haiend-23.05/end-train1.csv": "112ab5a553e53b14f48e6fc7c8b81a844ee82c2bf3284cc422345e129b3af476",
+    "dataset/hai-23.05/hai-train2.csv": "0e520e82bf78a661ab19ce4967f3c766bd809820f457a9c90c365102d4534c56",
+    "dataset/haiend-23.05/end-train2.csv": "7f2367efabbb2fa5a65ef1e95c06b687c47836577f7b2e7fbee6238e00e41855",
+    "dataset/hai-23.05/hai-train3.csv": "bfcec2dc05adea103e7491546b0e28268faaa26d3cc717d10f4595c94b81e85d",
+    "dataset/haiend-23.05/end-train3.csv": "92dbb6a92a4f05cbd5cf9d6d9747a9e9938d544ef7fe1edb1954cabce52a4c08"
+  },
+  "cache_sha256": {
+    "train1_real.npy": "c59059cfe54bebd2e1dcce5b051e9988c9ce77dedc1507cb9cb4b7cc074a51d6",
+    "train2_real.npy": "4aaa94380c858f5470324dc4ef414e8092dd0e3de5d9929a9fb7792860c67116",
+    "train3_real.npy": "60259d70bea08c53e4b953136783c8b8236ba1aaa3456d787e1a5b8f585249d8"
+  },
+  "upstream_catch_commit": "3647c69be5eb56649b072596cf89098e689e20c3",
+  "upstream_hai_commit": "2a814cebc9a66b06c9e5cd545e2d72e65d383737"
+}

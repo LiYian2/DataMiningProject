@@ -1,0 +1,85 @@
+--- a/ts_benchmark/baselines/catch/utils/tools.py
++++ b/ts_benchmark/baselines/catch/utils/tools.py
+@@ -51,7 +51,7 @@
+         self.counter = 0
+         self.best_score = None
+         self.early_stop = False
+-        self.val_loss_min = np.Inf
++        self.val_loss_min = np.inf
+         self.delta = delta
+ 
+     def __call__(self, val_loss, model):
+--- a/ts_benchmark/baselines/time_series_library/utils/tools.py
++++ b/ts_benchmark/baselines/time_series_library/utils/tools.py
+@@ -31,7 +31,7 @@
+         self.counter = 0
+         self.best_score = None
+         self.early_stop = False
+-        self.val_loss_min = np.Inf
++        self.val_loss_min = np.inf
+         self.delta = delta
+         self.check_point = None
+ 
+--- a/ts_benchmark/baselines/self_impl/Anomaly_trans/AnomalyTransformer.py
++++ b/ts_benchmark/baselines/self_impl/Anomaly_trans/AnomalyTransformer.py
+@@ -48,8 +48,8 @@
+         self.best_score = None
+         self.best_score2 = None
+         self.early_stop = False
+-        self.val_loss_min = np.Inf
+-        self.val_loss2_min = np.Inf
++        self.val_loss_min = np.inf
++        self.val_loss2_min = np.inf
+         self.delta = delta
+         self.dataset = dataset_name
+ 
+--- a/ts_benchmark/baselines/self_impl/Anomaly_trans/test.py
++++ b/ts_benchmark/baselines/self_impl/Anomaly_trans/test.py
+@@ -48,8 +48,8 @@
+         self.best_score = None
+         self.best_score2 = None
+         self.early_stop = False
+-        self.val_loss_min = np.Inf
+-        self.val_loss2_min = np.Inf
++        self.val_loss_min = np.inf
++        self.val_loss2_min = np.inf
+         self.delta = delta
+         self.dataset = dataset_name
+ 
+--- a/ts_benchmark/baselines/self_impl/DCdetector/DCdetector.py
++++ b/ts_benchmark/baselines/self_impl/DCdetector/DCdetector.py
+@@ -49,8 +49,8 @@
+         self.best_score = None
+         self.best_score2 = None
+         self.early_stop = False
+-        self.val_loss_min = np.Inf
+-        self.val_loss2_min = np.Inf
++        self.val_loss_min = np.inf
++        self.val_loss2_min = np.inf
+         self.delta = delta
+         self.dataset = dataset_name
+ 
+--- a/ts_benchmark/baselines/self_impl/DualTF/utils/utils.py
++++ b/ts_benchmark/baselines/self_impl/DualTF/utils/utils.py
+@@ -15,8 +15,8 @@
+         self.best_score = None
+         self.best_score2 = None
+         self.early_stop = False
+-        self.val_loss_min = np.Inf
+-        self.val_loss2_min = np.Inf
++        self.val_loss_min = np.inf
++        self.val_loss2_min = np.inf
+         self.delta = delta
+ 
+     def __call__(self, val_loss, val_loss2, model):
+--- a/ts_benchmark/baselines/self_impl/ModernTCN/utils/tools.py
++++ b/ts_benchmark/baselines/self_impl/ModernTCN/utils/tools.py
+@@ -51,7 +51,7 @@
+         self.counter = 0
+         self.best_score = None
+         self.early_stop = False
+-        self.val_loss_min = np.Inf
++        self.val_loss_min = np.inf
+         self.delta = delta
+ 
+     def __call__(self, val_loss, model):

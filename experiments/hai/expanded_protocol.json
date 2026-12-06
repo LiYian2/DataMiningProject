@@ -1,0 +1,30 @@
+{
+  "dataset": "HAI 23.05",
+  "commit": "2a814cebc9a66b06c9e5cd545e2d72e65d383737",
+  "role": "Expanded single-seed development check; test2 untouched; no fusion candidate selected",
+  "train_file": "hai-train1.csv",
+  "train_prefix": 266240,
+  "fit_end": 170393,
+  "test_file": "hai-test1.csv",
+  "label_file": "label-test1.csv",
+  "test_prefix_rule": "largest whole 2048-sample prefix of the complete test1 file",
+  "calibration": "train1[212992:239616] reserved reference; train1[239616:266240] sets fixed q99 threshold. Neither selects checkpoints.",
+  "features": "all 86 numeric process columns; exclude timestamp and labels",
+  "catch": "Official SWaT score config, 3 epochs, with verified direct-logit mask repair and RevIN retained.",
+  "seed": 2021,
+  "pca": {
+    "n_components": 0.95,
+    "svd_solver": "full"
+  },
+  "isolation_forest": {
+    "n_estimators": 100,
+    "max_samples": 256,
+    "contamination": "auto",
+    "max_features": 1.0,
+    "bootstrap": false
+  },
+  "selection": "Split fixed from normal train1 length/chronology only; no test1 threshold or parameter tuning.",
+  "development_end": 212992,
+  "reference_end": 239616,
+  "comparison_limit": "Pilot comparison changes normal coverage, calibration independence and numerical implementation; it is not a single-factor causal comparison."
+}

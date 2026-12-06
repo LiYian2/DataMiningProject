@@ -1,0 +1,20 @@
+--- a/ts_benchmark/utils/parallel/sequential_backend.py
++++ b/ts_benchmark/utils/parallel/sequential_backend.py
+@@ -42,7 +42,16 @@
+ 
+     def init(self) -> NoReturn:
+         self.storage = SequentialSharedStorage()
+-        os.environ["CUDA_VISIBLE_DEVICES"] = ",".join(map(str, self.gpu_devices))
++        visible_devices = os.environ.get("CUDA_VISIBLE_DEVICES")
++        if os.environ.get("SLURM_JOB_ID") and visible_devices is not None:
++            # --gpus uses indices within the GPUs allocated by Slurm.
++            allocated_devices = visible_devices.split(",") if visible_devices else []
++            if any(index < 0 or index >= len(allocated_devices) for index in self.gpu_devices):
++                raise ValueError("Requested GPU index is outside the Slurm allocation")
++            selected_devices = [allocated_devices[index] for index in self.gpu_devices]
++        else:
++            selected_devices = list(map(str, self.gpu_devices))
++        os.environ["CUDA_VISIBLE_DEVICES"] = ",".join(selected_devices)
+ 
+     def schedule(self, fn: Callable, args: Tuple, timeout: float = -1) -> SequentialResult:
+         if timeout != -1:

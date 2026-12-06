@@ -1,0 +1,102 @@
+{
+  "threads": 2,
+  "neural": {
+    "replicates": [
+      141111,
+      142222,
+      143333
+    ],
+    "conditions": [
+      "positive",
+      "negative",
+      "mixed"
+    ],
+    "arms": [
+      "visible_fixed",
+      "hidden_fixed"
+    ],
+    "split_sizes": {
+      "fit": 1024,
+      "validation": 256,
+      "calibration": 2048,
+      "test": 2048
+    },
+    "split_offsets": {
+      "fit": 60000000,
+      "validation": 61000000,
+      "calibration": 62000000,
+      "test": 63000000
+    },
+    "batch_size": 64,
+    "inference_batch_size": 128,
+    "min_epochs": 40,
+    "max_epochs": 200,
+    "plateau_patience": 20,
+    "significant_relative_improvement": 0.005,
+    "learning_rate": 0.001,
+    "mask_learning_rate": 0.0001,
+    "auxi_lambda": 0.005,
+    "dc_lambda": 0.005,
+    "score_lambda": 0.05,
+    "fit_limit_seconds": 240,
+    "total_training_limit_seconds": 2700,
+    "backbone": {
+      "seq_len": 128,
+      "c_in": 4,
+      "affine": false,
+      "subtract_last": false,
+      "patch_size": 16,
+      "patch_stride": 16,
+      "cf_dim": 16,
+      "e_layers": 1,
+      "n_heads": 2,
+      "d_ff": 32,
+      "head_dim": 8,
+      "dropout": 0.1,
+      "d_model": 8,
+      "individual": false,
+      "head_dropout": 0.1,
+      "regular_lambda": 0.5,
+      "temperature": 0.07
+    },
+    "checkpoint_selection": "all4 normal validation MSE",
+    "stopping": "both all4 and pair01 normal validation significant-relative-improvement stale >= patience, after min_epochs"
+  },
+  "device": "cuda:0",
+  "condition_signs": {
+    "positive": [
+      1,
+      1
+    ],
+    "negative": [
+      -1,
+      -1
+    ],
+    "mixed": [
+      1,
+      -1
+    ]
+  },
+  "assessment": {
+    "high_ap": 0.9,
+    "chance_ap_max": 0.6,
+    "chance_ap_min": 0.4,
+    "fpr_max": 0.08,
+    "paired_gain_min": 0.1,
+    "positive_ap_loss_max": 0.05,
+    "benign_new_alarm_max": 0.05,
+    "mixed_recall_min": 0.9,
+    "task_band_ap_min": 0.99,
+    "power_ap_min": 0.49,
+    "power_ap_max": 0.51
+  },
+  "intervention": {
+    "factor": "target content visibility only within the common fixed-target-statistics wrapper",
+    "target_normalization": "normal-fit channel mean and sqrt(var+1e-5) in both arms",
+    "non_target_normalization": "unchanged own-window RevIN",
+    "views_per_window": 4,
+    "primary_score": "all4 joint, unchanged formula",
+    "secondary_score": "pair01 joint, descriptive only",
+    "scope": "3 signs x 2 arms x 3 paired data/training replicates; no native extra training arm"
+  }
+}

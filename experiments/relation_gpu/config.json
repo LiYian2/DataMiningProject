@@ -1,0 +1,64 @@
+{
+  "threads": 2,
+  "neural": {
+    "replicates": [
+      81111,
+      82222,
+      83333
+    ],
+    "conditions": [
+      "stationary",
+      "opposing"
+    ],
+    "arms": [
+      "released",
+      "independent",
+      "oracle_mask"
+    ],
+    "split_sizes": {
+      "fit": 1024,
+      "validation": 256,
+      "calibration": 2048,
+      "test": 2048
+    },
+    "split_offsets": {
+      "fit": 30000000,
+      "validation": 31000000,
+      "calibration": 32000000,
+      "test": 33000000
+    },
+    "batch_size": 64,
+    "inference_batch_size": 128,
+    "min_epochs": 40,
+    "max_epochs": 150,
+    "plateau_patience": 20,
+    "significant_relative_improvement": 0.005,
+    "learning_rate": 0.001,
+    "mask_learning_rate": 0.0001,
+    "auxi_lambda": 0.005,
+    "dc_lambda": 0.005,
+    "score_lambda": 0.05,
+    "backbone": {
+      "seq_len": 128,
+      "c_in": 4,
+      "affine": false,
+      "subtract_last": false,
+      "patch_size": 16,
+      "patch_stride": 16,
+      "cf_dim": 16,
+      "e_layers": 1,
+      "n_heads": 2,
+      "d_ff": 32,
+      "head_dim": 8,
+      "dropout": 0.1,
+      "d_model": 8,
+      "individual": false,
+      "head_dropout": 0.1,
+      "regular_lambda": 0.5,
+      "temperature": 0.07
+    },
+    "fit_limit_seconds": 180,
+    "total_training_limit_seconds": 2400
+  },
+  "device": "cuda:0"
+}

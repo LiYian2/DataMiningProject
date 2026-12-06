@@ -1,0 +1,18 @@
+{
+  "dataset": "HAI 23.05",
+  "commit": "2a814cebc9a66b06c9e5cd545e2d72e65d383737",
+  "role": "development pilot; test2 remains untouched for confirmation",
+  "train_file": "hai-train1.csv",
+  "train_prefix": 40960,
+  "fit_end": 32768,
+  "test_file": "hai-test1.csv",
+  "label_file": "label-test1.csv",
+  "test_prefix_rule": "largest whole 2048-sample prefix of the complete test1 file",
+  "calibration": "train1[32768:40960], 99th percentile; strict greater-than",
+  "features": "all 86 numeric process columns; exclude timestamp and labels",
+  "catch": "SWaT official detect_score config, unchanged, 3 epochs",
+  "seed": 2021,
+  "pca": {"n_components": 0.95, "svd_solver": "full"},
+  "isolation_forest": {"n_estimators": 100, "max_samples": 256, "contamination": "auto", "max_features": 1.0, "bootstrap": false},
+  "selection": "No selection or tuning using test1 labels; pilot is not a full HAI benchmark."
+}

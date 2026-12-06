@@ -1,0 +1,20 @@
+{
+  "dataset": "SWAT.csv",
+  "train_end": 495000,
+  "fit_end": 396000,
+  "calibration_end": 494304,
+  "test_evaluation_length": 448512,
+  "validation_false_positive_rate": 0.01,
+  "sample_period_seconds_assumption": 1,
+  "alarm_merge_gap_samples": 0,
+  "seeds": [2021, 2022, 2023],
+  "pca": {"n_components": 0.95, "svd_solver": "full"},
+  "isolation_forest": {"n_estimators": 100, "max_samples": 256, "contamination": "auto", "max_features": 1.0, "bootstrap": false},
+  "paper": {
+    "url": "https://arxiv.org/html/2410.12261v5",
+    "table": 2,
+    "catch_score_roc_auc": 0.345,
+    "catch_label_affiliation_f1": 0.755,
+    "note": "Paper PCA uses TODS PCAODetector and IF uses Merlion; our sklearn baselines are independently specified, not exact reproductions of those wrappers."
+  }
+}
